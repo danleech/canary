@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-11-28T17:52Z · next run ~23:40 UK · stale after 2026-11-29T07:52Z (36h for daily-tier signals)
+as_of 2026-11-28T23:42Z · next run ~05:40 UK · stale after 2026-11-29T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 9 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 

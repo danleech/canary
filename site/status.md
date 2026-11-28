@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-11-28T17:52Z · next run ~23:40 UK · stale after 2026-11-29T07:52Z (36h for daily-tier signals)
+as_of 2026-11-28T23:42Z · next run ~05:40 UK · stale after 2026-11-29T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 9 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -24,7 +24,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | equity-stress | WATCH | improving | measured | VIX 23.8, S&P -6.7% | VIX near 23.8 on 27 Nov, down 11% on the week; S&P 500 6.7% below its 52-week high |
 | bond-volatility | WATCH | improving | measured | MOVE 95, 10y 4.94% | Treasury volatility index MOVE near 95 on 27 Nov, below the 100 line; US 10-year yield 4.94% |
 | gold | WATCH | stable | measured | $3,668, 3m -18.1% | Gold near $3,668 on 27 Nov, 4.4% higher on the week but 18.1% lower over three months |
-| crypto | WATCH | stable | measured | BTC $59,409, -31% from high | Bitcoin near $59,700 on 28 Nov, 31% below its 52-week high and 21% lower over a month |
+| crypto | WATCH | stable | measured | BTC $59,333, -31% from high | Bitcoin near $59,700 on 28 Nov, 31% below its 52-week high and 21% lower over a month |
 | funding-stress | WATCH | worsening | measured | SOFR–IORB +5bp, repo $22.8bn | Fed overnight repo operations at $22.8bn on 27 Nov, above the $15bn Watch line; SOFR 5bp over IORB |
 | private-credit | WATCH | stable | judged | BCRED Q2 requests ~10% vs usual 5% cap | Nontraded BDC redemption requests remain about double the usual 5% caps; no wave of simultaneous gates found |
 | us-inflation | WATCH | worsening | measured | CPI ~4.1% y/y (Oct); rising 3 months | US CPI inflation about 4.1% in October, up from 4.0% and rising for three months, inside the 3.0–4.5% Watch band |
@@ -86,7 +86,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | floods | NORMAL | stable | measured | GDACS: no orange/red | No GDACS orange or red flood alerts on 28 Nov; two green-level flood events listed |
 | earthquakes | NORMAL | stable | measured | Max M6.7, 3× M6+ (7d) | M6.8 off Timor-Leste on 21 Nov was the largest quake in seven days; no M7+ or PAGER orange alert |
 | volcanic | NORMAL | stable | judged | Routine ash advisories; no red codes (28 Nov) | Routine ash advisories on 27–28 Nov for volcanoes in Indonesia, Latin America and Kamchatka; no red codes or closures |
-| space-weather | NORMAL | stable | measured | G0 S0 R0 | NOAA scales at G0 S0 R0 in the 24 hours to 28 Nov; no storm forecast |
+| space-weather | NORMAL | stable | measured | G1 S0 R0 | NOAA scales at G0 S0 R0 in the 24 hours to 28 Nov; no storm forecast |
 | cold-storms | NORMAL | stable | judged | No top-tier cold warnings (28 Nov) | No top-tier cold or winter-storm warning across a major region on 28 Nov; UK snow this month stayed at yellow |
 | coral-bleaching | NORMAL (c) | worsening | published | No global event declared (28 Nov) | NOAA has not declared a fifth global bleaching event as of 28 Nov; El Niño keeps the risk of one elevated |
 | h5n1 | NORMAL | stable | judged | Sporadic cases; China traveller case | China reports an H5N1 case in a traveller from Vietnam on 23 Nov; US cases stay animal-linked, no human spread |

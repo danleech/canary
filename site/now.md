@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-11-28T17:52Z · next run ~23:40 UK · stale after 2026-11-29T07:52Z (36h for daily-tier signals)
+as_of 2026-11-28T23:42Z · next run ~05:40 UK · stale after 2026-11-29T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 9 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 40/100 (Strained) · 14 Alert · 46 Watch · 29 Normal
-Headline: Conflicts in Ukraine, the Gulf and Yemen, Sudan's war and DR Congo's Ebola epidemic stay at Alert; CO₂ growth crosses its Alert line as record global heat and a very strong El Niño persist.
+Headline: The US–Iran war keeps Hormuz impeded and Gulf states under attack, while Russia's mass drone strikes on Ukraine and DR Congo's Ebola epidemic, above 11,600 confirmed cases, remain at Alert.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: Italy says on 28 Nov a Kuwaiti inquiry found an Iranian-made drone killed two Italians on 26 Nov; US disables a blockade runner on 26 Nov. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -31,7 +31,7 @@ Headline: Conflicts in Ukraine, the Gulf and Yemen, Sudan's war and DR Congo's E
 equity-stress, bond-volatility, gold, crypto, funding-stress, private-credit, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, other-conflicts, drought, sea-ice, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, outages, cables-gnss, semiconductors, ai-governance, exploited-vulns, famine, civil-unrest, aid-funding, uk-rates, gilts, nhs-pressure
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-11-27; number = % of past weeks less negative): gloomier: tech (89); brighter: conflict (21), energy (12), disasters (2), health (8); typical: economy, trade, climate, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-11-28; number = % of past weeks less negative): gloomier: tech (89); brighter: energy (11), disasters (2), health (2); typical: economy, conflict, trade, climate, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-10), GBR 98.9 (2026-10), USA 96.0 (2026-10), EA20 97.9 (2026-10), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
 Uncertainty: US policy uncertainty 0.8× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) higher than 88% of the past year
 
