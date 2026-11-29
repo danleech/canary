@@ -3,235 +3,225 @@
   "equity-stress": {
    "status": "amber",
    "trend": "down",
-   "summary": "VIX near 23.8 on 27 Nov, down 11% on the week; S&P 500 6.7% below its 52-week high",
-   "state": "The VIX closed near 23.8 on 27 Nov, 11% lower on the week and well below its 20 Nov peak near 35.9, but 23% higher on the month (Yahoo Finance). The S&P 500 ended the shortened 27 Nov session near 7,297, 5.6% up on the week and 6.7% below its 52-week high of 7,819, inside the 5–15% Watch band. No circuit breaker has tripped.",
-   "for_you": "Equity markets remain in a stress regime, though easing. Pension and investment values linked to US shares can swing more than usual while volatility stays above 20.",
+   "summary": "VIX near 23.8 at the 27 Nov close, 11% lower on the week; S&P 500 6.7% below its 52-week high",
+   "state": "US markets have been shut since the shortened 27 Nov session, when the VIX closed near 23.8, 11% lower on the week but 23% higher on the month and well below its 20 Nov peak near 35.9 (Yahoo Finance). The S&P 500 ended near 7,297, 5.6% up on the week and 6.7% below its 52-week high of 7,819, inside the 5–15% Watch band. No circuit breaker has tripped.",
+   "for_you": "Equity-linked savings and pensions are exposed to volatility that remains above its calm range, though it has eased from the 20 Nov peak.",
    "sources": [
     {
-     "title": "Yahoo Finance — CBOE Volatility Index (^VIX)",
+     "title": "Yahoo Finance — CBOE Volatility Index",
      "url": "https://finance.yahoo.com/quote/%5EVIX",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
-     "title": "Yahoo Finance — S&P 500 (^GSPC)",
+     "title": "Yahoo Finance — S&P 500",
      "url": "https://finance.yahoo.com/quote/%5EGSPC",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     }
    ],
    "value": "VIX 23.8, S&P -6.7%",
    "value_num": 23.81,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "VIX 23.8 ≥ 20 Watch line; S&P drawdown 6.67% ≥ 5% Watch line",
+   "rubric_hit": "VIX 23.8 in 20–30 band; S&P drawdown 6.7% in 5–15% Watch band",
    "basis": "measured",
    "basis_detail": "VIX=23.81; S&P drawdown %=6.67",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "ftse": {
    "status": "green",
-   "trend": "up",
-   "summary": "FTSE 100 near 10,699 on 27 Nov, 2.1% higher on the week and 1.9% below its 52-week high",
-   "state": "The FTSE 100 closed near 10,699 on 27 Nov, 1.9% below its 52-week high of about 10,911 and inside the 5% Normal line (Yahoo Finance). It rose 2.1% over the week, and its worst day in five sessions was -0.4%, well inside the 2.5% line.",
-   "for_you": "UK shares are trading close to their highs, so there is no sign of market stress feeding through to UK pensions or savings linked to the index.",
+   "trend": "flat",
+   "summary": "FTSE 100 near 10,699 at the 27 Nov close, 2.1% higher on the week and 1.9% below its 52-week high",
+   "state": "The FTSE 100 closed near 10,699 on 27 Nov, its last session before the weekend, 1.9% below its 52-week high of about 10,911 and inside the 5% Normal line (Yahoo Finance). It rose 2.1% over the week, and its worst day in five sessions was -0.4%, well inside the 2.5% line.",
+   "for_you": "UK-listed shares are trading close to their highs; the index is not showing stress.",
    "sources": [
     {
-     "title": "Yahoo Finance — FTSE 100 (^FTSE)",
+     "title": "Yahoo Finance — FTSE 100",
      "url": "https://finance.yahoo.com/quote/%5EFTSE",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     }
    ],
    "value": "10,699, -1.9% from high",
    "value_num": 10698.81,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-23T17:52:18Z",
-   "rubric_hit": "FTSE drawdown 1.94% below the 5% Watch line",
+   "rubric_hit": "Drawdown 1.9% < 5%; worst day -0.4% > -2.5%",
    "basis": "measured",
    "basis_detail": "FTSE drawdown %=1.94",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "bond-volatility": {
    "status": "amber",
    "trend": "down",
-   "summary": "Treasury volatility index MOVE near 95 on 27 Nov, below the 100 line; US 10-year yield 4.94%",
-   "state": "The MOVE index of Treasury volatility closed near 95.3 on 27 Nov, 10% lower on the week and below the 100 Watch line, though 36% higher over three months (Yahoo Finance). The US 10-year yield ended near 4.94%, about 5bp lower on the month and inside the 40bp line (Yahoo Finance). The data floor keeps Watch while MOVE sits near the boundary; no disorderly auction or emergency Fed action was found.",
-   "for_you": "Bond markets are calmer than earlier in November. Mortgage and loan rates tied to US Treasury yields remain near multi-year highs.",
+   "summary": "Treasury volatility index MOVE near 95 at the 27 Nov close, below the 100 line; US 10-year yield 4.94%",
+   "state": "The MOVE index of Treasury volatility closed near 95.3 on 27 Nov, 10% lower on the week and below the 100 Watch line, though 36% higher over three months (Yahoo Finance). The US 10-year yield ended near 4.94%, about 5bp lower on the month and inside the 40bp line. The data floor keeps Watch while MOVE sits near the boundary; no disorderly auction or emergency Fed action was found to 29 Nov.",
+   "for_you": "Borrowing costs tied to US yields, including some mortgages and corporate debt, remain near the year's upper range.",
    "sources": [
     {
-     "title": "Yahoo Finance — ICE BofAML MOVE Index (^MOVE)",
+     "title": "Yahoo Finance — ICE BofAML MOVE Index",
      "url": "https://finance.yahoo.com/quote/%5EMOVE",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
-     "title": "Yahoo Finance — US 10-year yield (^TNX)",
+     "title": "Yahoo Finance — US 10-year Treasury yield",
      "url": "https://finance.yahoo.com/quote/%5ETNX",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     }
    ],
    "value": "MOVE 95, 10y 4.94%",
-   "value_num": 95.2952,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "value_num": 95.3,
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "MOVE 95.3 has not yet cleared the 90 exit line, so Watch holds",
+   "rubric_hit": "Data floor Watch: MOVE 95 near the 100 line; 10y 1m move 5bp < 40bp",
    "basis": "measured",
    "basis_detail": "MOVE=95.30; US10y 1m move bp=5.30",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "credit-spreads": {
    "status": "green",
    "trend": "up",
    "summary": "US high-yield spreads 3.77% on 26 Nov, a one-year high and 63bp wider on the month; inside the 4% line",
-   "state": "The US high-yield option-adjusted spread was 3.77% on 26 Nov, its highest in a year and 63bp wider than a month earlier (FRED). Both the level and the monthly change are inside the 4% and 100bp Watch lines, so Normal holds, though spreads have widened 43% over three months.",
-   "for_you": "Borrowing costs for lower-rated US companies are rising but remain within normal ranges. Companies that refinance debt are the most exposed if spreads keep widening.",
+   "state": "The US high-yield option-adjusted spread was 3.77% on 26 Nov, the latest reading, its highest in a year and 63bp wider than a month earlier (FRED). Both the level and the monthly change are inside the 4% and 100bp Watch lines, so Normal holds, though spreads have widened 43% over three months.",
+   "for_you": "Riskier companies are paying more to borrow than a month ago, which tends to tighten credit for weaker firms first.",
    "sources": [
     {
-     "title": "FRED — ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
+     "title": "FRED — ICE BofA US High Yield OAS",
      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-     "date": "2026-11-28"
+     "date": "2026-11-26"
     }
    ],
    "value": "HY OAS 3.77%",
    "value_num": 3.77,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "HY OAS 3.77% below the 4% Watch line",
+   "rubric_hit": "HY OAS 3.77% < 4.0%; 1m widening 63bp < 100bp",
    "basis": "measured",
    "basis_detail": "HY OAS %=3.77",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "dollar": {
    "status": "green",
    "trend": "flat",
-   "summary": "Dollar index near 104.0 on 27 Nov, 4.6% higher over three months and inside the 5% line",
+   "summary": "Dollar index near 104.0 at the 27 Nov close, 4.6% higher over three months and inside the 5% line",
    "state": "The DXY dollar index ended near 104.0 on 27 Nov, just below its 52-week high of 104.3 and 4.6% higher over three months, inside the 5% Watch line (Yahoo Finance). The level sits within the 90–108 range, and SOFR was 5bp above the Fed's reserve rate on 25 Nov (FRED), so no dollar funding stress from swap lines is visible.",
-   "for_you": "A firm dollar raises the cost of dollar-priced imports such as fuel for other countries. The move is still within its normal range.",
+   "for_you": "A firm dollar raises the cost of dollar-priced imports and debt for other countries; travellers to the US get less for their money.",
    "sources": [
     {
-     "title": "Yahoo Finance — US Dollar Index (DX-Y.NYB)",
+     "title": "Yahoo Finance — US Dollar Index",
      "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
-     "title": "FRED — Secured Overnight Financing Rate (SOFR)",
+     "title": "FRED — Secured Overnight Financing Rate",
      "url": "https://fred.stlouisfed.org/series/SOFR",
-     "date": "2026-11-28"
+     "date": "2026-11-25"
     }
    ],
    "value": "DXY 104.0, 3m +4.6%",
-   "value_num": 104.035,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "value_num": 104.04,
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-25T05:56:09Z",
-   "rubric_hit": "DXY 3m move 4.63% below the 5% Watch line",
+   "rubric_hit": "DXY 3m +4.6% < 5%; level 104.0 within 90–108",
    "basis": "measured",
    "basis_detail": "DXY 3m move %=4.63",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "banking-stress": {
    "status": "green",
    "trend": "up",
    "summary": "Stress gauges below Watch lines: St Louis Fed index -0.07 in the week to 20 Nov, ECB indicator 0.038 on 25 Nov",
-   "state": "The St Louis Fed Financial Stress Index was -0.07 in the week to 20 Nov, up from -0.87 a week earlier but still below the 0 Watch line (FRED). The ECB's systemic stress indicator was 0.038 on 25 Nov, its highest in 20 days but far below 0.25 (ECB). No notable bank failure or rescue was found to 28 Nov; the US index sits close to its Watch line.",
-   "for_you": "No sign of stress in the banking system that would affect deposits. UK deposits are protected up to the FSCS limit.",
+   "state": "The St Louis Fed Financial Stress Index was -0.07 in the week to 20 Nov, up from -0.87 a week earlier but still below the 0 Watch line (FRED). The ECB's systemic stress indicator was 0.038 on 25 Nov, its highest in 20 days but far below 0.25 (ECB). No notable bank failure or rescue was found to 29 Nov; the US index sits close to its Watch line.",
+   "for_you": "Bank deposits and payments are working normally; the US stress gauge has risen towards its Watch line.",
    "sources": [
     {
-     "title": "FRED — St Louis Fed Financial Stress Index (STLFSI4)",
+     "title": "FRED — St Louis Fed Financial Stress Index",
      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-     "date": "2026-11-28"
+     "date": "2026-11-20"
     },
     {
      "title": "ECB — Composite Indicator of Systemic Stress",
      "url": "https://data.ecb.europa.eu/data/datasets/CISS",
-     "date": "2026-11-28"
+     "date": "2026-11-25"
     }
    ],
    "value": "STLFSI -0.07, CISS 0.04",
-   "value_num": -0.0697,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "value_num": -0.07,
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "STLFSI -0.07 below the 0 Watch line; ECB CISS 0.04 below the 0.25 Watch line",
+   "rubric_hit": "STLFSI -0.07 < 0; CISS 0.04 < 0.25; no bank failures",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.07; ECB CISS=0.04",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "gold": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Gold near $3,668 on 27 Nov, 4.4% higher on the week but 18.1% lower over three months",
+   "summary": "Gold near $3,668 at the 27 Nov close, 4.4% higher on the week but 18.1% lower over three months",
    "state": "Gold futures settled near $3,668 on 27 Nov, 4.4% higher on the week, 9.0% lower on the month and 18.1% lower over three months, about 31% below the 52-week high of $5,318 (Yahoo Finance). The weekly move is inside the 7% Alert line, leaving the three-month fall of more than 8% in the Watch band.",
-   "for_you": "Gold has fallen sharply from its highs. Holders of gold or gold-linked savings face larger price swings than usual.",
+   "for_you": "Gold prices have swung widely this autumn; holders of gold or gold-linked products are exposed to large moves in both directions.",
    "sources": [
     {
-     "title": "Yahoo Finance — Gold futures (GC=F)",
+     "title": "Yahoo Finance — Gold futures",
      "url": "https://finance.yahoo.com/quote/GC%3DF",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     }
    ],
    "value": "$3,668, 3m -18.1%",
    "value_num": 3668.5,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "3m fall -18.1% (Watch)",
+   "rubric_hit": "3m fall 18.1% > 8% Watch line; 1w +4.4% < 7%",
    "basis": "measured",
    "basis_detail": "Gold 3m gain %=-18.14; 3m fall -18.1%",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "crypto": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Bitcoin near $59,700 on 28 Nov, 31% below its 52-week high and 21% lower over a month",
-   "state": "Bitcoin was near $59,700 early on 28 Nov, 31.1% below its 52-week high of about $86,600 and 21% lower over a month (Yahoo Finance). Crypto.news reported on 27 Nov that US spot bitcoin ETFs saw $5.39bn of net outflows in November to 25 Nov and stablecoin market value fell about 12% in 30 days, but no de-peg or top-10 exchange failure was found. The drawdown sits in the 25–45% Watch band.",
-   "for_you": "Crypto prices are in a deep drawdown and can move sharply. Holders face a higher risk of losses than in normal conditions.",
+   "summary": "Bitcoin near $59,400 early on 29 Nov, 31% below its 52-week high and 20% lower over a month",
+   "state": "Bitcoin was near $59,400 early on 29 Nov, 31.5% below its 52-week high of about $86,600, 0.7% lower on the week and 20% lower over a month (Yahoo Finance). Its worst day in five sessions was -1.0%. No stablecoin de-peg or top-10 exchange failure was found to 29 Nov, so the drawdown keeps the Watch band.",
+   "for_you": "Crypto holdings have lost about a third of their value from the peak; price swings remain large.",
    "sources": [
     {
-     "title": "Yahoo Finance — Bitcoin USD (BTC-USD)",
+     "title": "Yahoo Finance — Bitcoin USD",
      "url": "https://finance.yahoo.com/quote/BTC-USD",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "crypto.news — Bitcoin price reclaims $61K ahead of $6.8B options expiry",
-     "url": "https://crypto.news/bitcoin-price-rebounds-68b-options-expiry-november-27/",
-     "date": "2026-11-27"
+     "date": "2026-11-29"
     }
    ],
-   "value": "BTC $59,333, -31% from high",
-   "value_num": 59332.82,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "value": "BTC $59,359, -31% from high",
+   "value_num": 59358.58,
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-14T23:42:22Z",
-   "rubric_hit": "BTC drawdown 31.5% ≥ 25% Watch line",
+   "rubric_hit": "BTC drawdown 31.5% in 25–45% Watch band",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=31.49",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "basis_detail": "BTC drawdown %=31.46",
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "us-recession": {
    "status": "green",
    "trend": "flat",
    "summary": "Sahm recession indicator 0.00 for October; yield curve +0.25 on 27 Nov; jobless claims 189,000",
-   "state": "The real-time Sahm rule indicator was 0.00 for October, far from the 0.5 trigger (FRED). The 10y–2y Treasury curve was +0.25 on 27 Nov, up from +0.24 a day earlier (FRED). Initial jobless claims were 189,000 in the week to 21 Nov, with the four-week average at 196,000, near its one-year low (FRED).",
-   "for_you": "US labour market data show no recession signal. Jobs and incomes tied to the US economy face normal conditions on these measures.",
+   "state": "The real-time Sahm rule indicator was 0.00 for October, far from the 0.5 trigger (FRED). The 10y–2y Treasury curve was +0.25 on 27 Nov, up from +0.24 a day earlier. Initial jobless claims were 189,000 in the week to 21 Nov, with the four-week average at 196,000, near its one-year low (FRED). No new data has been released since.",
+   "for_you": "US labour-market data show no recession signal; job losses remain low.",
    "sources": [
     {
-     "title": "FRED — Real-time Sahm Rule Recession Indicator",
+     "title": "FRED — Sahm rule real-time",
      "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-     "date": "2026-11-28"
+     "date": "2026-10-01"
     },
     {
-     "title": "FRED — 10-Year minus 2-Year Treasury spread",
-     "url": "https://fred.stlouisfed.org/series/T10Y2Y",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "FRED — Initial jobless claims (ICSA)",
+     "title": "FRED — Initial jobless claims",
      "url": "https://fred.stlouisfed.org/series/ICSA",
-     "date": "2026-11-28"
+     "date": "2026-11-21"
     }
    ],
    "value": "Sahm 0.00, 10y–2y +0.25",
    "value_num": 0.0,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "Sahm 0 below the 0.3 Watch line",
+   "rubric_hit": "Sahm 0.00 < 0.30; no negative GDP quarter",
    "basis": "measured",
    "basis_detail": "Sahm=0.00",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -398,83 +388,88 @@
   "oil": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Brent near $90.8 on 27 Nov, 21% lower over a month; Hormuz tanker attacks continue",
-   "state": "Brent settled near $90.8 on 27 Nov, 1.9% lower on the week and 21% lower over a month, inside the $85–110 Watch band (Yahoo Finance). Vortexa data cited by Bloomberg on 26 Nov show tanker transits of Hormuz above 26 a day on a seven-day average through 19 Nov, up from October, even as Iran intensified attacks on ships (gCaptain). No new outage above 2 mb/d is confirmed, so Watch holds.",
-   "for_you": "Fuel and transport costs remain exposed to Gulf disruption, though oil prices have fallen from their October highs.",
+   "summary": "Brent near $90.8 at the 27 Nov close, 21% lower over a month; US continues to enforce its Iran blockade",
+   "state": "Brent settled near $90.8 on 27 Nov, 1.9% lower on the week and 21% lower over a month, inside the $85–110 Watch band (Yahoo Finance). US Central Command said on 27 Nov it disabled the Palau-flagged Pacific Archer as it tried to run the US naval blockade of Iran in the Gulf of Oman (The Hill). No new outage above 2 mb/d is confirmed, so Watch holds.",
+   "for_you": "Fuel and heating costs remain above last year's levels; prices stay sensitive to events around the Gulf.",
    "sources": [
     {
-     "title": "Yahoo Finance — Brent crude futures (BZ=F)",
+     "title": "Yahoo Finance — Brent crude futures",
      "url": "https://finance.yahoo.com/quote/BZ%3DF",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
-     "title": "gCaptain — Hormuz tanker traffic rises this month even as attacks increase",
-     "url": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/",
-     "date": "2026-11-26"
+     "title": "The Hill — US disables vessel that attempted to run Iran blockade",
+     "url": "https://thehill.com/policy/defense/6245428-us-naval-blockade-iran-ship-disabled",
+     "date": "2026-11-27"
     }
    ],
    "value": "$90.8, 1m -21%",
    "value_num": 90.84,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $90.8 ≥ $85 Watch line",
+   "rubric_hit": "Brent $90.8 in $85–110 Watch band",
    "basis": "measured",
    "basis_detail": "Brent $=90.84; Brent 1m %=-20.93",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "eu-gas": {
    "status": "red",
    "trend": "flat",
-   "summary": "European gas near €84.9/MWh on 27 Nov, above the €70 Alert line and 22% higher over three months",
-   "state": "Dutch TTF gas settled near €84.9/MWh on 27 Nov, 4.1% lower on the week but 21.6% higher over three months, above the €70 Alert line (Yahoo Finance). It is about 18% below its 52-week high near €104. Gulf LNG flows remain exposed to Iranian attacks on shipping around Hormuz, which Bloomberg reported intensifying in November (gCaptain).",
-   "for_you": "Household energy bills in Europe remain exposed to high wholesale gas prices. In Great Britain, Ofgem's price cap sets what most households pay.",
+   "summary": "European gas near €84.9/MWh at the 27 Nov close, above the €70 Alert line and 22% higher over three months",
+   "state": "Dutch TTF gas settled near €84.9/MWh on 27 Nov, 4.1% lower on the week and 14% lower on the month but 21.6% higher over three months, above the €70 Alert line (Yahoo Finance). It is about 18% below its 52-week high near €104. Gulf LNG flows remain exposed to the US–Iran war, with US forces disabling a blockade runner in the Gulf of Oman on 27 Nov (ABC News).",
+   "for_you": "Households and businesses in Europe face high gas and electricity costs this winter; the UK price cap rises from 1 January (Ofgem).",
    "sources": [
     {
-     "title": "Yahoo Finance — Dutch TTF gas futures (TTF=F)",
+     "title": "Yahoo Finance — Dutch TTF natural gas",
      "url": "https://finance.yahoo.com/quote/TTF%3DF",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
-     "title": "gCaptain — Hormuz tanker traffic rises this month even as attacks increase",
-     "url": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/",
-     "date": "2026-11-26"
+     "title": "ABC News — Iran live updates",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+     "date": "2026-11-28"
     }
    ],
    "value": "€85/MWh",
    "value_num": 84.85,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €84.8/MWh > €70/MWh Alert line",
+   "rubric_hit": "TTF €84.9 > €70 Alert line",
    "basis": "measured",
    "basis_detail": "TTF €/MWh=84.85",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "chokepoints": {
    "status": "red",
    "trend": "flat",
-   "summary": "US disables a blockade runner in the Gulf of Oman on 26 Nov; Hormuz traffic impeded and Red Sea disrupted",
-   "state": "US Central Command said it disabled the Palau-flagged Pacific Archer in the Gulf of Oman on 26 Nov, at least the 15th vessel disabled since the US blockade began in April, and has redirected 158 ships since July (Al Jazeera). The US–Iran war continues to impede Hormuz traffic (CNBC, 27 Nov), and the Red Sea remains disrupted by Saudi–Houthi fighting. Two chokepoints disrupted keep the Alert.",
-   "for_you": "Shipping disruption can delay deliveries and raise prices for imported goods and fuel. Seafarers and operators should follow UKMTO advisories for the region.",
+   "summary": "US disables a blockade runner in the Gulf of Oman on 27 Nov; Houthi missiles fired at Saudi Arabia on 28 Nov",
+   "state": "US Central Command said on 27 Nov it disabled the Palau-flagged Pacific Archer in the Gulf of Oman as it tried to breach the US blockade of Iran (The Hill), and Al Jazeera reported on 24 Nov that Hormuz oil traffic is down about 40% amid Iranian attacks on tankers. In the Red Sea area the Saudi-led coalition said it intercepted five Houthi missiles on 28 Nov (Anadolu Agency). Two chokepoints disrupted keep the Alert.",
+   "for_you": "Shipping delays and higher freight and insurance costs tend to feed into prices of imported goods and fuel. Mariners should follow UKMTO guidance.",
    "sources": [
     {
-     "title": "Al Jazeera — US military says it disabled merchant ship trying to breach Iran blockade",
-     "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade",
+     "title": "The Hill — US disables vessel that attempted to run Iran blockade",
+     "url": "https://thehill.com/policy/defense/6245428-us-naval-blockade-iran-ship-disabled",
      "date": "2026-11-27"
     },
     {
-     "title": "CNBC — Two Italians killed in Kuwait drone attack; Trump says Iran war ends 'whenever I want it'",
-     "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-     "date": "2026-11-27"
+     "title": "Al Jazeera — Hormuz oil traffic is down 40 percent",
+     "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Anadolu — Saudi-led coalition says it intercepted 5 Houthi missiles",
+     "url": "https://www.anews.com.tr/world/2026/11/28/saudi-led-coalition-says-it-intercepted-5-houthi-missiles-since-dawn",
+     "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Hormuz under attack; Red Sea disrupted",
-   "rubric_hit": "Hormuz traffic materially impeded; two chokepoints disrupted = Alert",
+   "value": "Hormuz under blockade; Red Sea disrupted",
+   "rubric_hit": "Hormuz materially impeded and Red Sea disrupted = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 54,
-   "assessed_at": "2026-11-28T11:43:07Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "freight": {
    "status": "red",
@@ -560,146 +555,136 @@
   "us-china": {
    "status": "amber",
    "trend": "flat",
-   "summary": "China's amphibious drill in Fujian's Dacheng Bay still under way on 27 Nov; US tariff proposal on 25 Nov",
-   "state": "Reuters reported on 27 Nov that a Chinese amphibious drill in Dacheng Bay, Fujian, about 280km from Taiwan, has been running since 1 Nov, with landing craft and civilian vessels building a floating bridge; China's defence ministry called it legitimate and Taiwan said it is weighing the implications (Taipei Times). On 25 Nov the US proposed Section 301 tariffs of up to 20% on China (USTR). No blockade or clash found, so Watch holds.",
-   "for_you": "Tension around Taiwan matters for supply chains in electronics and semiconductors. Travellers should follow FCDO travel advice for Taiwan and China.",
+   "summary": "Taiwan reports 33 PLA aircraft sorties as it holds local elections on 28 Nov; China renews its call for unification",
+   "state": "Taiwan's defence ministry counted 33 Chinese military aircraft sorties and eight navy ships around the island in the 24 hours to 06:00 on 28 Nov, as Taiwan held local elections (Korea Times). After the vote China said unification cannot be stopped (US News, 28 Nov). A Chinese amphibious drill in Fujian has run since 1 Nov, and the US proposed tariffs on China on 25 Nov. No blockade or clash found, so Watch holds.",
+   "for_you": "Tensions affect supply chains for electronics and semiconductors; travellers can check FCDO advice for Taiwan and China.",
    "sources": [
     {
-     "title": "Taipei Times — China tests landing tactics in drills",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868536",
+     "title": "Korea Times — Taiwan votes in local elections as China sends warplanes",
+     "url": "https://www.koreatimes.co.kr/world/20261128/taiwan-votes-in-local-elections-as-china-sends-warplanes-lambasts-taipei-candidate",
      "date": "2026-11-28"
     },
     {
-     "title": "Japan Times — Chinese military tests new Taiwan landing tactics in coastal drills",
-     "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/china-taiwan-landing-tactics/",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "USTR — Determinations and proposed actions in 14 Section 301 investigations",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-     "date": "2026-11-25"
+     "title": "US News — China responds to Taiwan local elections with call for reunification",
+     "url": "https://www.usnews.com/news/world/articles/2026-11-28/china-says-reunification-cannot-be-stopped-after-taiwan-election",
+     "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-07T05:46:46Z",
-   "value": "Fujian landing drill under way 27 Nov",
-   "rubric_hit": "Large-scale PLA exercise and new US trade measures = Watch; no blockade or clash",
+   "value": "33 PLA aircraft as Taiwan votes 28 Nov",
+   "rubric_hit": "Large-scale PLA activity around Taiwan and new US tariff proposal = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "value_num": 3,
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "value_num": 33,
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "russia-nato": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Russian drone briefly entered Polish airspace on 23 Nov; NATO sending surveillance aircraft to Poland",
-   "state": "A Russian drone briefly violated Polish airspace on 23 Nov during a strike on western Ukraine and was not shot down (Kiprinform), and NATO said on 24 Nov it would send surveillance aircraft to Poland after Russian missile strikes near the border (Notes from Poland). An IISS study reported on 27 Nov that Russian sabotage attacks in Europe rose 16% (NBC News). No Article 4 request or direct clash was found to 28 Nov, so Watch holds.",
-   "for_you": "Airspace incidents on NATO's eastern flank can disrupt flights near the Polish and Baltic borders. Travellers should follow FCDO travel advice.",
+   "summary": "Unidentified drone enters Latvian airspace near Russia on 27 Nov, NATO jets scrambled; Polish incursion on 23 Nov",
+   "state": "An unidentified drone entered Latvian airspace in Ludza municipality near the Russian border early on 27 Nov, and NATO Baltic Air Policing fighters were scrambled (Latin Times). A Russian drone briefly entered Polish airspace on 23 Nov, and an IISS study on 27 Nov found Russian sabotage attacks in Europe up 16% (Yahoo News). No Article 4 request or direct clash was found to 29 Nov, so Watch holds.",
+   "for_you": "People in NATO's eastern member states should follow national civil-protection guidance on air-raid alerts.",
    "sources": [
     {
-     "title": "Notes from Poland — NATO to send surveillance aircraft to Poland after Russian missile strikes",
-     "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/",
-     "date": "2026-11-24"
+     "title": "Latin Times — NATO jets scramble as drone breaches Latvian airspace",
+     "url": "https://www.latintimes.com/unidentified-drone-latvia-nato-scramble-601949",
+     "date": "2026-11-28"
     },
     {
-     "title": "NBC News — Russian sabotage attacks in Europe up 16%, new report says",
-     "url": "https://www.nbcnews.com/world/russia/russian-sabotage-attacks-europe-16-ukraine-supply-lines-targeted-new-r-rcna611533",
+     "title": "Yahoo News — Russian sabotage attacks in Europe up 16%, IISS says",
+     "url": "https://www.yahoo.com/news/articles/russian-sabotage-attacks-europe-16-081644890.html",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Kiprinform — Russian drone briefly violates Polish airspace during strike on western Ukraine",
-     "url": "https://www.kiprinform.com/en/news/russian-drone-briefly-violates-polish-airspace-during-strike-on-western-ukraine-not-shot-down/",
-     "date": "2026-11-24"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Drone in Polish airspace 23 Nov; no Article 4",
-   "rubric_hit": "Drone airspace violation on NATO territory = Watch; no Article 4 or clash",
+   "value": "Drone over Latvia 27 Nov; no Article 4",
+   "rubric_hit": "Airspace/drone violations on NATO territory = Watch; no Article 4",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": null
   },
   "iran-nuclear": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Trump says on 26 Nov the US would hit Iran's Pickaxe Mountain site if strikes resume; IAEA still lacks access",
-   "state": "President Trump told reporters on 26 Nov that if the US took action it would hit Pickaxe Mountain, a fortified underground site near Natanz, but that no real activity had been seen there (Business Standard). The IAEA said on 13 Nov it could not verify the size or location of Iran's enriched uranium stockpile (The National). Credible strike threats and curtailed access keep Watch; no strike on a nuclear site, NPT withdrawal or weaponisation evidence found.",
-   "for_you": "Escalation over Iran's nuclear programme could disrupt Gulf energy and travel. Travellers should follow FCDO travel advice for Iran and the region.",
+   "summary": "Iranian MPs table another bill to leave the NPT, Iran International reports on 28 Nov; IAEA still lacks access",
+   "state": "Iran International reported on 28 Nov that another bill to withdraw Iran from the Non-Proliferation Treaty was introduced in parliament that week; it has not passed. The IAEA said on 13 Nov it could not verify the size or location of Iran's enriched uranium stockpile (The National), and President Trump named the Pickaxe Mountain site as a target on 26 Nov. Curtailed access and strike threats keep Watch; no NPT withdrawal or strike found.",
+   "for_you": "Escalation around Iran's programme tends to move oil prices and regional travel advice; check FCDO advice before travel to the Gulf.",
    "sources": [
     {
-     "title": "Business Standard — US could hit Iran's Pickaxe Mountain nuclear site if strikes resume: Trump",
-     "url": "https://www.business-standard.com/amp/world-news/us-could-hit-iran-s-pickaxe-mountain-nuclear-site-if-strikes-resume-trump-126112700363_1.html",
-     "date": "2026-11-27"
+     "title": "Iran International — Iran cries wolf over nuclear treaty withdrawal",
+     "url": "https://www.iranintl.com/en/202611271353",
+     "date": "2026-11-28"
     },
     {
-     "title": "The National — IAEA expresses concern over Iranian underground uranium-enrichment plant",
+     "title": "The National — IAEA expresses concern over Iranian underground enrichment plant",
      "url": "https://www.thenationalnews.com/news/mena/2026/11/13/iaea-expresses-concern-over-iranian-underground-uranium-enrichment-plant/",
      "date": "2026-11-13"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "No IAEA access; US strike threat 26 Nov",
+   "value": "No IAEA access; NPT exit bill tabled",
    "rubric_hit": "Inspector access curtailed and credible strike threats = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 440.9
   },
   "korea": {
    "status": "green",
-   "trend": "up",
-   "summary": "No North Korean missile launch found since 3 Nov; Kim vows more nuclear weapons, KCNA says on 26 Nov",
-   "state": "KCNA said on 26 Nov that Kim Jong Un inspected two nuclear material production plants and called for low-yield battlefield nuclear weapons, after ignoring a US offer of talks (AP via TPR). Ukraine's military intelligence claimed on 26 Nov that North Korea had suspended military aid to Russia; neither side confirmed it (Euronews). No missile launch in the past two weeks, nuclear test or border clash was found to 28 Nov, so Normal holds.",
-   "for_you": "No immediate change for travel or trade with South Korea or Japan. Travellers should follow FCDO travel advice.",
+   "trend": "flat",
+   "summary": "No North Korean missile launch found since 3 Nov; Kim's 26 Nov call for battlefield nuclear weapons stands",
+   "state": "North Korea's last reported missile launch was on 3 Nov, when it fired several missiles into the sea, its fourth launch in a month (NK News, US News). KCNA said on 26 Nov that Kim Jong Un called for low-yield battlefield nuclear weapons. Searches to 29 Nov found no launch in the past two weeks, nuclear test or border clash, so Normal holds.",
+   "for_you": "No immediate change for travellers to South Korea or Japan; follow FCDO advice and local alerts.",
    "sources": [
     {
-     "title": "TPR (AP) — North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-     "url": "https://www.tpr.org/news/2026-11-27/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-     "date": "2026-11-27"
+     "title": "NK News — North Korea fires several missiles east into the sea",
+     "url": "https://www.nknews.org/2026/11/north-korea-fires-unidentified-projectile-east-toward-sea-south-korean-military/",
+     "date": "2026-11-03"
     },
     {
-     "title": "Euronews — North Korea halts Russia military aid over Seoul row, Kyiv says",
-     "url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
-     "date": "2026-11-27"
+     "title": "US News — North Korea fires multiple missiles in fourth launch in a month",
+     "url": "https://www.usnews.com/news/world/articles/2026-11-03/north-korea-fires-unidentified-projectile-toward-sea-off-its-east-coast-seoul-says",
+     "date": "2026-11-03"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-19T05:51:11Z",
    "value": "Last missile launch 3 Nov",
-   "rubric_hit": "No missile launch in two weeks; no nuclear test or border clash",
+   "rubric_hit": "No missile launch in two weeks (last 3 Nov) = Normal",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": null
   },
   "trade-war": {
    "status": "amber",
    "trend": "up",
-   "summary": "US proposes Section 301 tariffs on 14 partners on 25 Nov, up to 20% on China; nothing new yet in force",
-   "state": "On 25 Nov the US Trade Representative announced affirmative determinations in 14 Section 301 investigations into manufacturing excess capacity and proposed new tariffs on those partners, including up to 20% on China (USTR; Holland & Knight). Proposed rates are highest for Vietnam and India (Latin Times). The tariffs follow a public comment process and none is yet in force, so Watch holds.",
-   "for_you": "Importers and exporters trading with the US face uncertainty over new duties. Prices of affected goods may rise if the tariffs take effect.",
+   "summary": "China's commerce ministry opposes US Section 301 tariff plan on 26–27 Nov and reserves the right to respond",
+   "state": "China's commerce ministry said on 26 Nov it firmly opposes the US proposal of 25 Nov for Section 301 tariffs on China and 13 other economies, including up to 20% on China, and repeated its objection on 27 Nov (Xinhua, ECNS). The proposed tariffs go through a public comment process and none is yet in force, and China has announced no countermeasure, so Watch holds.",
+   "for_you": "Proposed tariffs could raise costs for goods traded with China, Vietnam and India if implemented; nothing has changed at the border yet.",
    "sources": [
     {
-     "title": "USTR — Determinations and proposed actions in 14 Section 301 investigations",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-     "date": "2026-11-25"
+     "title": "Xinhua — China firmly opposes US additional tariffs",
+     "url": "https://english.news.cn/20261126/9d9be8e730414538ba58af52d044e80e/c.html",
+     "date": "2026-11-26"
     },
     {
-     "title": "Holland & Knight — USTR proposes tariffs following 14 Section 301 investigations",
-     "url": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
-     "date": "2026-11-26"
+     "title": "ECNS — Commerce ministry firmly opposes proposed US Section 301 tariffs",
+     "url": "http://www.ecns.cn/cns-wire/2026-11-27/detail-ihfnkzcu9657989.shtml",
+     "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US proposes Section 301 tariffs on 14 partners",
-   "rubric_hit": "Major new tariffs proposed between large economies = Watch; not yet in force",
+   "rubric_hit": "New major tariffs threatened between large economies = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 20
   },
   "sanctions": {
@@ -759,65 +744,55 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "flat",
-   "summary": "Russia launched 162 drones overnight to 28 Nov; the toll from a 27 Nov strike in Nizhyn rose to seven killed",
-   "state": "Ukraine's Air Force said Russia launched 162 drones overnight to 28 Nov, 141 of them intercepted; Russian attacks killed 10 and injured 55 over the past day, according to regional officials (Kyiv Independent). The State Emergency Service said on 28 Nov that a strike on a business in Nizhyn on 27 Nov killed seven people (Kyiv Post). Drones hit energy infrastructure in Mykolaiv region on 27 Nov (LB.ua). Sustained mass strikes on energy keep the Alert.",
-   "for_you": "Follow FCDO travel advice against all travel to Ukraine. Strikes on energy infrastructure can affect European power and gas markets.",
+   "summary": "Russian attacks kill at least 10 civilians on 28 Nov and hit Kyiv-region energy; Ukraine strikes Russian refineries",
+   "state": "Russian drone attacks killed at least 10 civilians across Ukraine on 28 Nov, and Kyiv's mayor reported a critical infrastructure facility hit (Al Jazeera). Three people were injured and an energy facility damaged in Kyiv region (Ukrainska Pravda, 28 Nov). Ukraine said it struck the Novoshakhtinsk refinery in Rostov, and Russia said it downed 1,246 Ukrainian drones overnight. Sustained mass strikes on energy keep the Alert.",
+   "for_you": "Follow FCDO advice against all travel to Ukraine; power cuts are likely in Ukraine as winter strikes continue.",
    "sources": [
     {
-     "title": "Kyiv Independent — Russian attacks kill 10, injure 55 across Ukraine over past day",
-     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/",
+     "title": "Al Jazeera — Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
      "date": "2026-11-28"
     },
     {
-     "title": "Kyiv Post — Death toll from Russian strike on Nizhyn enterprise rises to 7",
-     "url": "https://www.kyivpost.com/post/91478",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "LB.ua — Russia strikes energy infrastructure in Mykolaiv region",
-     "url": "https://en.lb.ua/news/2026/11/28/51890_russia_strikes_energy.html",
+     "title": "Ukrainska Pravda — Three injured and energy facility damaged in Kyiv Oblast",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065091/",
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "162 drones overnight 28 Nov; 7 killed in Nizhyn",
-   "value_num": 162,
-   "rubric_hit": "Sustained mass-casualty strikes on energy = Alert",
+   "value": "10 killed 28 Nov; energy sites hit",
+   "value_num": 10,
+   "rubric_hit": "Mass strikes on energy infrastructure with civilian deaths = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T11:43:07Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "middle-east": {
    "status": "red",
    "trend": "flat",
-   "summary": "Houthi media say a Saudi strike killed 11 civilians in Taiz on 27 Nov; coalition says it downed a drone aimed at Riyadh",
-   "state": "Houthi-affiliated media said Saudi air strikes killed 11 civilians in al-Turbah, Taiz governorate, on 27 Nov; Al Jazeera could not verify this, and the coalition later said it destroyed a Houthi drone aimed at the Riyadh region (Al Jazeera). The coalition said it struck 50 Houthi targets on 26 Nov after the Jazan refinery attack (Business Recorder). WHO counts about 13,343 killed or injured in Yemen since August. Cross-border strikes keep the Alert.",
-   "for_you": "Travel across much of the region carries high risk; follow FCDO travel advice for Yemen, Saudi Arabia, Israel and Lebanon.",
+   "summary": "Coalition says it downed a Houthi cruise missile aimed at Riyadh on 28 Nov; Israeli strike kills two MSF staff in Gaza",
+   "state": "Saudi Arabia said its air defences destroyed a Houthi cruise missile aimed at the Riyadh region on 28 Nov, and the Houthis reported a Saudi strike on Sanaa that wounded 13, per their media (Malay Mail, AFP). An Israeli strike in Gaza killed two Médecins Sans Frontières staff; the Israeli army said both were Hamas members (France 24, 28 Nov). Continuing cross-border strikes on several fronts keep the Alert.",
+   "for_you": "Check FCDO travel advice for Israel, Gaza, Lebanon, Yemen and Saudi Arabia, which may change at short notice.",
    "sources": [
     {
-     "title": "Al Jazeera — Saudi strike kills '11 civilians' in Yemen's Taiz: Houthi media",
-     "url": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media",
-     "date": "2026-11-27"
+     "title": "Malay Mail (AFP) — Houthi missile targeting Riyadh intercepted, says Saudi coalition",
+     "url": "https://www.malaymail.com/news/world/2026/11/28/houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition/245138",
+     "date": "2026-11-28"
     },
     {
-     "title": "Business Recorder — Saudi coalition says struck Yemen port city",
-     "url": "https://www.brecorder.com/news/40450799/saudi-coalition-says-struck-yemen-port-city",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Channels Television — Saudi strike kills 11 in Yemen",
-     "url": "https://www.channelstv.com/2026/11/27/saudi-strike-kills-11-in-yemen/",
-     "date": "2026-11-27"
+     "title": "France 24 — Israeli strike on Gaza kills two medics from Doctors Without Borders",
+     "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+     "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Saudi–Houthi strikes; 11 killed in Taiz 27 Nov",
-   "rubric_hit": "Major cross-border strikes between Saudi-led coalition and Houthis, plus Gulf attacks = multi-front",
+   "value": "Saudi–Houthi strikes; Gaza strike 28 Nov",
+   "rubric_hit": "Major cross-border strikes on several fronts = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 4
   },
   "sudan": {
@@ -929,102 +904,102 @@
   "india-pakistan": {
    "status": "amber",
    "trend": "flat",
-   "summary": "India–Pakistan airspace bans continue to 24 Dec; India plans a fifth S-400 unit on the LoC by Feb; no strikes",
-   "state": "Pakistan's ban on Indian aircraft, in force since April 2025, runs to 24 Dec, with India barring Pakistani aircraft in turn. The Week reported on 27 Nov, citing the Hindustan Times, that India plans to deploy a fifth S-400 air defence squadron facing the Line of Control by February 2027. Searches to 28 Nov found no cross-border strike or mobilisation, so Watch holds on the continuing suspensions.",
-   "for_you": "Flights between India and Pakistan and some routes over the region remain affected by airspace bans. Travellers should follow FCDO travel advice.",
+   "summary": "India–Pakistan airspace bans continue; no cross-border strike or mobilisation found to 29 Nov",
+   "state": "Pakistan's ban on Indian aircraft, in force since April 2025 and repeatedly extended, remains in place, with India barring Pakistani aircraft in turn (Geo News). Reports on 27 Nov said India plans a fifth S-400 air defence unit facing the Line of Control by February 2027. Searches to 29 Nov found no cross-border strike or mobilisation, so Watch holds on the continuing suspensions.",
+   "for_you": "Flights between and over India and Pakistan face longer routings; check FCDO advice for border areas.",
    "sources": [
     {
-     "title": "The Week — India's fifth S-400 to be deployed facing Pakistan border by February",
-     "url": "https://www.theweek.in/news/defence/2026/11/27/india-fifth-s-400-to-be-deployed-facing-pakistan-border-by-february-report.html",
-     "date": "2026-11-27"
+     "title": "Geo News — Pakistan extends airspace ban on Indian aircraft",
+     "url": "https://www.geo.tv/latest/687043-pakistan-extends-airspace-ban-on-indian-aircraft-till-nov-27",
+     "date": "2026-10-24"
     },
     {
-     "title": "Dawn — Desperate bid to reunite with family ends in tragedy at Line of Control",
-     "url": "https://www.dawn.com/news/2047562/desperate-bid-to-reunite-with-family-ends-in-tragedy-at-line-of-control",
-     "date": "2026-11-27"
+     "title": "Dawn — Pakistan–India tensions",
+     "url": "https://www.dawn.com/trends/pakistan-india-tensions",
+     "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Airspace bans in force to 24 Dec",
-   "rubric_hit": "Treaty and airspace suspensions in force = Watch; no cross-border strikes",
+   "value": "Airspace bans in force",
+   "rubric_hit": "Treaty and airspace suspensions in force = Watch; no strikes",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "nuclear-risk": {
    "status": "amber",
-   "trend": "up",
-   "summary": "Kim calls for low-yield battlefield nuclear weapons, KCNA says 26 Nov; Trump names an Iranian site he would strike",
-   "state": "KCNA said on 26 Nov that Kim Jong Un toured two nuclear material plants, called North Korea's nuclear status irreversible and urged low-yield battlefield nuclear weapons (AP via TPR). IAEA chief Grossi said the week before that North Korea is expanding enrichment at Yongbyon. Trump said on 26 Nov the US would hit Iran's Pickaxe Mountain site if strikes resume (Business Standard). No test, alert change or threatened use in a conflict found, so Watch holds.",
-   "for_you": "No change in official UK guidance. Nuclear rhetoric raises long-term risk but does not on its own signal imminent use.",
+   "trend": "flat",
+   "summary": "Kim's 26 Nov call for battlefield nuclear weapons stands; another Iranian bill to leave the NPT tabled, reported 28 Nov",
+   "state": "KCNA said on 26 Nov that Kim Jong Un called North Korea's nuclear status irreversible and urged low-yield battlefield nuclear weapons. Iran International reported on 28 Nov that another bill to withdraw Iran from the NPT was tabled in parliament, and the IAEA still cannot verify Iran's stockpile (The National, 13 Nov). No test, alert change or threatened use in a conflict was found to 29 Nov, so Watch holds.",
+   "for_you": "No change in public guidance; nuclear risk remains elevated but no immediate threat to the public.",
    "sources": [
     {
-     "title": "TPR (AP) — North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-     "url": "https://www.tpr.org/news/2026-11-27/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-     "date": "2026-11-27"
+     "title": "Iran International — Iran cries wolf over nuclear treaty withdrawal",
+     "url": "https://www.iranintl.com/en/202611271353",
+     "date": "2026-11-28"
     },
     {
-     "title": "Business Standard — US could hit Iran's Pickaxe Mountain nuclear site if strikes resume: Trump",
-     "url": "https://www.business-standard.com/amp/world-news/us-could-hit-iran-s-pickaxe-mountain-nuclear-site-if-strikes-resume-trump-126112700363_1.html",
-     "date": "2026-11-27"
+     "title": "The National — IAEA expresses concern over Iranian underground enrichment plant",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/13/iaea-expresses-concern-over-iranian-underground-uranium-enrichment-plant/",
+     "date": "2026-11-13"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Kim urges battlefield nuclear deployment",
-   "rubric_hit": "Explicit nuclear expansion and doctrine statements = Watch; no test or alert change",
+   "rubric_hit": "Explicit threats and doctrine statements = Watch; no test or alert change",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "atlantic-cyclones": {
    "status": "green",
    "trend": "flat",
-   "summary": "No Atlantic tropical cyclone active or threatening land on 28 Nov; the 2026 season ends on 30 Nov",
-   "state": "GDACS listed no active tropical cyclone anywhere at 00:31 UTC on 28 Nov (GDACS), and searches found no Atlantic storm or disturbance with formation potential. The National Hurricane Center issues Atlantic outlooks until the season formally ends on 30 Nov (NOAA NHC). With nothing threatening land within five days, Normal holds.",
-   "for_you": "No Atlantic storm threatens land. Travellers to the Caribbean and US Gulf coast face normal conditions; follow National Hurricane Center updates.",
+   "summary": "No Atlantic tropical cyclone active or threatening land on 29 Nov; the 2026 season ends on 30 Nov",
+   "state": "GDACS listed no active tropical cyclone anywhere on 29 Nov (GDACS), and searches found no Atlantic storm or disturbance with formation potential. The National Hurricane Center issues routine Atlantic outlooks until the season formally ends on 30 Nov (NOAA NHC). With nothing threatening land within five days, Normal holds.",
+   "for_you": "No hurricane threat; the Atlantic season ends on 30 Nov.",
    "sources": [
+    {
+     "title": "NOAA NHC — Atlantic Tropical Weather Outlook",
+     "url": "https://www.nhc.noaa.gov/text/refresh/MIATWOAT+shtml/192000.shtml",
+     "date": "2026-11-29"
+    },
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "NOAA NHC — Atlantic Tropical Weather Outlook",
-     "url": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No Atlantic storms",
-   "rubric_hit": "No hurricane active or threatening land within 5 days",
+   "rubric_hit": "No hurricane active or threatening land = Normal",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 0,
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "other-cyclones": {
    "status": "green",
    "trend": "flat",
-   "summary": "GDACS lists no active tropical cyclone and no orange or red cyclone alerts on 28 Nov",
-   "state": "GDACS listed no tropical cyclone events and no orange or red cyclone alerts at 00:31 UTC on 28 Nov (GDACS); a later refresh failed with a server error. No typhoon or cyclone threatening a populated coast within 72 hours was found, so the level stays Normal.",
-   "for_you": "No tropical cyclone threatens land in the Pacific or Indian Ocean. Travellers should follow local meteorological agency warnings.",
+   "summary": "GDACS lists no active tropical cyclone and no orange or red cyclone alerts on 29 Nov",
+   "state": "GDACS listed no tropical cyclone events and no orange or red cyclone alerts at 05:41 UTC on 29 Nov (GDACS). No typhoon or cyclone threatening a populated coast within 72 hours was found, so the level stays Normal.",
+   "for_you": "No tropical cyclone threat in the Pacific or Indian Ocean at present.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "No active cyclones",
-   "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
+   "rubric_hit": "No GDACS orange/red cyclone alerts",
    "basis": "measured",
    "basis_detail": "GDACS cyclone: 0 red / 0 orange",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 0
   },
   "heat": {
@@ -1057,73 +1032,68 @@
   "wildfires": {
    "status": "green",
    "trend": "flat",
-   "summary": "No GDACS orange or red wildfire alerts on 28 Nov; 82 green-level fire events listed",
-   "state": "GDACS listed no orange or red wildfire alerts at 00:31 UTC on 28 Nov, only 82 green-level fire events worldwide (GDACS). No fire forcing mass evacuation was found in this run.",
-   "for_you": "No major wildfire is forcing evacuations. Travellers to fire-prone areas should follow local authority advice.",
+   "summary": "No GDACS orange or red wildfire alerts on 29 Nov; 70 green-level fire events listed",
+   "state": "GDACS listed no orange or red wildfire alerts at 05:41 UTC on 29 Nov, only 70 green-level fire events worldwide (GDACS). No fire forcing mass evacuation was found in this run.",
+   "for_you": "No major wildfire emergencies; follow local fire-service advice where fires are burning.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
-   "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
+   "rubric_hit": "No GDACS orange/red wildfire alerts",
    "basis": "measured",
    "basis_detail": "GDACS wildfire: 0 red / 0 orange",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 0
   },
   "floods": {
    "status": "green",
    "trend": "flat",
-   "summary": "No GDACS orange or red flood alerts on 28 Nov; two green-level flood events listed",
-   "state": "GDACS listed no orange or red flood alerts at 00:31 UTC on 28 Nov, only two green-level flood events worldwide (GDACS). No flood displacing more than 50,000 people was found in this run.",
-   "for_you": "No major flood emergency is under way. Travellers should follow local authority flood warnings.",
+   "summary": "No GDACS orange or red flood alerts on 29 Nov; one green-level flood event listed",
+   "state": "GDACS listed no orange or red flood alerts at 05:41 UTC on 29 Nov, only one green-level flood event worldwide (GDACS). No flood displacing more than 50,000 people was found in this run.",
+   "for_you": "No major flood emergencies worldwide at present.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
-   "rubric_hit": "GDACS flood: 0 red / 0 orange",
+   "rubric_hit": "No GDACS orange/red flood alerts",
    "basis": "measured",
    "basis_detail": "GDACS flood: 0 red / 0 orange",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 0
   },
   "earthquakes": {
    "status": "green",
    "trend": "flat",
-   "summary": "M6.8 off Timor-Leste on 21 Nov was the largest quake in seven days; no M7+ or PAGER orange alert",
-   "state": "USGS recorded three M6+ earthquakes in the seven days to 28 Nov, the largest an M6.8 north-east of Lospalos, Timor-Leste, on 21 Nov, rated PAGER green. The highest PAGER level was yellow, for an M5.9 south-west of Yanglong, China, on 21 Nov (USGS). With no M7+ or PAGER orange alert in seven days, Normal holds.",
-   "for_you": "No damaging earthquake or tsunami is under way. In coastal areas, follow official tsunami warnings if a large quake is felt.",
+   "summary": "M6.7 deep quake near Kamchatka on 28 Nov the largest in seven days; no M7+, PAGER green, no tsunami threat",
+   "state": "USGS recorded three M6+ earthquakes in the seven days to 29 Nov, the largest an M6.7 north-north-west of Yelizovo, Kamchatka, on 28 Nov, rated PAGER green (USGS). It struck about 188km deep and no tsunami was expected. With no M7+, PAGER orange alert or tsunami warning in seven days, Normal holds.",
+   "for_you": "No damaging earthquakes this week; in quake zones follow local civil-protection guidance.",
    "sources": [
     {
-     "title": "USGS — M6.8, 105 km NE of Lospalos, Timor Leste",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij",
-     "date": "2026-11-21"
-    },
-    {
-     "title": "USGS — M5.9, 238 km SW of Yanglong, China",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly",
-     "date": "2026-11-21"
+     "title": "USGS — M6.7 62 km NNW of Yelizovo, Russia",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+     "date": "2026-11-28"
     }
    ],
    "value": "Max M6.7, 3× M6+ (7d)",
    "value_num": 6.7,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "max magnitude 6.7 below the 7 Watch line",
+   "rubric_hit": "No M7+ and no PAGER orange in 7 days",
    "basis": "measured",
    "basis_detail": "max magnitude=6.70",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "volcanic": {
    "status": "green",
@@ -1177,24 +1147,24 @@
   "space-weather": {
    "status": "green",
    "trend": "flat",
-   "summary": "NOAA scales at G0 S0 R0 in the 24 hours to 28 Nov; no storm forecast",
-   "state": "NOAA's space weather scales showed no geomagnetic storm, radiation storm or radio blackout in the 24 hours to 05:42 UTC on 28 Nov, and the forecast shows no geomagnetic storm, inside the Normal band (NOAA SWPC).",
-   "for_you": "No space weather effects on power grids, satellites or GPS are expected.",
+   "summary": "NOAA scales peaked at G1 S0 R0 in the 24 hours to 29 Nov; minor storm at most in the forecast",
+   "state": "NOAA's space weather scales peaked at G1, a minor geomagnetic storm, with no radiation storm or radio blackout in the 24 hours to 05:40 UTC on 29 Nov, and the forecast maximum is G1, inside the Normal band (NOAA SWPC).",
+   "for_you": "No impact expected on power, satellites or radio.",
    "sources": [
     {
      "title": "NOAA Space Weather Prediction Center",
      "url": "https://www.swpc.noaa.gov/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
    "value": "G1 S0 R0",
    "value_num": 1,
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "NOAA G1 S0 R0 (24h max)",
+   "rubric_hit": "G1 S0 R0 within G0–G2, S0–S1, R0–R2",
    "basis": "measured",
    "basis_detail": "NOAA G1 S0 R0 (24h max)",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "global-temp": {
    "status": "red",
@@ -1314,82 +1284,77 @@
   "who-emergencies": {
    "status": "amber",
    "trend": "flat",
-   "summary": "WHO said on 18 Nov the Bundibugyo Ebola epidemic remains a PHEIC; no new emergency declared in 30 days",
-   "state": "WHO said on 18 Nov, after its Emergency Committee met on 17 Nov, that the Bundibugyo Ebola epidemic in DR Congo remains a public health emergency of international concern, first declared on 17 May (WHO). Kenya and Nigeria have begun 42-day countdowns after imported cases (WHO, 20 Nov). No new PHEIC or pandemic emergency was declared in the past 30 days, so a PHEIC in effect keeps Watch.",
-   "for_you": "Follow WHO and UKHSA guidance and FCDO travel advice for DR Congo and neighbouring countries.",
+   "summary": "WHO issues updated Ebola recommendations on 25 Nov as the epidemic remains a PHEIC; no new emergency in 30 days",
+   "state": "WHO said on 27 Nov that Director-General Tedros issued updated temporary recommendations on 25 Nov after the Emergency Committee met on 17 Nov, and that the Bundibugyo Ebola epidemic in DR Congo remains a public health emergency of international concern, first declared in May (WHO). No new PHEIC or pandemic emergency was declared in the past 30 days, so a PHEIC in effect keeps Watch.",
+   "for_you": "Travellers to affected areas should follow WHO and FCDO advice; UKHSA guidance covers returning travellers.",
    "sources": [
     {
-     "title": "WHO — Ebola disease caused by Bundibugyo virus (DON630)",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-     "date": "2026-11-20"
-    },
-    {
-     "title": "WHO — Director-General's remarks at the third IHR Emergency Committee on Bundibugyo virus disease",
-     "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-third-ihr-emergency-committee-meeting-on-bundibugyo-virus-disease-epidemic-in-the-democratic-republic-of-the-congo---17-november-2026",
-     "date": "2026-11-17"
+     "title": "WHO — Updated Ebola response recommendations",
+     "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+     "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
-   "rubric_hit": "PHEIC in effect (Ebola, since 17 May) = Watch; none new in 30 days",
+   "rubric_hit": "A PHEIC in effect (Ebola) = Watch; none new in 30 days",
    "basis": "published",
    "basis_detail": "WHO (PHEIC and IHR Emergency Committee decisions)",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "ebola": {
    "status": "red",
    "trend": "up",
-   "summary": "WHO counts 11,613 confirmed Bundibugyo Ebola cases and 5,678 deaths in DR Congo to 17 Nov; Kenya and Nigeria hit",
-   "state": "WHO's 20 Nov outbreak news counts 11,613 confirmed Bundibugyo Ebola cases including 5,678 deaths in DR Congo to 17 Nov, across 68 health zones in eight provinces, 48 still active; 452 of 720 deaths since 28 Oct occurred in communities (WHO). ECDC reported nine cases in Kenya and one in Nigeria (ECDC, 19 Nov), and its later update puts confirmed DR Congo cases above 12,000. Cases far exceed the 1,000 Alert line.",
-   "for_you": "Follow WHO and UKHSA guidance and FCDO travel advice for DR Congo, Kenya and Nigeria. The risk to people in the UK and EU is rated very low.",
+   "summary": "WHO reports over 12,000 Bundibugyo Ebola cases and 5,900 deaths in DR Congo as of 24 Nov; Kenya and Nigeria hit",
+   "state": "WHO said on 27 Nov that more than 12,000 cases and 5,900 deaths had been reported in DR Congo's Bundibugyo Ebola epidemic as of 24 Nov, and that it had verified at least 94 attacks on health care since May (WHO). Its 20 Nov outbreak news counted 11,613 confirmed cases to 17 Nov and imported cases in Kenya and Nigeria (WHO DON). Cases far exceed the 1,000 Alert line.",
+   "for_you": "Follow FCDO and WHO travel advice for DR Congo and neighbouring countries; UKHSA advises returning travellers with symptoms to call NHS 111.",
    "sources": [
     {
-     "title": "WHO — Ebola disease caused by Bundibugyo virus (DON630)",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-     "date": "2026-11-20"
+     "title": "WHO — Updated Ebola response recommendations",
+     "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+     "date": "2026-11-27"
     },
     {
-     "title": "ECDC — Ebola disease outbreak caused by Bundibugyo virus, multi-country",
-     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-19",
-     "date": "2026-11-19"
+     "title": "WHO — Disease Outbreak News: Bundibugyo Ebola, DRC, Kenya and Nigeria",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+     "date": "2026-11-20"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "11,613 confirmed, 5,678 deaths (17 Nov)",
-   "value_num": 11613,
-   "rubric_hit": "11,613 confirmed cases > 1,000 Alert line",
+   "value": "12,000+ cases, 5,900 deaths (24 Nov)",
+   "value_num": 12021,
+   "rubric_hit": "More than 1,000 cases (12,000+) = Alert",
    "basis": "published",
    "basis_detail": "WHO, Africa CDC and ECDC case counts",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "h5n1": {
    "status": "green",
    "trend": "flat",
-   "summary": "China reports an H5N1 case in a traveller from Vietnam on 23 Nov; US cases stay animal-linked, no human spread",
-   "state": "China reported to WHO an H5N1 case in a man from Quang Ninh, Vietnam, who tested positive at a Guangxi border port on 2 Nov; two household contacts tested negative (BNO News, 23 Nov). Washington state reported the first US bird flu death of 2026 on 2 Nov, and Oregon a mild dairy-linked case on 19 Nov (CNN). Searches to 28 Nov found no human cluster or person-to-person spread, so Normal holds.",
-   "for_you": "Risk to the public remains low. Follow UKHSA and NHS advice: avoid touching sick or dead birds and report them to Defra.",
+   "summary": "US reports a bird flu death and three cases to WHO; all animal-linked, with no human-to-human spread found",
+   "state": "The US reported a human H5N1 death and three cases to WHO, BusinessDay reported on 24 Nov, and Oregon confirmed a dairy-linked case on 19 Nov (KTVZ). China reported a case in a traveller from Vietnam on 23 Nov whose household contacts tested negative. Searches to 29 Nov found no human cluster or person-to-person spread, so Normal holds.",
+   "for_you": "Avoid contact with sick or dead birds and report them; UKHSA says the risk to the public remains very low.",
    "sources": [
     {
-     "title": "BNO News — China reports human case of H5N1 bird flu in traveler from Vietnam",
-     "url": "https://bnonews.com/index.php/2026/11/china-reports-human-case-of-h5n1-bird-flu-in-traveler-from-vietnam/",
-     "date": "2026-11-23"
+     "title": "BusinessDay — US reports human bird flu death, three cases to WHO",
+     "url": "https://www.businessday.co.za/world/americas/2026-11-24-us-reports-human-bird-flu-death-three-cases-to-who/",
+     "date": "2026-11-24"
     },
     {
-     "title": "CNN — Washington reports first US bird flu death of 2026",
-     "url": "https://www.cnn.com/2026/11/02/health/bird-flu-death-2026",
-     "date": "2026-11-02"
+     "title": "KTVZ — Oregon reports first human case of bird flu in 2026",
+     "url": "https://ktvz.com/news/2026/11/19/oregon-reports-first-human-case-of-bird-flu-in-2026/",
+     "date": "2026-11-19"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Sporadic cases; China traveller case",
-   "rubric_hit": "Sporadic animal-to-human cases only",
+   "value": "Sporadic cases; no human spread",
+   "rubric_hit": "Sporadic animal-to-human cases only = Normal",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 74
   },
   "mpox": {
@@ -1481,87 +1446,82 @@
   "novel-outbreaks": {
    "status": "green",
    "trend": "flat",
-   "summary": "No unexplained cluster or novel pathogen under international investigation found by 28 Nov",
-   "state": "WHO's latest Disease Outbreak News items cover known pathogens: Bundibugyo Ebola in DR Congo, Kenya and Nigeria on 20 Nov, and chikungunya in Switzerland (WHO). Searches on 28 Nov found no unexplained cluster or novel pathogen under international investigation, so Normal holds.",
-   "for_you": "No novel disease threat is under investigation. Follow UKHSA and NHS guidance for routine health advice.",
+   "summary": "No unexplained cluster or novel pathogen under international investigation found by 29 Nov",
+   "state": "WHO's latest Disease Outbreak News items cover known pathogens: Bundibugyo Ebola in DR Congo, Kenya and Nigeria on 20 Nov, H5N1 in the US and chikungunya in Switzerland (WHO). Searches on 29 Nov found no unexplained cluster or novel pathogen under international investigation, so Normal holds.",
+   "for_you": "No new or unexplained disease threat identified.",
    "sources": [
     {
-     "title": "WHO — Ebola disease caused by Bundibugyo virus (DON630)",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-     "date": "2026-11-20"
+     "title": "WHO — Disease Outbreak News: Influenza A(H5N1), United States",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+     "date": "2026-11"
     },
     {
-     "title": "WHO — Chikungunya virus disease, Switzerland (DON627)",
+     "title": "WHO — Disease Outbreak News: Chikungunya, Switzerland",
      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
-     "date": "2026-11-28"
+     "date": "2026-11"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 0
   },
   "cyber": {
    "status": "amber",
-   "trend": "up",
-   "summary": "UK DWP takes some online services offline after a cyber incident on 27 Nov; benefit payments unaffected",
-   "state": "The UK Department for Work and Pensions said on 27 Nov it identified a cyber incident and took some online services offline as a precaution, working with the NCSC; regular benefit and pension payments are not affected (GOV.UK). ITV reported that applying for and signing in to universal credit and job search were unavailable (ITV). FinCEN systems were taken offline after an intrusion disclosed on 24 Nov. Disruption to critical services keeps Watch.",
-   "for_you": "DWP says benefit and pension payments will be paid as normal; customers needing help should call their usual benefit line. Follow NCSC advice on phishing.",
+   "trend": "flat",
+   "summary": "UK DWP keeps some online services offline after a cyber incident found on 27 Nov; benefit payments unaffected",
+   "state": "The UK Department for Work and Pensions said on 27 Nov it identified a cyber incident and took some online services offline as a precaution, working with the NCSC; regular benefit and pension payments are not affected (ITV). Reports on 28 Nov said four services, including universal credit sign-in, remained unavailable (Yahoo News). Disruption to a critical public service keeps Watch.",
+   "for_you": "DWP says benefit and pension payments continue; follow GOV.UK and NCSC advice and be wary of scam messages claiming to be from DWP.",
    "sources": [
     {
-     "title": "GOV.UK — Temporary disruption to some DWP online services",
-     "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+     "title": "ITV News — DWP removes some online services amid cyber incident",
+     "url": "https://www.itv.com/news/2026-11-27/dwp-removes-some-online-services-amid-cyber-incident",
      "date": "2026-11-27"
     },
     {
-     "title": "ITV News — 'Cyber incident' affecting Department for Work and Pensions as services offline",
-     "url": "https://www.itv.com/news/2026-11-27/department-for-work-and-pensions-takes-services-offline-after-cyber-incident",
-     "date": "2026-11-27"
+     "title": "Yahoo News — What we know about the DWP cyber incident",
+     "url": "https://www.yahoo.com/news/world/articles/know-department-pensions-cyber-incident-101312762.html",
+     "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "DWP services offline after cyber incident",
-   "rubric_hit": "Attack disrupting a critical government service = Watch; no national-scale attack",
+   "rubric_hit": "Attack disrupting a critical service = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 5
   },
   "outages": {
    "status": "amber",
-   "trend": "up",
-   "summary": "Lloyds, Halifax and Bank of Scotland apps down for hours on 27 Nov; Allstate's site and app down since 23 Nov",
-   "state": "Thousands of Lloyds, Halifax and Bank of Scotland customers could not log in or move money from early on 27 Nov, a payday, with over 4,000 Downdetector reports (City AM); the bank said in the afternoon that services were back up (CX Today). Allstate's US website and app have been down since 23 Nov with no restoration time as of 27 Nov (Gizmodo). A multi-hour payments outage in the past 48h sets Watch.",
-   "for_you": "If a banking app fails, banks usually offer phone and branch services. Check your bank's official channels for updates and beware of scam messages.",
+   "trend": "flat",
+   "summary": "Allstate's website and app down since 23 Nov, blocking claims and bill payments; Lloyds apps restored on 27 Nov",
+   "state": "Allstate's US website and app have been down since 23 Nov, locking customers and agents out of claims and payments, and the outage passed five days on 28 Nov with no cause named (TechCrunch, PYMNTS). Lloyds, Halifax and Bank of Scotland app services were restored on 27 Nov after an outage of several hours. An ongoing multi-day payments outage keeps Watch.",
+   "for_you": "Allstate customers are being told to call for claims; keep alternative ways to pay and access accounts during outages.",
    "sources": [
     {
-     "title": "City AM — Lloyds Bank hit with app outage on Black Friday",
-     "url": "https://www.cityam.com/lloyds-bank-hit-with-app-outage-on-black-friday/",
-     "date": "2026-11-27"
+     "title": "TechCrunch — Allstate suffers multiday tech outage ahead of Thanksgiving",
+     "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+     "date": "2026-11-25"
     },
     {
-     "title": "CX Today — Lloyds says app and online banking outage is resolved",
-     "url": "https://cxtoday.com/in-brief/lloyds-says-app-and-online-banking-outage-is-resolved",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Gizmodo — Allstate customers still in the dark as tech outage continues",
-     "url": "https://gizmodo.com/allstates-tech-outage-is-leaving-customers-in-the-dark-ahead-of-thanksgiving-2000845539",
+     "title": "PYMNTS — Allstate outage locks customers and agents out of claims and payments",
+     "url": "https://www.pymnts.com/technology/2026/allstate-outage-locks-customers-agents-out-claims-payments/",
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-28T05:54:25Z",
-   "value": "Lloyds app outage 27 Nov; Allstate down 5 days",
-   "rubric_hit": "Major payments outage > 2h in the past 48h (Lloyds, 27 Nov)",
+   "value": "Allstate site and app down since 23 Nov",
+   "rubric_hit": "Major payments outage > 2h in past 48h = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": 0
   },
   "cables-gnss": {
@@ -1750,30 +1710,30 @@
   },
   "gilts": {
    "status": "amber",
-   "trend": "down",
-   "summary": "10-year gilt yield 5.18% on 27 Nov, 17bp lower on the month but 73bp higher on the year",
-   "state": "The 10-year gilt yield was 5.18% on 27 Nov, 2bp up on the day, 17bp lower on the month and 73bp higher than a year earlier (Trading Economics). It peaked above 5.35% on 16 Nov as markets priced a December Bank of England rise. The monthly move is inside the 40bp line and no weak auction or BoE intervention was found; Watch is kept under hysteresis while yields stay near multi-year highs.",
-   "for_you": "Mortgage and loan rates linked to gilt yields remain high. Households refinancing fixed-rate mortgages face higher costs than a year ago.",
+   "trend": "flat",
+   "summary": "10-year gilt yield near 5.18% at the 27 Nov close, below its mid-Nov peak but near multi-year highs",
+   "state": "The 10-year gilt yield ended near 5.18% on 27 Nov, the last session before the weekend, about 17bp lower on the month and 73bp higher on the year (Trading Economics). It peaked above 5.35% on 16 Nov as markets priced a December Bank of England rise. The monthly move is inside the 40bp line and no weak auction or BoE intervention was found; Watch is kept under hysteresis while yields stay near multi-year highs.",
+   "for_you": "Higher gilt yields feed through to fixed mortgage rates and government borrowing costs.",
    "sources": [
     {
      "title": "Trading Economics — UK 10-year gilt yield",
      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
      "title": "Bank of England — Financial Stability Report, November 2026",
      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-     "date": "2026-11-28"
+     "date": "2026-11"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "10y 5.18% (27 Nov)",
+   "value": "10y gilt near 5.2% (27 Nov)",
    "value_num": 5.18,
-   "rubric_hit": "Yields near multi-year highs; 10y 1m move -17bp < 40bp; Watch kept under hysteresis",
+   "rubric_hit": "Yields near multi-year highs; 1m move 17bp < 40bp (hysteresis Watch)",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "uk-energy-cap": {
    "status": "red",
@@ -1808,26 +1768,26 @@
    "assessed_at": "2026-11-28T17:52:35Z"
   },
   "uk-weather": {
-   "status": "green",
-   "trend": "down",
-   "summary": "No Met Office weather warnings in force on 28 Nov",
-   "state": "The Met Office had no weather warnings in force at 05:43 UTC on 28 Nov, after yellow ice warnings for northern and central England on 27 Nov expired (Met Office). With no amber or red warning, the level stays Normal.",
-   "for_you": "No severe weather is expected. Check the Met Office forecast before travelling.",
+   "status": "amber",
+   "trend": "up",
+   "summary": "Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber",
+   "state": "The Met Office had eight yellow rain warnings in force or issued at 05:41 UTC on 29 Nov, covering Dumfries and Galloway, Lothian and Borders, Grampian, the Highlands, Strathclyde, Central, Tayside and Fife, north-west England and Wales, including warnings for 30 Nov (Met Office). Warnings across three nations count as widespread yellow, so the level rises to Watch; there is no amber or red warning.",
+   "for_you": "Check the Met Office warnings page and Environment Agency, SEPA and Natural Resources Wales flood updates before travelling in affected areas.",
    "sources": [
     {
      "title": "Met Office — UK weather warnings",
      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "value": "8 warning(s), worst yellow",
-   "checked_at": "2026-11-28T23:42:04Z",
-   "changed_at": "2026-11-17T11:42:50Z",
-   "value_num": 5,
-   "rubric_hit": "worst warning: yellow",
-   "basis": "measured",
-   "basis_detail": "worst warning: yellow",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "value": "8 yellow rain warnings",
+   "checked_at": "2026-11-29T05:46:31Z",
+   "changed_at": "2026-11-29T05:46:26Z",
+   "value_num": 8,
+   "rubric_hit": "Widespread yellow warnings (8, three nations) = Watch",
+   "basis": "judged",
+   "basis_detail": "raised above the data floor on reported events",
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "nhs-pressure": {
    "status": "amber",
@@ -1904,28 +1864,28 @@
    "status": "amber",
    "trend": "up",
    "value": "SOFR–IORB +5bp, repo $22.8bn",
-   "value_num": 5.0,
+   "value_num": 22.75,
    "summary": "Fed overnight repo operations at $22.8bn on 27 Nov, above the $15bn Watch line; SOFR 5bp over IORB",
-   "state": "Fed overnight repo operations reached $22.75bn on 27 Nov in the latest FRED reading, above the $15bn Watch line and up from near zero in previous weeks (FRED). SOFR was 3.95% on 25 Nov, 5bp above the Fed's 3.90% interest on reserves and inside the 10bp line (FRED). No use of emergency Fed liquidity facilities was found, so the level is Watch, not Alert.",
-   "for_you": "Short-term dollar funding markets show some strain heading into month-end. This mainly affects banks and money-market funds rather than households directly.",
-   "rubric_hit": "Fed repo ops 5d max $22.8bn ≥ $15bn Watch line",
+   "state": "Fed overnight repo operations reached $22.75bn on 27 Nov, the latest FRED reading, above the $15bn Watch line and up from near zero in previous weeks (FRED). SOFR was 3.95% on 25 Nov, 5bp above the Fed's 3.90% interest on reserves and inside the 10bp line. No use of emergency Fed liquidity facilities was found to 29 Nov, so the level is Watch, not Alert.",
+   "for_you": "Short-term dollar funding is tighter than usual around month-end; this mainly affects banks and money-market funds rather than households directly.",
+   "rubric_hit": "Fed repo ops $22.8bn in $15–50bn Watch band; SOFR–IORB 5bp < 10bp",
    "sources": [
     {
-     "title": "FRED — Overnight repurchase agreements (RPONTSYD)",
+     "title": "FRED — Fed overnight repurchase agreements",
      "url": "https://fred.stlouisfed.org/series/RPONTSYD",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     },
     {
-     "title": "FRED — Secured Overnight Financing Rate (SOFR)",
+     "title": "FRED — Secured Overnight Financing Rate",
      "url": "https://fred.stlouisfed.org/series/SOFR",
-     "date": "2026-11-28"
+     "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-27T23:43:31Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=5.00; Fed repo ops 5d max $bn=22.75",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "private-credit": {
    "status": "amber",
@@ -1959,22 +1919,22 @@
    "trend": "flat",
    "value": "¥159.5/$, 1w +0.4%",
    "value_num": 159.515,
-   "summary": "Yen near ¥159.5 per dollar on 28 Nov, little changed on the week",
-   "state": "The dollar was near ¥159.5 early on 28 Nov, 0.4% higher on the week and 1.1% higher on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). The yen is about 2.7% stronger than its 52-week low near ¥163.9, and no sharp move consistent with currency intervention appears in the data.",
-   "for_you": "The yen is weak but stable. No sign of a disorderly unwinding of carry trades that could spill into other markets.",
-   "rubric_hit": "USD/JPY 1w move 0.37% below the 3% Watch line; USD/JPY 1m move 1.08% below the 6% Watch line",
+   "summary": "Yen near ¥159.5 per dollar in the latest reading on 28 Nov, little changed on the week",
+   "state": "The dollar was near ¥159.5 in the latest reading on 28 Nov, 0.4% higher on the week and 1.1% higher on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). The yen is about 2.7% stronger than its 52-week low near ¥163.9, and no sharp move consistent with currency intervention appears in the data.",
+   "for_you": "The yen remains weak against the dollar but stable; no sudden moves that typically unsettle global markets.",
+   "rubric_hit": "USD/JPY 1w +0.4% < 3%; 1m +1.1% < 6%",
    "sources": [
     {
-     "title": "Yahoo Finance — USD/JPY (JPY=X)",
+     "title": "Yahoo Finance — USD/JPY",
      "url": "https://finance.yahoo.com/quote/JPY%3DX",
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.37; USD/JPY 1m move %=1.08",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "jobless-claims": {
    "status": "green",
@@ -2092,60 +2052,60 @@
   "hybrid-threats": {
    "status": "amber",
    "trend": "flat",
-   "value": "GRU-linked plot in Estonia; sabotage up 16%",
-   "summary": "IISS says on 27 Nov Russian sabotage attacks in Europe rose 16%; Estonia closes its Russian border from 1 Dec",
-   "state": "An IISS report published on 27 Nov found Russian sabotage attacks in Europe up 16%, with Ukraine supply lines targeted (NBC News). Estonia said it will shut its border with Russia after a GRU-linked attempt to sabotage a drone maker on 14 Nov (Euronews, 20 Nov). A state-attributed sabotage plot keeps Watch; searches to 28 Nov found no sabotage causing casualties or a major outage.",
-   "for_you": "Sabotage and drone incidents can disrupt airports, rail and energy sites at short notice. Follow guidance from national police and security services.",
-   "rubric_hit": "Sabotage incident attributed to a state = Watch; no casualties or major outage",
+   "value": "Sabotage up 16% (IISS); Latvia drone 27 Nov",
+   "summary": "IISS says on 27 Nov Russian sabotage attacks in Europe rose 16%; unidentified drone over Latvia on 27 Nov",
+   "state": "An IISS report published on 27 Nov found Russian-directed sabotage attacks in Europe up 16% and warned they could cause mass casualties (Yahoo News, Mezha). An unidentified drone entered Latvian airspace on 27 Nov (Latin Times), and Estonia closes its Russian border from 1 Dec after a GRU-linked plot. State-attributed sabotage keeps Watch; no attack causing casualties or a major outage was found to 29 Nov.",
+   "for_you": "Follow national police and security-service guidance on reporting suspicious activity near infrastructure.",
+   "rubric_hit": "Sabotage incidents attributed to a state = Watch",
    "sources": [
     {
-     "title": "NBC News — Russian sabotage attacks in Europe up 16% as Ukraine supply lines targeted",
-     "url": "https://www.nbcnews.com/world/russia/russian-sabotage-attacks-europe-16-ukraine-supply-lines-targeted-new-r-rcna611533",
+     "title": "Yahoo News — Russian sabotage attacks in Europe up 16%, IISS says",
+     "url": "https://www.yahoo.com/news/articles/russian-sabotage-attacks-europe-16-081644890.html",
      "date": "2026-11-27"
     },
     {
-     "title": "Euronews — Estonia to shut border with Russia over GRU-linked sabotage attack",
-     "url": "https://www.euronews.com/2026/11/20/estonia-to-shut-border-with-russia-over-gru-linked-sabotage-attack",
-     "date": "2026-11-20"
+     "title": "Mezha — IISS warns alleged Russia-directed sabotage could cause mass casualties",
+     "url": "https://mezha.net/eng/news/mezha-facd75f80fa953b1d164e2f6_iiss_warns_alleged/",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Latin Times — NATO jets scramble as drone breaches Latvian airspace",
+     "url": "https://www.latintimes.com/unidentified-drone-latvia-nato-scramble-601949",
+     "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T05:54:32Z",
+   "assessed_at": "2026-11-29T05:46:31Z",
    "value_num": null
   },
   "gulf-iran": {
    "status": "red",
    "trend": "flat",
-   "value": "Iranian-made drone hit Kuwait site 26 Nov",
-   "summary": "Italy says a Kuwaiti inquiry shows an Iranian-made drone killed two Italians on 26 Nov; Iran denies it",
-   "state": "Italian foreign minister Tajani said on 28 Nov that Kuwaiti investigations confirm the drone that killed two Italian technicians at a Kuwaiti radar site on 26 Nov was made in Iran; Tehran denies launching it and offers a joint inquiry (Al Jazeera, NBC News). Kuwait summoned Iran's ambassador, and Italy said it will relocate its troops from Kuwait (Arab Times). Attacks on Gulf states and shipping keep the Alert.",
-   "for_you": "Follow FCDO travel advice for Kuwait and the Gulf states, and register for alerts if you are in the region. Fuel and shipping costs remain exposed to further attacks.",
-   "rubric_hit": "Active strikes on Gulf states and shipping = Alert",
+   "value": "US disables blockade runner 27 Nov",
+   "summary": "US disables a blockade runner on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov",
+   "state": "US Central Command said on 27 Nov it disabled the Palau-flagged Pacific Archer in the Gulf of Oman as it tried to run the US blockade of Iran (ABC News). Kuwait's defence ministry says an Iranian drone killed two Italian technicians at a Kuwaiti site on 26 Nov; Iran denies launching it (CNN). Iraq closed two border crossings with Iran on 26 Nov. Active strikes on Gulf states and shipping keep the Alert.",
+   "for_you": "Check FCDO travel advice for Gulf states, which may change at short notice, and register with your embassy if living in the region.",
+   "rubric_hit": "Attacks on Gulf states and shipping; Hormuz blockade = Alert",
    "sources": [
     {
-     "title": "Al Jazeera — Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+     "title": "ABC News — Iran live updates",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
      "date": "2026-11-28"
     },
     {
-     "title": "Arab Times — Iran-made drone killed two Italian technicians in Kuwait",
-     "url": "https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "NBC News — Two Italians killed in attack on Kuwait site, Iran denies involvement",
-     "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491",
-     "date": "2026-11-27"
+     "title": "CNN — Two Italians killed in alleged Iranian drone attack on Kuwait",
+     "url": "https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl",
+     "date": "2026-11-26"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T11:43:07Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "other-conflicts": {
    "status": "amber",
@@ -2252,24 +2212,24 @@
   "exploited-vulns": {
    "status": "amber",
    "trend": "up",
-   "value": "18 KEV adds (7d), 44 (30d)",
+   "value": "18 KEV adds (7d), 42 (30d)",
    "value_num": 18,
    "summary": "CISA added 18 known-exploited vulnerabilities in the seven days to 27 Nov, above the 11-a-week Watch line",
-   "state": "CISA's Known Exploited Vulnerabilities catalogue gained 18 entries in the seven days to 27 Nov and 44 in 30 days (CISA). Additions on 27 Nov include two OSGeo GeoServer flaws and one in Drupal Core, after HPE Juniper Session Smart Router and Vates Xen Orchestra on 25 Nov. The weekly count crosses the 11 line; no emergency directive for mass exploitation was found, so the measured level is Watch.",
-   "for_you": "Organisations running affected products should follow CISA and NCSC guidance on patching. Home users should keep devices updated.",
-   "rubric_hit": "KEV additions 7d 18 ≥ 11 Watch line",
+   "state": "CISA's Known Exploited Vulnerabilities catalogue gained 18 entries in the seven days to 27 Nov and 42 in 30 days, with no additions since (CISA). Additions on 27 Nov include two OSGeo GeoServer flaws and one in Drupal Core. The weekly count crosses the 11 line; no emergency directive for mass exploitation was found, so the measured level is Watch.",
+   "for_you": "Organisations running GeoServer, Drupal and other listed products should follow CISA and NCSC patching guidance.",
+   "rubric_hit": "18 KEV additions in 7 days ≥ 11 Watch line",
    "sources": [
     {
-     "title": "CISA — Known Exploited Vulnerabilities Catalog",
+     "title": "CISA — Known Exploited Vulnerabilities catalogue",
      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "date": "2026-11-28"
+     "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-25T23:42:00Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=18.00",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   },
   "aid-funding": {
    "status": "amber",
@@ -2330,33 +2290,33 @@
    "trend": "flat",
    "value": "No flood warnings",
    "value_num": 0,
-   "summary": "No Environment Agency flood warnings in England on 28 Nov; five lower-level flood alerts",
-   "state": "The Environment Agency had no flood warnings or severe flood warnings in force in England at 05:43 UTC on 28 Nov, and five lower-level flood alerts (Environment Agency). This is well within the Normal band of fewer than 10 flood warnings.",
-   "for_you": "No flood warnings are in force. Check the GOV.UK flood service if you live near a river or the coast.",
-   "rubric_hit": "EA: 0 severe, 0 warnings",
+   "summary": "No Environment Agency flood warnings in England on 29 Nov; 21 lower-level flood alerts",
+   "state": "The Environment Agency had no flood warnings or severe flood warnings in force in England at 05:41 UTC on 29 Nov, and 21 lower-level flood alerts, up from five a day earlier as rain moves in (Environment Agency). This is within the Normal band of fewer than 10 flood warnings.",
+   "for_you": "Check the Environment Agency flood service for your area as rain warnings are in force for north-west England.",
+   "rubric_hit": "0 severe, 0 warnings < 10 = Normal",
    "sources": [
     {
      "title": "Environment Agency — Check for flooding",
      "url": "https://check-for-flooding.service.gov.uk/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T23:42:04Z",
+   "checked_at": "2026-11-29T05:46:31Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
-   "assessed_at": "2026-11-28T05:54:32Z"
+   "assessed_at": "2026-11-29T05:46:31Z"
   }
  },
- "headline": "The US–Iran war keeps Hormuz impeded and Gulf states under attack, while Russia's mass drone strikes on Ukraine and DR Congo's Ebola epidemic, above 11,600 confirmed cases, remain at Alert.",
- "generated_at": "2026-11-28T23:42:04Z",
+ "headline": "Board steady over the weekend: the US–Iran war keeps Gulf shipping and European gas at Alert, Russian strikes on Ukraine's energy grid continue, and Ebola in DR Congo passes 12,000 cases.",
+ "generated_at": "2026-11-29T05:46:31Z",
  "world": {
-  "score": 40,
+  "score": 41,
   "band": "Strained",
   "status": "amber",
   "counts": {
-   "green": 29,
-   "amber": 46,
+   "green": 28,
+   "amber": 47,
    "red": 14
   },
   "by_domain": {
@@ -2370,7 +2330,7 @@
    "health": 50,
    "tech": 50,
    "humanitarian": 38,
-   "uk": 38
+   "uk": 44
   },
   "method": 2
  },
@@ -2380,7 +2340,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "flat",
-   "summary": "Italy says on 28 Nov a Kuwaiti inquiry found an Iranian-made drone killed two Italians on 26 Nov; US disables a blockade runner on 26 Nov.",
+   "summary": "US disables a blockade runner in the Gulf of Oman on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov.",
    "signals": [
     "gulf-iran",
     "middle-east",
@@ -2400,7 +2360,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "flat",
-   "summary": "Russia launched 162 drones overnight to 28 Nov; seven killed in a 27 Nov strike on Nizhyn; a Russian drone entered Polish airspace on 23 Nov.",
+   "summary": "Russian attacks killed at least 10 civilians and hit energy sites on 28 Nov; a drone entered Latvian airspace on 27 Nov.",
    "signals": [
     "russia-ukraine",
     "russia-nato",
@@ -2426,7 +2386,7 @@
    "name": "Ebola outbreak, DR Congo",
    "status": "red",
    "trend": "up",
-   "summary": "WHO counts 11,613 confirmed Ebola cases and 5,678 deaths in DR Congo to 17 Nov; Kenya and Nigeria report imported cases.",
+   "summary": "WHO reports over 12,000 Ebola cases and 5,900 deaths in DR Congo as of 24 Nov; Kenya and Nigeria report imported cases.",
    "signals": [
     "ebola",
     "who-emergencies"
@@ -2474,7 +2434,7 @@
   {
    "name": "Cuba humanitarian strain under US fuel blockade",
    "status": "amber",
-   "summary": "WHO chief Tedros urged the US on 24–25 Nov to lift its fuel blockade on Cuba; outages of over 20 hours a day reported on 27 Nov",
+   "summary": "WHO chief Tedros urged the US on 24–25 Nov to lift its fuel blockade on Cuba; long daily power outages continue",
    "sources": [
     {
      "title": "Al Jazeera — WHO chief urges end to US fuel blockade on Cuba",
@@ -2482,9 +2442,9 @@
      "date": "2026-11-25"
     },
     {
-     "title": "Semafor — WHO chief urges US to lift Cuba oil blockade",
-     "url": "https://semafor.com/article/11/26/2026/who-chief-urges-us-to-lift-cuba-oil-blockade",
-     "date": "2026-11-26"
+     "title": "NPR — Cuba grapples with ongoing economic and energy crisis",
+     "url": "https://www.npr.org/2026/11/05/nx-s1-6027640/cuba-grapples-with-ongoing-economic-and-energy-crisis",
+     "date": "2026-11-05"
     }
    ],
    "first_seen": "2026-11-25"

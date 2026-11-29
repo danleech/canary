@@ -1,16 +1,16 @@
-# Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-11-28T23:42Z · text written 2026-11-28T05:54Z · at this level since 2026-11-16T05:51Z · stale after 2026-11-29T13:42Z
+# Major cyber incidents — WATCH (stable)
+id cyber · Technology & Cyber · horizon acute · checked 2026-11-29T05:46Z · at this level since 2026-11-16T05:51Z · stale after 2026-11-29T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: DWP services offline after cyber incident
-Rated on: Attack disrupting a critical government service = Watch; no national-scale attack
+Rated on: Attack disrupting a critical service = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-UK DWP takes some online services offline after a cyber incident on 27 Nov; benefit payments unaffected
+UK DWP keeps some online services offline after a cyber incident found on 27 Nov; benefit payments unaffected
 
-Why it's at this level: The UK Department for Work and Pensions said on 27 Nov it identified a cyber incident and took some online services offline as a precaution, working with the NCSC; regular benefit and pension payments are not affected (GOV.UK). ITV reported that applying for and signing in to universal credit and job search were unavailable (ITV). FinCEN systems were taken offline after an intrusion disclosed on 24 Nov. Disruption to critical services keeps Watch.
+Why it's at this level: The UK Department for Work and Pensions said on 27 Nov it identified a cyber incident and took some online services offline as a precaution, working with the NCSC; regular benefit and pension payments are not affected (ITV). Reports on 28 Nov said four services, including universal credit sign-in, remained unavailable (Yahoo News). Disruption to a critical public service keeps Watch.
 
-What this means for you: DWP says benefit and pension payments will be paid as normal; customers needing help should call their usual benefit line. Follow NCSC advice on phishing.
+What this means for you: DWP says benefit and pension payments continue; follow GOV.UK and NCSC advice and be wary of scam messages claiming to be from DWP.
 
 Why it matters: Ransomware and state hacking now shut down hospitals, retailers, carmakers and airports for weeks.
 What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromises.
@@ -18,5 +18,5 @@ What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromis
 Rubric — Alert: National-scale attack on critical infrastructure (power, health, finance), or a destructive state-attributed attack. | Watch: Ransomware or attack disrupting a large company or critical service, or a mass-exploited zero-day. | Normal: No major incidents disrupting critical services this week.
 
 Sources:
-- GOV.UK — Temporary disruption to some DWP online services (2026-11-27) https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services
-- ITV News — 'Cyber incident' affecting Department for Work and Pensions as services offline (2026-11-27) https://www.itv.com/news/2026-11-27/department-for-work-and-pensions-takes-services-offline-after-cyber-incident
+- ITV News — DWP removes some online services amid cyber incident (2026-11-27) https://www.itv.com/news/2026-11-27/dwp-removes-some-online-services-amid-cyber-incident
+- Yahoo News — What we know about the DWP cyber incident (2026-11-28) https://www.yahoo.com/news/world/articles/know-department-pensions-cyber-incident-101312762.html

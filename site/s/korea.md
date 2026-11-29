@@ -1,16 +1,16 @@
-# Korean peninsula — NORMAL (worsening)
-id korea · Geopolitics · horizon acute · checked 2026-11-28T23:42Z · text written 2026-11-28T05:54Z · at this level since 2026-11-19T05:51Z · stale after 2026-11-29T13:42Z
+# Korean peninsula — NORMAL (stable)
+id korea · Geopolitics · horizon acute · checked 2026-11-29T05:46Z · at this level since 2026-11-19T05:51Z · stale after 2026-11-29T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
 Value: Last missile launch 3 Nov
-Rated on: No missile launch in two weeks; no nuclear test or border clash
+Rated on: No missile launch in two weeks (last 3 Nov) = Normal
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No North Korean missile launch found since 3 Nov; Kim vows more nuclear weapons, KCNA says on 26 Nov
+No North Korean missile launch found since 3 Nov; Kim's 26 Nov call for battlefield nuclear weapons stands
 
-Why it's at this level: KCNA said on 26 Nov that Kim Jong Un inspected two nuclear material production plants and called for low-yield battlefield nuclear weapons, after ignoring a US offer of talks (AP via TPR). Ukraine's military intelligence claimed on 26 Nov that North Korea had suspended military aid to Russia; neither side confirmed it (Euronews). No missile launch in the past two weeks, nuclear test or border clash was found to 28 Nov, so Normal holds.
+Why it's at this level: North Korea's last reported missile launch was on 3 Nov, when it fired several missiles into the sea, its fourth launch in a month (NK News, US News). KCNA said on 26 Nov that Kim Jong Un called for low-yield battlefield nuclear weapons. Searches to 29 Nov found no launch in the past two weeks, nuclear test or border clash, so Normal holds.
 
-What this means for you: No immediate change for travel or trade with South Korea or Japan. Travellers should follow FCDO travel advice.
+What this means for you: No immediate change for travellers to South Korea or Japan; follow FCDO advice and local alerts.
 
 Why it matters: North Korea is a nuclear state with ICBMs; tension here involves the US, China, Japan and Russia simultaneously.
 What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exercises, border incidents.
@@ -18,5 +18,5 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- TPR (AP) — North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture (2026-11-27) https://www.tpr.org/news/2026-11-27/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture
-- Euronews — North Korea halts Russia military aid over Seoul row, Kyiv says (2026-11-27) https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says
+- NK News — North Korea fires several missiles east into the sea (2026-11-03) https://www.nknews.org/2026/11/north-korea-fires-unidentified-projectile-east-toward-sea-south-korean-military/
+- US News — North Korea fires multiple missiles in fourth launch in a month (2026-11-03) https://www.usnews.com/news/world/articles/2026-11-03/north-korea-fires-unidentified-projectile-toward-sea-off-its-east-coast-seoul-says

@@ -1,17 +1,17 @@
 # Gulf / US–Iran war — ALERT (stable)
-id gulf-iran · Armed Conflict · horizon acute · checked 2026-11-28T23:42Z · text written 2026-11-28T11:43Z · at this level since 2026-11-01T17:51Z · stale after 2026-11-29T13:42Z
+id gulf-iran · Armed Conflict · horizon acute · checked 2026-11-29T05:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-11-29T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
-Value: Iranian-made drone hit Kuwait site 26 Nov
-Rated on: Active strikes on Gulf states and shipping = Alert
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: US disables blockade runner 27 Nov
+Rated on: Attacks on Gulf states and shipping; Hormuz blockade = Alert
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Italy says a Kuwaiti inquiry shows an Iranian-made drone killed two Italians on 26 Nov; Iran denies it
+US disables a blockade runner on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov
 
-Why it's at this level: Italian foreign minister Tajani said on 28 Nov that Kuwaiti investigations confirm the drone that killed two Italian technicians at a Kuwaiti radar site on 26 Nov was made in Iran; Tehran denies launching it and offers a joint inquiry (Al Jazeera, NBC News). Kuwait summoned Iran's ambassador, and Italy said it will relocate its troops from Kuwait (Arab Times). Attacks on Gulf states and shipping keep the Alert.
+Why it's at this level: US Central Command said on 27 Nov it disabled the Palau-flagged Pacific Archer in the Gulf of Oman as it tried to run the US blockade of Iran (ABC News). Kuwait's defence ministry says an Iranian drone killed two Italian technicians at a Kuwaiti site on 26 Nov; Iran denies launching it (CNN). Iraq closed two border crossings with Iran on 26 Nov. Active strikes on Gulf states and shipping keep the Alert.
 
-What this means for you: Follow FCDO travel advice for Kuwait and the Gulf states, and register for alerts if you are in the region. Fuel and shipping costs remain exposed to further attacks.
+What this means for you: Check FCDO travel advice for Gulf states, which may change at short notice, and register with your embassy if living in the region.
 
 Why it matters: Direct hostilities between Iran and the US or Israel threaten Gulf energy infrastructure, the Strait of Hormuz and the wider region.
 What moves it: Strikes and retaliation, attacks on shipping and Gulf states, mediation and ceasefire talks, US force posture.
@@ -19,6 +19,5 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- Al Jazeera — Iran war live: Italy says drone in deadly Kuwait attack was made in Iran (2026-11-28) https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran
-- Arab Times — Iran-made drone killed two Italian technicians in Kuwait (2026-11-27) https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/
-- NBC News — Two Italians killed in attack on Kuwait site, Iran denies involvement (2026-11-27) https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491
+- ABC News — Iran live updates (2026-11-28) https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648
+- CNN — Two Italians killed in alleged Iranian drone attack on Kuwait (2026-11-26) https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl
