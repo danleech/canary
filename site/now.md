@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-11-29T05:46Z · next run ~11:40 UK · stale after 2026-11-29T19:46Z (36h for daily-tier signals)
+as_of 2026-11-29T11:42Z · next run ~17:40 UK · stale after 2026-11-30T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 41/100 (Strained) · 14 Alert · 47 Watch · 28 Normal
-Headline: Board steady over the weekend: the US–Iran war keeps Gulf shipping and European gas at Alert, Russian strikes on Ukraine's energy grid continue, and Ebola in DR Congo passes 12,000 cases.
+Headline: The US–Iran war and its Hormuz blockade, Russia's strikes on Ukraine and DR Congo's Ebola epidemic remain at Alert on 29 Nov; no new escalation found since the morning run. Yellow rain warnings cover much of Britain.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: US disables a blockade runner in the Gulf of Oman on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -22,7 +22,6 @@ Headline: Board steady over the weekend: the US–Iran war keeps Gulf shipping a
 ## Changed in last 24h
 - UK weather warnings [uk-weather]: NORMAL→WATCH — Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber (2026-11-29T05:46Z)
 - Atmospheric CO₂ [co2]: WATCH→ALERT — CO₂ 430.07 ppm at Mauna Loa in the week of 22 Nov, up 3.24 ppm on a year, above the 3.0 ppm Alert line (2026-11-28T17:52Z)
-- Internet & cloud outages [outages]: NORMAL→WATCH — Lloyds, Halifax and Bank of Scotland apps down for hours on 27 Nov; Allstate's site and app down since 23 Nov (2026-11-28T05:54Z)
 
 ## Emerging (outside the catalogue; provisional)
 - Cuba humanitarian strain under US fuel blockade [WATCH]: WHO chief Tedros urged the US on 24–25 Nov to lift its fuel blockade on Cuba; long daily power outages continue

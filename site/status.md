@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-11-29T05:46Z · next run ~11:40 UK · stale after 2026-11-29T19:46Z (36h for daily-tier signals)
+as_of 2026-11-29T11:42Z · next run ~17:40 UK · stale after 2026-11-30T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -24,7 +24,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | equity-stress | WATCH | improving | measured | VIX 23.8, S&P -6.7% | VIX near 23.8 at the 27 Nov close, 11% lower on the week; S&P 500 6.7% below its 52-week high |
 | bond-volatility | WATCH | improving | measured | MOVE 95, 10y 4.94% | Treasury volatility index MOVE near 95 at the 27 Nov close, below the 100 line; US 10-year yield 4.94% |
 | gold | WATCH | stable | measured | $3,668, 3m -18.1% | Gold near $3,668 at the 27 Nov close, 4.4% higher on the week but 18.1% lower over three months |
-| crypto | WATCH | stable | measured | BTC $59,359, -31% from high | Bitcoin near $59,400 early on 29 Nov, 31% below its 52-week high and 20% lower over a month |
+| crypto | WATCH | stable | measured | BTC $59,031, -32% from high | Bitcoin near $59,400 early on 29 Nov, 31% below its 52-week high and 20% lower over a month |
 | funding-stress | WATCH | worsening | measured | SOFR–IORB +5bp, repo $22.8bn | Fed overnight repo operations at $22.8bn on 27 Nov, above the $15bn Watch line; SOFR 5bp over IORB |
 | private-credit | WATCH | stable | judged | BCRED Q2 requests ~10% vs usual 5% cap | Nontraded BDC redemption requests remain about double the usual 5% caps; no wave of simultaneous gates found |
 | us-inflation | WATCH | worsening | measured | CPI ~4.1% y/y (Oct); rising 3 months | US CPI inflation about 4.1% in October, up from 4.0% and rising for three months, inside the 3.0–4.5% Watch band |
@@ -66,7 +66,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | aid-funding | WATCH | stable | judged | WFP 2027 appeal $12.1bn for 91m people | WFP seeks $12.1bn to help 91 million people in 2027 amid constrained funding; ration cuts continue |
 | uk-rates | WATCH | stable | published | CPI 3.6% (Oct); Bank Rate 4% | UK CPI inflation is 3.6% for October, a 12-month high; Bank Rate is 4% after the Bank of England's November rise |
 | gilts | WATCH | stable | judged | 10y gilt near 5.2% (27 Nov) | 10-year gilt yield near 5.18% at the 27 Nov close, below its mid-Nov peak but near multi-year highs |
-| uk-weather | WATCH | worsening | judged | 8 yellow rain warnings | Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber |
+| uk-weather | WATCH | stable | judged | 11 yellow rain warnings | Eleven Met Office yellow rain warnings for 29 Nov–1 Dec across Scotland, England and Wales; no amber or red |
 | nhs-pressure | WATCH | worsening | published | Flu moderate and rising; admissions 8.98/100k | UKHSA says flu in England is at moderate levels and rising, with hospital admissions almost doubling in week 47 |
 | ftse | NORMAL | stable | measured | 10,699, -1.9% from high | FTSE 100 near 10,699 at the 27 Nov close, 2.1% higher on the week and 1.9% below its 52-week high |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.77% | US high-yield spreads 3.77% on 26 Nov, a one-year high and 63bp wider on the month; inside the 4% line |
