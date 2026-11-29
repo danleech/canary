@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-11-29T11:42Z · next run ~17:40 UK · stale after 2026-11-30T01:42Z (36h for daily-tier signals)
+as_of 2026-11-29T17:51Z · next run ~23:40 UK · stale after 2026-11-30T07:51Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 41/100 (Strained) · 14 Alert · 47 Watch · 28 Normal
-Headline: The US–Iran war and its Hormuz blockade, Russia's strikes on Ukraine and DR Congo's Ebola epidemic remain at Alert on 29 Nov; no new escalation found since the morning run. Yellow rain warnings cover much of Britain.
+Headline: The US–Iran war keeps Hormuz under blockade and Gulf energy prices high, Russia's strikes on Ukraine's energy grid continue, and DR Congo's Ebola epidemic passes 12,000 cases; little changed across the board on 29 Nov.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: US disables a blockade runner in the Gulf of Oman on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -16,8 +16,8 @@ Headline: The US–Iran war and its Hormuz blockade, Russia's strikes on Ukraine
 - Energy shock feeding inflation [WATCH, worsening]: US CPI about 4.1% in Oct and UK CPI 3.6%; markets weigh a large Fed rise on 8–9 Dec; Ofgem cap up 26% from 1 Jan. → watch: us-inflation, central-banks, uk-rates, bond-volatility, gilts; normal: em-stress
 
 ## Other Alerts
-- Cholera & mosquito-borne [cholera-dengue] stable, AI-judged: WHO counts over 3,000 cholera deaths in 2026, including about 1,800 in DR Congo, mostly in the conflict-hit east
-- UK terrorism threat level [uk-threat-level] stable, AI-judged: UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 28 Nov
+- Cholera & mosquito-borne [cholera-dengue] stable, AI-judged: WHO counts over 3,000 cholera deaths in January–September 2026, nearly nine in ten in Africa; outbreaks persist
+- UK terrorism threat level [uk-threat-level] stable, AI-judged: UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 29 Nov
 
 ## Changed in last 24h
 - UK weather warnings [uk-weather]: NORMAL→WATCH — Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber (2026-11-29T05:46Z)

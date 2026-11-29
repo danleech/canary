@@ -20,7 +20,7 @@
    ],
    "value": "VIX 23.8, S&P -6.7%",
    "value_num": 23.81,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "VIX 23.8 ≥ 20 Watch line; S&P drawdown 6.67% ≥ 5% Watch line",
    "basis": "measured",
@@ -42,7 +42,7 @@
    ],
    "value": "10,699, -1.9% from high",
    "value_num": 10698.81,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 1.94% below the 5% Watch line",
    "basis": "measured",
@@ -69,7 +69,7 @@
    ],
    "value": "MOVE 95, 10y 4.94%",
    "value_num": 95.2952,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "MOVE 95.3 has not yet cleared the 90 exit line, so Watch holds",
    "basis": "measured",
@@ -91,7 +91,7 @@
    ],
    "value": "HY OAS 3.77%",
    "value_num": 3.77,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.77% below the 4% Watch line",
    "basis": "measured",
@@ -118,7 +118,7 @@
    ],
    "value": "DXY 104.0, 3m +4.6%",
    "value_num": 104.035,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-25T05:56:09Z",
    "rubric_hit": "DXY 3m move 4.63% below the 5% Watch line",
    "basis": "measured",
@@ -145,7 +145,7 @@
    ],
    "value": "STLFSI -0.07, CISS 0.04",
    "value_num": -0.0697,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.07 below the 0 Watch line; ECB CISS 0.04 below the 0.25 Watch line",
    "basis": "measured",
@@ -167,7 +167,7 @@
    ],
    "value": "$3,668, 3m -18.1%",
    "value_num": 3668.5,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-23T05:53:09Z",
    "rubric_hit": "3m fall -18.1% (Watch)",
    "basis": "measured",
@@ -187,13 +187,13 @@
      "date": "2026-11-29"
     }
    ],
-   "value": "BTC $59,031, -32% from high",
-   "value_num": 59031.34,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "value": "BTC $59,892, -31% from high",
+   "value_num": 59891.56,
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-14T23:42:22Z",
-   "rubric_hit": "BTC drawdown 31.8% ≥ 25% Watch line",
+   "rubric_hit": "BTC drawdown 30.8% ≥ 25% Watch line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=31.84",
+   "basis_detail": "BTC drawdown %=30.84",
    "assessed_at": "2026-11-29T05:46:31Z"
   },
   "us-recession": {
@@ -216,7 +216,7 @@
    ],
    "value": "Sahm 0.00, 10y–2y +0.25",
    "value_num": 0.0,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "Sahm 0 below the 0.3 Watch line",
    "basis": "measured",
@@ -227,148 +227,128 @@
    "status": "amber",
    "trend": "up",
    "summary": "US CPI inflation about 4.1% in October, up from 4.0% and rising for three months, inside the 3.0–4.5% Watch band",
-   "state": "FRED CPI index data put annual US consumer price inflation at about 4.1% in October, up from 4.0% in September and rising for a third consecutive month (FRED). That is inside the 3.0–4.5% Watch band and below the 4.5% Alert line. No newer figure was out on 28 Nov; November CPI is due in mid-December.",
-   "for_you": "Higher US inflation tends to keep borrowing costs elevated and feeds through to the prices of imported goods and dollar-priced commodities.",
+   "state": "FRED CPI index data put annual US consumer price inflation at about 4.1% in October, up from 4.0% in September and rising for a third consecutive month (FRED). That is inside the 3.0–4.5% Watch band and below the 4.5% Alert line. No newer figure was out on 29 Nov; November CPI is due in mid-December.",
+   "for_you": "Prices for US households are rising faster than the 3% Normal line, which squeezes real incomes and keeps pressure on the Federal Reserve ahead of its 8–9 Dec meeting.",
    "sources": [
     {
-     "title": "FRED — CPI for All Urban Consumers (CPIAUCSL)",
+     "title": "FRED — Consumer Price Index for All Urban Consumers (CPIAUCSL)",
      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
    "value": "CPI ~4.1% y/y (Oct); rising 3 months",
    "value_num": 4.08,
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "basis": "measured",
    "basis_detail": "CPI y/y %=4.08; rising 3 months",
-   "rubric_hit": "CPI 4.1% in 3.0–4.5% Watch band; rising 3 months",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: CPI 4.08% y/y within 3.0–4.5% band, and rising 3 consecutive months; below 4.5% Alert line",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "euro-growth": {
    "status": "green",
    "trend": "flat",
-   "summary": "Euro-area GDP grew 0.4% in Q3 and the composite PMI was 51.7 in October, above 50, though France is contracting",
-   "state": "Eurostat's flash estimate on 30 Oct put euro-area GDP growth at 0.4% in the third quarter. The HCOB composite PMI was finalised at 51.7 in October, a four-month low, down from 53.1 in September, with France back in contraction while Germany, Italy and Spain still grew (Tasnim, citing Reuters, 4 Nov). With growth positive, the index above 50 and no technical recession or ECB action against bond-spread fragmentation found as of 28 Nov, the signal stays Normal.",
-   "for_you": "Conditions are steady for most euro-area households and employers. Firms and workers in France, and in sectors tied to French demand, are the most exposed to the current slowdown in activity.",
+   "summary": "Euro-area flash composite PMI held at 51.7 in November, above 50, with Germany growing and France contracting",
+   "state": "The HCOB flash euro-area composite PMI was unchanged at 51.7 in November, slightly below forecasts of 51.9, published on 23 Nov; stronger German growth offset a deepening downturn in France, while output elsewhere grew at its weakest pace in six months (Trading Economics). The October final was also 51.7, down from 53.1 in September. With growth positive and the index above 50, and no technical recession or ECB action against bond-spread fragmentation found as of 29 Nov, the signal stays Normal.",
+   "for_you": "The euro-area economy is still growing modestly. Businesses and workers in France face weaker conditions than those in Germany.",
    "sources": [
     {
-     "title": "Eurostat — GDP up by 0.4% in the euro area and by 0.5% in the EU",
-     "url": "https://ec.europa.eu/eurostat/product?code=2-30102026-ap",
-     "date": "2026-10-30"
-    },
-    {
-     "title": "Tasnim News — Euro Zone Economic Growth Slows to Four-Month Low in October",
-     "url": "https://www.tasnimnews.ir/en/news/2026/11/04/3740443/euro-zone-economic-growth-slows-to-four-month-low-in-october/amp",
-     "date": "2026-11-04"
+     "title": "Trading Economics — Eurozone composite PMI (October final and November flash)",
+     "url": "https://tradingeconomics.com/euro-area/composite-pmi/news/598085",
+     "date": "2026-11-23"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Composite PMI 51.7 (Oct); Q3 GDP +0.4%",
+   "value": "Flash composite PMI 51.7 (Nov); Q3 GDP +0.4%",
    "value_num": 51.7,
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Normal: Q3 GDP +0.4% and composite PMI 51.7 (Oct) > 50",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Normal: composite PMI 51.7 > 50 and Q3 GDP growth positive",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "china-economy": {
    "status": "amber",
    "trend": "flat",
-   "summary": "China's property investment fell 21.6% in the first ten months and new home prices fell again in October; slump persists",
-   "state": "China's statistics bureau reported on 16 Nov that real estate development investment fell 21.6% year on year in January–October (NBS), while October retail sales rose only 0.4% and CPI 0.7% (China Briefing, 19 Nov). New home prices fell 0.1% month on month in October and 2.4% year on year, the slowest annual decline since November 2025 (The Standard, 16 Nov). GDP grew 4.6% in the first three quarters, within the 4.5–5% target. The property slump keeps Watch; no hard landing below 3% growth, financial contagion or sharp capital-control tightening was found as of 28 Nov.",
-   "for_you": "Exporters, commodity producers and firms selling into China are most exposed to weak Chinese household demand. A prolonged property slump tends to weigh on construction materials prices and on local-government finances.",
+   "summary": "China's property investment fell 21.6% in the first ten months and October retail sales rose only 0.4%; slump persists",
+   "state": "China's statistics bureau reported on 16 Nov that real estate development investment fell 21.6% year on year in January–October (NBS). October retail sales rose only 0.4%, industrial output 4.8% and the official manufacturing PMI was 49.3, while new home prices fell 2.4% year on year (Outlook India, 16 Nov). Growth remains near the 4.5–5% target. The property slump keeps Watch; no hard landing below 3% growth, financial contagion or sharp capital-control tightening was found as of 29 Nov. November PMIs are due on 30 Nov.",
+   "for_you": "Weak Chinese consumer demand and a long property slump weigh on exporters, commodity producers and firms whose revenue depends on Chinese buyers.",
    "sources": [
     {
-     "title": "National Bureau of Statistics of China — National Economy was Generally Stable with Innovation-Led and High-Quality Development in October",
+     "title": "National Bureau of Statistics of China — National economy in October",
      "url": "https://www.stats.gov.cn/english/PressRelease//202611/t20261116_1965843.html",
      "date": "2026-11-16"
     },
     {
-     "title": "China Briefing — How did China's economy perform in October 2026?",
-     "url": "https://www.china-briefing.com/news/how-did-chinas-economy-perform-in-october-2026/",
-     "date": "2026-11-19"
-    },
-    {
-     "title": "The Standard — China's new home prices fall again in October, slowest annual decline in almost a year",
-     "url": "https://www.thestandard.com.hk/finance/article/348595/Chinas-new-home-prices-fall-again-in-October-slowest-annual-decline-in-almost-a-year",
+     "title": "Outlook India — China's export boom masks weak consumer spending and property crisis",
+     "url": "https://www.outlookindia.com/international/china-economy-slowdown-october-2026-factory-output-retail-sales-property-crisis",
      "date": "2026-11-16"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-22T17:52:22Z",
    "value": "Property investment −21.6% y/y (Jan–Oct)",
    "value_num": -21.6,
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: prolonged property slump (real estate investment −21.6% y/y Jan–Oct); growth 4.6% vs < 3% Alert line",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: property slump (investment −21.6% y/y Jan–Oct); growth not below 3% for Alert",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "central-banks": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Markets weigh a large Fed rise on 8–9 Dec despite administration calls for restraint; yen held just below ¥160/$",
-   "state": "Markets see a 50bp Federal Reserve rise at the 8–9 Dec meeting as possible after a third above-forecast inflation print, while Treasury Secretary Bessent has argued against large rises and President Trump favours cuts (The Edge Malaysia, 17 Nov). The yen tested ¥160 per dollar for the third time this year in mid-November, drawing warnings from Finance Minister Katayama, after Japan spent ¥27.1tn on intervention in 2026 (FXStreet, 13 Nov); it stayed below ¥160 in the week to 20 Nov (MUFG). No emergency move, coordinated intervention or attempt to remove a central-bank head was found as of 28 Nov.",
-   "for_you": "Borrowers on variable rates and those refinancing in the US are most exposed to further Fed rises. Japanese importers and travellers to Japan are affected by yen swings; intervention, when it comes, tends to move the currency sharply in a short time.",
+   "summary": "Markets price a Fed rate rise on 8–9 Dec and a BoJ rise on 17–18 Dec; Tokyo warns on the yen near ¥160 per dollar",
+   "state": "CME FedWatch showed about a 95% chance of a quarter-point Fed rise at the 8–9 Dec meeting as of 19 Nov, after the Fed raised rates in September; analysts put about 85% odds on a Bank of Japan rise on 17–18 Dec (HNGN). The yen briefly passed ¥160 per dollar on 12 Nov, and Finance Minister Katayama said on 13 Nov Japan would respond to volatility, after record intervention from 30 Jul to 3 Aug. No emergency move, new intervention or attempt to remove a central-bank head was found as of 29 Nov.",
+   "for_you": "Borrowers with variable-rate loans in the US and Japan are exposed to further rate rises. Sharp yen moves can raise import costs and affect travel budgets.",
    "sources": [
     {
-     "title": "The Edge Malaysia — Markets weigh rare 50bp Fed hike as Bessent urges restraint",
-     "url": "https://theedgemalaysia.com/node/826038",
-     "date": "2026-11-17"
-    },
-    {
-     "title": "FXStreet — The Japanese yen's 160 line just got its third test of the year",
-     "url": "https://www.fxstreet.com/analysis/the-japanese-yens-160-line-just-got-its-third-test-of-the-year-202611131713",
-     "date": "2026-11-13"
-    },
-    {
-     "title": "MUFG Research — JPY Weekly, 16 November 2026",
-     "url": "https://www.mufgresearch.com/fx/jpy-weekly-16-november-2026/",
-     "date": "2026-11-20"
+     "title": "HNGN — Yen nears 160 as Fed hike bets test Tokyo's resolve",
+     "url": "https://www.hngn.com/articles/273886/20261119/yen-nears-160-fed-hike-bets-test-tokyos-resolve.htm",
+     "date": "2026-11-19"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Fed weighs 50bp on 9 Dec; yen near ¥160/$",
+   "value": "Fed rise priced for 9 Dec; yen near ¥160/$",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: open political pressure on the Fed and G7 FX intervention risk (yen ~¥160/$); no emergency moves or coordinated action",
+   "rubric_hit": "Watch: stagflationary dilemma (Fed raising with CPI 4.1%) and FX intervention risk near ¥160; no emergency moves for Alert",
    "value_num": 159.3,
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "sovereign-debt": {
    "status": "amber",
-   "trend": "down",
-   "summary": "French 10-year yield held at 4.74% on 27 Nov, near a two-month low, ahead of an S&P rating review; no failed G7 auction",
-   "state": "The French 10-year yield held at 4.74% on 27 Nov ahead of a scheduled S&P review of France's rating, after falling below 4.75% on 25 Nov to its lowest since 9 Nov (Trading Economics). It had climbed towards 4.9% on 13 Nov and reached its highest since 2002 in early October (FXStreet, 2 Oct). Searches on 28 Nov found no published S&P decision, no confirmed France–Bund spread above 150bp, no failed G7 auction and no emergency central-bank buying, so Watch holds on still-elevated long-dated yields.",
-   "for_you": "Holders of French government debt and French borrowers are most exposed to higher long-term rates. A rating cut tends to push yields up for a time, and higher state borrowing costs can feed through to mortgage and business lending rates.",
+   "trend": "flat",
+   "summary": "French 10-year yield fell below 4.8% on 23 Nov after a 2002-high in October; Fitch outlook negative since 31 Oct",
+   "state": "The French 10-year yield fell below 4.8% on 23 Nov, down from 4.95% on 3 Nov and from its highest level since 2002 in early October (Trading Economics). Fitch revised France's rating outlook to negative on 31 Oct as the government pushed its 2027 budget (Euronews). Searches on 29 Nov found no confirmed outcome of S&P's scheduled 27 Nov review, no France–Bund spread above 150bp, no failed G7 auction and no emergency central-bank buying, so Watch holds on still-elevated yields.",
+   "for_you": "Higher French borrowing costs feed through to state finances and can affect mortgage and business loan rates in France. Bond holders face continued price swings.",
    "sources": [
     {
-     "title": "Trading Economics — French Bond Yields Rise as ECB Rate Hike Bets Grow (with updates to 27 Nov)",
-     "url": "https://tradingeconomics.com/france/government-bond-yield/news/601067",
-     "date": "2026-11-27"
+     "title": "Trading Economics — French OAT yields",
+     "url": "https://tradingeconomics.com/france/government-bond-yield/news/597611",
+     "date": "2026-11-23"
     },
     {
-     "title": "FXStreet — France's 10-year yield hits highest since 2002",
-     "url": "https://www.fxstreet.com/analysis/frances-10-year-yield-hits-highest-since-2002-this-chart-shows-the-market-losing-faith-202610021403",
-     "date": "2026-10-02"
+     "title": "Euronews — France pushes 'responsible' 2027 budget as Fitch cuts debt outlook to negative",
+     "url": "https://www.euronews.com/2026/10/31/france-pushes-responsible-2027-budget-as-fitch-cuts-debt-outlook-to-negative",
+     "date": "2026-10-31"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-19T17:49:47Z",
-   "value": "French 10y 4.74% (27 Nov); 5% Oct peak",
+   "value": "French 10y below 4.8% (23 Nov)",
    "value_num": 4.74,
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: G7 long-dated yields still elevated (French 10y 4.74% after Oct 24-year high); no failed auction or France–Bund > 150bp",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: French long-dated yields near multi-decade highs and a G7 outlook cut; no spread above 150bp",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "global-pmi": {
    "status": "green",
    "trend": "flat",
    "summary": "J.P.Morgan Global Composite PMI was 53.2 in October, down from 54.3 but well above the 51 Watch line",
-   "state": "The J.P.Morgan Global Composite PMI fell to 53.2 in October from 54.3 in September, a level S&P Global links to annualised global GDP growth of about 2.9% (S&P Global, 5 Nov). That is above the 51 Watch line, so the signal stays Normal. Searches on 28 Nov found no newer global figure; the November reading is due in early December.",
-   "for_you": "Global activity is still expanding, which supports trade volumes and jobs in export-facing sectors. A further slide towards 51 would point to slower growth across manufacturing and services.",
+   "state": "The J.P.Morgan Global Composite PMI fell to 53.2 in October from 54.3 in September, a level S&P Global links to annualised global GDP growth of about 2.9% (S&P Global, 5 Nov). That is above the 51 Watch line, so the signal stays Normal. Searches on 29 Nov found no newer global figure; the November reading is due in early December.",
+   "for_you": "Global business activity is still expanding, though more slowly than in September. This measure shows no sign of a broad downturn.",
    "sources": [
     {
      "title": "S&P Global — Global PMI remains elevated in October but dips on heightened economic uncertainty",
@@ -376,14 +356,14 @@
      "date": "2026-11-05"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Global composite 53.2 (Oct), down from 54.3",
    "basis": "published",
    "basis_detail": "S&P Global / J.P.Morgan Global PMI",
-   "rubric_hit": "Normal: J.P.Morgan Global Composite PMI 53.2 (Oct) > 51",
+   "rubric_hit": "Normal: Global Composite PMI 53.2 > 51",
    "value_num": 53.2,
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "oil": {
    "status": "amber",
@@ -405,7 +385,7 @@
    ],
    "value": "$90.8, 1m -21%",
    "value_num": 90.84,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-06T17:59:39Z",
    "rubric_hit": "Brent $90.8 ≥ $85 Watch line",
    "basis": "measured",
@@ -432,7 +412,7 @@
    ],
    "value": "€85/MWh",
    "value_num": 84.85,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €84.8/MWh > €70/MWh Alert line",
    "basis": "measured",
@@ -462,7 +442,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz under blockade; Red Sea disrupted",
    "rubric_hit": "Hormuz materially impeded and Red Sea disrupted = Alert",
@@ -474,58 +454,58 @@
   "freight": {
    "status": "red",
    "trend": "down",
-   "summary": "Drewry container index $4,032 per 40ft on 26 Nov, still just above the $4,000 Alert line after another weekly fall",
-   "state": "Drewry's World Container Index fell 3% to $4,032 per 40ft container on 26 Nov, still just above the $4,000 Alert line (Drewry). Shanghai–New York fell 7% to $7,615 and Shanghai–Los Angeles 8% to $6,437, with transpacific rates down for eight straight weeks, while Shanghai–Genoa rose 8% to $4,802 and Shanghai–Rotterdam was flat at $3,485. The next assessment is due on 3 Dec; a fall of under 1% would take the index below the Alert line.",
-   "for_you": "Importers and retailers shipping from Asia face container costs well above pre-crisis levels, especially to the US; these tend to feed through to shelf prices and delivery times over the following months. Rates are falling but remain at Alert level.",
+   "summary": "Drewry container index $4,032 per 40ft on 26 Nov, just above the $4,000 Alert line after an eighth transpacific fall",
+   "state": "Drewry's World Container Index fell 3% to $4,032 per 40ft container on 26 Nov, still just above the $4,000 Alert line (Drewry). Shanghai–New York fell 7% to $7,615 and Shanghai–Los Angeles 8% to $6,437, an eighth weekly transpacific fall, while Shanghai–Genoa rose 8% to $4,802. Drewry expects Asia–Europe rates to rise from 1 Dec on peak-season surcharges, and warned on 18 Nov of worsening security at Bab al-Mandab. The next assessment is due on 3 Dec.",
+   "for_you": "High container rates raise costs for importers and retailers and can feed into shop prices with a lag of a few months. Firms shipping from Asia to the US and Europe are most exposed; Asia–Europe surcharges from 1 Dec may lift costs again.",
    "sources": [
     {
      "title": "Drewry — World Container Index, 26 November 2026",
      "url": "https://www.drewry.co.uk/WCI",
      "date": "2026-11-26"
+    },
+    {
+     "title": "Green Worldwide — Freight market update, week 47 2026",
+     "url": "https://www.greenworldwide.com/freight-market-update-week-47-2026/",
+     "date": "2026-11-18"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "WCI $4,032/FEU (26 Nov), −3% w/w",
    "value_num": 4032,
    "basis": "published",
    "basis_detail": "Drewry World Container Index / Freightos Baltic Index",
-   "rubric_hit": "Drewry WCI $4,032/FEU on 26 Nov > $4,000 Alert line",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Drewry WCI $4,032/FEU > $4,000 Alert line",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "food-prices": {
    "status": "amber",
    "trend": "flat",
-   "summary": "FAO food price index 133.9 in October, below the 135 Alert line but 5.9% higher than a year earlier",
-   "state": "The FAO Food Price Index averaged 133.9 points in October, down from a revised 135.6 in September but 5.9% above a year earlier (bdnews24, 6 Nov). The annual rise meets the Watch line while the index stays below the 135 Alert line; the November figure is due in early December. Indian rice exporters were bracing on 6 Nov for possible curbs on 100% broken rice (S&P Global), but searches on 28 Nov found no notified curb and no export bans by several major exporters of a staple.",
-   "for_you": "Higher world food prices tend to reach UK shoppers with a lag of several months, mainly through cereals, oils and sugar. Import-dependent lower-income countries are most exposed.",
+   "summary": "FAO food price index 133.9 in October, below the 135 Alert line but 5.9% up on a year; November figure due 4 Dec",
+   "state": "The FAO Food Price Index averaged 133.9 points in October, down 1.2% from a revised September level but 5.9% higher than a year earlier (FAO, 6 Nov). Cereals were 12.6% and sugar 28.8% above a year earlier, with sugar at its highest since December 2024. The annual rise meets the Watch line while the index stays below the 135 Alert line. Searches on 29 Nov found no export bans by several major exporters of a staple; the November figure is due on 4 Dec.",
+   "for_you": "Higher world food prices tend to reach UK shop prices with a lag and weigh most on import-dependent, lower-income countries. Sugar and cereals are the main pressures now.",
    "sources": [
     {
-     "title": "bdnews24 — FAO food price index eases in October",
-     "url": "https://bdnews24.com/world/jd567gkbte",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "S&P Global — Indian rice exporters brace for possible curbs on 100% broken rice exports",
-     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/110626-indian-rice-exporters-brace-for-possible-curbs-on-100-broken-wr-exports",
+     "title": "FAO — FAO Food Price Index (October 2026)",
+     "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
      "date": "2026-11-06"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-06T17:59:39Z",
    "value": "FAO index 133.9 (Oct), +5.9% y/y",
    "value_num": 133.9,
-   "basis": "judged",
-   "basis_detail": "",
-   "rubric_hit": "FFPI 133.9 in Oct: within 120–135 Watch band and +5.9% y/y > +5%",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "basis": "published",
+   "basis_detail": "FAO Food Price Index",
+   "rubric_hit": "FFPI y/y +5.9% > +5% Watch line; index 133.9 below 135 Alert line",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "critical-minerals": {
    "status": "amber",
    "trend": "flat",
-   "summary": "China's one-year pause of its gallium, germanium and antimony ban on the US reached its 27 Nov end; licensing stays",
-   "state": "China's suspension of its ban on gallium, germanium and antimony exports to the US, which took effect on 9 Nov 2025, ran until 27 Nov 2026 (The Star), after which the ban could return; licensing requirements for these metals were not lifted by the pause. On 9 Nov China extended a separate suspension of controls on five rare earths to 10 Jan 2027, but April 2025 controls on seven rare earths remain in force (S&P Global). Searches on 28 Nov found no announcement on the gallium pause and no production stoppages outside China linked to export bans, so Watch holds.",
-   "for_you": "Makers of chips, defence electronics, batteries and magnets that rely on Chinese gallium, germanium, antimony or rare earths are most exposed; licensing delays tend to show up first as longer lead times and higher prices.",
+   "summary": "China's pause of its gallium, germanium and antimony ban on the US ran to 27 Nov; licensing stays, no new move found",
+   "state": "China's suspension of its ban on gallium, germanium and antimony exports to the US took effect on 9 Nov 2025 and ran until 27 Nov 2026, while licensing requirements for the metals stayed in force (The Star; Fastmarkets). Searches on 29 Nov found no Chinese commerce ministry announcement on extending or ending the pause, and no production stoppages outside China linked to export bans. Licensing controls on several critical minerals remain, so Watch holds.",
+   "for_you": "Export licensing on these metals can slow supply to makers of chips, defence equipment and batteries. Firms reliant on Chinese supply are most exposed if the US ban returns.",
    "sources": [
     {
      "title": "The Star — China suspends ban on exports of gallium, germanium, antimony to US",
@@ -533,23 +513,18 @@
      "date": "2025-11-09"
     },
     {
-     "title": "Tom's Hardware — China suspends ban on rare earth exports to US, but licensing remains",
-     "url": "https://www.tomshardware.com/tech-industry/china-suspends-ban-on-rare-earth-exports-to-us-but-licensing-remains",
+     "title": "Fastmarkets — China suspends export prohibition on gallium, germanium, antimony, superhard materials to US",
+     "url": "https://www.fastmarkets.com/insights/china-suspends-export-prohibition-on-superhard-materials-us/",
      "date": "2025-11-10"
-    },
-    {
-     "title": "S&P Global — China extends rare earth export suspension to January 2027",
-     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
-     "date": "2026-11-09"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US gallium ban pause ended 27 Nov; licences stay",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Licensing regime in force and US ban pause at its 27 Nov end: Watch; no reported stoppages outside China for Alert",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "Chinese export licensing in force on gallium, germanium, antimony and rare earths (Watch); no stoppages outside China (Alert not met)",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": null
   },
   "us-china": {
@@ -570,7 +545,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "33 PLA aircraft as Taiwan votes 28 Nov",
    "rubric_hit": "Large-scale PLA activity around Taiwan and new US tariff proposal = Watch",
@@ -597,7 +572,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Drone over Latvia 27 Nov; no Article 4",
    "rubric_hit": "Airspace/drone violations on NATO territory = Watch; no Article 4",
@@ -624,7 +599,7 @@
      "date": "2026-11-13"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access; NPT exit bill tabled",
    "rubric_hit": "Inspector access curtailed and credible strike threats = Watch",
@@ -651,7 +626,7 @@
      "date": "2026-11-03"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-19T05:51:11Z",
    "value": "Last missile launch 3 Nov",
    "rubric_hit": "No missile launch in two weeks (last 3 Nov) = Normal",
@@ -678,7 +653,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US proposes Section 301 tariffs on 14 partners",
    "rubric_hit": "New major tariffs threatened between large economies = Watch",
@@ -690,55 +665,50 @@
   "sanctions": {
    "status": "amber",
    "trend": "flat",
-   "summary": "EU prepares a 22nd Russia sanctions package aimed at banks, crypto and third-country loopholes; no payment cut-off found",
-   "state": "On 12 Nov Commission President von der Leyen said the 22nd package against Russia would be presented before the 26–27 Nov special European Council, and EU diplomats said it would add restrictions on banks, crypto platforms and routes through third countries (TimesLIVE, 12 Nov). On 16 Nov Kaja Kallas said the package would be presented within days (UNN). Searches on 28 Nov found no confirmed adoption, no major economy cut off from payment systems and no large-scale seizure of sovereign assets, so Watch holds.",
-   "for_you": "Firms trading with Russia or through third-country intermediaries face more compliance checks as packages widen. The UK's OFSI and the EU publish the official lists of designated people and entities.",
+   "summary": "EU has listed 49 Russian banks and shadow-fleet firms; a 22nd Russia package is still awaited, with no payment cut-off",
+   "state": "An EU Council decision reported on 16 Nov froze assets of 113 individuals and entities, including 49 Russian banks and financial institutions, 27 oil, mining and gas companies and 15 shadow-fleet tanker firms (Ukrainska Pravda). Kaja Kallas said on 16 Nov that a 22nd package would be presented within days (Interfax-Ukraine). Searches on 29 Nov found no confirmed adoption of that package, no major economy cut off from payment systems and no large-scale seizure of sovereign assets, so Watch holds.",
+   "for_you": "New listings can disrupt payments and trade for firms with links to Russia or third-country intermediaries. UK businesses can check OFSI guidance on what the sanctions mean for them.",
    "sources": [
     {
-     "title": "TimesLIVE — EU to unveil new Russia sanctions package by year-end",
-     "url": "https://www.timeslive.co.za/news/world/2026-11-12-eu-to-unveil-new-russia-sanctions-package-by-year-end/",
-     "date": "2026-11-12"
+     "title": "Ukrainska Pravda — EU imposes sweeping sanctions on Russian banks, shadow fleet and e-commerce",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063100/index.amp",
+     "date": "2026-11-16"
     },
     {
-     "title": "UNN — The EU will present its 22nd package of sanctions against Russia in the coming days: Kallas",
-     "url": "https://unn.ua/en/news/the-eu-will-present-its-22nd-package-of-sanctions-against-russia-in-the-coming-days-kallas",
+     "title": "Interfax-Ukraine — Kallas: 22nd sanctions package for Russia to be presented in coming days",
+     "url": "https://en.interfax.com.ua/news/general/1237341.html",
      "date": "2026-11-16"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "EU 22nd Russia package in preparation",
+   "value": "EU lists 49 Russian banks; 22nd package pending",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: major new sanctions package (EU 22nd Russia package in preparation); no payment-system cut-off or sovereign asset seizure",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "Major new EU listings of Russian banks and shadow-fleet firms (Watch); no payment-system cut-off or sovereign asset seizure (Alert not met)",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 113
   },
   "political-instability": {
    "status": "green",
    "trend": "flat",
-   "summary": "Indonesia's assembly will pick a new vice-president on 9 Dec under the constitution; no G20 collapse or coup found",
-   "state": "Indonesia's People's Consultative Assembly is filling the vice-presidency vacated by Gibran Rakabuming through a constitutional vote, first set for 2 Dec (Jakarta Post, 13 Nov) and later moved to 9 Dec (Metro TV). This is an orderly constitutional process, not a collapse. Searches on 28 Nov found no G20 government collapse, contested election or coup anywhere in the past month, so the level stays Normal.",
-   "for_you": "No change for most travellers or businesses. Travellers can check FCDO travel advice for country-specific political or protest risks before journeys.",
+   "summary": "No G20 government collapse, contested election or coup found in the past month; Belgium's PM offered to quit 2 Nov",
+   "state": "Belgian Prime Minister Bart De Wever offered his resignation to King Philippe on 2 Nov amid a budget deadlock (VRT), but Belgium is not a G20 member. Indonesia's assembly is filling the vacant vice-presidency through a constitutional vote set for 9 Dec, an orderly process. Searches on 29 Nov found no G20 government collapse, contested election or coup anywhere in the past month, so the level stays Normal.",
+   "for_you": "No immediate effect for most readers. Travellers can check FCDO travel advice for any country they plan to visit.",
    "sources": [
     {
-     "title": "Metro TV — MPR Plenary Session to Elect Vice President Moved to December 9",
-     "url": "https://www.metrotvnews.com/read/bzGC29Ln-mpr-plenary-session-to-elect-vice-president-moved-to-december-9",
-     "date": "2026-11-16"
-    },
-    {
-     "title": "The Jakarta Post — Assembly will pick new vice president to replace Gibran on Dec 2",
-     "url": "https://thejakartapost.com/indonesia/2026/11/13/assembly-will-pick-new-vice-president-to-replace-gibran-on-dec-2",
-     "date": "2026-11-13"
+     "title": "VRT NWS — Prime Minister De Wever offers resignation to King Filip",
+     "url": "https://www.vrt.be/vrtnws/en/2026/11/02/prime-minister-de-wever-offers-resignation-to-king-filip/",
+     "date": "2026-11-02"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No G20 collapse; Indonesia VP vote 9 Dec",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Normal: no G20 government collapse, contested election or coup in the past month (as of 28 Nov)",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "No G20 government collapse, contested election or coup in the past month (Normal)",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": null
   },
   "russia-ukraine": {
@@ -759,7 +729,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "10 killed 28 Nov; energy sites hit",
    "value_num": 10,
@@ -786,7 +756,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Saudi–Houthi strikes; Gaza strike 28 Nov",
    "rubric_hit": "Major cross-border strikes on several fronts = Alert",
@@ -798,107 +768,118 @@
   "sudan": {
    "status": "red",
    "trend": "flat",
-   "summary": "UN rights office says drone strikes killed over 1,630 civilians in Sudan from January to October; no ceasefire",
-   "state": "The UN Human Rights Office reported on 19 Nov that drone strikes killed more than 1,630 civilians in Sudan between January and October 2026, about 73% of confirmed civilian deaths, and attributed 29 strikes on power and fuel sites to the RSF (Defense Post). Amnesty International said on 18 Nov that RSF drone strikes on El Obeid should be investigated as war crimes (Sudan Tribune). The UN warned on 18 Nov of a rising toll as the army pushed towards RSF strongholds in Kordofan. Repeated mass-casualty attacks keep the Alert; searches on 28 Nov found no ceasefire.",
-   "for_you": "FCDO advises against all travel to Sudan. Civilians in Kordofan, Darfur and Blue Nile are most exposed; strikes on power and fuel sites tend to cut water, health care and food supplies far from the front lines.",
+   "summary": "Army pushes on RSF-held Al Nuhud in West Kordofan; UN says drones killed over 1,630 civilians from January to October",
+   "state": "The army and allies retook more than 30 villages and towns in North and West Kordofan and were about 60km from RSF-held Al Nuhud on 17 Nov, per ACLED; Emergency Lawyers said an army airstrike near Abu Zabad killed at least 13 (The National, updated 28 Nov). The UN Human Rights Office verified 2,230 civilian deaths from January to October, over 1,630 in drone strikes. IOM said 5,035 people fled three Um Baru villages in North Darfur on 10–11 Nov, mostly to Chad. Repeated mass-casualty attacks keep the Alert; no ceasefire found on 29 Nov.",
+   "for_you": "Civilians in Kordofan and Darfur face drone strikes, displacement and hunger, and neighbouring Chad receives new arrivals. The FCDO advises against all travel to Sudan; aid agencies' appeals are the main route for support.",
    "sources": [
     {
      "title": "The National — Al Burhan's forces push towards RSF stronghold as UN warns of Sudan drone toll",
      "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/",
-     "date": "2026-11-18"
+     "date": "2026-11-28"
     },
     {
-     "title": "The Defense Post — UN says drone strikes caused most civilian deaths in Sudan",
-     "url": "https://thedefensepost.com/2026/11/19/drone-strikes-civilians-sudan/amp/",
-     "date": "2026-11-19"
+     "title": "Al Jazeera — How SAF successes in Sudan's Kordofan could turn tide against the RSF",
+     "url": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+     "date": "2026-11-14"
     },
     {
-     "title": "Sudan Tribune — Amnesty says RSF drone strikes on El Obeid should be investigated as war crimes",
-     "url": "https://sudantribune.com/?p=321423",
-     "date": "2026-11-19"
+     "title": "A News — Over 5,200 displaced from Sudan's North, South Darfur in 3 days: UN agency",
+     "url": "https://anews.com.tr/world/2026/11/12/over-5200-displaced-from-sudans-north-south-darfur-in-3-days-un-agency",
+     "date": "2026-11-12"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "UN: drones killed 1,630+ civilians Jan–Oct",
+   "value": "Army ~60km from RSF-held Al Nuhud (17 Nov)",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Alert: repeated mass-casualty attacks on civilians reported (UN: 1,630+ civilians killed by drones Jan–Oct 2026)",
-   "value_num": 19,
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Alert: massacres reported — UN verifies 2,230 civilian deaths Jan–Oct, 1,630+ by drone; strike near Abu Zabad killed 13",
+   "value_num": 1630,
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "drc-east": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Army and Kabila-led FRN keep fighting in North and South Kivu; no major city has fallen as of 28 Nov",
-   "state": "FRN fighters advanced through Kahuzi-Biega National Park from 6–7 Nov and reportedly took Bitale and Bulambika on National Route 3 in South Kivu; the army says it halted the advance at Bulambika and is preparing a counter-attack (Afrik.com, 10 Nov). A humanitarian alert of 9 Nov counted about 166,500 newly displaced. Searches on 28 Nov found no capture of a major city and no confirmed direct interstate fighting, so Watch holds.",
-   "for_you": "FCDO advises against all travel to much of eastern DR Congo. Civilians in North and South Kivu are most exposed; fighting along main roads tends to cut supply routes, displace villages and disrupt health services.",
+   "summary": "Army and Kabila-led FRN keep fighting in North and South Kivu; Doha and Washington deals not halting violence",
+   "state": "FRN fighters, led by former President Joseph Kabila, advanced through Kahuzi-Biega National Park and took Bitale and the centre of Bulambika on National Road 3 on 8 Nov; the army says it halted them at Bulambika and is preparing a counter-offensive (Al Jazeera, 18 Nov). The AU said on 26 Oct that implementation of the Washington and Doha commitments remained limited. Searches on 29 Nov found no capture of a major city such as Bukavu or Uvira and no confirmed direct interstate fighting, so Watch holds.",
+   "for_you": "Civilians in North and South Kivu face fighting and displacement, and aid groups have cut staff in some health zones. The FCDO advises against all travel to much of eastern DR Congo; check its travel advice before any trip.",
    "sources": [
     {
-     "title": "Afrik.com — RDC : le FRN de Joseph Kabila gagne du terrain au Sud-Kivu, les FARDC préparent la riposte",
-     "url": "https://www.afrik.com/rdc-le-frn-de-joseph-kabila-gagne-du-terrain-au-sud-kivu-les-fardc-preparent-la-riposte",
-     "date": "2026-11-10"
+     "title": "Al Jazeera — DR Congo's rival peace efforts fail to halt violence in the east",
+     "url": "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east",
+     "date": "2026-11-18"
     },
     {
-     "title": "Le360 Afrique — RDC: offensive du FRN qui progresse de plusieurs dizaines de kilomètres dans l'est",
-     "url": "https://afrique.le360.ma/politique/rdc-offensive-du-frn-qui-progresse-de-plusieurs-dizaines-de-kilometres-dans-lest_HA5M4FSF3VECHAYCRB67OW5MBA/",
+     "title": "Critical Threats — Congo War Security Review, 11 November 2026",
+     "url": "https://www.criticalthreats.org/briefs/congo-war-security-review/november-11-2026",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "Afrik.com — RDC : le FRN de Joseph Kabila gagne du terrain au Sud-Kivu",
+     "url": "https://www.afrik.com/rdc-le-frn-de-joseph-kabila-gagne-du-terrain-au-sud-kivu-les-fardc-preparent-la-riposte",
      "date": "2026-11-10"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "FRN–army fighting in Kivus; no city fallen",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: active fighting (FRN–army clashes in South Kivu); no major city captured, no direct interstate fighting confirmed",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: active fighting (FRN–army in South Kivu, Bulambika 8 Nov); no major city captured or direct interstate fighting",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "sahel": {
    "status": "amber",
    "trend": "flat",
-   "summary": "JNIM and Islamic State Sahel keep fighting across Mali, Burkina Faso and Niger; no capital blockaded as of 28 Nov",
-   "state": "ACLED has recorded about 320 clashes and more than 2,200 fighter deaths between JNIM and Islamic State Sahel, with their rivalry reaching Niger's Tillabéri and Dosso regions and Nigeria's Kebbi State (Al Jazeera, 13 Nov). ACLED also tracks intensifying economic warfare as jihadist groups expand beyond the Sahel. Searches on 28 Nov found no blockade or fall of a capital or major city and no mass-casualty attack in a coastal state, so Watch holds.",
-   "for_you": "FCDO advises against all travel to most of Mali, Burkina Faso and Niger. Rural communities, troops and road transport are most exposed; attacks on fuel convoys tend to raise prices and shortages in towns.",
+   "summary": "Gunmen kill at least 37 civilians near Téra in Niger on 12 Nov; insurgency sustained, no capital blockaded",
+   "state": "Unidentified gunmen ambushed villagers heading to Téra market in Niger's Tillabéri region on 12 Nov, killing at least 37 civilians, AFP reported, with a local official later putting the toll at 38 (DH/Belga, 13 Nov). Human Rights Watch said on 4 Nov that JNIM killed at least 27 civilians in two September attacks in Burkina Faso's Yatenga province, citing ACLED's count of 125 JNIM attacks there from January to August. Searches on 29 Nov found no blockade or fall of a capital or major city and no mass-casualty attack in a coastal state, so Watch holds.",
+   "for_you": "Rural communities in Mali, Burkina Faso and western Niger face ambushes, kidnapping and disrupted markets. The FCDO advises against all travel to most of the region; check its travel advice before any trip.",
    "sources": [
     {
-     "title": "Al Jazeera — Burkina Faso's rival armed groups turn on each other as state loses ground",
-     "url": "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+     "title": "DH (Belga/AFP) — Niger: au moins 37 civils tués par des « hommes armés » dans l'ouest",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/13/niger-au-moins-37-civils-tues-par-des-hommes-armes-dans-louest-JXVUWYB6BNACTIBCPJ3FYPHZV4/",
      "date": "2026-11-13"
+    },
+    {
+     "title": "Human Rights Watch — Burkina Faso: Islamist armed group targets civilians",
+     "url": "https://www.hrw.org/news/2026/11/04/burkina-faso-islamist-armed-group-targets-civilians",
+     "date": "2026-11-04"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-04T17:53:13Z",
-   "value": "Insurgency sustained; no capital blockaded",
+   "value": "38 civilians killed near Téra, Niger (12 Nov)",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: sustained insurgency at current levels; no capital blockade and no mass-casualty attack in a coastal state",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: sustained insurgency (38 killed near Téra 12 Nov); no capital blockaded and no coastal-state mass-casualty attack",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 38
   },
   "myanmar": {
    "status": "amber",
    "trend": "flat",
    "summary": "Military airstrikes keep killing civilians, including 12 at a Rakhine camp on 13 Nov; no major city changes hands",
-   "state": "A military airstrike on the Byar La displacement camp in Ponnagyun, Rakhine State, on the evening of 13 Nov killed 12 people, including a five-year-old, a rescue group said (AFP via New Straits Times). The military said it seized 11 resistance bases on the Bago–Mon border between 3 and 8 Nov, including an NUG regional command (The Irrawaddy). The civil war continues at sustained intensity; searches on 28 Nov found no major city changing hands and no cross-border escalation, so Watch holds.",
-   "for_you": "FCDO advises against all or all but essential travel to much of Myanmar. Civilians in Rakhine, Sagaing and border areas are most exposed to airstrikes; offensives tend to bring new displacement.",
+   "state": "A military airstrike on the Byar La displacement camp in Ponnagyun, Rakhine State, on 13 Nov killed 12 people, including a child, a rescue group said (AFP via New Straits Times). State media said on 10 Nov the army had taken 11 resistance bases on the Mon–Bago border, including an NUG regional command, a claim not independently confirmed (Business Standard). Searches on 29 Nov found no major city changing hands and no cross-border escalation, so the civil war stays at Watch.",
+   "for_you": "Civilians in Rakhine, Shan, Sagaing and Karen areas face airstrikes and displacement. The FCDO advises against travel to much of Myanmar; check its travel advice before any trip.",
    "sources": [
     {
-     "title": "New Straits Times — Myanmar airstrike on displaced persons camp kills 12",
+     "title": "New Straits Times (AFP) — Myanmar airstrike on displaced persons camp kills 12",
      "url": "https://www.nst.com.my/amp/world/region/2026/11/1577704/myanmar-airstrike-displaced-persons-camp-kills-12",
      "date": "2026-11-14"
     },
     {
-     "title": "The Irrawaddy — Myanmar regime routs resistance HQ on Bago–Mon border",
-     "url": "https://www.irrawaddy.com/?p=156457",
+     "title": "Business Standard — Myanmar military captures key resistance headquarters, opposition bases",
+     "url": "https://www.business-standard.com/world-news/myanmar-military-captures-key-resistance-headquarters-10-opposition-bases-126111000372_1.html",
      "date": "2026-11-10"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Airstrikes continue; no major city falls",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: civil war at sustained intensity (airstrike killed 12 on 13 Nov); no major city fall or cross-border escalation",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "Watch: civil war at sustained intensity (12 killed at Rakhine camp 13 Nov); no major city fallen or cross-border escalation",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 12
   },
   "india-pakistan": {
@@ -919,7 +900,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Airspace bans in force",
    "rubric_hit": "Treaty and airspace suspensions in force = Watch; no strikes",
@@ -945,7 +926,7 @@
      "date": "2026-11-13"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Kim urges battlefield nuclear deployment",
    "rubric_hit": "Explicit threats and doctrine statements = Watch; no test or alert change",
@@ -971,7 +952,7 @@
      "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land = Normal",
@@ -993,7 +974,7 @@
      "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "No active cyclones",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1005,14 +986,14 @@
   "heat": {
    "status": "green",
    "trend": "flat",
-   "summary": "No heatwave warning across a major region found on 28 Nov; November heat in Chile and Queensland has passed",
-   "state": "Chile's weather service issued an extreme heat alert for inland Atacama and Coquimbo for 10–12 Nov, with up to 38°C (Latin Times, 11 Nov). Far North Queensland's severe heatwave, with Weipa above 36°C for 41 straight days, ran to 19 Nov (The Watchers). Searches on 28 Nov found no current top-tier heat warning across a major region, no new national record and no deadly heatwave, so Normal holds.",
-   "for_you": "No major heatwave is under way. People travelling to the southern hemisphere in its early summer can check FCDO travel advice and local met service warnings, as heat often builds quickly in Australia, southern Africa and South America from December.",
+   "summary": "No heatwave warning across a major region found on 29 Nov; November heat in Brazil and Queensland has eased",
+   "state": "Brazil's Central-West, North and Northeast had peaks near 40°C in mid-November, including 39.8°C at Porto Murtinho on 13 Nov, though the national heatwave threshold had not been met (Latin Times, 16 Nov). Far North Queensland's severe heatwave, with Weipa above 36°C for 41 straight days, ran to 19 Nov (The Watchers). Searches on 29 Nov found no current top-tier heat warning across a major region, no new national record and no deadly heatwave, so Normal holds.",
+   "for_you": "Little direct exposure now. Travellers to Australia, southern Africa and South America in the southern summer should check local met service warnings and FCDO travel advice before trips.",
    "sources": [
     {
-     "title": "Latin Times — Chile issues extreme heat alert for Atacama and Coquimbo",
-     "url": "https://www.latintimes.com/chile-extreme-heat-alert-atacama-coquimbo-601153",
-     "date": "2026-11-11"
+     "title": "Latin Times — Brazil heat surge: temperatures near 40°C in November",
+     "url": "https://www.latintimes.com/brazil-heat-surge-temperatures-near-40c-november-601435",
+     "date": "2026-11-16"
     },
     {
      "title": "The Watchers — Weipa hits 41 straight days above 36°C as severe heatwave grips Far North Queensland",
@@ -1020,14 +1001,14 @@
      "date": "2026-11-16"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-21T17:52:02Z",
-   "value": "No major heatwave warnings (28 Nov)",
+   "value": "No major heatwave warnings (29 Nov)",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Normal: no major heatwave affecting large populations found on 28 Nov",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": null
+   "rubric_hit": "Normal: no major heatwave affecting large populations; no top-tier warnings or national records found on 29 Nov",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 0
   },
   "wildfires": {
    "status": "green",
@@ -1042,7 +1023,7 @@
      "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1064,7 +1045,7 @@
      "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1088,7 +1069,7 @@
    ],
    "value": "Max M6.7, 3× M6+ (7d)",
    "value_num": 6.7,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "max magnitude 6.7 below the 7 Watch line",
    "basis": "measured",
@@ -1098,51 +1079,56 @@
   "volcanic": {
    "status": "green",
    "trend": "flat",
-   "summary": "Routine ash advisories on 27–28 Nov for volcanoes in Indonesia, Latin America and Kamchatka; no red codes or closures",
-   "state": "Volcanic ash advisories on 27–28 Nov covered Semeru, Ibu and Dukono in Indonesia, Sangay and Reventador in Ecuador, Puracé in Colombia, Fuego and Santa María in Guatemala and Nevados de Chillán in Chile, with plumes up to FL220 at Sangay; Popocatépetl and Shevelukh had advisories on 26 Nov (Bureau of Meteorology). None carried a red aviation colour code. No VEI 4+ eruption or major ash-related airspace closure was found by 28 Nov, so Normal holds.",
-   "for_you": "No volcanic ash disruption to major air routes. Ash plumes in Indonesia, Central and South America can cause short local flight delays; airlines and airports post changes.",
+   "summary": "Routine ash advisories on 27–29 Nov for volcanoes in Indonesia and Latin America; no red codes or airspace closures",
+   "state": "Volcanic ash advisories issued on 27–29 Nov covered Semeru, Marapi, Karangetang, Ibu and Dukono in Indonesia, Sangay and Reventador in Ecuador, Puracé in Colombia, Fuego and Santa María in Guatemala and Nevados de Chillán in Chile, with the highest plume at FL240 over Sangay (Bureau of Meteorology). None carried a red aviation colour code. No VEI 4+ eruption or major ash-related airspace closure was found by 29 Nov, so Normal holds.",
+   "for_you": "Flights near Indonesia, Ecuador and Guatemala can see short reroutes or delays from ash. Travellers should check with their airline and FCDO travel advice if flying near active volcanoes.",
    "sources": [
     {
      "title": "Bureau of Meteorology — Volcanic ash advisories received in last 7 days",
      "url": "https://www.bom.gov.au/products/Volc_ash_recent.shtml?pagewanted=all",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Met Office — London VAAC volcanic ash advisories",
+     "url": "https://www.metoffice.gov.uk/services/transport/aviation/regulated/vaac/advisories",
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Routine ash advisories; no red codes (28 Nov)",
+   "value": "Routine ash advisories; no red codes (29 Nov)",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Normal: no aviation colour code red and no large eruption in advisories to 28 Nov",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": null
+   "rubric_hit": "Normal: no aviation colour code red and no large eruption; highest plume FL240 at Sangay (27–29 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 0
   },
   "drought": {
    "status": "amber",
    "trend": "flat",
-   "summary": "El Niño drought hits Sudan's harvest and crops in Asia and Central America; no drought-driven famine declared",
-   "state": "FAO says below-average rains linked to El Niño left severe drought on up to 70% of cropland in Gedaref and 55% in Sennar, with Sudan's harvest starting in November (FAO GIEWS, 24 Sep). Reuters reported that July–September rainfall was the lowest in over 30 years and that the IPC warned on 12 Oct of growing famine risk in conflict areas (TimesLIVE, 23 Oct). Searches on 28 Nov found no drought-driven famine declaration and no major exporter's harvest failure, so Watch holds.",
-   "for_you": "People in Sudan, the Horn of Africa and parts of South-East Asia are most exposed to lower harvests and higher local food prices. Drought in several producing regions at once tends to tighten global grain supplies.",
+   "summary": "El Niño drought cuts planting in Peru's highlands and threatens southern Africa; no drought-driven famine",
+   "state": "Planting of Peru's ten main temporary crops fell 22% in August and September against the five-year average, with Andean maize down 46%, as Junín, Huancavelica and Cusco had their driest rainy-season onset since 1991 (Latin Times, 16 Nov, citing IPE). South Africa expects a drier, hotter summer but has a record 17.7 million tonne maize crop in stock (Daily Maverick, 2 Nov). Searches on 29 Nov found no drought-driven famine and no major exporter's harvest failure, so Watch holds.",
+   "for_you": "Drought in crop regions tends to feed through to food prices and food insecurity in import-dependent countries over months. Farmers and those in affected regions should follow national agricultural and meteorological agency advice.",
    "sources": [
     {
-     "title": "FAO GIEWS — Country brief: Sudan",
-     "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=SDN&lang=en",
-     "date": "2026-09-24"
+     "title": "Latin Times — Peru crop planting drops as El Niño threatens food prices",
+     "url": "https://www.latintimes.com/peru-crop-planting-drop-el-nino-food-prices-601413",
+     "date": "2026-11-16"
     },
     {
-     "title": "TimesLIVE (Reuters) — New famine risk haunts war-torn Sudan with El Niño-driven drought",
-     "url": "https://www.timeslive.co.za/news/africa/2026-10-23-new-famine-risk-haunts-war-torn-sudan-with-el-nino-driven-drought/",
-     "date": "2026-10-23"
+     "title": "Daily Maverick — El Niño threatens SA's crops, but ample maize stocks cushion the blow",
+     "url": "https://www.dailymaverick.co.za/opinionista/2026-11-02-el-nino-threatens-sas-crops-but-ample-maize-stocks-cushion-the-blow.md",
+     "date": "2026-11-02"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "El Niño drought cuts Sudan harvest outlook",
+   "value": "El Niño drought cuts Andean planting in Peru",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: severe drought in a major crop region (Gedaref up to 70% of cropland, FAO); no famine declared",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": null
+   "rubric_hit": "Watch: severe drought in a major crop region (Peru's highlands, driest onset since 1991; planting −22%)",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 0
   },
   "space-weather": {
    "status": "green",
@@ -1159,7 +1145,7 @@
    ],
    "value": "G1 S0 R0",
    "value_num": 1,
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G1 S0 R0 (24h max)",
    "basis": "measured",
@@ -1169,102 +1155,107 @@
   "global-temp": {
    "status": "red",
    "trend": "up",
-   "summary": "Global temperature 2.21°C above pre-industrial on 22 Nov, a record for the date and above the 1.6°C Alert line",
-   "state": "ERA5 data for 22 Nov put global surface air temperature about 2.21°C above pre-industrial levels (14.48°C absolute), a record high for the calendar date and well above the 1.6°C Alert line (Climate Reanalyzer). The estimate adds 0.88°C to the 1991–2020 anomaly of about 1.33°C, up from 2.14°C on 21 Nov. Readings have stayed above 1.6°C through November as the very strong El Niño adds heat.",
-   "for_you": "Record global heat raises the odds of extreme weather, heatwaves in the southern summer and stress on crops and water supplies. Follow national met service warnings where you live.",
+   "summary": "Global temperature 2.23°C above pre-industrial on 23 Nov, a record for the date and above the 1.6°C Alert line",
+   "state": "ERA5 data for 23 Nov put global surface air temperature about 2.23°C above pre-industrial levels (14.47°C absolute), a record high for the calendar date and well above the 1.6°C Alert line (Climate Reanalyzer). The estimate adds 0.88°C to the 1991–2020 anomaly of about 1.35°C, up from 2.21°C on 22 Nov. Readings have stayed above 1.6°C through November as the very strong El Niño adds heat.",
+   "for_you": "Record global warmth raises the odds of heatwaves, heavy rain and marine heat in many regions. In the UK, follow Met Office warnings and UKHSA heat-health or cold-health alerts as they are issued.",
    "sources": [
     {
      "title": "Climate Reanalyzer — Daily 2-metre air temperature (ERA5)",
      "url": "https://climatereanalyzer.org/clim/t2_daily/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "value": "+2.21°C vs pre-industrial (22 Nov)",
-   "value_num": 2.21,
-   "checked_at": "2026-11-28T17:52:35Z",
+   "value": "+2.23°C vs pre-industrial (23 Nov)",
+   "value_num": 2.23,
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "basis": "measured",
-   "basis_detail": "°C above pre-industrial=2.21; record for date",
-   "rubric_hit": "+2.21°C > 1.6°C Alert line; record for date",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "basis_detail": "°C above pre-industrial=2.23; record for date",
+   "rubric_hit": "Alert: +2.23°C > +1.6°C line, and a record high for the calendar date (ERA5, 23 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "sea-ice": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Arctic sea ice 1.90M km² and Antarctic 1.10M km² below average on 27 Nov; neither at a record low",
-   "state": "On 27 Nov Arctic sea-ice extent was 9.55 million km², about 1.90 million km² below the 1981–2010 average and the second lowest for the date (NSIDC). Antarctic extent was 13.27 million km², about 1.10 million km² below average and the fifth lowest for the date. Both are past the −1.0 million km² Watch line, and neither pole is at a record low.",
-   "for_you": "Low sea ice amplifies polar warming and can disturb weather patterns further south; the effects build over seasons rather than days.",
+   "summary": "Arctic sea ice 1.95M km² and Antarctic 1.05M km² below average on 28 Nov; neither at a record low",
+   "state": "On 28 Nov Arctic sea-ice extent was 9.54 million km², about 1.95 million km² below the 1981–2010 average and the second lowest for the date (NSIDC). Antarctic extent was 13.15 million km², about 1.05 million km² below average and the fifth lowest for the date. Both are past the −1.0 million km² Watch line, and neither pole is at a record low.",
+   "for_you": "Low sea ice has little direct day-to-day effect on most people. It adds to longer-term warming and sea-level pressures that shape coastal planning and weather patterns.",
    "sources": [
     {
      "title": "NSIDC — Sea Ice Index tools",
      "url": "https://nsidc.org/arcticseaicenews/sea-ice-tools/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "value": "Arctic -1.90, Antarctic -1.10M km²",
-   "value_num": -1.897,
-   "checked_at": "2026-11-28T17:52:35Z",
+   "value": "Arctic -1.95, Antarctic -1.05M km²",
+   "value_num": -1.954,
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "basis": "measured",
-   "basis_detail": "worst anomaly -1.90M km²",
-   "rubric_hit": "Arctic −1.90M km² < −1.0M km² Watch line; no record low",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "basis_detail": "worst anomaly -1.95M km²",
+   "rubric_hit": "Watch: Arctic −1.95M km² below −1.0M km² line; no record low (Arctic 2nd, Antarctic 5th lowest, 28 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "co2": {
    "status": "red",
    "trend": "up",
-   "summary": "CO₂ 430.07 ppm at Mauna Loa in the week of 22 Nov, up 3.24 ppm on a year, above the 3.0 ppm Alert line",
-   "state": "Mauna Loa recorded 430.07 ppm in the week of 22 Nov, 3.24 ppm higher than a year earlier and above the 3.0 ppm Alert line, up from 2.18 ppm growth in the week of 15 Nov (NOAA GML). Weekly growth figures are noisy, but El Niño years tend to bring faster CO₂ growth as tropical land absorbs less carbon.",
-   "for_you": "Faster CO₂ growth means warming continues to accelerate; the effects show up over years through heat, drought and sea-level rise.",
+   "summary": "CO₂ 430.22 ppm at Mauna Loa in the week of 22 Nov, up 3.39 ppm on a year, above the 3.0 ppm Alert line",
+   "state": "NOAA's revised figure for the week of 22 Nov puts Mauna Loa CO₂ at 430.22 ppm, 3.39 ppm higher than a year earlier and above the 3.0 ppm Alert line; the earlier estimate for the week was 430.07 ppm and +3.24 ppm (NOAA GML). Weekly growth figures are noisy, but El Niño years tend to bring faster CO₂ growth as tropical land absorbs less carbon.",
+   "for_you": "No immediate personal effect. Faster CO₂ growth adds to long-term warming that drives heat, flooding and drought risks.",
    "sources": [
     {
-     "title": "NOAA GML — Trends in atmospheric CO₂ (Mauna Loa)",
+     "title": "NOAA GML — Trends in atmospheric carbon dioxide (Mauna Loa)",
      "url": "https://gml.noaa.gov/ccgg/trends/",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "value": "430.07 ppm, +3.24/yr (22 Nov)",
-   "value_num": 430.07,
-   "checked_at": "2026-11-28T17:52:35Z",
+   "value": "430.22 ppm, +3.39/yr (22 Nov)",
+   "value_num": 3.39,
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-28T17:52:24Z",
    "basis": "measured",
-   "basis_detail": "CO₂ y/y ppm=3.24",
-   "rubric_hit": "CO₂ y/y +3.24 ppm > 3.0 ppm Alert line",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "basis_detail": "CO₂ y/y ppm=3.39",
+   "rubric_hit": "Alert: year-on-year growth +3.39 ppm > 3.0 ppm line (Mauna Loa, week of 22 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "enso": {
    "status": "red",
    "trend": "up",
    "summary": "Very strong El Niño: Oceanic Niño Index +2.46°C for Aug–Oct; next value due early December",
-   "state": "NOAA's Oceanic Niño Index for August–October, still the latest available on 28 Nov, was +2.46°C, far above the +1.5°C threshold for a strong event and up from +2.16°C for July–September (NOAA CPC). The index has risen in every three-month period since spring. The next value, for September–November, is due in early December.",
-   "for_you": "A very strong El Niño tends to bring drought to parts of Asia, Australia, southern Africa and Central America, and heavy rain to parts of South America, affecting crops and food prices.",
+   "state": "NOAA's Oceanic Niño Index for August–October, still the latest available on 29 Nov, was +2.46°C, far above the +1.5°C threshold for a strong event and up from +2.16°C for July–September (NOAA CPC). The index has risen in every three-month period since spring. The next value, for September–November, is due in early December.",
+   "for_you": "A very strong El Niño tends to bring drought to southern Africa, Australia and parts of Asia and heavy rain to western South America. Follow national met services for local seasonal outlooks.",
    "sources": [
     {
      "title": "NOAA CPC — Oceanic Niño Index (ONI)",
      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
    "value": "ONI +2.46 (El Niño)",
    "value_num": 2.46,
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "basis": "measured",
    "basis_detail": "|ONI|=2.46",
-   "rubric_hit": "|ONI| 2.46 ≥ 1.5 Alert line",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Alert: |ONI| 2.46 ≥ 1.5 strong-event line (NOAA CPC, Aug–Oct)",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "coral-bleaching": {
    "status": "green",
    "trend": "up",
-   "summary": "NOAA has not declared a fifth global bleaching event as of 28 Nov; El Niño keeps the risk of one elevated",
-   "state": "NOAA Coral Reef Watch says the fourth global bleaching event, which hit about 84% of reef area, likely ended in 2025, and its status page, last updated on 2 Jun 2026, declares no fifth event (NOAA). Scientists told Reuters in late August that another bleaching event was very likely in 2026 as El Niño intensified (bdnews24, 31 Aug). Searches on 28 Nov found no new NOAA global declaration, so Normal holds, with risk rising into the southern summer.",
-   "for_you": "Reef-dependent fisheries and tourism, especially in the Pacific, Indian Ocean and Australia, are most exposed if bleaching spreads during the southern summer.",
+   "summary": "NOAA has not declared a fifth global bleaching event as of 29 Nov; El Niño keeps the risk of one elevated",
+   "state": "NOAA Coral Reef Watch says the fourth global bleaching event, which hit about 84% of reef area, likely ended in 2025, and its global status page declares no fifth event (NOAA). Scientists told Reuters on 31 Aug that bleaching now recurs every five to six years and that another event was very likely in 2026 as El Niño intensified (bdnews24). Searches on 29 Nov found no new NOAA global declaration, so Normal holds, with risk rising into the southern summer.",
+   "for_you": "Little direct personal exposure. Reef-dependent fisheries and tourism in the tropics are most exposed if bleaching spreads in the southern summer.",
    "sources": [
     {
      "title": "NOAA Coral Reef Watch — Current global bleaching: status update",
      "url": "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php",
-     "date": "2026-06-02"
+     "date": "2026-11-29"
+    },
+    {
+     "title": "NOAA NESDIS — World's fourth mass coral bleaching event likely ended in 2025",
+     "url": "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025",
+     "date": "2026-11-29"
     },
     {
      "title": "bdnews24 (Reuters) — Coral bleaching occurring too frequently for reefs to recover, scientists say",
@@ -1272,14 +1263,14 @@
      "date": "2026-08-31"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "No global event declared (28 Nov)",
+   "value": "No global event declared (29 Nov)",
    "basis": "published",
    "basis_detail": "NOAA Coral Reef Watch",
-   "rubric_hit": "Normal: NOAA declares no global bleaching event in progress (status page as of 28 Nov)",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": null
+   "rubric_hit": "Normal: no global bleaching event in progress per NOAA Coral Reef Watch (as of 29 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 0
   },
   "who-emergencies": {
    "status": "amber",
@@ -1294,7 +1285,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1321,7 +1312,7 @@
      "date": "2026-11-20"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "12,000+ cases, 5,900 deaths (24 Nov)",
    "value_num": 12021,
@@ -1348,7 +1339,7 @@
      "date": "2026-11-19"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Sporadic cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1361,11 +1352,11 @@
    "status": "amber",
    "trend": "flat",
    "summary": "Clade I mpox spreads locally in Europe, with 219 EU/EEA cases in October; UK counts 298 clade Ib cases",
-   "state": "ECDC reported on 13 Nov that 15 EU/EEA countries recorded 219 clade I cases in October, down from 342 in September, and 2,221 cases in 24 countries over the past year (ECDC). UKHSA's 12 Nov overview counts 298 confirmed clade Ib cases in the UK (UKHSA). Searches on 28 Nov found no new emergency of international concern, so Watch holds.",
-   "for_you": "ECDC rates the clade Ib risk as moderate for men who have sex with men and low for the general public. UKHSA and the NHS publish advice on symptoms and on who is eligible for mpox vaccination.",
+   "state": "ECDC reported on 13 Nov that 15 EU/EEA countries recorded 219 clade I cases in October, Germany most with 70, and 2,221 cases in 24 countries over the past year; most now occur among men who have sex with men (ECDC). UKHSA's 12 Nov overview counts 298 confirmed clade Ib cases in the UK (UKHSA). Searches on 29 Nov found no new emergency of international concern, so Watch holds.",
+   "for_you": "Risk to the general public is low. UKHSA and the NHS offer mpox vaccination to those at higher risk; follow NHS advice if you develop a new rash or lesions after close contact.",
    "sources": [
     {
-     "title": "ECDC — Mpox worldwide overview, 13 November 2026",
+     "title": "ECDC — Mpox clade I periodic monitoring, 13 November 2026",
      "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-11-13",
      "date": "2026-11-13"
     },
@@ -1375,72 +1366,77 @@
      "date": "2026-11-12"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Clade Ib spreading outside Africa",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: clade Ib spreading outside Africa (219 EU/EEA clade I cases in Oct, ECDC); no PHEIC in effect",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "Watch: clade I spreading outside Africa (219 EU/EEA cases in October, 15 countries); no PHEIC",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 219
   },
   "measles": {
    "status": "amber",
    "trend": "flat",
    "summary": "PAHO says the US, Mexico and Bolivia lost measles elimination on 17 Nov; US cases top 5,400 in 2026",
-   "state": "PAHO announced on 17 Nov that the US, Mexico and Bolivia have lost measles elimination status; the US has more than 5,400 confirmed cases in 2026, about double the 2025 total, with 10 measles-associated deaths (ITV, citing AP). PAHO's 5 Nov report counts 57,666 cases and 81 deaths across the Americas in 2026, including 13,761 in Mexico (PAHO). Loss of elimination meets Watch; no polio or diphtheria resurgence in high-income countries was found as of 28 Nov.",
-   "for_you": "Unvaccinated children and adults are most exposed. The NHS advises checking that two MMR doses are up to date, and FCDO travel advice notes outbreaks abroad.",
+   "state": "PAHO announced on 17 Nov that the US, Mexico and Bolivia had lost measles elimination status. CDC counted 5,412 confirmed US cases in 2026 as of 12 Nov, up 230 in a week, with 43 outbreaks and 591 hospitalisations (Contagion Live, 13 Nov); Al Jazeera reported on 7 Nov that cases were the highest in 35 years. Loss of elimination meets Watch; searches on 29 Nov found no polio or diphtheria resurgence in high-income countries.",
+   "for_you": "Measles spreads easily among the unvaccinated. Check MMR vaccination status with your GP or the NHS, especially before travel to the Americas.",
    "sources": [
     {
-     "title": "ITV News — Measles is no longer considered eliminated in the US and Mexico",
-     "url": "https://www.itv.com/news/2026-11-17/the-us-and-mexico-lose-their-measles-eliminated-designation",
-     "date": "2026-11-17"
+     "title": "Contagion Live — Measles update: November 13, 2026",
+     "url": "https://www.contagionlive.com/view/measles-update-november-13-2026",
+     "date": "2026-11-13"
     },
     {
-     "title": "PAHO — Measles regional situation report no. 15",
+     "title": "Al Jazeera — CDC reports more than 5,000 measles cases, highest number in 35 years",
+     "url": "https://www.aljazeera.com/news/2026/11/7/cdc-reports-more-than-5000-measles-cases-highest-number-in-35-years",
+     "date": "2026-11-07"
+    },
+    {
+     "title": "PAHO — Measles situation report 15",
      "url": "https://www.paho.org/sites/default/files/2026/11/pahomeaslessitrep15eng.pdf",
-     "date": "2026-11-05"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US, Mexico, Bolivia lost elimination (17 Nov)",
    "value_num": 5412,
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: loss of elimination status (US, Mexico, Bolivia, PAHO 17 Nov); no multi-country surge with rising deaths",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: loss of elimination status (US, Mexico, Bolivia, 17 Nov); no polio or diphtheria resurgence",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "cholera-dengue": {
    "status": "red",
    "trend": "flat",
-   "summary": "WHO counts over 3,000 cholera deaths in 2026, including about 1,800 in DR Congo, mostly in the conflict-hit east",
-   "state": "WHO says DR Congo has recorded more than 60,000 cholera cases and about 1,800 deaths in 2026, and cases reported in Kingabwa in eastern Kinshasa in early November raised fears of spread to the capital (DW via AllAfrica, 6 Nov). WHO said on 11 Nov that more than 3,000 people have died of cholera worldwide in 2026, nearly nine in ten in Africa (Ahram Online, citing AFP). ECDC's 27 Oct update lists the largest recent outbreaks in Nigeria, DR Congo and South Sudan. Searches on 28 Nov found no sign these outbreaks are ending, so the Alert holds.",
-   "for_you": "People in eastern DR Congo, South Sudan, Nigeria and Yemen are most exposed. Travellers can check FCDO travel advice and NHS fit-for-travel guidance on safe water and cholera vaccination.",
+   "summary": "WHO counts over 3,000 cholera deaths in January–September 2026, nearly nine in ten in Africa; outbreaks persist",
+   "state": "WHO said on 10 Nov that cholera had killed more than 3,000 people worldwide from January to September 2026, nearly nine in ten in Africa (Ahram Online, citing AFP; SCMP). ECDC's 27 Oct update lists the largest recent outbreaks in Nigeria, DR Congo and South Sudan, where conflict hampers response. Searches on 29 Nov found no sign these outbreaks are ending, so the Alert holds.",
+   "for_you": "Travellers to affected areas should follow NHS Fit for Travel and FCDO advice on safe water, food hygiene and vaccination.",
    "sources": [
     {
-     "title": "Ahram Online (AFP) — Cholera killed more than 3,000 this year: WHO",
+     "title": "Ahram Online — Cholera killed more than 3,000 this year: WHO",
      "url": "https://english.ahram.org.eg/News/582302.aspx",
-     "date": "2026-11-11"
+     "date": "2026-11-10"
     },
     {
-     "title": "AllAfrica (DW) — Des inquiétudes suscitées par des cas de choléra à Kinshasa",
-     "url": "https://fr.allafrica.com/stories/202611060539.html",
-     "date": "2026-11-06"
+     "title": "SCMP — Over 3,000 already dead from cholera this year, says WHO",
+     "url": "https://www.scmp.com/news/world/africa/article/3373991/over-3000-already-dead-cholera-year-says-who",
+     "date": "2026-11-10"
     },
     {
      "title": "ECDC — Cholera worldwide overview, 27 October 2026",
-     "url": "https://www.ecdc.europa.eu/en/epipulse_event/2100",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-10-27",
      "date": "2026-10-27"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "value": "DR Congo: 60,000+ cholera cases, 1,800 deaths",
+   "value": "3,000+ cholera deaths in 2026 (WHO)",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Alert: large outbreaks with high mortality in conflict zones (DR Congo ~1,800 deaths in 2026, WHO)",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "Alert: large outbreaks with high mortality in conflict zones (DR Congo, South Sudan; 3,000+ deaths Jan–Sep)",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 3000
   },
   "novel-outbreaks": {
@@ -1461,7 +1457,7 @@
      "date": "2026-11"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation",
@@ -1488,7 +1484,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "DWP services offline after cyber incident",
    "rubric_hit": "Attack disrupting a critical service = Watch",
@@ -1515,7 +1511,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-28T05:54:25Z",
    "value": "Allstate site and app down since 23 Nov",
    "rubric_hit": "Major payments outage > 2h in past 48h = Watch",
@@ -1528,165 +1524,167 @@
    "status": "amber",
    "trend": "flat",
    "summary": "A submarine cable fault 11km off Pakistan has slowed internet since 18 Nov; no cause given, no sabotage confirmed",
-   "state": "Pakistan's telecoms authority said on 19 Nov that a fault on an international submarine cable about 11km from the shore was causing intermittent connectivity problems, giving no restoration time (Radio Pakistan). The National linked the fault to the SMW5 system and reported Cloudflare Radar data showing traffic falls of up to 36% from 18 Nov. Searches on 28 Nov found no restoration announcement for this fault, no multiple cuts isolating a region and no confirmed sabotage.",
-   "for_you": "Users and businesses in Pakistan may see slower international connections while traffic is rerouted. Cable faults are usually repaired within weeks once a repair ship reaches the site.",
+   "state": "Pakistan's telecoms authority linked slow internet and intermittent outages from 18 Nov to a fault on the SMW5 cable about 11km off the coast, with traffic rerouted via other links; Cloudflare Radar showed HTTP traffic falls of up to 36% and NetBlocks said the pattern fitted an SMW5 fault (The National, 18 Nov). Searches on 29 Nov found no restoration announcement, no multiple cuts isolating a region and no confirmed sabotage.",
+   "for_you": "Internet users in Pakistan may see slower speeds on international services. Businesses relying on Gulf and South Asian routes may see higher latency until repairs are done.",
    "sources": [
-    {
-     "title": "Radio Pakistan — Submarine cable fault may affect internet services in Pakistan: PTA",
-     "url": "https://radio.gov.pk/19-11-2026/submarine-cable-fault-may-affect-internet-services-in-pakistan-pta",
-     "date": "2026-11-19"
-    },
     {
      "title": "The National — Pakistan internet problems linked to subsea cable fault",
      "url": "https://www.thenationalnews.com/future/technology/2026/11/18/pakistan-internet-problems-subsea-cables/",
      "date": "2026-11-18"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "SMW5 cable fault off Pakistan since 18 Nov",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Cable damage incident (SMW5 fault off Pakistan from 18 Nov): Watch; no multiple cuts or confirmed sabotage",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: cable damage incident (SMW5 fault off Pakistan, 18 Nov); no multiple cuts or confirmed sabotage",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 1
   },
   "semiconductors": {
    "status": "amber",
    "trend": "flat",
    "summary": "New US rules from 19 Nov led TSMC and Samsung to pause some chip work for Chinese customers pending licences",
-   "state": "The US Commerce Department released an interim final rule on 16 Nov tightening controls on advanced chips, including licences for shipments to Indonesia, Malaysia, Singapore, Thailand and Brazil and stricter presumptions for foundries serving Chinese designers (KPMG). After the rules took effect on 19 Nov, TSMC halted orders at 16nm and below for affected Chinese customers unless they obtain US licences (Reuters via Taipei Times, 20 Nov). New controls keep Watch; searches on 28 Nov found no reported disruption to TSMC or Samsung output itself.",
-   "for_you": "Chinese chip designers and firms buying advanced chips through South-East Asia face licence delays. For most consumers, effects on device prices and availability tend to appear only gradually.",
+   "state": "New US Commerce Department rules that took effect on 19 Nov presume advanced chips made for some Chinese designers are controlled, removing a compliance route TSMC had used (Reuters via The Standard, 19 Nov). TSMC halted orders at 16nm and below for affected Chinese customers unless they obtain US licences, and the Financial Times reported TSMC and Samsung suspended some shipments (Taipei Times, 20 Nov). New controls keep Watch; searches on 29 Nov found no reported disruption to TSMC or Samsung output itself.",
+   "for_you": "Little direct consumer effect yet. Companies that design chips in China or source from them face licence delays and possible supply gaps for some products.",
    "sources": [
     {
-     "title": "Taipei Times — TSMC tightens China chip curbs under new US rules",
-     "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/20/2003868041",
-     "date": "2026-11-20"
+     "title": "The Standard (Reuters) — TSMC tightens China AI chip curbs as new US rules close manufacturing loophole",
+     "url": "https://www.thestandard.com.hk/innovation/article/349047/TSMC-tightens-China-AI-chip-curbs-as-new-US-rules-close-manufacturing-loophole-sources-say",
+     "date": "2026-11-19"
     },
     {
-     "title": "KPMG — Commerce issues advanced semiconductor export controls",
-     "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/11/commerce-advanced-semiconductor-export-controls.html",
-     "date": "2026-11-16"
+     "title": "Taipei Times — TSMC halts some orders from Chinese customers",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/20/2003868041",
+     "date": "2026-11-20"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "TSMC halts some China orders at 16nm and below",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "New US export controls effective 19 Nov: Watch; no major disruption to TSMC/Samsung output for Alert",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: new export controls (US rules from 19 Nov; TSMC halts China orders at ≤16nm); no output disruption",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 16
   },
   "ai-governance": {
    "status": "amber",
    "trend": "flat",
-   "summary": "The European Commission confirmed on 19 Nov it was hit by an AI-generated cyber campaign that took some systems offline",
-   "state": "The European Commission confirmed on 19 Nov that it had been targeted by what its spokesperson called an AI-generated cyber campaign, detected on 22 Oct, and had temporarily taken several applications offline; most have been restored and it reported no evidence of a staff-wide data breach (The Star; Daily Sabah). This follows Google's report on 16 Nov of attackers using AI agents to find and exploit flaws without human input. A significant misuse incident keeps Watch; searches on 28 Nov found no confirmed AI-enabled attack on critical infrastructure.",
-   "for_you": "Organisations face faster, more automated phishing and intrusion attempts. The UK's National Cyber Security Centre publishes guidance for businesses and individuals on protecting accounts and systems.",
+   "summary": "The European Commission confirmed on 19 Nov it was hit by an AI-assisted cyber campaign that took some systems offline",
+   "state": "The European Commission confirmed on 19 Nov that it had been targeted by an AI-assisted cyber campaign, detected in October, and had temporarily taken several internal applications offline while containing it (The Record; Brussels Times). A significant misuse incident keeps Watch; searches on 29 Nov found no confirmed AI-enabled attack on critical infrastructure.",
+   "for_you": "Expect more convincing phishing and fake video calls. The NCSC advises verifying unexpected requests for money or credentials through a separate, known channel.",
    "sources": [
     {
-     "title": "The Star — EU Commission confirms it was targeted in cyberattack through use of AI tools",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/11/19/eu-commission-targeted-in-cyberattack-politico-reports",
+     "title": "The Record — European Commission confirms cyberattack using AI",
+     "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
      "date": "2026-11-19"
     },
     {
-     "title": "Daily Sabah — EU confirms it was targeted in cyberattack through use of AI tools",
-     "url": "https://www.dailysabah.com/business/economy/eu-confirms-it-was-targeted-in-cyberattack-through-use-of-ai-tools/amp",
+     "title": "Brussels Times — European Commission confirms AI-assisted cyberattack on internal systems",
+     "url": "https://www.brusselstimes.com/2414026/european-commission-confirms-ai-assisted-cyberattack-on-internal-systems-tbtb",
      "date": "2026-11-19"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "EU Commission confirms AI-driven cyberattack",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Significant AI misuse incident (AI-driven attack on EU Commission, confirmed 19 Nov): Watch",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": 129
+   "rubric_hit": "Watch: significant AI misuse incident (AI-assisted attack on the European Commission, confirmed 19 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 1
   },
   "famine": {
    "status": "amber",
    "trend": "flat",
-   "summary": "UN agencies warn of famine risk in parts of Darfur and Kordofan; no area newly classified as Famine as of 28 Nov",
-   "state": "The UN Human Rights Office warned on 19 Nov of famine risk in parts of Darfur and Kordofan, where strikes on markets and movement restrictions are cutting food access (Defense Post). WFP's 2027 Global Outlook, issued on 20 Nov, puts 266 million people in acute hunger. Searches on 28 Nov found no area newly classified as Famine (IPC Phase 5), so Watch holds.",
-   "for_you": "People in conflict-hit areas of Sudan, South Sudan and other hotspots are most exposed. Famine risk tends to rise where fighting blocks aid convoys and markets, and when the lean season arrives.",
+   "summary": "IPC warns parts of Darfur and Kordofan are at risk of famine; no area newly classified as Famine as of 29 Nov",
+   "state": "The IPC warned on 12 Oct of deterioration across greater Darfur and Kordofan, with areas at risk of famine, two South Darfur camps above famine malnutrition thresholds and about 135,000 people in Phase 5 in May (AP via News4Jax). WFP's 2027 Global Outlook, issued on 20 Nov, seeks $12.1 billion to assist 91 million people (WFP). Searches on 29 Nov found no area newly classified as Famine (IPC Phase 5), so the risk-of-famine alerts keep Watch.",
+   "for_you": "Families in conflict-hit Darfur and Kordofan face the worst hunger, with children most at risk from malnutrition. WFP, UNICEF and IPC updates are the authoritative sources on where conditions are worsening.",
    "sources": [
     {
-     "title": "The Defense Post — UN says drone strikes caused most civilian deaths in Sudan",
-     "url": "https://thedefensepost.com/2026/11/19/drone-strikes-civilians-sudan/amp/",
-     "date": "2026-11-19"
+     "title": "News4Jax (AP) — Sudan's famine risk worsened by conflict, drought and funding shortages, report says",
+     "url": "https://www.news4jax.com/health/2026/10/12/sudans-famine-risk-worsened-by-conflict-draught-and-funding-shortages-report-says/",
+     "date": "2026-10-12"
     },
     {
-     "title": "WFP — WFP Global Outlook 2027",
+     "title": "WFP — WFP 2027 Global Outlook",
      "url": "https://www.wfp.org/publications/wfp-global-outlook",
      "date": "2026-11-20"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Famine risk in Darfur, Kordofan; none new",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: 'risk of famine' warnings for Darfur and Kordofan; no new IPC Phase 5 classification found",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: IPC 'risk of famine' alert for Darfur and Kordofan (12 Oct); no new Famine (IPC Phase 5) classification",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "displacement": {
    "status": "green",
    "trend": "flat",
    "summary": "IOM counts Sudan's displaced up by under 1% in October; no new event displacing 500,000 in a month found",
-   "state": "IOM data for October show about 8.59 million internally displaced in Sudan, up by about 8,900 from September, with Blue Nile up 6% to 443,494 (allAfrica, 17 Nov). A humanitarian alert of 9 Nov counted about 166,500 newly displaced by fighting in South Kivu, DR Congo (Afrik.com). Searches on 28 Nov found no new event displacing more than 500,000 people in a month, so the signal stays Normal.",
-   "for_you": "People in Sudan's Blue Nile and Kordofan regions and in eastern DR Congo are most exposed to new displacement. Large movements tend to strain host communities and aid budgets in neighbouring areas.",
+   "state": "IOM data for October put Sudan's internally displaced at about 8.59 million, up about 8,900 from September, with Blue Nile up 6% to 443,494 (allAfrica, 17 Nov). IOM said 5,035 people fled three villages in North Darfur's Um Baru locality on 10–11 Nov, mostly into Chad (A News, 12 Nov). Searches on 29 Nov found no new event displacing more than 500,000 people in a month, so the signal stays Normal.",
+   "for_you": "Displacement remains concentrated in Sudan, eastern DR Congo and the Sahel, where host communities and neighbouring countries carry most of the load. UNHCR and IOM publish the official figures.",
    "sources": [
     {
-     "title": "allAfrica (Dabanga) — Number of displaced people rose in seven Sudan states in October, IOM",
+     "title": "allAfrica — Sudan: Number of displaced people rose in seven Sudan states in October - IOM",
      "url": "https://allafrica.com/stories/202611180008.html",
      "date": "2026-11-17"
     },
     {
-     "title": "Afrik.com — RDC : le FRN de Joseph Kabila gagne du terrain au Sud-Kivu",
-     "url": "https://www.afrik.com/rdc-le-frn-de-joseph-kabila-gagne-du-terrain-au-sud-kivu-les-fardc-preparent-la-riposte",
-     "date": "2026-11-10"
+     "title": "A News — Over 5,200 displaced from Sudan's North, South Darfur in 3 days: UN agency",
+     "url": "https://anews.com.tr/world/2026/11/12/over-5200-displaced-from-sudans-north-south-darfur-in-3-days-un-agency",
+     "date": "2026-11-12"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No UN-confirmed event over 500k/month",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Normal: no new event displacing more than 500,000 people in a month (largest found: about 166,500 in South Kivu)",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Normal: no new event displacing >500,000 in a month; Sudan IDPs up ~8,900 in Oct (IOM)",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "civil-unrest": {
    "status": "amber",
    "trend": "down",
-   "summary": "France's weekly living-cost protests shrink from 320,000 on 31 Oct to 106,000 on 14 Nov; no deadly nationwide unrest",
-   "state": "France's interior ministry counted 320,000 living-cost protesters nationwide on 31 Oct, down from 550,000 on 17 Oct (Reuters via Devdiscourse), and about 106,000 on 14 Nov, the fifth weekend, when police used tear gas in Paris, Bordeaux and Nantes (Türkiye Today). Turnout has kept falling since. Significant protests keep Watch, trending down; searches on 28 Nov found no deadly nationwide unrest or state crackdown in a major country.",
-   "for_you": "People travelling in or through France may meet marches and transport strikes at weekends. FCDO travel advice lists current demonstrations and their effect on travel.",
+   "summary": "France's living-cost protests shrink from 550,000 on 17 Oct to 106,000 on 14 Nov; no deadly nationwide unrest",
+   "state": "France's interior ministry counted 550,000 living-cost protesters on 17 Oct, 320,000 on 31 Oct and 146,000 on 7 Nov, with 360 arrests that day (The Connexion, 8 Nov). It put turnout at about 106,000 on 14 Nov, while unions claimed 200,000 (Türkiye Today), and its 14 Nov report noted falling participation. Searches on 29 Nov found no later ministry count and no deadly nationwide unrest or state crackdown in a major country; Watch holds on a falling trend.",
+   "for_you": "Protest days in France can disrupt transport and city centres, and some have seen clashes with police. Check FCDO travel advice and local transport operators before travelling on announced protest days.",
    "sources": [
+    {
+     "title": "The Connexion — France protests: turnout falls as unions call new strike",
+     "url": "https://www.connexionfrance.com/news/france-protests-turnout-falls-as-unions-call-new-strike/827121",
+     "date": "2026-11-08"
+    },
     {
      "title": "Türkiye Today — France's weekend rallies draw 106,000 by official count while unions claim 200,000",
      "url": "https://www.turkiyetoday.com/world/frances-weekend-rallies-draw-106000-by-official-count-while-unions-claim-200000-3232407",
-     "date": "2026-11-14"
+     "date": "2026-11-15"
     },
     {
-     "title": "Devdiscourse (Reuters) — Turnout for French protests lower than during previous Saturdays, interior ministry says",
-     "url": "https://www.devdiscourse.com/article/international/4000145-turnout-for-french-protests-lower-than-during-previous-saturdays-interior-ministry-says",
-     "date": "2026-10-31"
+     "title": "Ministère de l'Intérieur — Bilan de mobilisation du 14 novembre 2026 : participation en baisse",
+     "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-mobilisation-du-14-novembre-2026-participation-en-baisse-des-incidents-violents-dans-de",
+     "date": "2026-11-14"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "France living-cost protests shrinking",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Watch: significant protests (France, 106,000 on 14 Nov); no deadly nationwide unrest in a major country",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Watch: significant protests in one major country (France, 106,000 on 14 Nov, down from 550,000); no deadly unrest",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "uk-rates": {
    "status": "amber",
    "trend": "flat",
-   "summary": "UK CPI inflation is 3.6% for October, a 12-month high; Bank Rate is 4% after the Bank of England's November rise",
-   "state": "The ONS reported on 18 Nov that CPI inflation rose to 3.6% in the 12 months to October, its highest since October 2025, with fuel prices a main driver (ONS; Moneyfacts). That sits inside the 2.5–4.0% Watch band. Bank Rate is 4% after the Monetary Policy Committee raised it in November, its first rise since 2023, reversing its earlier cutting course. Searches on 28 Nov found no emergency move; the next MPC decision is in December and the next CPI release is on 16 Dec.",
-   "for_you": "Households on variable-rate or soon-to-end fixed mortgages and loans are most exposed to the higher Bank Rate, while rising prices for fuel and energy weigh most on lower-income households and savers' real returns.",
+   "summary": "UK CPI inflation 3.6% in October, a 12-month high; Bank Rate 4% after the Bank of England's 5 Nov rise",
+   "state": "The ONS reported on 18 Nov that CPI inflation rose to 3.6% in the 12 months to October, inside the 2.5–4.0% Watch band (ONS). The Monetary Policy Committee voted 8–1 on 5 Nov to raise Bank Rate by 0.25 points to 4%, reversing its earlier cuts, and projects inflation peaking at around 5% in the second quarter of 2027 as energy costs rise (Bank of England). Searches on 29 Nov found no emergency move; the next MPC decision is in December and the next CPI release on 16 Dec.",
+   "for_you": "Higher inflation and rates raise costs for borrowers on variable or expiring fixed deals and squeeze real incomes. The Bank expects energy bills to push inflation higher into 2027.",
    "sources": [
     {
      "title": "ONS — Consumer price inflation, UK: October 2026",
@@ -1694,19 +1692,19 @@
      "date": "2026-11-18"
     },
     {
-     "title": "Moneyfacts — UK inflation October 2026",
-     "url": "https://moneyfactscompare.co.uk/news/money/uk-inflation-october-2026/",
-     "date": "2026-11-18"
+     "title": "Bank of England — Monetary Policy Report, November 2026",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026",
+     "date": "2026-11-05"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "CPI 3.6% (Oct); Bank Rate 4%",
    "value_num": 3.6,
    "basis": "published",
    "basis_detail": "ONS CPI and Bank of England decisions",
-   "rubric_hit": "CPI 3.6% within 2.5–4.0% Watch band; BoE reversed course with a rise to 4%; no emergency move",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "CPI 3.6% within 2.5–4.0% Watch band; BoE reversed course with a rise to 4%",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "gilts": {
    "status": "amber",
@@ -1726,7 +1724,7 @@
      "date": "2026-11"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "10y gilt near 5.2% (27 Nov)",
    "value_num": 5.18,
@@ -1738,9 +1736,9 @@
   "uk-energy-cap": {
    "status": "red",
    "trend": "flat",
-   "summary": "The typical dual-fuel energy price cap is set to rise 26% to about £2,166 a year from 1 January on higher gas prices",
-   "state": "Cornwall Insight forecast on 18 Nov that the typical dual-fuel cap will rise 26%, or £443, to £2,166 a year for 1 Jan to 31 Mar 2027, up from the current £1,723 (City AM; ITV News). The rise is attributed to higher international gas prices linked to the Middle East conflict. A rise of 26% exceeds the 20% Alert line, although the cap level itself stays below £2,200. Searches on 28 Nov found no change to that picture.",
-   "for_you": "Households on standard variable tariffs face higher bills from 1 January, with the largest effect on those in poorly insulated homes or on low incomes. Ofgem's website explains how the cap works and where to find help with bills.",
+   "summary": "Typical dual-fuel energy price cap forecast to rise 26% to about £2,166 a year from 1 January on higher gas prices",
+   "state": "Cornwall Insight forecast on 18 Nov that the typical dual-fuel cap will rise 26%, or £443, to £2,166 a year for 1 Jan to 31 Mar 2027, from the current £1,723, the highest since 2023 (ITV; City AM). The rise is attributed to higher international gas prices linked to the Middle East conflict. Ofgem's decision was due on 25 Nov (Selectra), but searches on 29 Nov did not surface the published figure. A forecast rise of 26% exceeds the 20% Alert line, though the level stays below £2,200.",
+   "for_you": "Households on standard variable tariffs face higher bills from 1 January. Those struggling to pay can find help through Ofgem's consumer guidance and their supplier's hardship support.",
    "sources": [
     {
      "title": "ITV News — Winter energy bill misery on way as price cap set to jump by 26% in January",
@@ -1753,26 +1751,26 @@
      "date": "2026-11-18"
     },
     {
-     "title": "Ofgem — Energy price cap",
-     "url": "https://www.ofgem.gov.uk/energy-price-cap",
-     "date": "2026-11-28"
+     "title": "Selectra — Energy price cap January 2027: Cornwall forecast",
+     "url": "https://selectra.co.uk/energy/news/energy-price-cap-january-2027-cornwall-forecast",
+     "date": "2026-11-18"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-18T17:47:01Z",
    "value": "Cap forecast £2,166 from 1 Jan, up 26%",
-   "value_num": 2166,
+   "value_num": 26,
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "Forecast cap rise 26% ≥ 20% Alert line (cap £2,166, below £2,200 level line)",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "rubric_hit": "Forecast cap rise 26% ≥ 20% Alert line (Cornwall Insight, 18 Nov)",
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "uk-weather": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Eleven Met Office yellow rain warnings for 29 Nov–1 Dec across Scotland, England and Wales; no amber or red",
-   "state": "At 11:40 UTC on 29 Nov the Met Office listed 11 yellow rain warnings, covering south-west, north-west England and Yorkshire, Wales, and Scottish regions from Dumfries and Galloway to the Highlands, running into 30 Nov and 1 Dec (Met Office). Warnings across three nations count as widespread yellow, so Watch holds; there is no amber or red warning.",
-   "for_you": "Expect spells of heavy rain with possible travel disruption and localised flooding in warned areas. Check Met Office warnings and Environment Agency or SEPA flood alerts before travelling.",
+   "summary": "Eleven Met Office yellow rain warnings for 30 Nov–1 Dec across Scotland, England and Wales; no amber or red",
+   "state": "At 17:41 UTC on 29 Nov the Met Office listed 11 yellow rain warnings for 30 Nov and 1 Dec, covering south-west and north-west England, Yorkshire and the Humber, Wales, and Scottish regions from Dumfries and Galloway to Grampian and the Highlands (Met Office). Warnings across three nations still count as widespread yellow, so Watch holds; there is no amber or red warning.",
+   "for_you": "Heavy rain may bring flooding of roads and homes and travel disruption in the warned areas. Check Met Office warnings and Environment Agency, SEPA or Natural Resources Wales flood updates before travelling.",
    "sources": [
     {
      "title": "Met Office — UK weather warnings",
@@ -1781,20 +1779,20 @@
     }
    ],
    "value": "11 yellow rain warnings",
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-29T05:46:26Z",
    "value_num": 11,
-   "rubric_hit": "Widespread yellow warnings (11, three nations) = Watch; no amber",
+   "rubric_hit": "Widespread yellow warnings: 11 across England, Wales and Scotland (Watch); no amber or red",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-11-29T11:42:04Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "nhs-pressure": {
    "status": "amber",
    "trend": "up",
-   "summary": "UKHSA says flu in England is at moderate levels and rising, with hospital admissions almost doubling in week 47",
-   "state": "UKHSA's report of 26 Nov, covering 16–22 Nov, says influenza activity is moderate, above baseline and increasing (UKHSA). Flu hospital admissions rose to 8.98 per 100,000 from 5.03 the week before, in the medium impact range, and laboratory positivity reached 17.8% from 11.5%. COVID-19 activity is low but rising slightly, with positivity at 7.1%. Flu is not yet at high levels nationally, so Watch holds; the next report is due on 3 Dec.",
-   "for_you": "Older people, pregnant women, young children and those with long-term conditions are most at risk. The NHS and UKHSA advise eligible people to take up the flu and COVID-19 vaccines and to follow NHS guidance on when to seek care.",
+   "summary": "UKHSA says flu in England is moderate and rising, with hospital admissions almost doubling in the week to 22 Nov",
+   "state": "UKHSA's report of 26 Nov, covering 16–22 Nov, says influenza is increasing and circulating at moderate levels (UKHSA). Flu hospital admissions rose to 8.98 per 100,000 from 5.03, and ICU admissions to 0.28 from 0.16, both at medium impact, with positivity at 17.8% from 11.5%. COVID-19 and RSV are rising but at low levels. Flu is not yet at high levels nationally, so Watch holds; the next report is due on 3 Dec.",
+   "for_you": "Flu is rising early this winter. The NHS advises eligible people to get the flu vaccine, and NHS 111 can help with symptoms; UKHSA publishes weekly surveillance.",
    "sources": [
     {
      "title": "UKHSA — National flu and COVID-19 surveillance report: 26 November 2026 (week 48)",
@@ -1802,24 +1800,24 @@
      "date": "2026-11-26"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-13T17:58:01Z",
    "value": "Flu moderate and rising; admissions 8.98/100k",
    "basis": "published",
    "basis_detail": "UKHSA surveillance and NHS England situation reports",
-   "rubric_hit": "Flu activity moderate, above baseline and rising (admissions 8.98/100k); not high nationally",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "Flu activity moderate, above baseline and rising (Watch); not high nationally (Alert not met)",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 8.98
   },
   "uk-threat-level": {
    "status": "red",
    "trend": "flat",
-   "summary": "UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 28 Nov",
-   "state": "The UK national terrorism threat level is Severe, meaning an attack is highly likely, after the Joint Terrorism Analysis Centre raised it from Substantial on 30 Apr 2026 (GOV.UK; ProtectUK). The government said the rise reflected Islamist and extreme right-wing threats from individuals and small groups, alongside state-linked threats. Searches on 28 Nov found no announced change.",
-   "for_you": "Most people are not directly affected, but police and MI5 ask the public to stay alert and report suspicious activity. MI5 and ProtectUK publish guidance on the threat level and on protective security for venues and businesses.",
+   "summary": "UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 29 Nov",
+   "state": "The UK national terrorism threat level is Severe, meaning an attack is highly likely, after the Joint Terrorism Analysis Centre raised it from Substantial on 30 Apr 2026 (GOV.UK; ProtectUK). The government said the rise reflected Islamist and extreme right-wing threats from individuals and small groups, alongside state-linked threats. Searches on 29 Nov found no announced change.",
+   "for_you": "Police and MI5 ask the public to stay alert and report anything suspicious to the police or via the ACT anti-terrorism hotline; in an emergency call 999. ProtectUK has guidance for businesses and venues.",
    "sources": [
     {
-     "title": "GOV.UK — UK national threat level raised to Severe",
+     "title": "GOV.UK — UK national threat level raised to severe",
      "url": "https://www.gov.uk/government/news/uk-national-threat-level-raised-to-severe",
      "date": "2026-04-30"
     },
@@ -1829,35 +1827,40 @@
      "date": "2026-04-30"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Threat level: Severe",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "National threat level Severe = Alert",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "National threat level Severe (Alert band: Severe or Critical)",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 4
   },
   "uk-disruption": {
    "status": "green",
    "trend": "flat",
-   "summary": "RMT Tube driver strikes are due on 17–20 Dec after the 26–27 Nov walkout; no national-scale strike found",
-   "state": "RMT London Underground drivers held a 24-hour strike from midday on 26 Nov, and further 24-hour walkouts are due from midday on 17 and 19 Dec, with more in January and February 2027, in a dispute over a proposed four-day working week (Time Out, 27 Nov). National Rail and London Overground services were reported running normally. Searches on 28 Nov found no national-scale strike or nationwide infrastructure disruption due, so the signal stays Normal.",
-   "for_you": "London Tube users on strike days face reduced or suspended services on affected lines. Transport for London publishes live service updates and journey guidance.",
+   "summary": "RMT Tube driver strikes are due from 17 and 19 Dec, with more in January and February; no national-scale strike found",
+   "state": "RMT London Underground drivers plan 24-hour strikes from midday on 17 and 19 Dec, then on 4 and 6 Jan and 17, 23 and 25 Feb 2027, in a dispute over a four-day working week, with National Rail, Overground and Elizabeth line services expected to run normally (Time Out, 27 Nov; ITV, 6 Nov). The action is limited to London. Searches on 29 Nov found no national-scale strike or nationwide infrastructure disruption due, so the signal stays Normal.",
+   "for_you": "London commuters face Tube disruption on strike days in December. Check Transport for London and National Rail Enquiries before travelling.",
    "sources": [
     {
      "title": "Time Out — Tube and train strikes Christmas and winter 2026–2027: full list of dates and lines",
      "url": "https://www.timeout.com/london/news/tube-and-train-strikes-christmas-winter-2026-2027-full-list-of-dates-and-lines-110626",
      "date": "2026-11-27"
+    },
+    {
+     "title": "ITV News — Tube drivers to strike over Christmas period in long-running dispute",
+     "url": "https://www.itv.com/news/2026-11-06/tube-drivers-to-strike-over-christmas-period-in-long-running-dispute",
+     "date": "2026-11-06"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-13T17:58:01Z",
    "value": "No national strike; Tube strikes 17–20 Dec",
    "basis": "judged",
    "basis_detail": "",
-   "rubric_hit": "No national-scale strike or major infrastructure disruption this week; London Tube action is regional",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "rubric_hit": "No national-scale strike or infrastructure disruption this week (Normal); Tube strikes are London-only",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 2
   },
   "funding-stress": {
@@ -1881,7 +1884,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-27T23:43:31Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=5.00; Fed repo ops 5d max $bn=22.75",
@@ -1890,29 +1893,29 @@
   "private-credit": {
    "status": "amber",
    "trend": "flat",
-   "value": "BCRED Q2 requests ~10% vs usual 5% cap",
+   "value": "Nontraded BDC Q3 requests 9.8% vs 5% caps",
    "value_num": 6.2,
-   "summary": "Nontraded BDC redemption requests remain about double the usual 5% caps; no wave of simultaneous gates found",
-   "state": "Client redemptions from nontraded BDCs reached $12.7bn in the first half of 2026, and Blackstone's BCRED received second-quarter requests of about 10% of shares, double its usual 5% limit (InvestmentNews, 18 Nov). Fitch said on 13 Oct that requests at 13 of 15 perpetual nontraded BDCs averaged 9.8% of shares in the third quarter, down from 10.3%, with nine funds above 5%. Searches on 28 Nov found no simultaneous gating by several large funds, no forced asset sales and no losses spreading to banks or insurers, so Watch holds.",
-   "for_you": "Holders of semi-liquid private credit funds and nontraded BDCs may have only part of a withdrawal request paid in a quarter while requests exceed caps. Bank depositors and insurance policyholders are not directly exposed on current evidence.",
-   "rubric_hit": "Watch: large funds limiting redemptions (BCRED requests ~10% vs 5% cap); no multi-fund gating, forced sales or bank/insurer losses",
+   "summary": "Nontraded BDC redemption requests stay near double their usual 5% quarterly caps; no wave of simultaneous gates found",
+   "state": "Fitch said on 13 Oct that redemption requests at 13 of 15 perpetual nontraded BDCs averaged 9.8% of shares in the third quarter, down from 10.3%, with nine funds above their 5% quarterly limits (InvestmentNews). Clients took $12.7bn out of nontraded BDCs in the first half of 2026 (InvestmentNews). Searches on 29 Nov found no simultaneous gating by several large funds, no forced asset sales and no losses spreading to banks or insurers, so Watch holds.",
+   "for_you": "Investors in semi-liquid private credit funds may only get part of a withdrawal request met each quarter while requests exceed caps. Wider credit markets have not shown spillover so far.",
+   "rubric_hit": "Watch: large funds limit redemptions (requests ~9.8% vs 5% caps); no simultaneous gates or bank losses for Alert",
    "sources": [
-    {
-     "title": "InvestmentNews — After a tough year, are private credit funds and BDCs in line for a comeback in 2027?",
-     "url": "https://www.investmentnews.com/alternatives/after-a-tough-year-are-private-credit-funds-and-bdcs-in-line-for-a-comeback-in-2027/269075",
-     "date": "2026-11-18"
-    },
     {
      "title": "InvestmentNews — Pace of investors selling nontraded BDCs slows but remains significant, says Fitch",
      "url": "https://www.investmentnews.com/alternatives/pace-of-investors-selling-nontraded-bdcs-slows-but-remains-significant-according-to-fitch/268574",
      "date": "2026-10-13"
+    },
+    {
+     "title": "InvestmentNews — Investors pull $12.7 billion from nontraded BDCs in the first half of the year",
+     "url": "https://www.investmentnews.com/alternatives/investors-pull-127-billion-from-nontraded-bdcs-in-the-first-half-of-the-year/267785",
+     "date": "2026-11-18"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "yen-carry": {
    "status": "green",
@@ -1930,7 +1933,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.37; USD/JPY 1m move %=1.08",
@@ -1940,54 +1943,44 @@
    "status": "green",
    "trend": "flat",
    "value": "189k; 4wk avg 196,000, +0.4% vs low",
-   "value_num": 196000,
+   "value_num": 0.4,
    "summary": "US initial jobless claims 189,000 in the week to 21 Nov; 4-week average 196,000, near its 52-week low",
-   "state": "Initial US jobless claims were 189,000 in the week to 21 Nov, with the four-week average at 196,000, about 0.4% above its 52-week low of 195,250 (FRED). That is far below the 15% Watch line, so this measure shows no sign of rising layoffs as of 28 Nov. The next weekly figure, for the week to 28 Nov, is due on 3 Dec.",
-   "for_you": "Low claims mean US layoffs remain rare; a sustained rise would be an early sign of a weakening labour market.",
-   "rubric_hit": "4wk avg 0.4% above 52w low < 15% Watch line",
+   "state": "Initial US jobless claims were 189,000 in the week to 21 Nov, with the four-week average at 196,000, about 0.4% above its 52-week low of 195,250 (FRED). That is far below the 15% Watch line, so this measure shows no sign of rising layoffs as of 29 Nov. The next weekly figure, for the week to 28 Nov, is due on 3 Dec.",
+   "for_you": "US layoffs remain low by this measure, so job losses are not rising across the economy.",
+   "rubric_hit": "Normal: 4-week average 196,000 is 0.4% above 52-week low, below 15% Watch line",
    "sources": [
     {
      "title": "FRED — Initial Claims (ICSA)",
      "url": "https://fred.stlouisfed.org/series/ICSA",
-     "date": "2026-11-28"
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "4wk avg % above 52w low=0.40",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "em-stress": {
    "status": "green",
    "trend": "up",
-   "value": "Rupiah ~18,275/$ (19 Nov), near record low",
-   "summary": "Indonesia's rupiah trades near record lows above 18,200 per dollar, down about 8% this year; no EM default or IMF rescue",
-   "state": "The rupiah weakened to about 18,275 per dollar on 19 Nov (Katadata Databoks), after a record low of 18,250 on 12 Nov driven by a strong dollar, expected Fed rate rises and domestic political uncertainty (Jakarta Post). Bisnis reported on 19 Nov that the rupiah had fallen 8.4% in 2026, with Bank Indonesia pointing to global conditions. The fall is gradual, well short of 10% in a month, and no major emerging economy in default, imposing capital controls or seeking emergency IMF support was found as of 28 Nov, so the level stays Normal.",
-   "for_you": "Indonesian importers, firms with dollar debts and holders of rupiah assets are most exposed. Sharp emerging-market currency falls tend to raise local inflation and borrowing costs in the countries affected.",
-   "rubric_hit": "Normal: no major EM currency down >10% in a month, default, capital controls or emergency IMF request (rupiah −8.4% in 2026)",
+   "value": "Rupiah ~Rp18,230/$ (16 Nov), near record low",
+   "summary": "Indonesia's rupiah trades near record lows above Rp18,200/$ as Bank Indonesia intervenes; no EM default or IMF rescue",
+   "state": "The rupiah weakened to about Rp18,230 per dollar on 16 Nov after Rp18,239 on 12 Nov, near historic lows, on expected Fed rate rises, a strong dollar, emerging-market outflows and a possible MSCI downgrade (Investor Trust). Bank Indonesia is intervening in spot and forward markets and held $146.8bn of reserves at end-October. The fall is gradual, well short of 10% in a month, and no major emerging economy in default, imposing capital controls or seeking emergency IMF support was found as of 29 Nov, so the level stays Normal.",
+   "for_you": "Indonesian importers and firms with dollar debts face higher costs as the rupiah weakens. Other emerging markets are exposed if a strong dollar and Fed rate rises persist.",
+   "rubric_hit": "Normal: no major EM currency down >10% in a month, no emergency IMF support, default or capital controls",
    "sources": [
     {
-     "title": "Katadata Databoks — Rupiah Exchange Rate Weakens to IDR 18,275 per US Dollar (19 November 2026)",
-     "url": "https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-weakens-to-idr-18275-per-us-dollar-thursday-19-november-2026",
-     "date": "2026-11-19"
-    },
-    {
-     "title": "The Jakarta Post — Rupiah touches new low on Fed hike bets, politics",
-     "url": "https://www.thejakartapost.com/business/2026/11/12/rupiah-touches-new-low-on-fed-hike-bets-politics",
-     "date": "2026-11-12"
-    },
-    {
-     "title": "Bisnis.com — Rupiah Melemah 8,4% Sepanjang 2026, BI Singgung Kondisi Global",
-     "url": "https://finansial.bisnis.com/read/20261119/11/2022820/rupiah-melemah-84-sepanjang-2026-bi-singgung-kondisi-global",
-     "date": "2026-11-19"
+     "title": "Investor Trust — FTSE Russell status retention cushions rupiah slide toward record lows amid hawkish Fed bets",
+     "url": "https://investortrust.id/market/122678/ftse-russell-status-retention-cushions-rupiah-slide-toward-record-lows-amid-hawkish-fed-bets",
+     "date": "2026-11-16"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 18275
   },
   "fertiliser": {
@@ -1995,58 +1988,58 @@
    "trend": "flat",
    "value": "US urea $657/t (9–13 Nov), +10% y/y",
    "value_num": 657,
-   "summary": "US urea $657 a tonne in mid-November, below its spring peak; Egyptian supply cut and Hormuz threats keep Watch",
-   "state": "US retail urea averaged $657 a tonne in the week of 9–13 Nov, slightly below mid-October and well under the $866 peak of late April, though 10% higher than a year earlier (DTN, 18 Nov). Egyptian granular urea export prices reached $535 a tonne after gas deliveries to producers were cut from 1 Nov, about 17% above September (UkrAgroConsult). DTN cites threats to shipping through the Strait of Hormuz, which carries Gulf nitrogen exports; searches on 28 Nov found no urea rise above 30% in three months and no export bans by several major exporters.",
-   "for_you": "Farmers buying nitrogen for spring planting face prices above last year's; higher fertiliser costs tend to feed into crop prices in the following season. Gulf-dependent importers in South Asia and Africa are most exposed to Hormuz disruption.",
-   "rubric_hit": "Impeded Gulf export route via Hormuz and Egyptian supply cut: Watch; urea below +60% in three months for Alert",
+   "summary": "US urea $657 a tonne in mid-November, slightly down on the month; Egyptian supply cut and Hormuz threats keep Watch",
+   "state": "US retail urea averaged $657 a tonne in the week of 9–13 Nov, about 2.5% lower than a month earlier but 10% higher than a year earlier, with anhydrous ammonia up 16% on the year (DTN, 18 Nov). DTN cites threats to shipping through the Strait of Hormuz, a route for Gulf nitrogen exports. Egyptian granular urea export prices reached $535 a tonne after gas deliveries to producers were cut from 1 Nov (UkrAgroConsult). Searches on 29 Nov found no urea rise above 30% in three months and no export bans by several major exporters.",
+   "for_you": "Fertiliser costs feed into farm input costs and, later, food prices. Farmers buying for spring and import-dependent countries are most exposed if Gulf shipping is disrupted further.",
+   "rubric_hit": "Hormuz shipping threats and Egyptian supply cut (Watch); urea not up >60% in 3 months and no multi-exporter bans (Alert not met)",
    "sources": [
     {
-     "title": "DTN — Retail fertilizer trends: major fertilizer prices edge mixed",
+     "title": "DTN — DTN Retail Fertilizer Trends",
      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/11/18/5-8-major-fertilizer-prices-edge",
      "date": "2026-11-18"
     },
     {
      "title": "UkrAgroConsult — Egyptian urea prices rise to $535 per ton amid gas supply restrictions",
      "url": "https://ukragroconsult.com/en/news/egyptian-urea-prices-rise-to-535-per-ton-amid-gas-supply-restrictions/",
-     "date": "2026-11-10"
+     "date": "2026-11-12"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-06T17:59:39Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "nuclear-plants": {
    "status": "amber",
    "trend": "flat",
    "value": "Zaporizhzhia 16th 2026 power loss (8 Nov)",
-   "summary": "Zaporizhzhia lost all off-site power for the 16th time in 2026 on 8 Nov; IAEA warns on Ukraine's winter grid",
-   "state": "Zaporizhzhia lost its 330kV Ferrosplavna-1 line at 02:36 on 8 Nov, its 16th complete loss of off-site power in 2026 and 27th since the war began, relying on diesel generators until the line was restored (Interfax-Ukraine). On 18 Nov IAEA Director General Rafael Grossi told the Board he was deeply concerned about Ukraine's grid as winter sets in, and that the plant depends on a single line while a ceasefire for repairs to the 750kV line is discussed (ANS). Searches on 28 Nov found no damage to safety-critical systems, INES level 2 event or radiological release.",
-   "for_you": "There is no radiological risk to the UK or Europe reported. In an emergency, follow official guidance from national authorities and the IAEA; FCDO travel advice covers Ukraine.",
-   "rubric_hit": "Plant lost all off-site power on 8 Nov and IAEA reports a deteriorating grid situation: Watch",
+   "summary": "Zaporizhzhia lost all off-site power for the 16th time in 2026 on 8 Nov; IAEA warns over Ukraine's winter grid",
+   "state": "Zaporizhzhia lost its 330kV Ferrosplavna-1 line at 02:36 on 8 Nov, its 16th complete loss of off-site power in 2026 and 27th since the war began, running on diesel generators until it was restored (Interfax-Ukraine). The IAEA said in mid-November that grid dips from Russian strikes started backup generators at Chornobyl, and Ukraine said substations linking Rivne and Khmelnytskyi were hit (Newsweek, 15 Nov). On 18 Nov Rafael Grossi told the IAEA Board he was deeply concerned about the grid as winter sets in (ANS). No damage to safety-critical systems or radiological release was found by 29 Nov.",
+   "for_you": "There is no radiological risk to the UK. Repeated loss of off-site power raises the chance of a safety incident at plants in Ukraine; the IAEA publishes regular updates.",
+   "rubric_hit": "Zaporizhzhia lost all off-site power on 8 Nov (Watch); no safety-system damage, INES 2+ event or release (Alert not met)",
    "sources": [
     {
-     "title": "Interfax-Ukraine — Zaporizhzhia NPP loses off-site power for 16th time in 2026",
+     "title": "Interfax-Ukraine — Zaporizhia NPP temporarily lost external power, grid connection restored – IAEA",
      "url": "https://en.interfax.com.ua/news/general/1233195.html",
      "date": "2026-11-09"
     },
     {
-     "title": "American Nuclear Society — IAEA, Grossi give updates on Ukraine, Iran, North Korea",
-     "url": "https://www.ans.org/news/2026-11-19/article-8592/iaea-grossi-give-updates-on-ukraine-iran-north-korea-nuclear-power-growth-projections/",
-     "date": "2026-11-19"
+     "title": "Newsweek — Nuclear safety warning as strikes cause Chernobyl power reductions",
+     "url": "https://newsweek.com/nuclear-safety-warning-as-strikes-cause-chernobyl-power-reductions-12717024",
+     "date": "2026-11-15"
     },
     {
-     "title": "APA — Grossi: nuclear safety risks at Zaporizhzhia may increase in winter",
-     "url": "https://en.apa.az/europe/grossi-nuclear-safety-risks-at-zaporizhzhia-npp-may-increase-in-winter-536163",
-     "date": "2026-11-15"
+     "title": "ANS — IAEA, Grossi give updates on Ukraine, Iran, North Korea",
+     "url": "https://www.ans.org/news/2026-11-19/article-8592/iaea-grossi-give-updates-on-ukraine-iran-north-korea-nuclear-power-growth-projections/",
+     "date": "2026-11-19"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": null
   },
   "hybrid-threats": {
@@ -2074,7 +2067,7 @@
      "date": "2026-11-28"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2101,7 +2094,7 @@
      "date": "2026-11-26"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2112,9 +2105,9 @@
    "trend": "flat",
    "value": "Ethiopia–Eritrea forces massed at border",
    "summary": "Ethiopia and Eritrea keep forces massed on their border after clashes around Badme; interstate war not confirmed",
-   "state": "Ethiopia and Eritrea massed forces along their border, heightening war fears, sources said on 18 Nov (Reuters via Korea Times). Critical Threats tracked reported fighting between Eritrean and Ethiopian forces around Badme from 9 Nov and Ethiopian drone strikes in the Irob district on 14–16 Nov, but recorded no Badme fighting after 15 Nov; many reports were unverified. Searches on 28 Nov found no confirmed direct war, so the Alert is unconfirmed and Watch holds.",
-   "for_you": "FCDO advises against all or all but essential travel to parts of northern Ethiopia and the Eritrean border. Civilians in Tigray and Afar are most exposed; border fighting tends to bring displacement and cut aid routes.",
-   "rubric_hit": "Watch: significant deterioration (Ethiopia–Eritrea forces massed, reported Badme clashes); new interstate war not confirmed",
+   "state": "Ethiopia and Eritrea massed forces along their border, heightening war fears, sources said on 18 Nov (Reuters via Korea Times). Critical Threats tracked fighting around Badme from 9 Nov involving Eritrean and Tigrayan forces against federal troops, suspected Ethiopian drone strikes in Irob on 14–16 Nov and a UN-led delegation's visit to Tigray from 17 Nov, but recorded no Badme fighting after 15 Nov; Eritrea denies its troops are in Ethiopia. Searches on 29 Nov found no confirmed interstate war, so the Alert is unconfirmed and Watch holds.",
+   "for_you": "People in Tigray and border areas face fighting, curfews and displacement, and a wider war could disrupt the Horn of Africa. The FCDO advises against travel to parts of northern Ethiopia; check its travel advice.",
+   "rubric_hit": "Watch: significant deterioration (Ethiopia–Eritrea massing, Badme clashes 9–15 Nov); new interstate war not confirmed",
    "sources": [
     {
      "title": "Korea Times (Reuters) — Ethiopia and Eritrea amass forces along border, heightening war fears, sources say",
@@ -2122,92 +2115,97 @@
      "date": "2026-11-18"
     },
     {
-     "title": "Critical Threats — Ethiopia War Security Review, 17 Nov 2026",
+     "title": "Critical Threats — Ethiopia War Security Review, 17 November 2026",
      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-17-2026",
      "date": "2026-11-17"
-    },
-    {
-     "title": "allAfrica — Ethiopia-Eritrea border clashes raise fears of regional war",
-     "url": "https://allafrica.com/stories/202611180081.html",
-     "date": "2026-11-18"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "cold-storms": {
    "status": "green",
    "trend": "flat",
-   "value": "No top-tier cold warnings (28 Nov)",
-   "summary": "No top-tier cold or winter-storm warning across a major region on 28 Nov; UK snow this month stayed at yellow",
-   "state": "The Met Office's yellow snow warning for southern Scotland and northern and central England on 17 Nov, alongside a UKHSA yellow cold-health alert, was the UK's main winter alert this month (Met Office, 16 Nov). Searches on 28 Nov found no top-tier cold or winter-storm warning across a major region in Europe, North America or Asia, and no cold-related power or gas outages, so Normal holds.",
-   "for_you": "No major cold wave is under way. Met Office warnings and UKHSA cold-health alerts are the official guides as winter begins; older people and those with heart or lung conditions are most exposed to cold.",
-   "rubric_hit": "Normal: no top-tier cold or winter-storm warning across a major region found on 28 Nov",
+   "value": "No top-tier cold warnings (29 Nov)",
+   "summary": "No top-tier cold or winter-storm warning across a major region on 29 Nov; northern China's cold wave has passed",
+   "state": "A cold wave brought temperature drops of up to 17°C, blizzards and road closures to northern China on 15–19 Nov (The Watchers). Searches on 29 Nov found no current top-tier cold or winter-storm warning across a major region in Europe, North America or Asia, and no cold-related power or gas outages, so Normal holds.",
+   "for_you": "Little direct exposure now. In the UK, check Met Office warnings and UKHSA cold-health alerts as winter begins, especially for older people and those with heart or lung conditions.",
+   "rubric_hit": "Normal: no major cold wave or winter storm affecting large populations; no top-tier warnings found on 29 Nov",
    "sources": [
     {
-     "title": "Met Office — Snow warning in force as unsettled weather continues",
-     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/snow-warning-in-force-as-unsettled-weather-continues-",
+     "title": "The Watchers — Cold wave brings 17°C temperature drops, blizzards and road closures to northern China",
+     "url": "https://watchers.news/2026/11/16/cold-wave-temperature-drops-blizzards-northern-china-november-2026/",
      "date": "2026-11-16"
+    },
+    {
+     "title": "Met Office — UK weather warnings",
+     "url": "https://metoffice.gov.uk/mobile/warnings/WL",
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": null
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 0
   },
   "respiratory": {
    "status": "amber",
    "trend": "up",
    "value": "England flu admissions up ~80% (16–22 Nov)",
    "summary": "Early flu seasons in the US and England; England's flu admissions rose almost 80% in the week to 22 Nov",
-   "state": "UKHSA's 26 Nov update shows flu hospital admissions in England at 8.98 per 100,000 in 16–22 Nov, up from 5.03, with positivity at 17.8% and flu now at moderate levels (UKHSA). CDC reported 9,584 US flu admissions in the week to 7 Nov, mostly A(H1N1), and rated severity low for all ages (CDC). Searches on 28 Nov found no new WHO variant designation and no health systems reported as strained, so Watch holds.",
-   "for_you": "Older people, young children, pregnant women and those with long-term conditions are most exposed. The NHS sets out who is eligible for a free flu vaccine this winter.",
-   "rubric_hit": "Watch: unusually early flu seasons (England admissions 8.98/100k in 16–22 Nov, UKHSA); no variant of concern",
+   "state": "UKHSA's 26 Nov report shows flu hospital admissions in England at 8.98 per 100,000 in 16–22 Nov, up from 5.03, with positivity at 17.8% and flu at moderate levels (UKHSA). CDC reported 9,584 US flu admissions in the week to 7 Nov, about seven times the same week last season, mostly A(H1N1), and rated severity low (Becker's, 16 Nov). Searches on 29 Nov found no new WHO variant designation and no health systems reported as strained, so Watch holds.",
+   "for_you": "Flu is rising early in England. The NHS offers free flu vaccination to eligible groups; follow NHS advice on staying at home when unwell.",
+   "rubric_hit": "Watch: flu season unusually early (England admissions 8.98/100k, 16–22 Nov); no WHO variant of concern",
    "sources": [
     {
-     "title": "UKHSA — Latest UKHSA weekly winter virus surveillance data",
-     "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+     "title": "UKHSA — National flu and COVID-19 surveillance report, week 48 (data to 22 November 2026)",
+     "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-48-report-data-to-week-47-data-up-to-22-november-2026",
      "date": "2026-11-26"
     },
     {
-     "title": "CDC — Weekly US influenza surveillance report, week 44, ending 7 November 2026",
-     "url": "https://www.cdc.gov/fluview/surveillance/2026-week-44.html",
-     "date": "2026-11-13"
+     "title": "Becker's Hospital Review — Flu admissions running more than 7x higher than last year",
+     "url": "https://www.beckershospitalreview.com/quality/flu-admissions-running-more-than-7x-higher-than-last-year-8-notes-for-clinical-leaders/",
+     "date": "2026-11-16"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
-   "basis": "published",
-   "basis_detail": "WHO variant designations and surveillance",
-   "assessed_at": "2026-11-28T17:52:35Z",
-   "value_num": 9584
+   "basis": "judged",
+   "basis_detail": "",
+   "assessed_at": "2026-11-29T17:51:23Z",
+   "value_num": 8.98
   },
   "medicine-shortages": {
    "status": "amber",
    "trend": "flat",
    "value": "US 225 active shortages; chemo drugs short",
-   "value_num": 6.4,
-   "summary": "US counts 225 active drug shortages with chemotherapy shortages rising; no widespread rationing reported",
-   "state": "ASHP counted 225 active US drug shortages in the third quarter, with chemotherapy shortages rising after flooding at a Pfizer plant in India that may disrupt supply into 2028; cytarabine and irinotecan injections were added to its list on 7 and 12 Oct (Becker's Hospital Review, 26 Oct). Searches on 28 Nov found no widespread rationing or cancelled treatment across major health systems, so Watch holds.",
-   "for_you": "Cancer patients on affected chemotherapy drugs are most exposed to delays or changed regimens. Hospitals and pharmacists manage substitutions; the NHS and FDA list current shortages.",
-   "rubric_hit": "Watch held: essential chemotherapy drugs in shortage (225 active US shortages, ASHP Q3); no widespread rationing",
+   "value_num": 225,
+   "summary": "US counts 225 active drug shortages, with chemotherapy shortages likely to last into 2028; no widespread rationing",
+   "state": "ASHP counted 225 active US drug shortages in the third quarter, and links shortages of cytarabine, irinotecan and bleomycin injections to the July flooding of a Pfizer–Zydus plant in Ahmedabad, India; Pfizer's best case is new supply from mid-to-late 2028 (CancerNetwork, 2 Nov). Searches on 29 Nov found no widespread rationing or cancelled treatment across major health systems, so Watch holds.",
+   "for_you": "Patients on affected cancer drugs should speak to their care team about supply. In the UK, pharmacists follow NHS and MHRA guidance on any Serious Shortage Protocol.",
+   "rubric_hit": "Watch: essential medicine shortage across systems (US chemotherapy drugs; 225 active shortages, Q3)",
    "sources": [
     {
-     "title": "Becker's Hospital Review — The 2026 chemo shortage: a timeline",
-     "url": "https://www.beckershospitalreview.com/pharmacy/the-2026-chemo-shortage-a-timeline/",
-     "date": "2026-10-26"
+     "title": "CancerNetwork — Flood-damaged plant may prolong US chemotherapy shortages to 2028",
+     "url": "https://www.cancernetwork.com/view/flood-damaged-plant-may-prolong-us-chemotherapy-shortages-to-2028",
+     "date": "2026-11-02"
+    },
+    {
+     "title": "FDA — Drug shortages: additional news and information",
+     "url": "https://www.fda.gov/drugs/drug-shortages/drug-shortages-additional-news-and-information",
+     "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "exploited-vulns": {
    "status": "amber",
@@ -2225,7 +2223,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-25T23:42:00Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=18.00",
@@ -2234,55 +2232,55 @@
   "aid-funding": {
    "status": "amber",
    "trend": "flat",
-   "value": "WFP 2027 appeal $12.1bn for 91m people",
-   "value_num": 23,
-   "summary": "WFP seeks $12.1bn to help 91 million people in 2027 amid constrained funding; ration cuts continue",
-   "state": "WFP's 2027 Global Outlook, issued on 20 Nov, seeks $12.1 billion to assist 91 million people and says constrained funding is forcing hard choices. WFP said on 19 Oct that funding cuts meant about half a million people in Gaza would lose assistance and rations were halved to one parcel. Major ration cuts meet Watch; searches on 28 Nov found no large-scale suspension of food or health aid in a famine-risk country.",
-   "for_you": "People relying on food aid in Gaza, Sudan and other crisis areas are most exposed. Ration cuts tend to show up in rising malnutrition months later.",
-   "rubric_hit": "Watch: major ration cuts announced (WFP Gaza caseload cut by about 500,000); no large-scale aid suspension found",
+   "value": "Sudan plan 47% funded; Gaza rations halved",
+   "value_num": 47,
+   "summary": "Sudan's 2026 aid plan is about 47% funded and WFP has halved Gaza rations; WFP seeks $12.1bn for 2027",
+   "state": "UNHCR and IOM said on 6 Nov that Sudan's $2.9 billion 2026 response plan had received about 47% of its funding and that shelter aid could reach only 10% of those in need. WFP said on 19 Oct that funding cuts reduced Gaza food aid by about a third, to 1.1 million people, with one parcel instead of two. Its 2027 Global Outlook, issued on 20 Nov, seeks $12.1 billion for 91 million people. Major ration cuts keep Watch; searches on 29 Nov found no large-scale suspension of food or health aid in a famine-risk country.",
+   "for_you": "Funding gaps fall hardest on refugees and displaced families in Sudan, Gaza and other crises, where rations and shelter are being cut. OCHA's Financial Tracking Service and agency appeals are the official record of what is funded.",
+   "rubric_hit": "Watch: major ration cuts announced (WFP Gaza aid down a third, 19 Oct); Sudan plan ~47% funded; no large-scale suspension",
    "sources": [
-    {
-     "title": "WFP — WFP Global Outlook 2027",
-     "url": "https://www.wfp.org/publications/wfp-global-outlook",
-     "date": "2026-11-20"
-    },
     {
      "title": "WFP — Funding cuts force WFP to drastically reduce lifesaving assistance in Gaza",
      "url": "https://www.wfp.org/news/funding-cuts-force-wfp-drastically-reduce-lifesaving-assistance-gaza",
      "date": "2026-10-19"
+    },
+    {
+     "title": "Africa.com (APO/UNHCR) — UNHCR and IOM warn millions in Sudan risk losing emergency shelter as funding runs out",
+     "url": "https://africa.com/apo/united-nations-high-commissioner-for-refugees-unhcr-and-international-organization-for-migration-iom-warn-millions-in-sudan-risk-losing-emergency-shelter-as-funding-runs-out",
+     "date": "2026-11-06"
+    },
+    {
+     "title": "WFP — WFP 2027 Global Outlook",
+     "url": "https://www.wfp.org/publications/wfp-global-outlook",
+     "date": "2026-11-20"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-11-28T17:52:35Z"
+   "assessed_at": "2026-11-29T17:51:23Z"
   },
   "uk-supply-margins": {
    "status": "green",
    "trend": "flat",
    "value": "No notice found; 5.9 GW winter margin",
    "summary": "No Electricity Margin Notice or Gas Margins Notice found for late November; NESO expects a secure winter",
-   "state": "NESO's winter outlook of 23 Oct expects British electricity supplies to remain secure this winter, with a forecast surplus of 5.9 GW, a 9.5% buffer over peak demand, while noting there may be periods of tighter margins (NESO). Drax's analysis described the margins as adequate but lower than last winter. Searches on 28 Nov found no Electricity Margin Notice, capacity market notice or Gas Margins Notice issued in November, so the signal stays Normal.",
-   "for_you": "No action is needed by households. Electricity Margin Notices, if issued, are routine operational tools and do not mean power cuts; NESO publishes updates on system conditions.",
-   "rubric_hit": "NESO reports adequate margins (5.9 GW surplus); no margin or deficit notices found",
+   "state": "NESO's winter outlook of 23 Oct expects British electricity supplies to remain secure this winter, with forecast spare capacity of 5.9 GW, about 9.5% above peak demand, while noting cold spells can tighten margins and prompt routine notices (NESO). Searches on 29 Nov found no Electricity Margin Notice, capacity market notice or Gas Margins Notice issued in November, so the signal stays Normal.",
+   "for_you": "No action needed. NESO says margin notices, if issued in cold spells, are routine operational tools and do not by themselves signal a risk to supplies.",
+   "rubric_hit": "No NESO or National Gas margin notice issued; NESO reports adequate margins (Normal)",
    "sources": [
     {
-     "title": "NESO — British electricity supplies secure this winter despite global instability",
-     "url": "https://www.neso.energy/british-electricity-supplies-secure-winter-despite-global-instability-1",
-     "date": "2026-10-23"
-    },
-    {
-     "title": "Drax — NESO forecasts adequate but lower supply margins this winter",
-     "url": "https://energy.drax.com/intelligence/neso-winter-outlook-report-2026-2027/",
+     "title": "NESO — Britain's electricity supplies expected to remain secure this winter",
+     "url": "https://www.neso.energy/news/britains-electricity-supplies-expected-remain-secure-winter",
      "date": "2026-10-23"
     }
    ],
-   "checked_at": "2026-11-28T17:52:35Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "published",
    "basis_detail": "NESO and National Gas system notices",
-   "assessed_at": "2026-11-28T17:52:35Z",
+   "assessed_at": "2026-11-29T17:51:23Z",
    "value_num": 5.9
   },
   "uk-floods": {
@@ -2301,15 +2299,15 @@
      "date": "2026-11-29"
     }
    ],
-   "checked_at": "2026-11-29T11:42:04Z",
+   "checked_at": "2026-11-29T17:51:23Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
    "assessed_at": "2026-11-29T05:46:31Z"
   }
  },
- "headline": "The US–Iran war and its Hormuz blockade, Russia's strikes on Ukraine and DR Congo's Ebola epidemic remain at Alert on 29 Nov; no new escalation found since the morning run. Yellow rain warnings cover much of Britain.",
- "generated_at": "2026-11-29T11:42:04Z",
+ "headline": "The US–Iran war keeps Hormuz under blockade and Gulf energy prices high, Russia's strikes on Ukraine's energy grid continue, and DR Congo's Ebola epidemic passes 12,000 cases; little changed across the board on 29 Nov.",
+ "generated_at": "2026-11-29T17:51:23Z",
  "world": {
   "score": 41,
   "band": "Strained",
