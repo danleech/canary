@@ -1,17 +1,17 @@
 # Gulf / US–Iran war — ALERT (stable)
-id gulf-iran · Armed Conflict · horizon acute · checked 2026-11-29T17:51Z · text written 2026-11-29T05:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-11-30T07:51Z
+id gulf-iran · Armed Conflict · horizon acute · checked 2026-11-29T23:43Z · at this level since 2026-11-01T17:51Z · stale after 2026-11-30T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
-Value: US disables blockade runner 27 Nov
-Rated on: Attacks on Gulf states and shipping; Hormuz blockade = Alert
+Value: Iran threatens to break US blockade 29 Nov
+Rated on: Active US–Iran hostilities and attacks on Gulf shipping = Alert
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-US disables a blockade runner on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov
+Iranian commanders say on 29 Nov force to break the US blockade is being weighed; rial passes 3m per dollar
 
-Why it's at this level: US Central Command said on 27 Nov it disabled the Palau-flagged Pacific Archer in the Gulf of Oman as it tried to run the US blockade of Iran (ABC News). Kuwait's defence ministry says an Iranian drone killed two Italian technicians at a Kuwaiti site on 26 Nov; Iran denies launching it (CNN). Iraq closed two border crossings with Iran on 26 Nov. Active strikes on Gulf states and shipping keep the Alert.
+Why it's at this level: An Iranian army deputy commander said on 29 Nov military options to break the US blockade were under consideration, and the navy chief said Hormuz stays closed; US Central Command said on 28 Nov that US forces and partners control the strait (HNGN). The rial passed 3 million per dollar on 29 Nov. The US disabled the Pacific Archer on 27 Nov, and Iran widened Gulf attacks after US strikes on 17 Nov (CNN). Active hostilities keep the Alert.
 
-What this means for you: Check FCDO travel advice for Gulf states, which may change at short notice, and register with your embassy if living in the region.
+What this means for you: Travellers to the Gulf should follow FCDO travel advice for Iran, Iraq, Kuwait and neighbouring states. Energy importers and shipping remain exposed to further disruption.
 
 Why it matters: Direct hostilities between Iran and the US or Israel threaten Gulf energy infrastructure, the Strait of Hormuz and the wider region.
 What moves it: Strikes and retaliation, attacks on shipping and Gulf states, mediation and ceasefire talks, US force posture.
@@ -19,5 +19,5 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- ABC News — Iran live updates (2026-11-28) https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648
-- CNN — Two Italians killed in alleged Iranian drone attack on Kuwait (2026-11-26) https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl
+- HNGN — Iran weighs force to break blockade, rial hits record low (2026-11-29) https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm
+- CNN — Iran widens Gulf attacks after US strikes missile launch site (2026-11-17) https://www.cnn.com/2026/11/17/politics/us-iran-self-defense-strikes

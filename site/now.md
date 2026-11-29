@@ -1,13 +1,13 @@
 # Canary — world risk status
-as_of 2026-11-29T17:51Z · next run ~23:40 UK · stale after 2026-11-30T07:51Z (36h for daily-tier signals)
+as_of 2026-11-29T23:43Z · next run ~05:40 UK · stale after 2026-11-30T13:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 41/100 (Strained) · 14 Alert · 47 Watch · 28 Normal
-Headline: The US–Iran war keeps Hormuz under blockade and Gulf energy prices high, Russia's strikes on Ukraine's energy grid continue, and DR Congo's Ebola epidemic passes 12,000 cases; little changed across the board on 29 Nov.
+Headline: Iran says on 29 Nov it is weighing force to break the US blockade as Hormuz stays shut; Russia–Ukraine strikes, Ebola in DR Congo and Gulf energy disruption remain the main alerts.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, stable]: US disables a blockade runner in the Gulf of Oman on 27 Nov; Kuwait blames an Iranian drone for killing two Italians on 26 Nov. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
+- US–Iran war and Gulf energy shock [ALERT, stable]: Iran says on 29 Nov it is weighing force to break the US blockade; the US disabled a blockade runner in the Gulf of Oman on 27 Nov. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
 - Russia–Ukraine war and NATO's flank [ALERT, stable]: Russian attacks killed at least 10 civilians and hit energy sites on 28 Nov; a drone entered Latvian airspace on 27 Nov. → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.46 for Aug–Oct; global temperature 2.21°C above pre-industrial on 22 Nov, a record for the date; CO₂ growth 3.24 ppm a year. → alert: enso, global-temp, co2; watch: drought, famine
 - Ebola outbreak, DR Congo [ALERT, worsening]: WHO reports over 12,000 Ebola cases and 5,900 deaths in DR Congo as of 24 Nov; Kenya and Nigeria report imported cases. → alert: ebola; watch: who-emergencies
@@ -21,7 +21,6 @@ Headline: The US–Iran war keeps Hormuz under blockade and Gulf energy prices h
 
 ## Changed in last 24h
 - UK weather warnings [uk-weather]: NORMAL→WATCH — Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber (2026-11-29T05:46Z)
-- Atmospheric CO₂ [co2]: WATCH→ALERT — CO₂ 430.07 ppm at Mauna Loa in the week of 22 Nov, up 3.24 ppm on a year, above the 3.0 ppm Alert line (2026-11-28T17:52Z)
 
 ## Emerging (outside the catalogue; provisional)
 - Cuba humanitarian strain under US fuel blockade [WATCH]: WHO chief Tedros urged the US on 24–25 Nov to lift its fuel blockade on Cuba; long daily power outages continue
@@ -30,7 +29,7 @@ Headline: The US–Iran war keeps Hormuz under blockade and Gulf energy prices h
 equity-stress, bond-volatility, gold, crypto, funding-stress, private-credit, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, other-conflicts, drought, sea-ice, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, outages, cables-gnss, semiconductors, ai-governance, exploited-vulns, famine, civil-unrest, aid-funding, uk-rates, gilts, uk-weather, nhs-pressure
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-11-28; number = % of past weeks less negative): gloomier: tech (89); brighter: energy (11), disasters (2), health (2); typical: economy, conflict, trade, climate, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-11-29; number = % of past weeks less negative): gloomier: tech (88); brighter: energy (14), disasters (3), health (0); typical: economy, conflict, trade, climate, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-10), GBR 98.9 (2026-10), USA 96.0 (2026-10), EA20 97.9 (2026-10), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
 Uncertainty: US policy uncertainty 0.7× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) higher than 88% of the past year
 

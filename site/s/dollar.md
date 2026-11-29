@@ -1,10 +1,10 @@
 # US dollar — NORMAL (stable)
-id dollar · Markets · horizon acute · checked 2026-11-29T17:51Z · text written 2026-11-29T05:46Z · at this level since 2026-11-25T05:56Z · stale after 2026-11-30T07:51Z
+id dollar · Markets · horizon acute · checked 2026-11-29T23:43Z · text written 2026-11-29T05:46Z · at this level since 2026-11-25T05:56Z · stale after 2026-11-30T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/dollar
 
-Value: DXY 104.0, 3m +4.6%
-Rated on: DXY 3m move 4.63% below the 5% Watch line
-Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 4.63). Anyone can reproduce it from the public metrics file.
+Value: DXY 104.1, 3m +4.4%
+Rated on: DXY 3m move 4.4% below the 5% Watch line
+Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 4.40). Anyone can reproduce it from the public metrics file.
 
 Dollar index near 104.0 at the 27 Nov close, 4.6% higher over three months and inside the 5% line
 
