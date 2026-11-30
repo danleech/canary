@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-11-30T17:54Z · next run ~23:40 UK · stale after 2026-12-01T07:54Z (36h for daily-tier signals)
+as_of 2026-11-30T23:43Z · next run ~05:40 UK · stale after 2026-12-01T13:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 13 follow a published figure, 49 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -8,13 +8,13 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
 | eu-gas | ALERT | stable | measured | €85/MWh | European gas near €84.9/MWh at the 27 Nov close, above the €70 Alert line and 22% higher over three months |
-| chokepoints | ALERT | stable | judged | Hormuz under blockade; Red Sea disrupted | US destroys an Iranian mine-laying drone in Hormuz on 29 Nov; armed men seize a cargo ship in the Gulf of Aden on 28 Nov |
+| chokepoints | ALERT | stable | judged | Hormuz under blockade; Red Sea disrupted | UKMTO reports a tanker hit by a projectile off Khasab on 27 Nov; US says main Hormuz routes clear |
 | freight | ALERT | improving | published | WCI $4,032/FEU (26 Nov), −3% w/w | Drewry container index $4,032 per 40ft on 26 Nov, just above the $4,000 Alert line; next assessment 3 Dec |
 | russia-ukraine | ALERT | stable | judged | 3,500+ strikes in week to 29 Nov | Zelensky says Russia used over 1,960 drones and 1,600 glide bombs in the week to 29 Nov; substations hit in five regions |
-| middle-east | ALERT | stable | judged | Saudi–Houthi strikes; Gaza strike 27 Nov | Saudi-led coalition strikes Sanaa on 28 Nov, wounding 15 per the Houthis; Israeli strike kills two MSF guards in Gaza |
+| middle-east | ALERT | stable | judged | Saudi–Houthi strikes; Gaza deaths 30 Nov | Coalition says it hit 41 Houthi targets by 30 Nov as Houthis set ceasefire terms; Israeli fire kills 3 in Gaza |
 | sudan | ALERT | stable | judged | 14 killed in Kordofan drone strikes 29 Nov | Drone strikes kill 14 civilians in West Kordofan on 29 Nov and 11 on 26 Nov; RSF pushes on Blue Nile capital Al-Damazin |
 | myanmar | ALERT | worsening | judged | 70+ killed in airstrikes 26–28 Nov | Military airstrikes kill over 70 people in Magway, Shan and Rakhine on 26–28 Nov, opposition groups and rescuers say |
-| gulf-iran | ALERT | stable | judged | US hits Iranian mine-laying drone 29 Nov | US says it destroyed an IRGC drone trying to lay mines in Hormuz on 29 Nov; Iran says restrictions stay |
+| gulf-iran | ALERT | stable | judged | US hits Iranian mine-laying drone 29 Nov | Iran's navy says it has plans to break the US blockade on 30 Nov; Trump says Israel should not strike Iran for now |
 | global-temp | ALERT (c) | worsening | measured | +2.18°C vs pre-industrial (24 Nov) | Global temperature 2.18°C above pre-industrial on 24 Nov, a record for the date and above the 1.6°C Alert line |
 | co2 | ALERT (c) | worsening | measured | 430.22 ppm, +3.39/yr (22 Nov) | CO₂ 430.22 ppm at Mauna Loa in the week of 22 Nov, up 3.39 ppm on a year, above the 3.0 ppm Alert line |
 | enso | ALERT (s) | worsening | measured | ONI +2.46 (El Niño) | Very strong El Niño: Oceanic Niño Index +2.46°C for Aug–Oct; next value due early December |
@@ -22,17 +22,17 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cholera-dengue | ALERT | stable | judged | 2,953 cholera deaths in 2026 (24 Nov) | Cholera killed 2,953 people worldwide in 2026 to 24 Nov, over 1,300 in DR Congo; conflict hampers response |
 | uk-energy-cap | ALERT | worsening | published | Ofgem: cap up 26% from 1 Jan 2027 | Ofgem confirmed on 25 Nov that typical household energy prices under the cap will rise 26% from 1 January |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 30 Nov |
-| equity-stress | WATCH | improving | measured | VIX 22.3, S&P -6.1% | VIX 23.8 at the 27 Nov close, 11% lower on the week; S&P 500 6.7% below its 52-week high |
-| bond-volatility | WATCH | improving | measured | MOVE 95, 10y 4.97% | Treasury volatility index MOVE near 95 at the 27 Nov close, below the 100 line; US 10-year yield 4.94% |
-| gold | WATCH | stable | measured | $3,659, 3m -16.8% | Gold near $3,680 on 30 Nov, 0.8% higher on the week but 16.3% lower over three months |
-| crypto | WATCH | stable | measured | BTC $58,967, -32% from high | Bitcoin near $60,000 on 30 Nov, 31% below its 52-week high and 20% lower over a month |
+| equity-stress | WATCH | improving | measured | VIX 22.0, S&P -6.1% | VIX 23.8 at the 27 Nov close, 11% lower on the week; S&P 500 6.7% below its 52-week high |
+| bond-volatility | WATCH | improving | measured | MOVE 94, 10y 4.92% | Treasury volatility index MOVE near 95 at the 27 Nov close, below the 100 line; US 10-year yield 4.94% |
+| gold | WATCH | stable | measured | $3,654, 3m -16.9% | Gold near $3,680 on 30 Nov, 0.8% higher on the week but 16.3% lower over three months |
+| crypto | WATCH | stable | measured | BTC $59,670, -31% from high | Bitcoin near $60,000 on 30 Nov, 31% below its 52-week high and 20% lower over a month |
 | funding-stress | WATCH | worsening | measured | SOFR–IORB +8bp, repo $22.8bn | Fed overnight repo operations at $22.8bn on 27 Nov, above the $15bn Watch line; SOFR 5bp over IORB |
 | private-credit | WATCH | stable | judged | Nontraded BDC Q3 requests 9.8% vs 5% caps | Nontraded BDC redemption requests remain near double their usual 5% quarterly caps; no wave of simultaneous gates found |
 | us-inflation | WATCH | worsening | measured | CPI ~4.1% y/y (Oct); rising 3 months | US CPI inflation about 4.1% in October, up from 4.0% and rising for three months, inside the 3.0–4.5% Watch band |
 | china-economy | WATCH | stable | judged | Factory PMI 49.4 (Nov); property inv. −21.6% | China's official factory PMI edged up to 49.4 in November, a second month of contraction; property investment down 21.6% |
 | central-banks | WATCH | stable | judged | Fed and BoJ rises expected in December | BoJ's Ueda signalled a rate rise for 17–18 Dec on 30 Nov; Fed minutes show nearly all officials expect a December rise |
 | sovereign-debt | WATCH | improving | judged | France–Bund 145bp (27 Nov); S&P outlook neg. | S&P kept France at A+ but cut its outlook to negative on 27 Nov; France–Bund spread eased to about 145bp |
-| oil | WATCH | stable | measured | $88.9, 1m -24% | Brent near $91.9 on 30 Nov, 2.8% higher on the week; US says it destroyed an Iranian mine-laying drone in Hormuz |
+| oil | WATCH | stable | measured | $88.0, 1m -25% | Brent near $91.9 on 30 Nov, 2.8% higher on the week; US says it destroyed an Iranian mine-laying drone in Hormuz |
 | food-prices | WATCH | stable | published | FAO index 133.9 (Oct), +5.9% y/y | FAO food price index 133.9 in October, below the 135 Alert line but 5.9% up on a year; November figure due 4 Dec |
 | critical-minerals | WATCH | stable | judged | China licensing on 7 rare earths; pauses vary | China keeps licensing on seven rare earths; its US gallium ban pause ran to 27 Nov and no extension was found |
 | fertiliser | WATCH | stable | judged | US urea $657/t (9–13 Nov), +10% y/y | US urea $657 a tonne in mid-November, slightly down on the month; Hormuz shipping threats keep Watch |
@@ -61,7 +61,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cables-gnss | WATCH | stable | judged | SMW5 cable fault off Pakistan since 18 Nov | A submarine cable fault 11km off Pakistan has slowed internet since 18 Nov; no cause given, no sabotage confirmed |
 | semiconductors | WATCH | stable | judged | TSMC halts some China orders at 16nm and below | New US rules from 19 Nov led TSMC to halt some Chinese orders at 16nm and below pending licences; output unaffected |
 | ai-governance | WATCH | stable | judged | EU Commission confirms AI-driven cyberattack | The European Commission confirmed on 19 Nov an AI-assisted cyber campaign that took some internal systems offline |
-| exploited-vulns | WATCH | worsening | measured | 16 KEV adds (7d), 42 (30d) | CISA added 16 known-exploited vulnerabilities in the seven days to 27 Nov, above the 11-a-week Watch line |
+| exploited-vulns | WATCH | worsening | measured | 18 KEV adds (7d), 44 (30d) | CISA added 16 known-exploited vulnerabilities in the seven days to 27 Nov, above the 11-a-week Watch line |
 | famine | WATCH | stable | judged | Famine risk in Darfur, Kordofan; none new | UN and 20+ governments warn of rising famine risk in Sudan; no area newly classified as Famine as of 30 Nov |
 | civil-unrest | WATCH | stable | judged | Albania clashes 28 Nov; Bangladesh unrest | Police and protesters clash in Tirana on 28 Nov, 35 injured; Bangladesh deploys border guards amid Awami League protests |
 | aid-funding | WATCH | stable | judged | WFP halves Gaza parcels; Sudan plan short | WFP cut Gaza food aid by a third and halved parcels over funding gaps; Sudan's $2.87bn plan remains severely short |
@@ -71,10 +71,10 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nhs-pressure | WATCH | worsening | published | Flu moderate and rising; admissions 8.98/100k | UKHSA says flu in England is moderate and rising, with hospital admissions almost doubling in the week to 22 Nov |
 | ftse | NORMAL | stable | measured | 10,695, -2.0% from high | FTSE 100 near 10,699 at the 27 Nov close, 2.1% higher on the week and 1.9% below its 52-week high |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.68% | US high-yield spreads 3.77% on 26 Nov, a one-year high and 63bp wider on the month; inside the 4% line |
-| dollar | NORMAL | stable | measured | DXY 104.5, 3m +4.9% | Dollar index near 104.1 on 30 Nov, 4.5% higher over three months and inside the 5% line |
+| dollar | NORMAL | stable | measured | DXY 104.4, 3m +4.8% | Dollar index near 104.1 on 30 Nov, 4.5% higher over three months and inside the 5% line |
 | banking-stress | NORMAL | worsening | measured | STLFSI -0.07, CISS 0.04 | Stress gauges below Watch lines: St Louis Fed index -0.07 in the week to 20 Nov, ECB indicator 0.038 on 25 Nov |
-| yen-carry | NORMAL | stable | measured | ¥159.7/$, 1w +0.5% | Yen near ¥159.5 per dollar on 30 Nov, little changed on the week and 1.1% weaker on the month |
-| us-recession | NORMAL | stable | measured | Sahm 0.00, 10y–2y +0.25 | Sahm recession indicator 0.00 for October; yield curve +0.25 on 27 Nov; jobless claims 189,000 |
+| yen-carry | NORMAL | stable | measured | ¥159.6/$, 1w +0.4% | Yen near ¥159.5 per dollar on 30 Nov, little changed on the week and 1.1% weaker on the month |
+| us-recession | NORMAL | stable | measured | Sahm 0.00, 10y–2y +0.19 | Sahm recession indicator 0.00 for October; yield curve +0.25 on 27 Nov; jobless claims 189,000 |
 | euro-growth | NORMAL | stable | published | Flash composite PMI 51.7 (Nov); Q3 GDP +0.4% | Euro-area flash composite PMI held at 51.7 in November and Q3 GDP grew 0.4%; Germany strong, France contracting |
 | global-pmi | NORMAL | stable | published | Global composite 53.2 (Oct), down from 54.3 | J.P.Morgan Global Composite PMI was 53.2 in October, down from 54.3 but well above the 51 Watch line |
 | jobless-claims | NORMAL | stable | measured | 189k; 4wk avg 196,000, +0.4% vs low | US initial jobless claims 189,000 in the week to 21 Nov; 4-week average 196,000, near its 52-week low |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | displacement | NORMAL | stable | judged | No UN-confirmed event over 500k/month | IOM counts Sudan's displaced up under 1% in October; Yemen's 300,000 fled over two months; no event over 500,000/month |
 | uk-disruption | NORMAL | stable | judged | No national strike; Tube strikes 17–19 Dec | RMT Tube driver strikes are due from 17 and 19 Dec, with more in January and February; no national-scale strike found |
 | uk-supply-margins | NORMAL | stable | published | No notice found; 5.9 GW winter margin | No Electricity Margin Notice or Gas Margins Notice found for late November; NESO expects a secure winter |
-| uk-floods | NORMAL | stable | measured | 0 severe, 2 flood warnings | No Environment Agency flood warnings in England on 30 Nov; four lower-level flood alerts |
+| uk-floods | NORMAL | stable | measured | 0 severe, 1 flood warnings | No Environment Agency flood warnings in England on 30 Nov; four lower-level flood alerts |
