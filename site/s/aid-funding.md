@@ -1,16 +1,16 @@
 # Humanitarian funding gap — WATCH (stable)
-id aid-funding · Humanitarian · horizon acute · checked 2026-11-29T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-01T05:51Z
+id aid-funding · Humanitarian · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-02T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/aid-funding
 
-Value: Sudan plan 47% funded; Gaza rations halved
-Rated on: Watch: major ration cuts announced (WFP Gaza aid down a third, 19 Oct); Sudan plan ~47% funded; no large-scale suspension
-Basis: judged — The AI assessor's reading of 3 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: WFP halves Gaza parcels; Sudan plan short
+Rated on: Watch: major ration cuts — WFP halved Gaza parcels and cut recipients by 500,000 (19 Oct); no large-scale aid suspension (Alert)
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Sudan's 2026 aid plan is about 47% funded and WFP has halved Gaza rations; WFP seeks $12.1bn for 2027
+WFP cut Gaza food aid by a third and halved parcels over funding gaps; Sudan's $2.87bn plan remains severely short
 
-Why it's at this level: UNHCR and IOM said on 6 Nov that Sudan's $2.9 billion 2026 response plan had received about 47% of its funding and that shelter aid could reach only 10% of those in need. WFP said on 19 Oct that funding cuts reduced Gaza food aid by about a third, to 1.1 million people, with one parcel instead of two. Its 2027 Global Outlook, issued on 20 Nov, seeks $12.1 billion for 91 million people. Major ration cuts keep Watch; searches on 29 Nov found no large-scale suspension of food or health aid in a famine-risk country.
+Why it's at this level: WFP said on 19 Oct that Palestine operations had received less than half their usual funding, cutting Gaza monthly recipients from 1.6 million to 1.1 million and halving parcels to one per family; it seeks $450 million for October–March (WFP). A report carried on 24 Nov said Sudan's $2.87 billion 2026 response plan remains severely underfunded, with UNICEF 63% short of its requirement by 31 Jul (allAfrica). Major ration cuts keep Watch; searches on 30 Nov found no large-scale suspension of food or health aid in a famine-risk country.
 
-What this means for you: Funding gaps fall hardest on refugees and displaced families in Sudan, Gaza and other crises, where rations and shelter are being cut. OCHA's Financial Tracking Service and agency appeals are the official record of what is funded.
+What this means for you: No direct effect on most readers. OCHA's Financial Tracking Service and WFP publish official funding figures for each appeal.
 
 Why it matters: When appeals go unfunded, food aid and health services are cut first; funding gaps lead famine and displacement by months.
 What moves it: Donor budgets and aid cuts, new crises competing for funds, access constraints.
@@ -19,5 +19,4 @@ Rubric — Alert: Pipeline breaks forcing large-scale suspension of food or heal
 
 Sources:
 - WFP — Funding cuts force WFP to drastically reduce lifesaving assistance in Gaza (2026-10-19) https://www.wfp.org/news/funding-cuts-force-wfp-drastically-reduce-lifesaving-assistance-gaza
-- Africa.com (APO/UNHCR) — UNHCR and IOM warn millions in Sudan risk losing emergency shelter as funding runs out (2026-11-06) https://africa.com/apo/united-nations-high-commissioner-for-refugees-unhcr-and-international-organization-for-migration-iom-warn-millions-in-sudan-risk-losing-emergency-shelter-as-funding-runs-out
-- WFP — WFP 2027 Global Outlook (2026-11-20) https://www.wfp.org/publications/wfp-global-outlook
+- allAfrica (Dabanga) — 'Famine in Sudan is a product of war, not a natural disaster': reports (2026-11-24) https://allafrica.com/stories/202611240066.html

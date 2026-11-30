@@ -1,16 +1,16 @@
 # GB energy supply margins — NORMAL (stable)
-id uk-supply-margins · UK Watch · horizon acute · checked 2026-11-29T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-01T05:51Z
+id uk-supply-margins · UK Watch · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-02T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-supply-margins
 
 Value: No notice found; 5.9 GW winter margin
-Rated on: No NESO or National Gas margin notice issued; NESO reports adequate margins (Normal)
+Rated on: No NESO or National Gas margin notice found (Normal); 5.9 GW forecast margin
 Basis: published — Follows NESO and National Gas system notices, read from the cited source by the AI assessor and checked against the rubric.
 
 No Electricity Margin Notice or Gas Margins Notice found for late November; NESO expects a secure winter
 
-Why it's at this level: NESO's winter outlook of 23 Oct expects British electricity supplies to remain secure this winter, with forecast spare capacity of 5.9 GW, about 9.5% above peak demand, while noting cold spells can tighten margins and prompt routine notices (NESO). Searches on 29 Nov found no Electricity Margin Notice, capacity market notice or Gas Margins Notice issued in November, so the signal stays Normal.
+Why it's at this level: NESO's winter outlook of 23 Oct expects British electricity supplies to remain secure this winter, with a forecast de-rated margin of 5.9 GW, about 9.5% of peak demand (NESO). It notes that Electricity Margin Notices are routine in most winters and do not indicate a risk to supplies. Searches on 30 Nov found no Electricity Margin Notice, capacity market notice or Gas Margins Notice issued in November, so the signal stays Normal.
 
-What this means for you: No action needed. NESO says margin notices, if issued in cold spells, are routine operational tools and do not by themselves signal a risk to supplies.
+What this means for you: Margins are adequate. Cold, still spells can tighten supply and prompt routine notices, which do not mean power cuts are expected.
 
 Why it matters: When gas or electricity margins tighten, Britain risks price spikes and, at worst, controlled disconnections in winter.
 What moves it: Gas imports and storage, wind output, interconnectors, plant outages, cold weather.
@@ -18,4 +18,4 @@ What moves it: Gas imports and storage, wind output, interconnectors, plant outa
 Rubric — Alert: A Gas Deficit Warning, a high risk of demand control notice, or demand control used. | Watch: NESO issues an Electricity Margin Notice or capacity market notice, or National Gas issues a Gas Margins Notice. | Normal: NESO and National Gas report adequate margins; no notices issued.
 
 Sources:
-- NESO — Britain's electricity supplies expected to remain secure this winter (2026-10-23) https://www.neso.energy/news/britains-electricity-supplies-expected-remain-secure-winter
+- NESO — British electricity supplies secure this winter despite global instability (2026-10-23) https://www.neso.energy/british-electricity-supplies-secure-winter-despite-global-instability-1

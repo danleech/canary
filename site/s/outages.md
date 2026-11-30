@@ -1,5 +1,5 @@
 # Internet & cloud outages — WATCH (stable)
-id outages · Technology & Cyber · horizon acute · checked 2026-11-30T11:41Z · text written 2026-11-30T05:52Z · at this level since 2026-11-28T05:54Z · stale after 2026-12-01T01:41Z
+id outages · Technology & Cyber · horizon acute · checked 2026-11-30T17:54Z · text written 2026-11-30T05:52Z · at this level since 2026-11-28T05:54Z · stale after 2026-12-01T07:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
 Value: Allstate site and app down since 23 Nov

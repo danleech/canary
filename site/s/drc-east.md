@@ -1,16 +1,16 @@
-# DR Congo (east) — WATCH (stable)
-id drc-east · Armed Conflict · horizon acute · checked 2026-11-29T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-01T05:51Z
+# DR Congo (east) — WATCH (worsening)
+id drc-east · Armed Conflict · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drc-east
 
-Value: FRN–army fighting in Kivus; no city fallen
-Rated on: Watch: active fighting (FRN–army in South Kivu, Bulambika 8 Nov); no major city captured or direct interstate fighting
+Value: FRN takes Luvungi, nears Uvira (30 Nov)
+Rated on: Watch: active fighting — FRN advancing on Uvira 30 Nov; no major city captured or direct interstate fighting confirmed (Alert line)
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Army and Kabila-led FRN keep fighting in North and South Kivu; Doha and Washington deals not halting violence
+Kabila-led FRN takes Luvungi and Luberizi on 30 Nov and advances on Uvira; thousands flee towards Burundi
 
-Why it's at this level: FRN fighters, led by former President Joseph Kabila, advanced through Kahuzi-Biega National Park and took Bitale and the centre of Bulambika on National Road 3 on 8 Nov; the army says it halted them at Bulambika and is preparing a counter-offensive (Al Jazeera, 18 Nov). The AU said on 26 Oct that implementation of the Washington and Doha commitments remained limited. Searches on 29 Nov found no capture of a major city such as Bukavu or Uvira and no confirmed direct interstate fighting, so Watch holds.
+Why it's at this level: FRN rebels, led by former President Joseph Kabila, seized Luvungi and Luberizi on National Road 5 in the Ruzizi Plain on 30 Nov and advanced towards Uvira, as thousands fled towards Burundi (Xinhua). Local sources said the FRN retook Rurambo and Munanira in the Uvira highlands by 25 Nov against Congolese and Burundian troops (SOS Médias Burundi). Critical Threats reported FRN taking Nindja chiefdom on 12 Nov and found no direct interstate combat. Uvira had not fallen as of 30 Nov, so Watch holds with a rising trend.
 
-What this means for you: Civilians in North and South Kivu face fighting and displacement, and aid groups have cut staff in some health zones. The FCDO advises against all travel to much of eastern DR Congo; check its travel advice before any trip.
+What this means for you: FCDO advises against all travel to North and South Kivu. Fighting around Uvira threatens a key Lake Tanganyika route and may push more refugees into Burundi.
 
 Why it matters: A long war over mineral-rich territory, drawing in Rwanda and threatening a wider Great Lakes conflict.
 What moves it: M23/AFC advances, Rwanda involvement, peace deals, mineral trade.
@@ -18,6 +18,6 @@ What moves it: M23/AFC advances, Rwanda involvement, peace deals, mineral trade.
 Rubric — Alert: Capture of a major city, or direct interstate fighting. | Watch: Active fighting or a fragile ceasefire. | Normal: Peace agreements holding; no major offensives.
 
 Sources:
-- Al Jazeera — DR Congo's rival peace efforts fail to halt violence in the east (2026-11-18) https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east
-- Critical Threats — Congo War Security Review, 11 November 2026 (2026-11-11) https://www.criticalthreats.org/briefs/congo-war-security-review/november-11-2026
-- Afrik.com — RDC : le FRN de Joseph Kabila gagne du terrain au Sud-Kivu (2026-11-10) https://www.afrik.com/rdc-le-frn-de-joseph-kabila-gagne-du-terrain-au-sud-kivu-les-fardc-preparent-la-riposte
+- Xinhua — Civilians flee as rebels advance toward eastern DR Congo's strategic city (2026-11-30) https://english.news.cn/20261130/3430bd059b0a40b593458a738afaa4d1/c.html
+- SOS Médias Burundi — South Kivu: FRN retakes Rurambo and Munanira (2026-11-27) https://www.sosmediasburundi.org/en/2026/11/27/south-kivu-frn-retakes-rurambo-and-munanira-burundian-and-congolese-forces-under-pressure/
+- Critical Threats — Congo War Security Review, November 18, 2026 (2026-11-18) https://www.criticalthreats.org/briefs/congo-war-security-review
