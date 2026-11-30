@@ -1,9 +1,9 @@
 # Earthquakes & tsunami — WATCH (worsening)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-11-30T05:52Z · at this level since 2026-11-30T05:52Z · stale after 2026-11-30T19:52Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-11-30T11:41Z · text written 2026-11-30T05:52Z · at this level since 2026-11-30T05:52Z · stale after 2026-12-01T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
-Value: M7.4 Aleutians 30 Nov; warning issued
-Rated on: M7.4 in past 7 days and tsunami warning issued = Watch
+Value: Max M7.4, 4× M6+ (7d)
+Rated on: max magnitude 7.4 ≥ 7 Watch line; 1× M7+ this week (Watch)
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 7.40 · 1× M7+ this week). Anyone can reproduce it from the public metrics file.
 
 M7.4 quake south of Alaska's Aleutian Islands on 30 Nov prompts a tsunami warning; PAGER green, no damage reported

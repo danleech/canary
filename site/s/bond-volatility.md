@@ -1,9 +1,9 @@
 # Bond market volatility — WATCH (improving)
-id bond-volatility · Markets · horizon acute · checked 2026-11-30T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-11-30T19:52Z
+id bond-volatility · Markets · horizon acute · checked 2026-11-30T11:41Z · text written 2026-11-30T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-01T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 95, 10y 4.94%
-Rated on: Data floor Watch: MOVE 95 near the 100 line; 10y moved 5bp in a month
+Rated on: MOVE 95.3 has not yet cleared the 90 exit line, so Watch holds
 Basis: measured — Set by a fixed rule applied to open data (MOVE = 95.30 · US10y 1m move bp = 5.30). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 

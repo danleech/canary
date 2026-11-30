@@ -1,10 +1,10 @@
 # UK weather warnings — WATCH (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-11-30T05:52Z · at this level since 2026-11-29T05:46Z · stale after 2026-11-30T19:52Z
+id uk-weather · UK Watch · horizon acute · checked 2026-11-30T11:41Z · text written 2026-11-30T05:52Z · at this level since 2026-11-29T05:46Z · stale after 2026-12-01T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
-Value: 11 yellow rain warnings
-Rated on: Widespread yellow warnings across three nations = Watch
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. The data alone would rate it lower; it was raised on reported events. Check the sources before relying on it.
+Value: 12 warning(s), worst amber
+Rated on: worst warning: amber (Watch)
+Basis: measured — Set by a fixed rule applied to open data (worst warning: amber). Anyone can reproduce it from the public metrics file.
 
 Eleven Met Office yellow rain warnings for 30 Nov–1 Dec across England, Wales and Scotland; no amber or red
 

@@ -1,7 +1,7 @@
 # Canary — status changes, last 7 days
-as_of 2026-11-30T05:52Z · next run ~11:40 UK · stale after 2026-11-30T19:52Z (36h for daily-tier signals)
+as_of 2026-11-30T11:41Z · next run ~17:40 UK · stale after 2026-12-01T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 27 measured from open data, 9 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 - 2026-11-30T05:52Z Earthquakes & tsunami [earthquakes]: NORMAL→WATCH — M7.4 quake south of Alaska's Aleutian Islands on 30 Nov prompts a tsunami warning; PAGER green, no damage reported
 - 2026-11-29T05:46Z UK weather warnings [uk-weather]: NORMAL→WATCH — Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber
@@ -16,4 +16,3 @@ Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgem
 - 2026-11-23T23:42Z Exploited vulnerabilities [exploited-vulns]: NORMAL→WATCH — CISA added 11 known-exploited vulnerabilities in the seven days to 23 Nov, reaching the 11-a-week Watch line
 - 2026-11-23T23:42Z US equity stress [equity-stress]: ALERT→WATCH — S&P 500 jumped 4.7% on 23 Nov, ending a seven-day slide; VIX eased to 26.6, back below the 30 Alert line
 - 2026-11-23T17:52Z FTSE 100 [ftse]: WATCH→NORMAL — FTSE 100 near 10,481 on 23 Nov, 3.9% below its 52-week high after recovering from the 20 Nov low
-- 2026-11-23T05:53Z Gold (fear gauge) [gold]: ALERT→WATCH — Gold near $3,620 on 23 Nov, 6.3% lower on the week and 22% lower over three months; weekly fall now inside the 7% line
