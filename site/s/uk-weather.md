@@ -1,8 +1,8 @@
 # UK weather warnings — WATCH (worsening)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-01T17:53Z · text written 2026-12-01T05:52Z · at this level since 2026-11-29T05:46Z · stale after 2026-12-02T07:53Z
+id uk-weather · UK Watch · horizon acute · checked 2026-12-01T23:41Z · text written 2026-12-01T05:52Z · at this level since 2026-11-29T05:46Z · stale after 2026-12-02T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
-Value: 12 warning(s), worst amber
+Value: 7 warning(s), worst amber
 Rated on: worst warning: amber (Watch)
 Basis: measured — Set by a fixed rule applied to open data (worst warning: amber). Anyone can reproduce it from the public metrics file.
 

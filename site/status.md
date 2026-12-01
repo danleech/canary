@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-01T17:53Z · next run ~23:40 UK · stale after 2026-12-02T07:53Z (36h for daily-tier signals)
+as_of 2026-12-01T23:41Z · next run ~05:40 UK · stale after 2026-12-02T13:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 11 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -22,18 +22,18 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cholera-dengue | ALERT | stable | judged | 2,953 cholera deaths in 2026 (24 Nov) | Cholera has killed 2,953 people worldwide in 2026, most in DR Congo; Zambia's outbreak reaches 3,584 cases |
 | uk-energy-cap | ALERT | worsening | published | Cap £2,166/yr from 1 Jan, up 26% | Ofgem's cap rises 26% to a typical £2,166 a year from 1 Jan 2027, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 1 Dec |
-| equity-stress | WATCH | improving | measured | VIX 19.8, S&P -5.3% | VIX 22.0 at the 30 Nov close, 17% lower on the week; S&P 500 6.1% below its 52-week high |
+| equity-stress | WATCH | improving | measured | VIX 19.3, S&P -5.3% | VIX 22.0 at the 30 Nov close, 17% lower on the week; S&P 500 6.1% below its 52-week high |
 | bond-volatility | WATCH | improving | measured | MOVE 91, 10y 5.05% | Treasury volatility index MOVE near 94 at the 30 Nov close, below the 100 line; US 10-year yield 4.92% |
-| dollar | WATCH | worsening | measured | DXY 104.7, 3m +5.1% | Dollar index at a 52-week high of 104.7 on 1 Dec, up 5.1% in three months and past the 5% Watch line |
-| gold | WATCH | stable | measured | $3,631, 3m -17.8% | Gold near $3,663 on 1 Dec, 2.8% higher on the week but 17% lower over three months |
-| crypto | WATCH | stable | measured | BTC $60,701, -30% from high | Bitcoin $60,421 on 1 Dec, 30% below its 52-week high and 18% lower over a month |
+| dollar | WATCH | worsening | measured | DXY 104.7, 3m +5.2% | Dollar index at a 52-week high of 104.7 on 1 Dec, up 5.1% in three months and past the 5% Watch line |
+| gold | WATCH | stable | measured | $3,628, 3m -17.8% | Gold near $3,663 on 1 Dec, 2.8% higher on the week but 17% lower over three months |
+| crypto | WATCH | stable | measured | BTC $59,547, -31% from high | Bitcoin $60,421 on 1 Dec, 30% below its 52-week high and 18% lower over a month |
 | funding-stress | WATCH | stable | measured | SOFR–IORB +13bp, repo $22.8bn | Fed repo operations peaked at $22.8bn on 27 Nov, above the $15bn line, and eased to $8.2bn on 30 Nov |
 | private-credit | WATCH | stable | judged | Redemptions above 5% caps; no gating wave | Semi-liquid private credit funds still face heavy redemption requests; supervisors find no losses spreading to banks |
 | us-inflation | WATCH | worsening | measured | CPI 4.1% y/y (Oct); rising 3 months | US CPI inflation 4.1% in October, up from 4.0% and rising for a third month; November figure due 10 Dec |
 | china-economy | WATCH | worsening | judged | RatingDog PMI 51.6 (Nov); Huafa missed payments | Developer debt worries spread to Chinese bank wealth products; private factory PMI eased to 51.6 in November |
 | central-banks | WATCH | stable | judged | Fed and BoJ rises expected in December | BoJ's Ueda signalled a rise at the 17-18 Dec meeting; markets expect a Fed rise on 9 Dec as inflation stays high |
 | sovereign-debt | WATCH | improving | judged | France-Bund 139bp (30 Nov) | France-Bund 10-year spread narrowed to 139bp on 30 Nov from 153bp on 23 Nov, inside the 80-150bp Watch band |
-| oil | WATCH | improving | measured | $91.7, 1m -12% | Brent near $89.3 on 1 Dec, 2.3% lower on the week and 15% lower on the month, inside the Watch band |
+| oil | WATCH | improving | measured | $91.8, 1m -12% | Brent near $89.3 on 1 Dec, 2.3% lower on the week and 15% lower on the month, inside the Watch band |
 | food-prices | WATCH | stable | published | FAO index 133.9 (Oct), +5.9% y/y | FAO food price index 133.9 in October, below the 135 Alert line but 5.9% up on a year; November figure due 4 Dec |
 | critical-minerals | WATCH | stable | judged | Gallium ban pause to 27 Jan; RE licensing on | China extended its pause of the US gallium, germanium and antimony export ban to 27 Jan 2027; licensing stays |
 | fertiliser | WATCH | stable | judged | US urea $657/t (16-20 Nov), +11% y/y | US urea $657 a tonne in mid-November, down 2.5% on the month; Hormuz threats to Gulf exports keep Watch |
@@ -68,13 +68,13 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | aid-funding | WATCH | stable | judged | UNHCR 2026 appeal 34% funded; Gaza rations cut | UNHCR has $2.9bn of its $8.5bn 2026 appeal; Gaza food parcels meet half of needs; FEWS NET pauses reporting |
 | uk-rates | WATCH | stable | published | CPI 3.6% (Oct); Bank Rate 4% | UK CPI inflation 3.6% in October; Bank Rate 4% after the 5 Nov rise, with a December rise 'in play' per the BoE |
 | gilts | WATCH | stable | judged | 10y 5.25%, 30y 5.70% (1 Dec) | 10-year gilt 5.25% on 1 Dec, about 6bp higher on the month; 30-year 5.70%, near multi-decade highs |
-| uk-weather | WATCH | worsening | measured | 12 warning(s), worst amber | Met Office amber rain warning for South Wales 21:00 1 Dec to noon 2 Dec, plus 11 yellow rain warnings |
+| uk-weather | WATCH | worsening | measured | 7 warning(s), worst amber | Met Office amber rain warning for South Wales 21:00 1 Dec to noon 2 Dec, plus 11 yellow rain warnings |
 | nhs-pressure | WATCH | worsening | published | Flu moderate and rising; admissions 8.98/100k | UKHSA says flu in England is moderate and rising; Shrewsbury and Telford hospitals declared a critical incident 1 Dec |
 | uk-supply-margins | WATCH | worsening | judged | NESO margin notices 24-27 Nov; none in force | NESO issued Electricity Margin Notices on four consecutive days, 24-27 Nov, during a cold snap; none in force on 1 Dec |
 | ftse | NORMAL | stable | measured | 10,785, -1.1% from high | FTSE 100 near 10,695 at the 30 Nov close, 2.2% higher on the week and 2.0% below its 52-week high |
 | credit-spreads | NORMAL | stable | measured | HY OAS 3.60% | US high-yield spreads 3.68% on 27 Nov, 9bp off their one-year high and 42bp wider on the month; inside the 4% line |
 | banking-stress | NORMAL | worsening | measured | STLFSI -0.07, CISS 0.03 | Stress gauges below Watch lines: St Louis Fed index -0.07 in week to 20 Nov, ECB indicator 0.040 on 27 Nov |
-| yen-carry | NORMAL | stable | measured | ¥160.6/$, 1w +0.8% | Yen near ¥159.8 per dollar on 1 Dec, little changed on the week and 1.2% weaker on the month |
+| yen-carry | NORMAL | stable | measured | ¥160.7/$, 1w +0.9% | Yen near ¥159.8 per dollar on 1 Dec, little changed on the week and 1.2% weaker on the month |
 | us-recession | NORMAL | stable | measured | Sahm 0.00, 10y–2y +0.19 | Sahm recession indicator 0.00 for October; yield curve +0.19 on 30 Nov; jobless claims 189,000 |
 | euro-growth | NORMAL | stable | judged | Composite PMI 51.7 (Nov flash); mfg 53.0 | Euro-area factory PMI rose to a 54-month high of 53.0 in November; flash composite steady at 51.7 |
 | global-pmi | NORMAL | stable | published | Global composite 53.2 (Oct); US ISM 55.4 (Nov) | Global composite PMI 53.2 in October, above the 51 line; November factory PMIs in US, euro area, China still expanding |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | novel-outbreaks | NORMAL | stable | judged | No unexplained clusters | No unexplained cluster or novel pathogen under international investigation found by 1 Dec |
 | displacement | NORMAL | stable | judged | No UN-confirmed event over 500k/month | IOM counts 15,310 newly displaced in Kordofan in Nov; DR Congo flight from Uvira; no event over 500,000 a month |
 | uk-disruption | NORMAL | stable | judged | No national strike; Tube strikes 17-19 Dec | RMT Tube driver strikes are due on 17 and 19 Dec, with more in January and February; no national-scale strike found |
-| uk-floods | NORMAL | worsening | measured | 0 severe, 3 flood warnings | Three Environment Agency flood warnings in England on 1 Dec, none severe; 30 lower-level flood alerts |
+| uk-floods | NORMAL | worsening | measured | 0 severe, 2 flood warnings | Three Environment Agency flood warnings in England on 1 Dec, none severe; 30 lower-level flood alerts |

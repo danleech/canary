@@ -1,5 +1,5 @@
 # Ebola & haemorrhagic fevers — ALERT (worsening)
-id ebola · Global Health · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T07:53Z
+id ebola · Global Health · horizon acute · checked 2026-12-01T23:41Z · text written 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ebola
 
 Value: 12,254 cases, 6,025 deaths (30 Nov)

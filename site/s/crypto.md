@@ -1,10 +1,10 @@
 # Crypto stress — WATCH (stable)
-id crypto · Markets · horizon acute · checked 2026-12-01T17:53Z · text written 2026-12-01T05:52Z · at this level since 2026-11-14T23:42Z · stale after 2026-12-02T07:53Z
+id crypto · Markets · horizon acute · checked 2026-12-01T23:41Z · text written 2026-12-01T05:52Z · at this level since 2026-11-14T23:42Z · stale after 2026-12-02T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/crypto
 
-Value: BTC $60,701, -30% from high
-Rated on: BTC drawdown 29.9% ≥ 25% Watch line
-Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 29.91). Anyone can reproduce it from the public metrics file.
+Value: BTC $59,547, -31% from high
+Rated on: BTC drawdown 31.2% ≥ 25% Watch line
+Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 31.24). Anyone can reproduce it from the public metrics file.
 
 Bitcoin $60,421 on 1 Dec, 30% below its 52-week high and 18% lower over a month
 
