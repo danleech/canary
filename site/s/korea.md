@@ -1,16 +1,16 @@
 # Korean peninsula — NORMAL (stable)
-id korea · Geopolitics · horizon acute · checked 2026-11-30T23:43Z · text written 2026-11-30T05:52Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-01T13:43Z
+id korea · Geopolitics · horizon acute · checked 2026-12-01T05:52Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-01T19:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
-Value: Last missile launch 3 Nov
-Rated on: No missile launch in two weeks; no border incidents
+Value: Last missile launch 3 Nov; Kim in Beijing
+Rated on: Normal: no missile launch in the past two weeks (last on 3 Nov) and no border incident
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No North Korean missile launch found since 3 Nov; Kim to make a state visit to China, state media say on 30 Nov
+Kim Jong Un travels to Beijing on 1 Dec for his first state visit to China; no missile launch found since early Nov
 
-Why it's at this level: North Korea's last reported missile launch was on 3 Nov, its fourth in a month (Arms Control Association). State media announced on 30 Nov that Kim Jong Un will make a state visit to China at Xi Jinping's invitation (Korea Times). Searches to 30 Nov found no launch in the past two weeks, nuclear test or border clash, so Normal holds.
+Why it's at this level: Kim Jong Un's train passed through Dandong early on 1 Dec on the way to Beijing for talks with Xi Jinping, the first state visit by a North Korean leader since 1982 (SBS). North Korea's last reported missile launch was on 3 Nov, its fourth in a month (The Star). Searches to 1 Dec found no launch in the past two weeks, nuclear test or border clash, so Normal holds.
 
-What this means for you: No change for travellers or businesses; FCDO advice for South Korea is unchanged.
+What this means for you: No change for residents or travellers in South Korea or Japan. Missile launches often follow major diplomatic events on the peninsula; official alerts come from Japan's J-Alert system and South Korea's emergency services.
 
 Why it matters: North Korea is a nuclear state with ICBMs; tension here involves the US, China, Japan and Russia simultaneously.
 What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exercises, border incidents.
@@ -18,5 +18,5 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- The Korea Times — North Korean leader Kim to visit China soon: state media (2026-11-30) https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/north-korean-leader-kim-to-visit-china-soon-n-korean-state-media
-- Arms Control Association — North Korea and South Korea launch missiles amid tensions (2026-11-01) https://www.armscontrol.org/act/2026-11/news/north-korea-and-south-korea-launch-missiles-amid-tensions
+- SBS News — Kim Jong-un Heads to Beijing via Dandong... First State Visit in 44 Years (2026-12-01) https://news.sbs.co.kr/english/article.do?news_id=N1008871440
+- The Star — North Korea fires multiple missiles in fourth weapons launch in a month, Seoul says (2026-11-04) https://www.thestar.com.my/news/world/2026/11/04/north-korea-fires-multiple-missiles-in-fourth-weapons-launch-in-a-month-seoul-says

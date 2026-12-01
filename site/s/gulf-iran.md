@@ -1,17 +1,17 @@
 # Gulf / US–Iran war — ALERT (stable)
-id gulf-iran · Armed Conflict · horizon acute · checked 2026-11-30T23:43Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-01T13:43Z
+id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-01T05:52Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-01T19:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
-Value: US hits Iranian mine-laying drone 29 Nov
-Rated on: Active US–Iran hostilities and blockade at sea = Alert
+Value: US blockade; Iran warns of strikes 30 Nov
+Rated on: Active hostilities: US blockade of Iran and attacks on Gulf shipping
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Iran's navy says it has plans to break the US blockade on 30 Nov; Trump says Israel should not strike Iran for now
+Iran calls the US blockade aggression and warns attack launch points are targets; US official says operations continue
 
-Why it's at this level: CENTCOM said US forces destroyed an IRGC vessel about to lay mines in Hormuz on 29 Nov and that main transit routes stay clear (ABC News). On 30 Nov Iran's navy commander said Iran has plans to break the US naval blockade, and a security official warned of strikes on US-linked data centres if war resumes (Gulf News, CBS News). Trump told Axios on 29 Nov Israel should not strike Iran until it forms a stable government. Active hostilities keep the Alert.
+Why it's at this level: Iran's foreign ministry spokesperson Esmail Baghaei said on 30 Nov the US naval blockade is an act of aggression, that any point used to attack Iran would be a legitimate target, and that nuclear talks must wait for an end to the war and the blockade (ANI). A senior US official said the blockade and other operations would continue. Iranian state media said a US drone struck a fishing boat off Sirik on 29 Nov, which the US has not addressed (The New Arab). Attacks on Hormuz shipping and the blockade keep the Alert.
 
-What this means for you: Follow FCDO travel advice for Iran, Israel and the Gulf states. Higher energy and shipping costs linked to the conflict continue to feed through to prices.
+What this means for you: Anyone travelling to or through the Gulf should follow FCDO travel advice, which is updated as the situation changes. Shipping, aviation and energy prices are the main channels through which the conflict reaches the UK.
 
 Why it matters: Direct hostilities between Iran and the US or Israel threaten Gulf energy infrastructure, the Strait of Hormuz and the wider region.
 What moves it: Strikes and retaliation, attacks on shipping and Gulf states, mediation and ceasefire talks, US force posture.
@@ -19,6 +19,6 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- ABC News — CENTCOM claims strike on Iranian minelaying drone (2026-11-30) https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913
-- CBS News — Iran war live updates (2026-11-30) https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/
-- Gulf News — US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (2026-11-30) https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596
+- The Tribune (ANI) — Iran warns any point used to attack will be legitimate targets, calls US naval blockade act of aggression (2026-12-01) https://www.tribuneindia.com/news/aggression/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression
+- The New Arab — Iran says US drone struck boat, Saudi strikes target Yemen (2026-11-29) https://www.newarab.com/news/iran-says-us-drone-struck-boat-saudi-strikes-target-yemen
+- ABC News — With attacks in the Strait of Hormuz at record highs, could we see a return to war? (2026-12-01) https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886
