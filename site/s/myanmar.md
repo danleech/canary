@@ -1,16 +1,16 @@
-# Myanmar — ALERT (worsening)
-id myanmar · Armed Conflict · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-11-30T17:54Z · stale after 2026-12-02T05:54Z
+# Myanmar — ALERT (stable)
+id myanmar · Armed Conflict · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-11-30T17:54Z · stale after 2026-12-03T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/myanmar
 
-Value: 70+ killed in airstrikes 26–28 Nov
-Rated on: Alert: mass-casualty airstrikes — 70+ killed 26–28 Nov, incl. 24 in Mrauk-U and 21 in Pekhon on 28 Nov
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Nearly 80 killed in strikes since 26 Nov (UN)
+Rated on: Alert: mass-casualty airstrikes (nearly 80 killed from 26 Nov, UN)
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Military airstrikes kill over 70 people in Magway, Shan and Rakhine on 26–28 Nov, opposition groups and rescuers say
+UN rights chief says military attacks killed nearly 80 people from 26 Nov, hitting a school, wedding venue and homes
 
-Why it's at this level: Military airstrikes killed more than 70 people over 26–28 Nov, opposition groups and rescuers said (AP via Korea Times, Al Jazeera). The NUG said a strike on a school and monastery compound in Magway on 26 Nov killed about 20 civilians and nine fighters; a jet strike near a wedding in Pekhon, Shan State, on 28 Nov killed 21 civilians; and two strikes in Mrauk-U, Rakhine, on 28 Nov killed at least 24. The military did not comment. Mass-casualty airstrikes meet the Alert line.
+Why it's at this level: The UN human rights chief said military attacks killed nearly 80 people, including children, from 26 Nov, striking a wedding venue, a residential area and a school in Rakhine, Kayah and Magway (Reuters, UN Human Rights Office). The opposition says a 26 Nov strike on a school in Magway killed about 20 civilians; the military says it targeted a rebel gathering and harmed no civilians. A 28 Nov strike in Mrauk-U killed at least 24, a rescue official said (ABC). Mass-casualty airstrikes keep the Alert.
 
-What this means for you: FCDO advises against all or all but essential travel to most of Myanmar. Civilians in Magway, Shan and Rakhine face air attacks, and displacement and aid shortages tend to follow.
+What this means for you: Civilians in Rakhine, Kayah, Magway and Sagaing face airstrikes and displacement. The FCDO advises against all travel to large parts of Myanmar; check its travel advice before any trip.
 
 Why it matters: A multi-sided civil war affecting 50 million people, with spillover to China, Thailand, India and Bangladesh.
 What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elections, humanitarian access.
@@ -18,5 +18,6 @@ What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elect
 Rubric — Alert: Major city falls, mass-casualty airstrikes, or cross-border escalation. | Watch: Civil war at sustained intensity. | Normal: Nationwide ceasefire holding.
 
 Sources:
-- Korea Times (AP) — Myanmar opposition groups report more than 70 killed in military airstrikes (2026-11-29) https://www.koreatimes.co.kr/world/20261129/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes
-- Al Jazeera — Myanmar air raids kill at least 70 civilians, including children (2026-11-29) https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children
+- Internazionale (Reuters) — Myanmar military strikes central heartland to crush resistance (2026-12-01) https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/myanmar-military-strikes-central-heartland-to-crush-resistance
+- UN Human Rights Office — Myanmar: Türk says appalled by unabated military violence post ICJ ruling (2026-11-30) https://www.ohchr.org/en/press-releases/2026/11/myanmar-turk-says-appalled-unabated-military-violence-post-icj-ruling
+- ABC News Australia — Air strikes in Myanmar kill more than 70 people, opposition says (2026-11-30) https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346

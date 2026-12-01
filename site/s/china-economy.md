@@ -1,16 +1,16 @@
-# China economy — WATCH (stable)
-id china-economy · Economy · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-11-22T17:52Z · stale after 2026-12-02T05:54Z
+# China economy — WATCH (worsening)
+id china-economy · Economy · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-11-22T17:52Z · stale after 2026-12-03T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/china-economy
 
-Value: Factory PMI 49.4 (Nov); property inv. −21.6%
-Rated on: Watch: property slump (real estate investment −21.6% y/y Jan–Oct) and factory PMI 49.4 < 50; no growth < 3% or contagion for Alert
+Value: RatingDog PMI 51.6 (Nov); Huafa missed payments
+Rated on: Renewed property-developer payment failures (Huafa, Vanke extension) meet Watch; no hard landing or contagion for Alert
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-China's official factory PMI edged up to 49.4 in November, a second month of contraction; property investment down 21.6%
+Developer debt worries spread to Chinese bank wealth products; private factory PMI eased to 51.6 in November
 
-Why it's at this level: The statistics bureau's official manufacturing PMI rose to 49.4 in November from 49.3, a second month below 50, while the non-manufacturing index was unchanged at 49.7 and production returned to growth at 50.5 (CGTN, 30 Nov). Real estate development investment fell 21.6% year on year in January–October and new construction 24.4% (NBS, 17 Nov). The property slump keeps Watch; no hard landing below 3% growth, financial contagion or sharp tightening of capital controls was found as of 30 Nov.
+Why it's at this level: Zhuhai Huafa missed payments on non-standard debt in late October and Vanke sought a second extension on a note on 24 Nov; fixed-income bank wealth products saw their biggest non-quarter-end weekly outflow since 2023 in the week to 22 Nov (Caixin, 1 Dec). The RatingDog manufacturing PMI eased to 51.6 in November from 52.0, with job cuts at the fastest pace in nearly a year (Trading Economics, 1 Dec). Renewed developer defaults keep Watch; no growth below 3% or sharp capital-control tightening was found.
 
-What this means for you: Weak Chinese demand and a long property slump weigh on global trade, commodity prices and firms with large sales in China. There is no sign of a sudden financial shock.
+What this means for you: Holders of Chinese property and wealth-product exposure face repayment delays. Firms trading with or sourcing from China may see weaker orders and continued price cutting by Chinese exporters.
 
 Why it matters: China is the world's factory and the biggest marginal buyer of commodities; a hard landing would ripple through every supply chain.
 What moves it: Property sector, local-government debt, exports and tariffs, deflation, stimulus.
@@ -18,5 +18,5 @@ What moves it: Property sector, local-government debt, exports and tariffs, defl
 Rubric — Alert: Hard landing (growth < 3%), financial contagion, or capital controls tightened sharply. | Watch: Deflation, renewed property-developer defaults, or growth clearly below target. | Normal: Growth near official target, stable property sales, no financial contagion.
 
 Sources:
-- CGTN — China's manufacturing PMI edges up to 49.4 in November, production returns to expansion (2026-11-30) https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html
-- National Bureau of Statistics of China — Investment in Real Estate Development from January to October 2026 (2026-11-17) https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965879.html
+- Caixin Global — China's wealth products face redemption pressure as developer debt fears mount (2026-12-01) https://www.caixinglobal.com/2026-12-01/chinas-wealth-products-face-redemption-pressure-as-developer-debt-fears-mount-102510241.html
+- Trading Economics — China manufacturing growth at 3-month low (2026-12-01) https://tradingeconomics.com/china/manufacturing-pmi/news/605734

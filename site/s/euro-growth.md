@@ -1,16 +1,16 @@
 # Euro-area economy — NORMAL (stable)
-id euro-growth · Economy · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T05:54Z
+id euro-growth · Economy · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/euro-growth
 
-Value: Flash composite PMI 51.7 (Nov); Q3 GDP +0.4%
-Rated on: Normal: GDP positive (Q3 +0.4%) and composite PMI 51.7 > 50
-Basis: published — Follows Eurostat GDP and HCOB PMI, read from the cited source by the AI assessor and checked against the rubric.
+Value: Composite PMI 51.7 (Nov flash); mfg 53.0
+Rated on: Composite PMI 51.7 > 50 with positive growth meets Normal; no fragmentation forcing ECB action
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Euro-area flash composite PMI held at 51.7 in November and Q3 GDP grew 0.4%; Germany strong, France contracting
+Euro-area factory PMI rose to a 54-month high of 53.0 in November; flash composite steady at 51.7
 
-Why it's at this level: The HCOB flash euro-area composite PMI was unchanged at 51.7 in November, consistent with fourth-quarter growth of about 0.3%, published on 23 Nov; Germany grew at its fastest pace in over four and a half years while France's downturn deepened, the widest gap in six years (S&P Global). Eurostat's estimate of 13 Nov confirmed third-quarter GDP growth of 0.4% (RTTNews). With growth positive, the PMI above 50 and no ECB action against bond-spread fragmentation found as of 30 Nov, the signal stays Normal.
+Why it's at this level: The final HCOB euro-area manufacturing PMI rose to 53.0 in November from 52.7, a 54-month high, published on 1 Dec; seven of eight countries grew while France contracted at its steepest pace since February 2025, and delivery times lengthened (Reuters via Investing.com). The flash composite PMI held at 51.7 on 23 Nov (Trading Economics). With the composite above 50 and no ECB action against bond-spread fragmentation found as of 1 Dec, the signal stays Normal.
 
-What this means for you: Euro-area activity is still growing overall, but conditions differ sharply by country: German output is rising while French business activity is shrinking, which affects jobs and orders tied to France.
+What this means for you: Businesses and workers in euro-area manufacturing face steady demand, though rising input costs and longer supplier delays tend to feed through to prices. France's weaker economy is the main soft spot.
 
 Why it matters: The euro area is the UK's largest trading partner; stagnation there hits UK exports and European markets.
 What moves it: Energy prices, German industry, ECB policy, fiscal rules, China demand.
@@ -18,5 +18,5 @@ What moves it: Energy prices, German industry, ECB policy, fiscal rules, China d
 Rubric — Alert: Technical recession, or PMI < 45, or bond-spread fragmentation forcing ECB action. | Watch: Stagnation (GDP ~0), or composite PMI 45–50. | Normal: Positive GDP growth and composite PMI > 50.
 
 Sources:
-- S&P Global — Steady Eurozone flash PMI masks widening growth disparities (2026-11-23) https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/steady-eurozone-flash-pmi-masks-widening-growth-disparities
-- RTTNews — Eurozone GDP growth confirmed at 0.4% (2026-11-13) https://www.rttnews.com/3714472/eurozone-gdp-growth-confirmed-at-0-4.aspx
+- Reuters via Investing.com — Euro zone manufacturing growth at 4-1/2-year high in November (2026-12-01) https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777
+- Trading Economics — Eurozone Composite PMI holds firm in November (2026-11-23) https://tradingeconomics.com/euro-area/composite-pmi/news/504084

@@ -1,16 +1,16 @@
-# GB energy supply margins — NORMAL (stable)
-id uk-supply-margins · UK Watch · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-02T05:54Z
+# GB energy supply margins — WATCH (worsening)
+id uk-supply-margins · UK Watch · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-03T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-supply-margins
 
-Value: No notice found; 5.9 GW winter margin
-Rated on: No NESO or National Gas margin notice found (Normal); 5.9 GW forecast margin
-Basis: published — Follows NESO and National Gas system notices, read from the cited source by the AI assessor and checked against the rubric.
+Value: NESO margin notices 24-27 Nov; none in force
+Rated on: NESO Electricity Margin Notices issued 24-27 Nov (Watch); no Gas Deficit Warning or demand control (Alert)
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-No Electricity Margin Notice or Gas Margins Notice found for late November; NESO expects a secure winter
+NESO issued Electricity Margin Notices on four consecutive days, 24-27 Nov, during a cold snap; none in force on 1 Dec
 
-Why it's at this level: NESO's winter outlook of 23 Oct expects British electricity supplies to remain secure this winter, with a forecast de-rated margin of 5.9 GW, about 9.5% of peak demand (NESO). It notes that Electricity Margin Notices are routine in most winters and do not indicate a risk to supplies. Searches on 30 Nov found no Electricity Margin Notice, capacity market notice or Gas Margins Notice issued in November, so the signal stays Normal.
+Why it's at this level: NESO issued Electricity Margin Notices daily from 24 to 27 Nov as cold weather raised demand and wind output was low, with expected shortfalls of about 2.4-3.2 GW against its buffer; all were cancelled (Black Sheep Utilities; GSM Global News). Reports put this year's total at 11, a record run. NESO said there was no risk to customer supplies. No notice was in force and no Gas Deficit Warning was found on 1 Dec (Prepared Britain), so the signal moves to Watch rather than Alert.
 
-What this means for you: Margins are adequate. Cold, still spells can tighten supply and prompt routine notices, which do not mean power cuts are expected.
+What this means for you: NESO says margin notices are routine and do not mean power cuts are expected. No action is needed by households; demand control or rota disconnections would be announced by NESO and network operators.
 
 Why it matters: When gas or electricity margins tighten, Britain risks price spikes and, at worst, controlled disconnections in winter.
 What moves it: Gas imports and storage, wind output, interconnectors, plant outages, cold weather.
@@ -18,4 +18,6 @@ What moves it: Gas imports and storage, wind output, interconnectors, plant outa
 Rubric — Alert: A Gas Deficit Warning, a high risk of demand control notice, or demand control used. | Watch: NESO issues an Electricity Margin Notice or capacity market notice, or National Gas issues a Gas Margins Notice. | Normal: NESO and National Gas report adequate margins; no notices issued.
 
 Sources:
-- NESO — British electricity supplies secure this winter despite global instability (2026-10-23) https://www.neso.energy/british-electricity-supplies-secure-winter-despite-global-instability-1
+- Black Sheep Utilities — NESO issues third grid margin notice in three days (2026-11-26) https://www.blacksheeputilities.co.uk/news/neso-electricity-margin-notice-3180mw-thursday/
+- GSM Global News — UK grid operator issues backup-power calls for a fourth straight day (2026-11-27) https://gsmglobalnews.com/article/d20261127-ukgrid1.html
+- Prepared Britain — Grid early warnings: electricity margin notices and gas warnings (2026-12-01) https://www.preparedbritain.co.uk/trackers/grid-warnings

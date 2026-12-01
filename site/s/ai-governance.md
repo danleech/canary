@@ -1,16 +1,16 @@
-# AI incidents & governance — WATCH (stable)
-id ai-governance · Technology & Cyber · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T05:54Z
+# AI incidents & governance — WATCH (worsening)
+id ai-governance · Technology & Cyber · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ai-governance
 
-Value: EU Commission confirms AI-driven cyberattack
-Rated on: Significant AI misuse incident (EU Commission cyberattack, confirmed 19 Nov): Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: AI-assisted attacks hit UK, Canada, EU bodies
+Rated on: Watch: significant AI misuse incidents (AI-assisted intrusions in Canada, UK, EU); no AI-enabled attack on critical infrastructure such as power or health
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-The European Commission confirmed on 19 Nov an AI-assisted cyber campaign that took some internal systems offline
+Canada reports a suspected AI-assisted intrusion on 30 Nov, after UK and EU Commission attacks described as AI-enabled
 
-Why it's at this level: The European Commission confirmed on 19 Nov that an AI-generated cyber campaign, detected on 22 Oct and confirmed on 26 Oct, used a publicly available AI tool and led it to take several internal applications offline, with its staff health insurance scheme still unavailable (Brussels Signal; The Star). It found no evidence of a wider staff data breach and did not attribute the attack. A significant misuse incident keeps Watch; searches on 30 Nov found no confirmed AI-enabled attack on critical infrastructure.
+Why it's at this level: Canada's government said on 30 Nov it had detected suspected AI-assisted unauthorised activity over several weeks and some services may go offline; it named no attacker (Euronews; NPR). The same day the UK Prime Minister told MPs the attack on the Department for Work and Pensions was AI-enabled, and the European Commission confirmed in Nov an AI-assisted campaign on its systems. UK ministers on 1 Dec rejected a ban on deepfakes of politicians (Byline Times). Repeated misuse keeps Watch; none hit power, health or finance infrastructure.
 
-What this means for you: AI tools are lowering the cost of cyberattacks and scams. National cyber security agencies, such as the UK's NCSC, publish guidance for organisations and individuals.
+What this means for you: Government online services may be taken offline at short notice as a precaution. Treat unexpected messages about benefits or tax with caution and check official sites directly; the NCSC publishes guidance on spotting scams.
 
 Why it matters: Powerful AI systems are being deployed faster than safeguards; serious incidents or governance breakdowns carry systemic risk.
 What moves it: Model releases, misuse incidents, regulation, compute controls, deepfakes in elections.
@@ -18,5 +18,6 @@ What moves it: Model releases, misuse incidents, regulation, compute controls, d
 Rubric — Alert: AI-enabled attack on critical infrastructure, or AI-attributed mass harm event. | Watch: A significant AI misuse incident, major deepfake disruption, or regulatory confrontation. | Normal: No serious AI-attributed harm events or governance shocks this week.
 
 Sources:
-- Brussels Signal — European Commission confirms AI-driven cyberattack weeks after detecting it (2026-11-19) https://brusselssignal.eu/2026/11/european-commission-confirms-ai-driven-cyberattack-weeks-after-detecting-it/
-- The Star — EU Commission confirms it was targeted in cyberattack through use of AI tools (2026-11-19) https://www.thestar.com.my/tech/tech-news/2026/11/19/eu-commission-targeted-in-cyberattack-politico-reports
+- Euronews — Canadian government says it was targeted by 'AI-enabled' cyberattack (2026-12-01) https://euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack
+- NPR — Canadian government detects suspected AI-assisted cyberattack (2026-12-01) https://npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack
+- Byline Times — Ministers reject ban on AI deepfakes of politicians (2026-12-01) https://bylinetimes.com/2026/12/01/ministers-reject-ban-on-ai-deepfakes-of-politicians-as-theres-no-reliable-way-of-telling-whats-real

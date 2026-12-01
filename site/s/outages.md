@@ -1,16 +1,16 @@
-# Internet & cloud outages — WATCH (improving)
-id outages · Technology & Cyber · horizon acute · checked 2026-12-01T11:42Z · text written 2026-12-01T05:52Z · at this level since 2026-11-28T05:54Z · stale after 2026-12-02T01:42Z
+# Internet & cloud outages — WATCH (stable)
+id outages · Technology & Cyber · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-11-28T05:54Z · stale after 2026-12-02T07:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
-Value: Allstate partly restored; agent systems down
-Rated on: Payments/claims service outage > 2h ongoing within past 48h (Watch)
+Value: Allstate agent systems still down 30 Nov
+Rated on: Watch: major outage over 2h within 48h (Allstate systems disrupted since 23 Nov); no multi-hour global outage hitting payments, airlines or emergency services
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Allstate customer logins return by 30 Nov, but agent software is still offline in the second week of its outage
+Allstate's outage enters its second week with agent systems still down on 30 Nov; Apple Pay reports spike on 30 Nov
 
-Why it's at this level: Allstate's US website, app and online roadside assistance were disrupted from 23 Nov, with no cause or restoration timeline given (Newsweek). By 30 Nov customer website logins had returned, but the agents' software remained offline and the site still carried a disruption notice; no cyber attack has been disclosed (The Brief). No major cloud or CDN outage was found for 29 Nov to 1 Dec. A partial outage still affecting claims and payments handling keeps Watch.
+Why it's at this level: Allstate's US outage, which began on 23 Nov, was still under way on 30 Nov: customer logins had returned but its internal agent system was fully down and staff reported problems with quotes and binding policies; no cause or cyber attack has been disclosed (NewsBytes, 1 Dec). Downdetector logged over 2,700 Apple Pay problem reports on the afternoon of 30 Nov (US time), mostly about transfers, with no cause or duration given (GV Wire). No major cloud or CDN outage was found for 29 Nov to 1 Dec. The continuing Allstate disruption keeps Watch.
 
-What this means for you: Allstate says customers who cannot pay because of the outage will not lose cover or face late fees. Outages like this tend to push claims and payments onto phone lines, with longer waits.
+What this means for you: Allstate customers in the US may face delays with quotes, policy changes and agent-handled claims. Short payment app disruptions usually clear within hours; card payments are typically unaffected.
 
 Why it matters: A handful of cloud and CDN providers carry much of the internet; one bad update can halt airlines, banks and payments.
 What moves it: Software updates, configuration errors, attacks, power failures.
@@ -18,5 +18,5 @@ What moves it: Software updates, configuration errors, attacks, power failures.
 Rubric — Alert: Multi-hour global outage hitting payments, airlines or emergency services, ongoing or within 24h. | Watch: A major cloud/CDN/payments outage > 2h in the past 48h. | Normal: No major multi-hour outages in the past 48h.
 
 Sources:
-- Newsweek — Major insurer Allstate hit by 3-day outage amid spate of US service issues (2026-11-25) https://www.newsweek.com/major-insurer-allstate-hit-by-3-day-outage-amid-spate-of-us-service-issues-12768326
-- The Brief — Allstate outage enters second week as customer logins return, agent software stays down (2026-11-30) https://www.thebrief.news/en/standard/article/48835/allstate-outage-enters-second-week-as-customer-logins-return-agent-software-stays-down
+- NewsBytes — Allstate outage enters 2nd week, insurer struggles to restore services (2026-12-01) https://www.newsbytesapp.com/news/science/allstate-outage-continues-as-employees-report-issues-with-internal-systems/story
+- GV Wire — Apple Pay goes down for thousands, Downdetector shows (2026-11-30) https://gvwire.com/2026/11/30/apple-pay-goes-down-for-thousands-downdetector-shows/

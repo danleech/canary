@@ -1,16 +1,16 @@
 # Forced displacement — NORMAL (stable)
-id displacement · Humanitarian · horizon acute · checked 2026-11-30T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T05:54Z
+id displacement · Humanitarian · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/displacement
 
 Value: No UN-confirmed event over 500k/month
-Rated on: Normal: no new event displacing >500,000 in a month; Yemen ~300,000 over two months, Sudan IDPs +8,900 in Oct
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Rated on: Normal: no new event displacing over 500,000 in a month (largest: South Kivu, 447,000 affected by displacement and return, OCHA)
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-IOM counts Sudan's displaced up under 1% in October; Yemen's 300,000 fled over two months; no event over 500,000/month
+IOM counts 15,310 newly displaced in Kordofan in Nov; DR Congo flight from Uvira; no event over 500,000 a month
 
-Why it's at this level: IOM put Sudan's internally displaced at about 8.59 million in October, up about 8,900 from September, with Blue Nile up 6% to 443,494 (allAfrica, 17 Nov). IOM said on 1 Nov that over 300,000 people had fled fighting in western Yemen, nearly all in the previous two months, below 500,000 in any month (Khaleej Times). Thousands fled towards Burundi as rebels neared Uvira, DR Congo, on 30 Nov. Searches on 30 Nov found no new event displacing over 500,000 in a month, so Normal holds.
+Why it's at this level: IOM reported on 26 Nov that 15,310 people were displaced in Sudan's Kordofan in Nov, after 383,000 over the previous year. In Yemen IOM counted 348,377 displaced since June, 18,780 of them from 8 to 14 Nov (Yemen Online). In DR Congo, OCHA said 447,000 people in South Kivu were affected by displacement and return in under two weeks, and thousands fled Uvira towards Burundi on 30 Nov (Nation Press). No new event displacing over 500,000 people in a month was confirmed as of 1 Dec, so Normal holds.
 
-What this means for you: No direct effect on most readers. UNHCR and IOM publish the official displacement figures and appeals.
+What this means for you: Displacement in eastern DR Congo, Sudan and Yemen is ongoing and may grow. UNHCR and IOM publish updates on new movements and cross-border arrivals.
 
 Why it matters: Over 120 million people are forcibly displaced; new mass displacement drives regional instability and migration politics.
 What moves it: Conflict, disasters, persecution, economic collapse.
@@ -18,5 +18,6 @@ What moves it: Conflict, disasters, persecution, economic collapse.
 Rubric — Alert: A new event displacing > 1 million in a month. | Watch: A new event displacing > 500,000 people in a month. | Normal: No new mass displacement events this month.
 
 Sources:
-- allAfrica (Dabanga) — Number of displaced people rose in seven Sudan states in October: IOM (2026-11-17) https://allafrica.com/stories/202611180008.html
-- Khaleej Times — UN: Over 300,000 displaced by fighting in western Yemen (2026-11-01) https://www.khaleejtimes.com/world/mena/un-over-300000-displaced-fighting-western-yemen-houthis
+- Mirage News (IOM release) — Over 380,000 displaced in Sudan's Kordofan as violence escalates (2026-11-26) https://www.miragenews.com/over-380000-displaced-in-sudans-kordofan-as-1784492/
+- Nation Press — DR Congo rebels advance on Uvira, thousands flee to Burundi (2026-11-30) https://www.nationpress.com/international/frn-rebels-near-uvira-as-thousands-flee
+- Yemen Online — IOM: More than 348,000 displaced in Yemen (2026-11-16) https://yemenonline.info/special-reports/14486
