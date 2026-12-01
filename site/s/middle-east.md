@@ -1,17 +1,17 @@
-# Israel, Gaza & region — ALERT (stable)
-id middle-east · Armed Conflict · horizon acute · checked 2026-12-01T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-01T19:52Z
+# Israel, Gaza & region — ALERT (worsening)
+id middle-east · Armed Conflict · horizon acute · checked 2026-12-01T11:42Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/middle-east
 
-Value: Saudi–Houthi strikes; Gaza deaths 30 Nov
-Rated on: Multi-front escalation: Saudi–Houthi strikes plus Israeli strikes in Gaza and Lebanon
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: Houthi strikes into Saudi; Yemen war widening
+Rated on: Major cross-border strikes (Houthi–Saudi) and multi-front hostilities = Alert
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Houthi drone hits Saudi gas site and coalition strikes Yemen on 30 Nov; Israeli fire kills 3 in Gaza
+Houthi missiles reportedly kill 60 Yemeni soldiers near the Saudi border overnight to 1 Dec; 370,000 displaced in Yemen
 
-Why it's at this level: A Houthi drone caused a limited fire at a gas facility in Khamis Mushait, Saudi Arabia, on 30 Nov, after the coalition struck targets including Ras Isa port on 29 Nov; the WFP said more than 370,000 people have been displaced in Yemen (Al Jazeera). Gaza's civil defence said Israeli fire killed three people, including a three-year-old, on 30 Nov; Israel's military said it was checking (AFP). Israeli strikes hit southern Lebanon the same day with no casualties reported (Arab News). Strikes on several fronts keep the Alert.
+Why it's at this level: Houthi missiles hit a Yemeni military unit at Al-Thuwaylah, a Saudi village near the border, overnight to 1 Dec, killing 60 soldiers and wounding over 150 according to three Yemeni military sources (AFP via Dawn); this is unverified. A Houthi drone also hit a gas facility in Khamis Mushait, and the WFP said on 1 Dec over 370,000 people are displaced in Yemen; WHO counts 2,260 killed in the escalation to 16 Nov (Al Jazeera). Cross-border strikes on several fronts keep the Alert.
 
-What this means for you: Travellers to Israel, Lebanon, Saudi Arabia, Yemen and neighbouring countries should follow FCDO travel advice, which is updated as the situation changes. Flights to Riyadh and the region face cancellations and diversions.
+What this means for you: Follow FCDO travel advice for Yemen, Saudi Arabia, Israel and Lebanon. Fighting near Red Sea shipping lanes tends to lengthen voyages and raise freight and insurance costs.
 
 Why it matters: Conflict involving Israel, Gaza, Lebanon, Syria and Yemen threatens civilians, shipping and wider escalation. Direct hostilities with Iran are tracked under Gulf / US–Iran war.
 What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian access, US posture.
@@ -19,6 +19,5 @@ What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian
 Rubric — Alert: Multi-front escalation, major cross-border strikes between Israel and its neighbours, or mass-casualty events. | Watch: Ongoing hostilities on one front, or a ceasefire repeatedly violated. | Normal: Ceasefires holding across fronts (Gaza, Lebanon, Syria, Yemen).
 
 Sources:
+- Dawn (AFP) — Houthi strike reportedly kills 60 Yemeni soldiers across Saudi border (2026-12-01) https://www.dawn.com/news/2048317/houthi-strike-reportedly-kills-60-yemeni-soldiers-across-saudi-border
 - Al Jazeera — Houthis attack Saudi gas station as fighting in Yemen displaces 370,000 (2026-12-01) https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000
-- Asharq Al-Awsat (AFP) — Gaza authorities say Israeli strikes kill three including girl (2026-11-30) https://english.aawsat.com/arab-world/5347406-gaza-authorities-say-israeli-strikes-kill-three-including-girl
-- Arab News — Israeli strikes hit southern Lebanon as drones fly over Beirut (2026-11-30) https://www.arabnews.com/middle-east/israeli-strikes-hit-southern-lebanon-as-drones-fly-over-beirut-in-latest-breach-of-ceasefire-lebanese-media-3014647

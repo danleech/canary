@@ -18,13 +18,13 @@
      "date": "2026-11-30"
     }
    ],
-   "value": "VIX 22.0, S&P -6.1%",
-   "value_num": 21.96,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value": "VIX 20.5, S&P -6.1%",
+   "value_num": 20.48,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "VIX 22.0 in 20–30 Watch band; S&P drawdown 6.1% in 5–15% band",
+   "rubric_hit": "VIX 20.5 ≥ 20 Watch line; S&P drawdown 6.06% ≥ 5% Watch line",
    "basis": "measured",
-   "basis_detail": "VIX=21.96; S&P drawdown %=6.06",
+   "basis_detail": "VIX=20.48; S&P drawdown %=6.06",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "ftse": {
@@ -40,13 +40,13 @@
      "date": "2026-11-30"
     }
    ],
-   "value": "10,695, -2.0% from high",
-   "value_num": 10695,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value": "10,733, -1.6% from high",
+   "value_num": 10732.63,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-23T17:52:18Z",
-   "rubric_hit": "FTSE drawdown 2.0% < 5% and no daily fall > 2.5% this week",
+   "rubric_hit": "FTSE drawdown 1.63% below the 5% Watch line",
    "basis": "measured",
-   "basis_detail": "FTSE drawdown %=1.97",
+   "basis_detail": "FTSE drawdown %=1.63",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "bond-volatility": {
@@ -68,10 +68,10 @@
     }
    ],
    "value": "MOVE 94, 10y 4.92%",
-   "value_num": 94.4,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value_num": 94.3668,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "MOVE 94 near the 100 Watch line; 10y 1m move under 1bp; data floor Watch",
+   "rubric_hit": "MOVE 94.4 has not yet cleared the 90 exit line, so Watch holds",
    "basis": "measured",
    "basis_detail": "MOVE=94.37; US10y 1m move bp=0.60",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -91,9 +91,9 @@
    ],
    "value": "HY OAS 3.68%",
    "value_num": 3.68,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "HY OAS 3.68% < 4.0%; 1m widening 42bp < 100bp",
+   "rubric_hit": "HY OAS 3.68% below the 4% Watch line",
    "basis": "measured",
    "basis_detail": "HY OAS %=3.68",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -116,13 +116,13 @@
      "date": "2026-11-30"
     }
    ],
-   "value": "DXY 104.4, 3m +4.8%",
-   "value_num": 104.4,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value": "DXY 104.2, 3m +4.6%",
+   "value_num": 104.181,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-25T05:56:09Z",
-   "rubric_hit": "DXY 3m move 4.8% < 5% and level 104.4 within 90–108",
+   "rubric_hit": "DXY 3m move 4.64% below the 5% Watch line",
    "basis": "measured",
-   "basis_detail": "DXY 3m move %=4.84",
+   "basis_detail": "DXY 3m move %=4.64",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "banking-stress": {
@@ -144,10 +144,10 @@
     }
    ],
    "value": "STLFSI -0.07, CISS 0.04",
-   "value_num": -0.07,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value_num": -0.0697,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "STLFSI -0.07 < 0 and ECB CISS 0.040 < 0.25; no notable bank failure or rescue found",
+   "rubric_hit": "STLFSI -0.07 below the 0 Watch line; ECB CISS 0.04 below the 0.25 Watch line",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.07; ECB CISS=0.04",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -165,13 +165,13 @@
      "date": "2026-12-01"
     }
    ],
-   "value": "$3,663, 3m -17.0%",
-   "value_num": 3663,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value": "$3,692, 3m -16.4%",
+   "value_num": 3691.5,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "Gold 3m fall 17.0% > 8% Watch line; weekly move 2.8% < 7%",
+   "rubric_hit": "3m fall -16.4% (Watch)",
    "basis": "measured",
-   "basis_detail": "Gold 3m gain %=-17.03; 3m fall -17.0%",
+   "basis_detail": "Gold 3m gain %=-16.38; 3m fall -16.4%",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "crypto": {
@@ -187,13 +187,13 @@
      "date": "2026-12-01"
     }
    ],
-   "value": "BTC $60,421, -30% from high",
-   "value_num": 30.2,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value": "BTC $61,245, -29% from high",
+   "value_num": 61245.3,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-14T23:42:22Z",
-   "rubric_hit": "BTC drawdown 30.2% from 52-week high, inside 25-45% Watch band; no major de-peg or exchange failure found",
+   "rubric_hit": "BTC drawdown 29.3% ≥ 25% Watch line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=30.23",
+   "basis_detail": "BTC drawdown %=29.28",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "us-recession": {
@@ -216,9 +216,9 @@
    ],
    "value": "Sahm 0.00, 10y–2y +0.19",
    "value_num": 0.0,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "Sahm 0.00 < 0.30; no negative GDP quarter in latest releases",
+   "rubric_hit": "Sahm 0 below the 0.3 Watch line",
    "basis": "measured",
    "basis_detail": "Sahm=0.00",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -394,12 +394,12 @@
     }
    ],
    "value": "$89.3, 1m -15%",
-   "value_num": 89.3,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value_num": 89.32,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $89.3 within $85–110 Watch band; 1-month change -14.8%; no outage > 2 mb/d",
+   "rubric_hit": "Brent $89.3 ≥ $85 Watch line",
    "basis": "measured",
-   "basis_detail": "Brent $=89.30; Brent 1m %=-14.77",
+   "basis_detail": "Brent $=89.32; Brent 1m %=-14.75",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "eu-gas": {
@@ -425,11 +425,11 @@
      "date": "2026-11-30"
     }
    ],
-   "value": "€85.3/MWh; storage ~66%",
-   "value_num": 85.3,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "value": "€85/MWh",
+   "value_num": 85.315,
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €85.3/MWh > €70 Alert line; EU storage ~20 points below seasonal norm",
+   "rubric_hit": "TTF €85.3/MWh > €70/MWh Alert line",
    "basis": "measured",
    "basis_detail": "TTF €/MWh=85.31",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -452,7 +452,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz under blockade; Red Sea disrupted",
    "rubric_hit": "Hormuz traffic materially impeded under US blockade and attacks; Red Sea/Bab al-Mandeb also disrupted",
@@ -550,7 +550,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "33 PLA aircraft, 8 warships on 28 Nov",
    "rubric_hit": "Watch: sustained large PLA air and naval activity around Taiwan and new US trade measures; no blockade, clash or severed channels",
@@ -577,7 +577,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Estonia shuts Russia border; no Article 4",
    "rubric_hit": "Watch: sabotage attributed to Russia by Estonia and an explicit Russian warning of open war; no Article 4 or clash",
@@ -604,7 +604,7 @@
      "date": "2026-10-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access; Iran sets conditions",
    "rubric_hit": "Inspector access curtailed and credible strike threats (Watch); no strikes on nuclear sites or NPT withdrawal confirmed",
@@ -631,7 +631,7 @@
      "date": "2026-11-04"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-19T05:51:11Z",
    "value": "Last missile launch 3 Nov; Kim in Beijing",
    "rubric_hit": "Normal: no missile launch in the past two weeks (last on 3 Nov) and no border incident",
@@ -658,7 +658,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Section 301 tariffs proposed; none in force",
    "rubric_hit": "Watch: major new tariffs proposed between large economies (US up to 20% on China); not yet in force, no retaliation",
@@ -724,61 +724,61 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "flat",
-   "summary": "Russian strikes hit energy sites in six Ukrainian regions overnight to 30 Nov; one killed in Zaporizhzhia on 1 Dec",
-   "state": "Ukraine's first deputy energy minister said Russia hit energy and oil and gas sites in 79 attacks in the week to 30 Nov, with six regions struck overnight; 11 people were wounded in Zaporizhzhia, according to the Interior Ministry (ABC). A Russian strike on a residential building in Zaporizhzhia killed one man early on 1 Dec, the governor said, and Odesa was also hit (Reuters). Russia said it downed over 1,000 Ukrainian drones on each of 28 and 29 Nov. Sustained mass strikes on the energy grid as winter begins keep the Alert.",
-   "for_you": "Power cuts across Ukraine are likely to continue through winter. Anyone with family or business in Ukraine should follow FCDO travel advice. Strikes on Russian ports and energy sites can also move regional fuel and shipping prices.",
+   "summary": "Russian attack on 1 Dec kills five, four in Kyiv; Rosatom proposes local truce to repair Zaporizhzhia plant power line",
+   "state": "A Russian drone and missile attack on 1 Dec killed five people and wounded more than 20, Ukrainian authorities said, including four killed in Kyiv and one in Zaporizhzhia, where a residential building partly collapsed (AP, Kyiv Post, RTÉ). Russia's defence ministry said it struck energy and transport targets. Rosatom proposed a local ceasefire from 5 Dec to repair a power line feeding the Zaporizhzhia nuclear plant. Sustained mass strikes on cities and the grid as winter begins keep the Alert.",
+   "for_you": "Follow FCDO travel advice, which advises against all travel to Ukraine. Strikes on the grid bring power cuts across Ukraine and can unsettle European energy markets.",
    "sources": [
     {
-     "title": "ABC News — Russia intensifies strikes on Ukrainian energy facilities as winter approaches",
-     "url": "https://www.abc.net.au/news/2026-12-01/russia-energy-strikes-ukraine-winter/107440888",
+     "title": "AP via CP24 — Russian aerial attack on Kyiv and other areas of Ukraine kills 5",
+     "url": "https://www.cp24.com/news/world/2026/12/01/russian-aerial-attack-on-kyiv-and-other-areas-of-ukraine-kills-5-wounds-more-than-20-others/",
      "date": "2026-12-01"
     },
     {
-     "title": "Reuters (via Internazionale) — Russian strike kills a man in Ukraine's Zaporizhzhia, governor says",
-     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/russian-strike-kills-a-man-in-ukraine-s-zaporizhzhia-governor-says",
+     "title": "Kyiv Post — Russian attacks kill 1 in Zaporizhzhia, damage Kyiv medical facility",
+     "url": "https://kyivpost.com/post/91679",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "RTÉ — At least two killed in Russian strikes on Kyiv, mayor says",
+     "url": "https://www.rte.ie/news/ukraine/2026/1201/1601266-ukraine-russia/",
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Energy hit in six regions; 79 attacks in a week",
-   "value_num": 3568,
-   "rubric_hit": "Alert: mass strikes on energy infrastructure in six regions (79 attacks in a week to 30 Nov) count as significant escalation",
+   "value": "Kyiv strike kills 4; 5 dead nationwide 1 Dec",
+   "value_num": 5,
+   "rubric_hit": "Mass strikes on cities and energy grid = significant escalation (Alert)",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-01T05:52:18Z"
+   "assessed_at": "2026-12-01T11:42:48Z"
   },
   "middle-east": {
    "status": "red",
-   "trend": "flat",
-   "summary": "Houthi drone hits Saudi gas site and coalition strikes Yemen on 30 Nov; Israeli fire kills 3 in Gaza",
-   "state": "A Houthi drone caused a limited fire at a gas facility in Khamis Mushait, Saudi Arabia, on 30 Nov, after the coalition struck targets including Ras Isa port on 29 Nov; the WFP said more than 370,000 people have been displaced in Yemen (Al Jazeera). Gaza's civil defence said Israeli fire killed three people, including a three-year-old, on 30 Nov; Israel's military said it was checking (AFP). Israeli strikes hit southern Lebanon the same day with no casualties reported (Arab News). Strikes on several fronts keep the Alert.",
-   "for_you": "Travellers to Israel, Lebanon, Saudi Arabia, Yemen and neighbouring countries should follow FCDO travel advice, which is updated as the situation changes. Flights to Riyadh and the region face cancellations and diversions.",
+   "trend": "up",
+   "summary": "Houthi missiles reportedly kill 60 Yemeni soldiers near the Saudi border overnight to 1 Dec; 370,000 displaced in Yemen",
+   "state": "Houthi missiles hit a Yemeni military unit at Al-Thuwaylah, a Saudi village near the border, overnight to 1 Dec, killing 60 soldiers and wounding over 150 according to three Yemeni military sources (AFP via Dawn); this is unverified. A Houthi drone also hit a gas facility in Khamis Mushait, and the WFP said on 1 Dec over 370,000 people are displaced in Yemen; WHO counts 2,260 killed in the escalation to 16 Nov (Al Jazeera). Cross-border strikes on several fronts keep the Alert.",
+   "for_you": "Follow FCDO travel advice for Yemen, Saudi Arabia, Israel and Lebanon. Fighting near Red Sea shipping lanes tends to lengthen voyages and raise freight and insurance costs.",
    "sources": [
+    {
+     "title": "Dawn (AFP) — Houthi strike reportedly kills 60 Yemeni soldiers across Saudi border",
+     "url": "https://www.dawn.com/news/2048317/houthi-strike-reportedly-kills-60-yemeni-soldiers-across-saudi-border",
+     "date": "2026-12-01"
+    },
     {
      "title": "Al Jazeera — Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Asharq Al-Awsat (AFP) — Gaza authorities say Israeli strikes kill three including girl",
-     "url": "https://english.aawsat.com/arab-world/5347406-gaza-authorities-say-israeli-strikes-kill-three-including-girl",
-     "date": "2026-11-30"
-    },
-    {
-     "title": "Arab News — Israeli strikes hit southern Lebanon as drones fly over Beirut",
-     "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-southern-lebanon-as-drones-fly-over-beirut-in-latest-breach-of-ceasefire-lebanese-media-3014647",
-     "date": "2026-11-30"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Saudi–Houthi strikes; Gaza deaths 30 Nov",
-   "rubric_hit": "Multi-front escalation: Saudi–Houthi strikes plus Israeli strikes in Gaza and Lebanon",
+   "value": "Houthi strikes into Saudi; Yemen war widening",
+   "rubric_hit": "Major cross-border strikes (Houthi–Saudi) and multi-front hostilities = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-01T05:52:18Z",
-   "value_num": 4
+   "assessed_at": "2026-12-01T11:42:48Z",
+   "value_num": 370000
   },
   "sudan": {
    "status": "red",
@@ -910,7 +910,7 @@
      "date": "2026-11-19"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Airspace bans in force to 24 Dec",
    "rubric_hit": "Watch: mutual airspace bans and treaty suspensions continue; no cross-border strikes or mobilisation",
@@ -936,7 +936,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Iran NPT exit bill; Kim seeks nuclear status",
    "rubric_hit": "Watch: NPT withdrawal bill in Iran and arms-control lapses without replacement; no test, alert change or threatened use",
@@ -962,7 +962,7 @@
      "date": "2026-11-09"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days (Normal)",
@@ -984,10 +984,10 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "No active cyclones",
-   "rubric_hit": "No GDACS orange/red cyclone alerts",
+   "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS cyclone: 0 red / 0 orange",
    "assessed_at": "2026-12-01T05:52:18Z",
@@ -1033,10 +1033,10 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
-   "rubric_hit": "No GDACS orange/red wildfire alerts; no major evacuations",
+   "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS wildfire: 0 red / 0 orange",
    "assessed_at": "2026-12-01T05:52:18Z",
@@ -1055,10 +1055,10 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
-   "rubric_hit": "No GDACS orange/red flood alerts",
+   "rubric_hit": "GDACS flood: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS flood: 0 red / 0 orange",
    "assessed_at": "2026-12-01T05:52:18Z",
@@ -1087,11 +1087,11 @@
      "date": "2026-11-30"
     }
    ],
-   "value": "Max M7.4, 5× M6+ (7d)",
+   "value": "Max M7.4, 4× M6+ (7d)",
    "value_num": 7.4,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-30T05:52:18Z",
-   "rubric_hit": "M7.4 in past 7 days (Watch: M7+ or tsunami warning); max PAGER green, so no Alert",
+   "rubric_hit": "max magnitude 7.4 ≥ 7 Watch line; 1× M7+ this week (Watch)",
    "basis": "measured",
    "basis_detail": "max magnitude=7.40; 1× M7+ this week",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -1160,9 +1160,9 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "NOAA G0 S0 R0 within G0–G2, S0–S1, R0–R2",
+   "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
    "basis_detail": "NOAA G0 S0 R0 (24h max)",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -1295,7 +1295,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1322,7 +1322,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "12,021 confirmed cases (25 Nov)",
    "value_num": 12021,
@@ -1349,7 +1349,7 @@
      "date": "2026-11-02"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Sporadic cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only (Normal)",
@@ -1462,7 +1462,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation (Normal)",
@@ -1489,7 +1489,7 @@
      "date": "2026-11-30"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "DWP pension, benefit portals still offline",
    "rubric_hit": "Attack disrupting a critical public service (UK DWP benefits and pensions systems) (Watch)",
@@ -1516,7 +1516,7 @@
      "date": "2026-11-30"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-28T05:54:25Z",
    "value": "Allstate partly restored; agent systems down",
    "rubric_hit": "Payments/claims service outage > 2h ongoing within past 48h (Watch)",
@@ -1739,7 +1739,7 @@
      "date": "2026-10-30"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "10y 5.18%, 30y 5.62% (30 Nov)",
    "value_num": 5.18,
@@ -1794,10 +1794,10 @@
     }
    ],
    "value": "12 warning(s), worst amber",
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-29T05:46:26Z",
    "value_num": 12,
-   "rubric_hit": "Amber rain warning in force for South Wales (any amber warning = Watch); no red warning",
+   "rubric_hit": "worst warning: amber (Watch)",
    "basis": "measured",
    "basis_detail": "worst warning: amber",
    "assessed_at": "2026-12-01T05:52:18Z"
@@ -1882,11 +1882,11 @@
    "status": "amber",
    "trend": "flat",
    "value": "SOFR–IORB +8bp, repo $22.8bn",
-   "value_num": 22.75,
+   "value_num": 8.0,
    "summary": "Fed repo operations peaked at $22.8bn on 27 Nov, above the $15bn line, and eased to $8.2bn on 30 Nov",
    "state": "Fed overnight repo operations reached $22.75bn on 27 Nov, above the $15bn Watch line, and were $8.2bn on 30 Nov, the month-end date (FRED). SOFR was 3.98% on 27 Nov, 8bp above the Fed's 3.90% interest on reserves and inside the 10bp line. No use of emergency Fed liquidity facilities was found to 1 Dec, so the five-day repo peak keeps Watch.",
    "for_you": "Strain in overnight dollar funding mainly affects banks and money-market funds. Elevated repo use around month-end tends to ease afterwards; persistent use would point to tighter liquidity.",
-   "rubric_hit": "Fed repo ops 5-day max $22.75bn in $15–50bn Watch band; SOFR–IORB 8bp < 10bp",
+   "rubric_hit": "Fed repo ops 5d max $22.8bn ≥ $15bn Watch line",
    "sources": [
     {
      "title": "FRED — Fed overnight repo operations (RPONTSYD)",
@@ -1899,7 +1899,7 @@
      "date": "2026-11-30"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-27T23:43:31Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=8.00; Fed repo ops 5d max $bn=22.75",
@@ -1936,11 +1936,11 @@
    "status": "green",
    "trend": "flat",
    "value": "¥159.8/$, 1w +0.3%",
-   "value_num": 159.76,
+   "value_num": 159.825,
    "summary": "Yen near ¥159.8 per dollar on 1 Dec, little changed on the week and 1.2% weaker on the month",
    "state": "The dollar was near ¥159.8 early on 1 Dec, 0.3% higher on the week and 1.2% higher on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). The yen is about 2.5% stronger than its 52-week low near ¥163.9, and no sharp move consistent with currency intervention appears in the data.",
    "for_you": "A weak yen mainly affects Japanese importers and travellers to Japan. Sudden yen strength has in the past forced the unwinding of carry trades and spread volatility to other markets.",
-   "rubric_hit": "USD/JPY 1w move 0.3% < 3% and 1m move 1.2% < 6%",
+   "rubric_hit": "USD/JPY 1w move 0.35% below the 3% Watch line; USD/JPY 1m move 1.21% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY (JPY=X)",
@@ -1948,10 +1948,10 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.31; USD/JPY 1m move %=1.17",
+   "basis_detail": "USD/JPY 1w move %=0.35; USD/JPY 1m move %=1.21",
    "assessed_at": "2026-12-01T05:52:18Z"
   },
   "jobless-claims": {
@@ -2067,7 +2067,7 @@
      "date": "2026-11-26"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2099,7 +2099,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2215,7 +2215,7 @@
    "summary": "CISA added 15 known-exploited vulnerabilities in the seven days to 30 Nov, above the 11-a-week Watch line",
    "state": "CISA's Known Exploited Vulnerabilities catalogue gained 15 entries in the seven days to 30 Nov and 44 in 30 days (CISA). Additions on 30 Nov were TYPO3 CMS and Rejetto HTTP File Server flaws, after two OSGeo GeoServer flaws and one in Drupal Core on 27 Nov. No new emergency directive for mass exploitation was found, so the measured level is Watch.",
    "for_you": "Organisations running the listed products are most exposed. The NCSC and CISA advise applying vendor security updates promptly; home users can keep automatic updates switched on.",
-   "rubric_hit": "15 KEV additions in 7 days ≥ 11 Watch line; no emergency directive",
+   "rubric_hit": "KEV additions 7d 15 ≥ 11 Watch line",
    "sources": [
     {
      "title": "CISA — Known Exploited Vulnerabilities Catalog",
@@ -2223,7 +2223,7 @@
      "date": "2026-11-30"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-25T23:42:00Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=15.00",
@@ -2286,7 +2286,7 @@
    "summary": "Three Environment Agency flood warnings in England on 1 Dec, none severe; 30 lower-level flood alerts",
    "state": "The Environment Agency had three flood warnings in force in England at 05:41 UTC on 1 Dec, including Keswick Campsite and the River Avon in Devon, no severe flood warnings and 30 lower-level flood alerts, up from four alerts a day earlier (Environment Agency). This is within the Normal band of fewer than 10 warnings, though a Met Office amber rain warning covers South Wales from 21:00 on 1 Dec.",
    "for_you": "Check Environment Agency flood warnings for your area in England, and Natural Resources Wales warnings in Wales, where heavy rain is forecast for 1–2 Dec.",
-   "rubric_hit": "0 severe and 3 flood warnings < 10",
+   "rubric_hit": "EA: 0 severe, 3 warnings",
    "sources": [
     {
      "title": "Environment Agency — Check for flooding",
@@ -2294,15 +2294,15 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-01T05:52:18Z",
+   "checked_at": "2026-12-01T11:42:48Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 3 warnings",
    "assessed_at": "2026-12-01T05:52:18Z"
   }
  },
- "headline": "Hostilities around Hormuz and Russian strikes on Ukraine's grid keep Alerts in force; Estonia shut its road border with Russia on 30 Nov over sabotage, and an amber rain warning covers South Wales from 1 Dec.",
- "generated_at": "2026-12-01T05:52:18Z",
+ "headline": "A Russian attack on 1 Dec killed five in Ukraine, four in Kyiv, and Houthi missiles reportedly killed 60 Yemeni soldiers near the Saudi border. The US blockade of Iran continues and Hormuz stays impeded; Ebola cases in DR Congo exceed 12,000.",
+ "generated_at": "2026-12-01T11:42:48Z",
  "world": {
   "score": 42,
   "band": "Strained",
@@ -2333,7 +2333,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "flat",
-   "summary": "Iran called the US blockade aggression on 30 Nov; UKMTO data show at least 22 Hormuz shipping incidents in November; TTF gas €85/MWh.",
+   "summary": "Iran called the US blockade aggression on 30 Nov; Houthi missiles reportedly killed 60 Yemeni soldiers near the Saudi border on 1 Dec; TTF €85/MWh.",
    "signals": [
     "gulf-iran",
     "middle-east",
@@ -2353,7 +2353,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "flat",
-   "summary": "Russian strikes hit energy sites in six Ukrainian regions overnight to 30 Nov; Estonia shut its road border with Russia on 30 Nov.",
+   "summary": "A Russian drone and missile attack killed five in Ukraine on 1 Dec, four in Kyiv; Estonia shut its road border with Russia on 30 Nov.",
    "signals": [
     "russia-ukraine",
     "russia-nato",

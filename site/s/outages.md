@@ -1,5 +1,5 @@
 # Internet & cloud outages — WATCH (improving)
-id outages · Technology & Cyber · horizon acute · checked 2026-12-01T05:52Z · at this level since 2026-11-28T05:54Z · stale after 2026-12-01T19:52Z
+id outages · Technology & Cyber · horizon acute · checked 2026-12-01T11:42Z · text written 2026-12-01T05:52Z · at this level since 2026-11-28T05:54Z · stale after 2026-12-02T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
 Value: Allstate partly restored; agent systems down

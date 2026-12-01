@@ -1,10 +1,10 @@
 # US dollar — NORMAL (worsening)
-id dollar · Markets · horizon acute · checked 2026-12-01T05:52Z · at this level since 2026-11-25T05:56Z · stale after 2026-12-01T19:52Z
+id dollar · Markets · horizon acute · checked 2026-12-01T11:42Z · text written 2026-12-01T05:52Z · at this level since 2026-11-25T05:56Z · stale after 2026-12-02T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/dollar
 
-Value: DXY 104.4, 3m +4.8%
-Rated on: DXY 3m move 4.8% < 5% and level 104.4 within 90–108
-Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 4.84). Anyone can reproduce it from the public metrics file.
+Value: DXY 104.2, 3m +4.6%
+Rated on: DXY 3m move 4.64% below the 5% Watch line
+Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 4.64). Anyone can reproduce it from the public metrics file.
 
 Dollar index near 104.4 on 1 Dec, a 52-week high, 4.8% higher over three months and just inside the 5% line
 

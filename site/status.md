@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-01T05:52Z · next run ~11:40 UK · stale after 2026-12-01T19:52Z (36h for daily-tier signals)
+as_of 2026-12-01T11:42Z · next run ~17:40 UK · stale after 2026-12-02T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 13 follow a published figure, 49 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,11 +7,11 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| eu-gas | ALERT | improving | measured | €85.3/MWh; storage ~66% | European gas near €85.3/MWh at the 30 Nov close, above the €70 Alert line, with EU storage about 20 points below norm |
+| eu-gas | ALERT | improving | measured | €85/MWh | European gas near €85.3/MWh at the 30 Nov close, above the €70 Alert line, with EU storage about 20 points below norm |
 | chokepoints | ALERT | stable | judged | Hormuz under blockade; Red Sea disrupted | At least 22 Hormuz shipping incidents in November per UKMTO data; Houthis hold Yemen's Bab al-Mandeb coast |
 | freight | ALERT | improving | published | WCI $4,032/FEU (26 Nov), −3% w/w | Drewry container index $4,032 per 40ft on 26 Nov, just above the $4,000 Alert line; next assessment 3 Dec |
-| russia-ukraine | ALERT | stable | judged | Energy hit in six regions; 79 attacks in a week | Russian strikes hit energy sites in six Ukrainian regions overnight to 30 Nov; one killed in Zaporizhzhia on 1 Dec |
-| middle-east | ALERT | stable | judged | Saudi–Houthi strikes; Gaza deaths 30 Nov | Houthi drone hits Saudi gas site and coalition strikes Yemen on 30 Nov; Israeli fire kills 3 in Gaza |
+| russia-ukraine | ALERT | stable | judged | Kyiv strike kills 4; 5 dead nationwide 1 Dec | Russian attack on 1 Dec kills five, four in Kyiv; Rosatom proposes local truce to repair Zaporizhzhia plant power line |
+| middle-east | ALERT | worsening | judged | Houthi strikes into Saudi; Yemen war widening | Houthi missiles reportedly kill 60 Yemeni soldiers near the Saudi border overnight to 1 Dec; 370,000 displaced in Yemen |
 | sudan | ALERT | stable | judged | 14 killed in Kordofan drone strikes 29 Nov | Drone strikes kill 14 civilians in West Kordofan on 29 Nov and 11 on 26 Nov; RSF pushes on Blue Nile capital Al-Damazin |
 | myanmar | ALERT | worsening | judged | 70+ killed in airstrikes 26–28 Nov | Military airstrikes kill over 70 people in Magway, Shan and Rakhine on 26–28 Nov, opposition groups and rescuers say |
 | gulf-iran | ALERT | stable | judged | US blockade; Iran warns of strikes 30 Nov | Iran calls the US blockade aggression and warns attack launch points are targets; US official says operations continue |
@@ -22,10 +22,10 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cholera-dengue | ALERT | stable | judged | 2,953 cholera deaths in 2026 (24 Nov) | Cholera killed 2,953 people worldwide in 2026 to 24 Nov, over 1,300 in DR Congo; conflict hampers response |
 | uk-energy-cap | ALERT | worsening | published | Ofgem: cap up 26% from 1 Jan 2027 | Ofgem confirmed on 25 Nov that typical household energy prices under the cap will rise 26% from 1 January |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 30 Nov |
-| equity-stress | WATCH | improving | measured | VIX 22.0, S&P -6.1% | VIX 22.0 at the 30 Nov close, 17% lower on the week; S&P 500 6.1% below its 52-week high |
+| equity-stress | WATCH | improving | measured | VIX 20.5, S&P -6.1% | VIX 22.0 at the 30 Nov close, 17% lower on the week; S&P 500 6.1% below its 52-week high |
 | bond-volatility | WATCH | improving | measured | MOVE 94, 10y 4.92% | Treasury volatility index MOVE near 94 at the 30 Nov close, below the 100 line; US 10-year yield 4.92% |
-| gold | WATCH | stable | measured | $3,663, 3m -17.0% | Gold near $3,663 on 1 Dec, 2.8% higher on the week but 17% lower over three months |
-| crypto | WATCH | stable | measured | BTC $60,421, -30% from high | Bitcoin $60,421 on 1 Dec, 30% below its 52-week high and 18% lower over a month |
+| gold | WATCH | stable | measured | $3,692, 3m -16.4% | Gold near $3,663 on 1 Dec, 2.8% higher on the week but 17% lower over three months |
+| crypto | WATCH | stable | measured | BTC $61,245, -29% from high | Bitcoin $60,421 on 1 Dec, 30% below its 52-week high and 18% lower over a month |
 | funding-stress | WATCH | stable | measured | SOFR–IORB +8bp, repo $22.8bn | Fed repo operations peaked at $22.8bn on 27 Nov, above the $15bn line, and eased to $8.2bn on 30 Nov |
 | private-credit | WATCH | stable | judged | Nontraded BDC Q3 requests 9.8% vs 5% caps | Nontraded BDC redemption requests remain near double their usual 5% quarterly caps; no wave of simultaneous gates found |
 | us-inflation | WATCH | worsening | measured | CPI ~4.1% y/y (Oct); rising 3 months | US CPI inflation about 4.1% in October, up from 4.0% and rising for three months, inside the 3.0–4.5% Watch band |
@@ -48,7 +48,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | india-pakistan | WATCH | stable | judged | Airspace bans in force to 24 Dec | Pakistan's ban on Indian aircraft runs to 24 Dec; no cross-border strike or mobilisation found to 1 Dec |
 | nuclear-risk | WATCH | stable | judged | Iran NPT exit bill; Kim seeks nuclear status | Another Iranian bill to leave the NPT tabled by 28 Nov; Kim in Beijing as Pyongyang seeks recognition as a nuclear state |
 | other-conflicts | WATCH | worsening | judged | Ethiopia–Tigray fighting near Eritrea border | Ethiopian troops fight Tigrayan forces at Badme on Eritrea's border; Eritrean role reported; interstate war unconfirmed |
-| earthquakes | WATCH | stable | measured | Max M7.4, 5× M6+ (7d) | M7.4 off Alaska's Aleutians and M6.8 in Chiapas, Mexico, on 30 Nov; all PAGER green, no major damage reported |
+| earthquakes | WATCH | stable | measured | Max M7.4, 4× M6+ (7d) | M7.4 off Alaska's Aleutians and M6.8 in Chiapas, Mexico, on 30 Nov; all PAGER green, no major damage reported |
 | drought | WATCH | stable | published | El Niño dryness; below-average crops in places | El Niño dryness cuts yields in Queensland, South Africa and East Africa; no famine or major crop failure |
 | sea-ice | WATCH (c) | stable | measured | Arctic -1.91, Antarctic -1.09M km² | Arctic sea ice 1.91M km² and Antarctic 1.09M km² below average on 29 Nov; neither at a record low |
 | who-emergencies | WATCH | stable | published | Ebola PHEIC in force | WHO updated its recommendations on 25 Nov; Bundibugyo Ebola in DR Congo remains a PHEIC; no new emergency in 30 days |
@@ -69,9 +69,9 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | gilts | WATCH | improving | judged | 10y 5.18%, 30y 5.62% (30 Nov) | 10-year gilt 5.18% on 30 Nov, about 10bp lower on the month; 30-year 5.62%, near multi-decade highs |
 | uk-weather | WATCH | worsening | measured | 12 warning(s), worst amber | Met Office amber rain warning for South Wales 21:00 1 Dec to noon 2 Dec, plus 11 yellow rain warnings |
 | nhs-pressure | WATCH | worsening | published | Flu moderate and rising; admissions 8.98/100k | UKHSA says flu in England is moderate and rising, with hospital admissions almost doubling in the week to 22 Nov |
-| ftse | NORMAL | stable | measured | 10,695, -2.0% from high | FTSE 100 near 10,695 at the 30 Nov close, 2.2% higher on the week and 2.0% below its 52-week high |
+| ftse | NORMAL | stable | measured | 10,733, -1.6% from high | FTSE 100 near 10,695 at the 30 Nov close, 2.2% higher on the week and 2.0% below its 52-week high |
 | credit-spreads | NORMAL | stable | measured | HY OAS 3.68% | US high-yield spreads 3.68% on 27 Nov, 9bp off their one-year high and 42bp wider on the month; inside the 4% line |
-| dollar | NORMAL | worsening | measured | DXY 104.4, 3m +4.8% | Dollar index near 104.4 on 1 Dec, a 52-week high, 4.8% higher over three months and just inside the 5% line |
+| dollar | NORMAL | worsening | measured | DXY 104.2, 3m +4.6% | Dollar index near 104.4 on 1 Dec, a 52-week high, 4.8% higher over three months and just inside the 5% line |
 | banking-stress | NORMAL | worsening | measured | STLFSI -0.07, CISS 0.04 | Stress gauges below Watch lines: St Louis Fed index -0.07 in week to 20 Nov, ECB indicator 0.040 on 27 Nov |
 | yen-carry | NORMAL | stable | measured | ¥159.8/$, 1w +0.3% | Yen near ¥159.8 per dollar on 1 Dec, little changed on the week and 1.2% weaker on the month |
 | us-recession | NORMAL | stable | measured | Sahm 0.00, 10y–2y +0.19 | Sahm recession indicator 0.00 for October; yield curve +0.19 on 30 Nov; jobless claims 189,000 |
