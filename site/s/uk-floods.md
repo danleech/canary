@@ -1,9 +1,9 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-02T05:47Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-02T19:47Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-02T11:42Z · text written 2026-12-02T05:47Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-03T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
 Value: 0 severe, 2 flood warnings
-Rated on: 0 severe, 2 warnings < 10 = Normal
+Rated on: EA: 0 severe, 2 warnings
 Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 2 warnings). Anyone can reproduce it from the public metrics file.
 
 Two Environment Agency flood warnings in England on 2 Dec, none severe; 33 lower-level flood alerts

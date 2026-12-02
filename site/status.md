@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-02T05:47Z · next run ~11:40 UK · stale after 2026-12-02T19:47Z (36h for daily-tier signals)
+as_of 2026-12-02T11:42Z · next run ~17:40 UK · stale after 2026-12-03T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 11 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -22,18 +22,18 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cholera-dengue | ALERT | stable | judged | 2,953 cholera deaths in 2026 (24 Nov) | Cholera has killed 2,953 people worldwide in 2026, most in DR Congo; Zambia's outbreak reaches 3,584 cases |
 | uk-energy-cap | ALERT | worsening | published | Cap £2,166/yr from 1 Jan, up 26% | Ofgem's cap rises 26% to a typical £2,166 a year from 1 Jan 2027, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 1 Dec |
-| equity-stress | WATCH | improving | measured | VIX 19.3, S&P -5.3% | VIX 19.3 on 1 Dec, under the 20 line; S&P 500 5.3% below its 52-week high keeps Watch |
+| equity-stress | WATCH | improving | measured | VIX 19.6, S&P -5.3% | VIX 19.3 on 1 Dec, under the 20 line; S&P 500 5.3% below its 52-week high keeps Watch |
 | bond-volatility | WATCH | improving | measured | MOVE 91, 10y 5.05% | Treasury volatility index MOVE near 91 on 1 Dec, below the 100 line; US 10-year yield 5.05% |
-| dollar | WATCH | worsening | measured | DXY 104.7, 3m +5.7% | Dollar index near its 52-week high of 104.7 on 2 Dec, up 5.7% in three months, past the 5% Watch line |
-| gold | WATCH | stable | measured | $3,641, 3m -19.8% | Gold near $3,641 on 2 Dec, 3.0% higher on the week but 19.8% lower over three months |
-| crypto | WATCH | stable | measured | BTC $59,938, -31% from high | Bitcoin near $59,938 on 2 Dec, 31% below its 52-week high and 19% lower over a month |
-| funding-stress | WATCH | worsening | measured | SOFR–IORB +13bp, repo $22.4bn | SOFR 13bp above the Fed's IORB on 30 Nov and repo operations $22.4bn on 1 Dec, both past Watch lines |
+| dollar | WATCH | worsening | measured | DXY 104.7, 3m +5.8% | Dollar index near its 52-week high of 104.7 on 2 Dec, up 5.7% in three months, past the 5% Watch line |
+| gold | WATCH | stable | measured | $3,660, 3m -19.4% | Gold near $3,641 on 2 Dec, 3.0% higher on the week but 19.8% lower over three months |
+| crypto | WATCH | stable | measured | BTC $59,778, -31% from high | Bitcoin near $59,938 on 2 Dec, 31% below its 52-week high and 19% lower over a month |
+| funding-stress | WATCH | worsening | measured | SOFR–IORB +13bp, repo $22.8bn | SOFR 13bp above the Fed's IORB on 30 Nov and repo operations $22.4bn on 1 Dec, both past Watch lines |
 | private-credit | WATCH | stable | judged | Redemptions above 5% caps; no gating wave | Semi-liquid private credit funds still face heavy redemption requests; supervisors find no losses spreading to banks |
 | us-inflation | WATCH | worsening | measured | CPI 4.1% y/y (Oct); rising 3 months | US CPI inflation 4.1% in October, up from 4.0% and rising for a third month; November figure due 10 Dec |
 | china-economy | WATCH | worsening | judged | RatingDog PMI 51.6 (Nov); Huafa missed payments | Developer debt worries spread to Chinese bank wealth products; private factory PMI eased to 51.6 in November |
 | central-banks | WATCH | stable | judged | Fed and BoJ rises expected in December | BoJ's Ueda signalled a rise at the 17-18 Dec meeting; markets expect a Fed rise on 9 Dec as inflation stays high |
 | sovereign-debt | WATCH | improving | judged | France-Bund 139bp (30 Nov) | France-Bund 10-year spread narrowed to 139bp on 30 Nov from 153bp on 23 Nov, inside the 80-150bp Watch band |
-| oil | WATCH | stable | measured | $92.7 · 1m -10% | Brent near $92.7 on 2 Dec, 2.0% lower on the week and 10.5% lower on the month, inside the Watch band |
+| oil | WATCH | stable | measured | $96.0, 1m -7% | Brent near $92.7 on 2 Dec, 2.0% lower on the week and 10.5% lower on the month, inside the Watch band |
 | food-prices | WATCH | stable | published | FAO index 133.9 (Oct), +5.9% y/y | FAO food price index 133.9 in October, below the 135 Alert line but 5.9% up on a year; November figure due 4 Dec |
 | critical-minerals | WATCH | stable | judged | Gallium ban pause to 27 Jan; RE licensing on | China extended its pause of the US gallium, germanium and antimony export ban to 27 Jan 2027; licensing stays |
 | fertiliser | WATCH | stable | judged | US urea $657/t (16-20 Nov), +11% y/y | US urea $657 a tonne in mid-November, down 2.5% on the month; Hormuz threats to Gulf exports keep Watch |
@@ -70,10 +70,10 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-weather | WATCH | stable | measured | 4 warning(s), worst amber | Met Office amber rain warning for Wales runs to noon 2 Dec, with three yellow rain warnings |
 | nhs-pressure | WATCH | worsening | published | Flu moderate and rising; admissions 8.98/100k | UKHSA says flu in England is moderate and rising; Shrewsbury and Telford hospitals declared a critical incident 1 Dec |
 | uk-supply-margins | WATCH | worsening | judged | NESO margin notices 24-27 Nov; none in force | NESO issued Electricity Margin Notices on four consecutive days, 24-27 Nov, during a cold snap; none in force on 1 Dec |
-| ftse | NORMAL | stable | measured | 10,785, -1.1% from high | FTSE 100 near 10,785 at the 1 Dec close, 3.4% higher on the week and 1.1% below its 52-week high |
+| ftse | NORMAL | stable | measured | 10,845, -0.6% from high | FTSE 100 near 10,785 at the 1 Dec close, 3.4% higher on the week and 1.1% below its 52-week high |
 | credit-spreads | NORMAL | stable | measured | HY OAS 3.60% | US high-yield spreads 3.60% on 30 Nov, 16bp wider on the month and inside the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.07, CISS 0.03 | Stress gauges below Watch lines: St Louis Fed index -0.07 in week to 20 Nov, ECB indicator 0.034 on 30 Nov |
-| yen-carry | NORMAL | stable | measured | ¥160.7/$, 1w +0.9% | Yen near ¥160.7 per dollar on 2 Dec, 0.9% weaker on the week and 1.4% weaker on the month |
+| yen-carry | NORMAL | stable | measured | ¥161.3/$, 1w +1.3% | Yen near ¥160.7 per dollar on 2 Dec, 0.9% weaker on the week and 1.4% weaker on the month |
 | us-recession | NORMAL | stable | measured | Sahm 0.00, 10y–2y +0.19 | Sahm recession indicator 0.00 for October; yield curve +0.19 on 30 Nov; jobless claims 189,000 |
 | euro-growth | NORMAL | stable | judged | Composite PMI 51.7 (Nov flash); mfg 53.0 | Euro-area factory PMI rose to a 54-month high of 53.0 in November; flash composite steady at 51.7 |
 | global-pmi | NORMAL | stable | published | Global composite 53.2 (Oct); US ISM 55.4 (Nov) | Global composite PMI 53.2 in October, above the 51 line; November factory PMIs in US, euro area, China still expanding |
