@@ -1,16 +1,16 @@
 # Gold (fear gauge) — WATCH (stable)
-id gold · Markets · horizon acute · checked 2026-12-01T23:41Z · text written 2026-12-01T05:52Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-02T13:41Z
+id gold · Markets · horizon acute · checked 2026-12-02T05:47Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-02T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gold
 
-Value: $3,628, 3m -17.8%
-Rated on: 3m fall -17.8% (Watch)
-Basis: measured — Set by a fixed rule applied to open data (Gold 3m gain % = -17.83 · 3m fall -17.8%). Anyone can reproduce it from the public metrics file.
+Value: $3,641, 3m -19.8%
+Rated on: Gold 3m -19.8% (fall > 8%) = Watch; week +3.0% < 7%
+Basis: measured — Set by a fixed rule applied to open data (Gold 3m gain % = -19.80 · 3m fall -19.8%). Anyone can reproduce it from the public metrics file.
 
-Gold near $3,663 on 1 Dec, 2.8% higher on the week but 17% lower over three months
+Gold near $3,641 on 2 Dec, 3.0% higher on the week but 19.8% lower over three months
 
-Why it's at this level: Gold futures were near $3,663 early on 1 Dec, 2.8% higher on the week, 7.7% lower on the month and 17.0% lower over three months, about 31% below the 52-week high of $5,318 (Yahoo Finance). The weekly move is well inside the 7% Alert line, leaving the three-month fall of more than 8% in the Watch band.
+Why it's at this level: Gold futures were near $3,641 early on 2 Dec, 3.0% higher on the week, 7.6% lower on the month and 19.8% lower over three months, about 32% below the 52-week high of $5,318 (Yahoo Finance). The weekly move is well inside the 7% Alert line, leaving the three-month fall of more than 8% in the Watch band.
 
-What this means for you: Holders of gold and gold-linked products have seen large swings in value. A sharp fall in gold tends to reflect easing safe-haven demand and a stronger dollar.
+What this means for you: Gold has given back much of its earlier gain. Large swings in gold usually reflect shifting views on interest rates, the dollar and geopolitical risk.
 
 Why it matters: Gold is the oldest crisis hedge; disorderly surges signal fear about currencies, inflation or geopolitics.
 What moves it: Real interest rates, central-bank buying, geopolitical fear, dollar moves.
@@ -18,4 +18,4 @@ What moves it: Real interest rates, central-bank buying, geopolitical fear, doll
 Rubric — Alert: 3-month gain > 20%, or a single-week move > 7% either way. | Watch: 3-month gain 10–20%, or a fall > 8%. | Normal: 3-month change between −8% and +10%.
 
 Sources:
-- Yahoo Finance — Gold futures (GC=F) (2026-12-01) https://finance.yahoo.com/quote/GC%3DF
+- Yahoo Finance — GC=F (2026-12-02) https://finance.yahoo.com/quote/GC%3DF

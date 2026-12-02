@@ -1,16 +1,16 @@
 # Nuclear risk — WATCH (stable)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-01T23:41Z · text written 2026-12-01T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T13:41Z
+id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
-Value: Iran NPT exit bill; Kim seeks nuclear status
-Rated on: Watch: NPT withdrawal bill in Iran and arms-control lapses without replacement; no test, alert change or threatened use
+Value: Trilateral risk talks agreed; no test
+Rated on: Explicit threats and arms-control gaps = Watch; no test or alert change
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Another Iranian bill to leave the NPT tabled by 28 Nov; Kim in Beijing as Pyongyang seeks recognition as a nuclear state
+US, China and Russia agreed on 19 Nov to start nuclear risk talks; Moscow warned Estonia of open war in late Nov
 
-Why it's at this level: Iran International reported on 28 Nov that another bill to withdraw Iran from the NPT was introduced in parliament; it has not passed. Kim Jong Un began a state visit to China on 1 Dec, and Pyongyang may seek recognition as a nuclear weapons state as a condition for talks with the US (SBS). Russia warned NATO member Estonia of a risk of open war in late Nov. No test, alert change or threatened use in a conflict was found to 1 Dec, so Watch holds.
+Why it's at this level: Xi, Putin and Trump agreed in Shenzhen on 19 Nov to launch a dialogue on nuclear risk reduction, with no steps on limiting arsenals; the US has alleged China resumed nuclear testing (Arms Control Association). Russia's foreign ministry warned in late Nov that Estonia's actions could lead to open war (Defense News). No test, alert change or threatened use in a conflict was found to 2 Dec, so Watch holds.
 
-What this means for you: No direct effect on the public. Nuclear risk tends to rise around stalled arms control and regional crises; in the UK, official public guidance comes through government emergency alerts.
+What this means for you: No official guidance has changed. National emergency agencies are the reference for any civil protection advice.
 
 Why it matters: Nuclear use anywhere would be a civilisational shock; arms-control treaties are weaker than at any time since the 1960s.
 What moves it: Threats in active wars, testing, doctrine changes, arms-control collapse, proliferation.
@@ -18,5 +18,5 @@ What moves it: Threats in active wars, testing, doctrine changes, arms-control c
 Rubric — Alert: A nuclear test, changes in deployment/alert levels, or threatened use in an active conflict. | Watch: Explicit threats, unusual exercises, doctrine changes, or arms-control lapses without replacement. | Normal: No explicit nuclear threats or tests; arms-control dialogue active.
 
 Sources:
-- Iran International — Iran cries wolf over nuclear treaty withdrawal (2026-11-28) https://www.iranintl.com/en/202611271353
-- SBS News — Kim Jong-un Heads to Beijing via Dandong... First State Visit in 44 Years (2026-12-01) https://news.sbs.co.kr/english/article.do?news_id=N1008871440
+- Arms Control Association — China, Russia, US to discuss nuclear risk reduction (2026-12-01) https://www.armscontrol.org/act/2026-12/news/china-russia-us-discuss-nuclear-risk-reduction
+- Defense News — Estonia fully shuts border with Russia (2026-12-01) https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/

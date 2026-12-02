@@ -1,17 +1,17 @@
 # Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-01T23:41Z · text written 2026-12-01T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T13:41Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-02T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
 Value: Estonia shuts Russia border; no Article 4
-Rated on: Watch: sabotage attributed to Russia by Estonia and an explicit Russian warning of open war; no Article 4 or clash
+Rated on: Sabotage attributed to Russia and explicit threats = Watch; no Article 4
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Estonia closes its road border with Russia from 1 Dec after alleged sabotage; Moscow warns of risk of open war
+Estonia's full road-border closure with Russia took effect 1 Dec after sabotage it blames on Russia's GRU
 
-Why it's at this level: Estonia closed all road crossings with Russia at 19:00 on 30 Nov for at least six months, citing sabotage against its defence firms that it links to Russia, leaving only a freight rail link (Euronews, ABC). Russia denies involvement and its foreign ministry warned of a growing risk of open war with Russia. An unidentified drone entered Latvian airspace on 27 Nov. No Article 4 request or direct clash was found to 1 Dec, so Watch holds, with the trend worsening.
+Why it's at this level: Estonia closed all road crossings with Russia on 1 Dec with no end date, after a 14 Nov attempt to set fire to a drone maker near Tallinn that its security service says Russia's GRU ordered; Moscow denies this and its foreign ministry warned the steps could lead to open war (Defense News, Washington Post). NATO jets scrambled when drones entered Estonian airspace on 11 Nov. No Article 4 request or direct clash was found to 2 Dec, so Watch holds.
 
-What this means for you: Road travel between Estonia and Russia has stopped, including at Narva. Travellers to the Baltic states should check FCDO travel advice. Tension of this kind tends to bring more airspace incidents and border security measures along NATO's eastern flank.
+What this means for you: Follow FCDO travel advice for Estonia and Russia: road crossings between them are closed. NATO members' official guidance is the reference for any change.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Euronews — Estonia shuts border crossings with Russia after alleged sabotage attempt (2026-11-30) https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-
-- ABC News — Estonia closes land borders with Russia after sabotage attack (2026-12-01) https://abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528
+- Defense News — Estonia fully shuts border with Russia (2026-12-01) https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/
+- Washington Post — Estonia closes its border with Russia after officials blame Moscow (2026-12-01) https://www.washingtonpost.com/world/2026/12/01/estonia-russia-border-close-sabotage-arson-intelligence/3432536c-ed44-11f1-9a60-dca748881cec_story.html
