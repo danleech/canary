@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (improving)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-03T07:57Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-02T23:42Z · text written 2026-12-02T17:57Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-03T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: DWP Universal Credit back online 2 Dec

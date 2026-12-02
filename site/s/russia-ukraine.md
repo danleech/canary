@@ -1,5 +1,5 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T07:57Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-02T23:42Z · text written 2026-12-02T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
 Value: Kharkiv bus station strike kills 6 on 2 Dec
