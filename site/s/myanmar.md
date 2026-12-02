@@ -1,16 +1,16 @@
 # Myanmar — ALERT (stable)
-id myanmar · Armed Conflict · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-11-30T17:54Z · stale after 2026-12-03T05:53Z
+id myanmar · Armed Conflict · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-11-30T17:54Z · stale after 2026-12-04T05:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/myanmar
 
-Value: Nearly 80 killed in strikes since 26 Nov (UN)
-Rated on: Alert: mass-casualty airstrikes (nearly 80 killed from 26 Nov, UN)
+Value: About 80 killed in strikes since 26 Nov (UN)
+Rated on: Alert: mass-casualty airstrikes (about 80 civilians killed from 26 Nov, UN)
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-UN rights chief says military attacks killed nearly 80 people from 26 Nov, hitting a school, wedding venue and homes
+UN rights chief says military strikes killed about 80 civilians from 26 Nov, including a wedding and a Mrauk-U strike
 
-Why it's at this level: The UN human rights chief said military attacks killed nearly 80 people, including children, from 26 Nov, striking a wedding venue, a residential area and a school in Rakhine, Kayah and Magway (Reuters, UN Human Rights Office). The opposition says a 26 Nov strike on a school in Magway killed about 20 civilians; the military says it targeted a rebel gathering and harmed no civilians. A 28 Nov strike in Mrauk-U killed at least 24, a rescue official said (ABC). Mass-casualty airstrikes keep the Alert.
+Why it's at this level: Military airstrikes and artillery on 28 Nov killed about 28 civilians in Mrauk-U, Rakhine, and 21 at a wedding in Mobye, Kayah, residents said; Reuters could not verify the figures, and the military says a 26 Nov strike in Magway hit an armed group (Reuters via ThePrint). UN rights chief Volker Türk said on 30 Nov about 80 civilians were killed from 26 Nov (AFP via Myanmar Now). The Irrawaddy recorded the regime stepping up airstrikes from late October. Mass-casualty airstrikes keep the Alert.
 
-What this means for you: Civilians in Rakhine, Kayah, Magway and Sagaing face airstrikes and displacement. The FCDO advises against all travel to large parts of Myanmar; check its travel advice before any trip.
+What this means for you: FCDO advises against all but essential travel to much of Myanmar. Fighting in Rakhine continues to drive displacement towards Bangladesh.
 
 Why it matters: A multi-sided civil war affecting 50 million people, with spillover to China, Thailand, India and Bangladesh.
 What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elections, humanitarian access.
@@ -18,6 +18,6 @@ What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elect
 Rubric — Alert: Major city falls, mass-casualty airstrikes, or cross-border escalation. | Watch: Civil war at sustained intensity. | Normal: Nationwide ceasefire holding.
 
 Sources:
-- Internazionale (Reuters) — Myanmar military strikes central heartland to crush resistance (2026-12-01) https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/myanmar-military-strikes-central-heartland-to-crush-resistance
-- UN Human Rights Office — Myanmar: Türk says appalled by unabated military violence post ICJ ruling (2026-11-30) https://www.ohchr.org/en/press-releases/2026/11/myanmar-turk-says-appalled-unabated-military-violence-post-icj-ruling
-- ABC News Australia — Air strikes in Myanmar kill more than 70 people, opposition says (2026-11-30) https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346
+- Reuters via ThePrint — Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say (2026-11-30) https://theprint.in/world/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-2/3113760/
+- AFP via Myanmar Now — UN 'appalled' by unabated Myanmar violence after genocide ruling (2026-12-01) https://myanmar-now.org/en/news/un-appalled-by-unabated-myanmar-violence-after-genocide-ruling/
+- The Irrawaddy — Myanmar regime ramps up civilian airstrikes as ASEAN envoy visits (2026-11-02) https://www.irrawaddy.com/?p=156358

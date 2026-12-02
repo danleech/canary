@@ -1,5 +1,5 @@
 # Korean peninsula — NORMAL (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-02T11:42Z · text written 2026-12-02T05:47Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-03T01:42Z
+id korea · Geopolitics · horizon acute · checked 2026-12-02T17:57Z · text written 2026-12-02T05:47Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-03T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
 Value: Last missile launch 3 Nov; Kim in Beijing

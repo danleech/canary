@@ -1,5 +1,5 @@
 # Ebola & haemorrhagic fevers — ALERT (worsening)
-id ebola · Global Health · horizon acute · checked 2026-12-02T11:42Z · text written 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T01:42Z
+id ebola · Global Health · horizon acute · checked 2026-12-02T17:57Z · text written 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ebola
 
 Value: 11,613 confirmed (WHO, 17 Nov)

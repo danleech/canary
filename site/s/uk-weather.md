@@ -1,16 +1,16 @@
-# UK weather warnings — WATCH (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-02T11:42Z · text written 2026-12-02T05:47Z · at this level since 2026-11-29T05:46Z · stale after 2026-12-03T01:42Z
+# UK weather warnings — NORMAL (improving)
+id uk-weather · UK Watch · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-03T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
-Value: 4 warning(s), worst amber
-Rated on: worst warning: amber (Watch)
-Basis: measured — Set by a fixed rule applied to open data (worst warning: amber). Anyone can reproduce it from the public metrics file.
+Value: No warnings (2 Dec 17:41)
+Rated on: Normal: no Met Office warnings in force
+Basis: measured — Set by a fixed rule applied to open data (worst warning: none). Anyone can reproduce it from the public metrics file.
 
-Met Office amber rain warning for Wales runs to noon 2 Dec, with three yellow rain warnings
+No Met Office weather warnings in force at 17:41 UTC on 2 Dec after the amber rain warning for Wales lapsed
 
-Why it's at this level: At 05:41 UTC on 2 Dec the Met Office listed one amber and three yellow warnings, all for rain (Met Office). The amber warning for parts of Wales runs to noon on 2 Dec, with yellow warnings for Wales and South West England. Any amber warning keeps Watch; it is due to lapse later on 2 Dec.
+Why it's at this level: At 17:41 UTC on 2 Dec the Met Office listed no national severe weather warnings (Met Office). The amber rain warning for parts of Wales and the yellow rain warnings for Wales and South West England that were in force earlier on 2 Dec have lapsed, so the signal returns to Normal.
 
-What this means for you: Follow Met Office warnings and Natural Resources Wales flood alerts. Avoid driving through flood water.
+What this means for you: Check the Met Office for any new warnings before travelling, and the Environment Agency or Natural Resources Wales for flood alerts.
 
 Why it matters: Met Office warnings are the official signal for disruption to travel, power and safety in the UK.
 What moves it: Storms, heavy rain, snow and ice, heat, fog, thunderstorms.

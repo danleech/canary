@@ -1,10 +1,10 @@
 # Bond market volatility — WATCH (improving)
-id bond-volatility · Markets · horizon acute · checked 2026-12-02T11:42Z · text written 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T01:42Z
+id bond-volatility · Markets · horizon acute · checked 2026-12-02T17:57Z · text written 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
-Value: MOVE 91, 10y 5.05%
-Rated on: MOVE 90.5 has not yet cleared the 90 exit line, so Watch holds
-Basis: measured — Set by a fixed rule applied to open data (MOVE = 90.55 · US10y 1m move bp = 16.00). Anyone can reproduce it from the public metrics file.
+Value: MOVE 91, 10y 5.07%
+Rated on: MOVE 91.3 has not yet cleared the 90 exit line, so Watch holds
+Basis: measured — Set by a fixed rule applied to open data (MOVE = 91.34 · US10y 1m move bp = 11.80). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
 Treasury volatility index MOVE near 91 on 1 Dec, below the 100 line; US 10-year yield 5.05%

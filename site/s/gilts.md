@@ -1,8 +1,8 @@
 # Gilt market — WATCH (stable)
-id gilts · UK Watch · horizon acute · checked 2026-12-02T11:42Z · text written 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T01:42Z
+id gilts · UK Watch · horizon acute · checked 2026-12-02T17:57Z · text written 2026-12-02T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
-Value: 10y 5.26%, 30y 5.71% (1 Dec)
+Value: 10y 5.25%, 30y 5.69% (2 Dec)
 Rated on: 30y gilt 5.71% near multi-decade highs = Watch; 10y 1m +6bp
 Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]

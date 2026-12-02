@@ -1,16 +1,16 @@
 # Measles & vaccine-preventable — WATCH (worsening)
-id measles · Global Health · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T05:53Z
+id measles · Global Health · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T05:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/measles
 
-Value: US 6,039 cases; elimination lost
-Rated on: Large outbreaks in high-income countries and loss of elimination (US, PAHO 17 Nov) meet Watch
+Value: US 6,039 cases; CDC counts 12 deaths
+Rated on: Watch: large outbreaks in a high-income country and loss of US elimination status; no polio or diphtheria resurgence
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-US measles cases reach 6,039 in 2026 with nine CDC-verified deaths; US, Mexico and Bolivia lost elimination
+CDC counts 12 US measles-related deaths in 2026 and 6,039 cases; the US lost elimination status in November
 
-Why it's at this level: CDC data to 24 Nov show 6,039 US measles cases in 47 jurisdictions, 671 hospitalised and nine verified deaths, while states report at least 14; Pennsylvania is hardest hit with 1,679 cases (Reuters via KELO, 25 Nov). PAHO said on 17 Nov that the US, Mexico and Bolivia had lost elimination status. EU/EEA cases are far lower than in 2025, and England had 1,055 cases by 9 Nov (Euronews, ECDC data). Loss of elimination meets Watch; no polio or diphtheria resurgence found as of 1 Dec.
+Why it's at this level: CDC's website showed 12 measles-related deaths in 2026 on 1 Dec, up from three in 2025, with 6,039 cases in 47 jurisdictions and 671 hospitalised as of 24 Nov; 96% of cases were unvaccinated or of unknown status (Reuters via WKZO, 1 Dec). Wisconsin reported its first fatal congenital measles case, an infant, on 2 Dec (CP24). The US lost elimination status in November. Loss of elimination keeps Watch; no polio or diphtheria resurgence in a high-income country was found.
 
-What this means for you: Two doses of MMR vaccine give strong protection. The NHS and UKHSA advise checking that children and adults are up to date, especially before travel to North America; anyone with symptoms should phone their GP or NHS 111 before attending.
+What this means for you: Unvaccinated children and infants too young for vaccination are most exposed. The NHS and CDC advise checking that MMR vaccinations are up to date, particularly before travel to areas with outbreaks.
 
 Why it matters: Falling vaccination rates are bringing back diseases once eliminated; measles is the canary for the rest.
 What moves it: Vaccine coverage, misinformation, health-system disruption.
@@ -18,5 +18,5 @@ What moves it: Vaccine coverage, misinformation, health-system disruption.
 Rubric — Alert: Multi-country surge with rising deaths, or polio/diphtheria resurgence in high-income countries. | Watch: Large outbreaks in high-income countries, or loss of elimination status. | Normal: No large outbreaks in high-income countries.
 
 Sources:
-- KELO (Reuters) — US CDC reports nine measles-related deaths in 2026 (2026-11-25) https://kelo.com/2026/11/25/us-cdc-reports-nine-measles-related-deaths-in-2026/
-- Euronews — Measles in Europe: Which countries have the most cases this year? (2026-11-17) https://www.euronews.com/2026/11/17/measles-in-europe-which-countries-have-the-most-cases-this-year
+- WKZO (Reuters) — US CDC reports 12 measles-related deaths in 2026 (2026-12-01) https://wkzo.com/2026/12/01/us-cdc-reports-12-measles-related-deaths-in-2026/
+- CP24 — Infant dies in Wisconsin's first fatal case of congenital measles (2026-12-02) https://cp24.com/news/world/2026/12/02/infant-dies-in-wisconsins-first-fatal-case-of-congenital-measles

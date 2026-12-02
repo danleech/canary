@@ -1,16 +1,16 @@
 # Political instability — NORMAL (stable)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-01T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-03T05:53Z
+id political-instability · Geopolitics · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T05:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
 Value: No G20 collapse or coup in past month
-Rated on: Normal: no G20 government collapse, contested election or coup in the past month (searched to 1 Dec)
+Rated on: Normal: no G20 government collapse, contested election or coup in the past month
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No G20 government collapse, contested election or coup found to 1 Dec; Spain's PM to step down after 29 Nov vote
+No G20 government collapse or coup found to 2 Dec; Israel's opposition moves to form a government by 6 Dec
 
-Why it's at this level: Spain, not a G20 member, held a snap election on 29 Nov in which the Popular Party and Vox won 184 of 350 seats; Pedro Sanchez accepted defeat and stays acting prime minister until parliament picks a successor (PBS). Guinea-Bissau's military authorities delayed elections on 26 Nov, extending the transition that followed the Nov 2025 coup (US News). Searches to 1 Dec found no G20 government collapse, contested election or new coup in the past month, so Normal holds.
+Why it's at this level: Israel, not a G20 member, is close to a change of government: Gadi Eisenkot reached coalition agreements on 1 Dec, including with Naftali Bennett, for a minority government that still needs a Knesset vote before his 6 Dec deadline (JTA, Washington Post). Spain's Pedro Sanchez remains acting prime minister after losing the 29 Nov election. Searches to 2 Dec found no G20 government collapse, contested election or new coup in the past month, so Normal holds.
 
-What this means for you: Political change in Spain and West Africa has limited direct effect on most readers. Travellers should check FCDO travel advice before visiting Guinea-Bissau or other countries under military rule.
+What this means for you: No direct effect expected for most readers. Travellers to countries with political transitions can check FCDO travel advice for demonstrations.
 
 Why it matters: Coups, contested elections and constitutional crises in large economies unsettle markets, alliances and policy.
 What moves it: Elections, government collapses, coups, emergency rule, mass protest movements.
@@ -18,5 +18,5 @@ What moves it: Elections, government collapses, coups, emergency rule, mass prot
 Rubric — Alert: Coup or constitutional crisis in a G20 country, or deadly unrest threatening a G20 government. | Watch: Government collapse or contested election in a G20 country, or a coup anywhere. | Normal: No G20 government collapse, contested election or coup in the past month.
 
 Sources:
-- PBS NewsHour — After election loss, Spanish Prime Minister Pedro Sanchez resigns as leader of the Socialist Party (2026-11-30) https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party
-- US News — Guinea-Bissau delays elections, extending military-led transition a year after coup (2026-11-26) https://www.usnews.com/news/world/articles/2026-11-26/guinea-bissau-delays-elections-extending-military-led-transition-a-year-after-coup
+- JTA — Eisenkot, Bennett reach coalition agreement, paving way for minority government in Israel (2026-12-01) https://www.jta.org/2026/12/01/israel/eisenkot-and-bennett-reach-coalition-agreement-paving-way-for-minority-government
+- Washington Post — Israeli opposition parties near final agreement on coalition to oust Netanyahu (2026-12-01) https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/
