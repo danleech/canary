@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-03T05:47Z · next run ~11:40 UK · stale after 2026-12-03T19:47Z (36h for daily-tier signals)
+as_of 2026-12-03T11:41Z · next run ~17:40 UK · stale after 2026-12-04T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 12 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 15 Alert · 47 Watch · 27 Normal
-Headline: Russian strikes kill at least 19 across Ukraine on 2 Dec and damage Germany's Kyiv embassy; an LNG tanker is hit leaving Hormuz as Iran threatens Gulf oil exports; Ebola cases in DR Congo pass 12,000.
+Headline: Attacks on Gulf shipping and Russia's mass strikes on Ukrainian cities keep two wars at Alert; Ebola in DR Congo remains above 11,000 confirmed cases. No status changed in searches to 3 Dec midday.
 
 ## Situations (6 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Iran threatened on 1 Dec to block Gulf oil exports if the US blockade continues; UKMTO says an LNG tanker was struck leaving Hormuz on 2 Dec. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -23,7 +23,6 @@ Headline: Russian strikes kill at least 19 across Ukraine on 2 Dec and damage Ge
 - Bond market volatility [bond-volatility]: WATCH→NORMAL — Treasury volatility index MOVE at 89 on 2 Dec, below the 100 line; US 10-year yield 5.08% (2026-12-02T23:42Z)
 - UK weather warnings [uk-weather]: WATCH→NORMAL — No Met Office weather warnings in force at 17:41 UTC on 2 Dec after the amber rain warning for Wales lapsed (2026-12-02T17:57Z)
 - Extreme heat [heat]: NORMAL→WATCH — Bureau of Meteorology issues extreme heatwave warning for Sydney and the NSW coast, peaking 4 Dec; no deaths reported (2026-12-02T17:57Z)
-- Exploited vulnerabilities [exploited-vulns]: WATCH→NORMAL — CISA added 5 known-exploited vulnerabilities in the seven days to 30 Nov, below the 11-a-week Watch line (2026-12-02T05:47Z)
 
 ## Emerging (outside the catalogue; provisional)
 - Cuba crisis under US fuel blockade [WATCH]: WHO chief urged the US to lift its Cuba fuel blockade over health impacts; Spain's ABC reported on 30 Nov US forces studied airstrike options
@@ -34,6 +33,6 @@ equity-stress, dollar, gold, crypto, funding-stress, private-credit, us-inflatio
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-01; number = % of past weeks less negative): gloomier: tech (82); brighter: energy (21), disasters (4), health (2), migration (17); typical: economy, conflict, trade, climate
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-10), GBR 98.9 (2026-10), USA 96.0 (2026-10), EA20 97.9 (2026-10), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.7× its 1-year median · Market fear (VIX) higher than 63% of the past year
+Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.7× its 1-year median · Market fear (VIX) higher than 80% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.
