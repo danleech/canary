@@ -1,16 +1,16 @@
 # Political instability — NORMAL (stable)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T05:57Z
+id political-instability · Geopolitics · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
 Value: No G20 collapse or coup in past month
-Rated on: Normal: no G20 government collapse, contested election or coup in the past month
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Rated on: No G20 government collapse, contested election or coup in the past month: Normal criterion
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-No G20 government collapse or coup found to 2 Dec; Israel's opposition moves to form a government by 6 Dec
+No G20 government collapse, contested election or coup found to 3 Dec; Israel's Eisenkot seeks Knesset approval by 6 Dec
 
-Why it's at this level: Israel, not a G20 member, is close to a change of government: Gadi Eisenkot reached coalition agreements on 1 Dec, including with Naftali Bennett, for a minority government that still needs a Knesset vote before his 6 Dec deadline (JTA, Washington Post). Spain's Pedro Sanchez remains acting prime minister after losing the 29 Nov election. Searches to 2 Dec found no G20 government collapse, contested election or new coup in the past month, so Normal holds.
+Why it's at this level: Israel, not a G20 member, is close to a change of government: Gadi Eisenkot sealed a deal with Naftali Bennett on 1 Dec but his bloc holds 48 of 120 seats, so he needs outside support or a minority government before a 6 Dec deadline (The National). In Spain, the People's Party won 132 of 350 seats in the 29 Nov election, short of a majority, and no dispute over the result has been reported (The Local). Searches to 3 Dec found no G20 government collapse, contested election or coup in the past month, so Normal holds.
 
-What this means for you: No direct effect expected for most readers. Travellers to countries with political transitions can check FCDO travel advice for demonstrations.
+What this means for you: Nothing here needs action. Government formation in Spain and Israel may take weeks; travellers can check FCDO travel advice for any protest guidance.
 
 Why it matters: Coups, contested elections and constitutional crises in large economies unsettle markets, alliances and policy.
 What moves it: Elections, government collapses, coups, emergency rule, mass protest movements.
@@ -18,5 +18,6 @@ What moves it: Elections, government collapses, coups, emergency rule, mass prot
 Rubric — Alert: Coup or constitutional crisis in a G20 country, or deadly unrest threatening a G20 government. | Watch: Government collapse or contested election in a G20 country, or a coup anywhere. | Normal: No G20 government collapse, contested election or coup in the past month.
 
 Sources:
-- JTA — Eisenkot, Bennett reach coalition agreement, paving way for minority government in Israel (2026-12-01) https://www.jta.org/2026/12/01/israel/eisenkot-and-bennett-reach-coalition-agreement-paving-way-for-minority-government
-- Washington Post — Israeli opposition parties near final agreement on coalition to oust Netanyahu (2026-12-01) https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/
+- The National — Eisenkot edges closer to new Israeli government (2026-12-01) https://www.thenationalnews.com/news/mena/2026/12/01/eisenkot-edges-closer-to-new-israeli-government/
+- The Local Spain — Spain's conservative leader vows stable government after election win (2026-12-01) https://www.thelocal.es/20261201/spains-conservative-leader-vows-stable-government-after-election-win
+- JFeed — Eisenkot camp aims to swear in government on Thursday (2026-11-29) https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday

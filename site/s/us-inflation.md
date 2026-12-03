@@ -1,17 +1,17 @@
 # US inflation — WATCH (worsening)
-id us-inflation · Economy · horizon acute · checked 2026-12-02T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T05:57Z
+id us-inflation · Economy · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-inflation
 
 Value: CPI 4.1% y/y (Oct); rising 3 months
-Rated on: Watch: CPI 4.08% within 3.0-4.5% band, rising 3 consecutive months
+Rated on: CPI 4.08% in 3.0–4.5% Watch band; rising 3 months
 Basis: measured — Set by a fixed rule applied to open data (CPI y/y % = 4.08 · rising 3 months). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
 US CPI inflation 4.1% in October, rising for a third month; November figure due 10 Dec
 
-Why it's at this level: FRED CPI data, checked on 2 Dec, put annual US consumer price inflation at 4.08% in October, up from 4.02% in September and rising for a third consecutive month (FRED). That is inside the 3.0-4.5% Watch band and below the 4.5% Alert line. November CPI is due on 10 Dec, the day after the Fed's 9 Dec rate decision.
+Why it's at this level: FRED CPI data, checked on 3 Dec, put annual US consumer price inflation at 4.08% in October, up from 4.02% in September and rising for a third consecutive month (FRED). That is inside the 3.0-4.5% Watch band and below the 4.5% Alert line. November CPI is due on 10 Dec, the day after the Federal Reserve's 9 Dec rate decision.
 
-What this means for you: Higher inflation erodes the value of savings and wages that do not keep pace, and tends to keep borrowing costs higher for longer.
+What this means for you: Prices for everyday goods and services are rising faster than the Fed's 2% goal, which squeezes real incomes and keeps borrowing costs high for households with variable-rate debt.
 
 Why it matters: Inflation sets Fed policy and thus global borrowing costs; a resurgence would keep rates high for everyone.
 What moves it: Energy, tariffs, wages, housing costs, supply chains.
@@ -19,4 +19,4 @@ What moves it: Energy, tariffs, wages, housing costs, supply chains.
 Rubric — Alert: CPI > 4.5%. | Watch: CPI 3.0–4.5%, or rising for 3 consecutive months. | Normal: Headline CPI y/y < 3.0%.
 
 Sources:
-- FRED — CPI for All Urban Consumers (CPIAUCSL) (2026-12-02) https://fred.stlouisfed.org/series/CPIAUCSL
+- FRED — Consumer Price Index for All Urban Consumers (CPIAUCSL) (2026-12-03) https://fred.stlouisfed.org/series/CPIAUCSL

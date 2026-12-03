@@ -1,7 +1,7 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-03T11:41Z · next run ~17:40 UK · stale after 2026-12-04T01:41Z (36h for daily-tier signals)
+as_of 2026-12-03T17:53Z · next run ~23:40 UK · stale after 2026-12-04T07:53Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 27 measured from open data, 12 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 27 measured from open data, 10 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 - 2026-12-02T23:42Z Bond market volatility [bond-volatility]: WATCH→NORMAL — Treasury volatility index MOVE at 89 on 2 Dec, below the 100 line; US 10-year yield 5.08%
 - 2026-12-02T17:57Z UK weather warnings [uk-weather]: WATCH→NORMAL — No Met Office weather warnings in force at 17:41 UTC on 2 Dec after the amber rain warning for Wales lapsed
@@ -15,4 +15,3 @@ Basis: 27 measured from open data, 12 follow a published figure, 50 are AI judge
 - 2026-11-28T17:52Z Atmospheric CO₂ [co2]: WATCH→ALERT — CO₂ 430.07 ppm at Mauna Loa in the week of 22 Nov, up 3.24 ppm on a year, above the 3.0 ppm Alert line
 - 2026-11-28T05:54Z Internet & cloud outages [outages]: NORMAL→WATCH — Lloyds, Halifax and Bank of Scotland apps down for hours on 27 Nov; Allstate's site and app down since 23 Nov
 - 2026-11-27T23:43Z Dollar funding stress [funding-stress]: NORMAL→WATCH — Fed overnight repo operations jump to $22.8bn in the latest reading to 27 Nov, above the $15bn Watch line
-- 2026-11-26T17:51Z US equity stress [equity-stress]: ALERT→WATCH — VIX eased to 26.8 by 26 Nov, below the 27 exit line; S&P 500 8.1% below its 52-week high

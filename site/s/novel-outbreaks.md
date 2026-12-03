@@ -1,5 +1,5 @@
 # Novel / unexplained outbreaks — NORMAL (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-03T11:41Z · text written 2026-12-03T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T01:41Z
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-03T17:53Z · text written 2026-12-03T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T07:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
 Value: No unexplained clusters
