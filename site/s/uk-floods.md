@@ -1,16 +1,16 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-03T23:42Z · text written 2026-12-03T05:47Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-04T13:42Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-04T19:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: 0 severe, 1 flood warnings
-Rated on: EA: 0 severe, 1 warnings
+Value: 0 severe, 1 flood warning
+Rated on: 0 severe; 1 warning < 10
 Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 1 warnings). Anyone can reproduce it from the public metrics file.
 
-Three Environment Agency flood warnings in England on 3 Dec, none severe; 40 lower-level flood alerts
+One Environment Agency flood warning in England on 4 Dec, none severe; 16 lower-level flood alerts
 
-Why it's at this level: The Environment Agency had three flood warnings in force in England at 05:41 UTC on 3 Dec, on the lower River Torridge, at Keswick Campsite and on the River Harbourne in Devon, with no severe flood warnings and 40 lower-level flood alerts (Environment Agency). This is within the Normal band of fewer than 10 warnings.
+Why it's at this level: The Environment Agency had one flood warning in force in England at 05:40 UTC on 4 Dec, at Keswick Campsite, with no severe flood warnings and 16 lower-level flood alerts (Environment Agency). This is within the Normal band of fewer than 10 warnings.
 
-What this means for you: If you live near the River Torridge, Keswick or the River Harbourne, check Environment Agency flood warnings.
+What this means for you: Check the GOV.UK flood warning service for your area and sign up for alerts.
 
 Why it matters: Flooding is the UK's most common natural hazard; Environment Agency flood warnings are separate from Met Office weather warnings.
 What moves it: Heavy rain, saturated ground, storm surges, high river levels.
@@ -18,4 +18,4 @@ What moves it: Heavy rain, saturated ground, storm surges, high river levels.
 Rubric — Alert: Any severe flood warning (danger to life) in force in the UK. | Watch: 10 or more flood warnings in force in England, or major flooding in Scotland, Wales or Northern Ireland. | Normal: No severe flood warnings and fewer than 10 Environment Agency flood warnings in force.
 
 Sources:
-- Environment Agency — Flood warnings (2026-12-03) https://check-for-flooding.service.gov.uk/alerts-and-warnings
+- Environment Agency — Check for flooding (2026-12-04) https://check-for-flooding.service.gov.uk/

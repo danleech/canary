@@ -1,17 +1,17 @@
-# Oil (Brent) — WATCH (stable)
-id oil · Energy & Commodities · horizon acute · checked 2026-12-03T23:42Z · text written 2026-12-03T05:47Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-04T13:42Z
+# Oil (Brent) — WATCH (improving)
+id oil · Energy & Commodities · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-04T19:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/oil
 
-Value: $90.2, 1m -5%
-Rated on: Brent $90.2 ≥ $85 Watch line
-Basis: measured — Set by a fixed rule applied to open data (Brent $ = 90.15 · Brent 1m % = -4.72). Anyone can reproduce it from the public metrics file.
+Value: $89.2, 1m -9%
+Rated on: Brent $89.2 in $85–110 Watch band
+Basis: measured — Set by a fixed rule applied to open data (Brent $ = 89.18 · Brent 1m % = -9.27). Anyone can reproduce it from the public metrics file.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Brent near $92.0 on 3 Dec, 3.6% lower on the week, inside the Watch band as Hormuz attacks continue
+Brent near $89 on 4 Dec, 6.8% lower on the week as record US output outweighs Hormuz attacks
 
-Why it's at this level: Brent was near $92.0 early on 3 Dec, 3.6% lower on the week and 2.8% lower over a month, inside the $85–110 Watch band and about 22% below its 52-week high near $118 (Yahoo Finance). Iran's parliament speaker threatened on 1 Dec to block Gulf oil exports if the US blockade continues (Al Jazeera). No new outage above 2 mb/d is confirmed, so Watch holds.
+Why it's at this level: Brent was near $89.2 early on 4 Dec, 6.8% lower on the week and 9.3% lower on the month, inside the $85–110 Watch band (Yahoo Finance). It settled 2.5% lower at $92.94 on 3 Dec as US crude output hit a record 14.09 mb/d; Gulf shipments stayed above 80% of pre-war levels in November despite Iran's mine claims (Nation Thailand). No new outage above 2 mb/d is confirmed.
 
-What this means for you: Oil remains well above pre-war levels, which keeps petrol, diesel and heating oil prices elevated; further Gulf disruption would tend to push them higher.
+What this means for you: Oil prices have eased but remain well above last year's levels. Fuel and heating costs stay high, with shipping attacks near Hormuz a continuing supply risk.
 
 Why it matters: Oil feeds inflation, transport and household budgets; price spikes have preceded most post-war recessions.
 What moves it: OPEC+ output, Middle East supply risk, sanctions, demand, inventories, shipping disruption.
@@ -19,5 +19,5 @@ What moves it: OPEC+ output, Middle East supply risk, sanctions, demand, invento
 Rubric — Alert: Brent > $110, or 1-month change > +30%, or a major physical supply outage (> 2 mb/d). | Watch: Brent $85–110, or 1-month change +15–30%. | Normal: Brent < $85 and 1-month change < +15%.
 
 Sources:
-- Yahoo Finance — Brent crude (BZ=F) (2026-12-03) https://finance.yahoo.com/quote/BZ%3DF
-- Al Jazeera — Iran threatens Gulf oil exports as Trump says he's not looking for a deal (2026-12-02) https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal
+- Yahoo Finance — Brent crude futures (2026-12-04) https://finance.yahoo.com/quote/BZ%3DF
+- Nation Thailand — Brent falls 2.5% on Dec 3 as US oil output hits a record (2026-12-03) https://www.nationthailand.com/news/world/40074244

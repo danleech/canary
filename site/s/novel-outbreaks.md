@@ -1,16 +1,16 @@
 # Novel / unexplained outbreaks — NORMAL (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-03T23:42Z · text written 2026-12-03T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T13:42Z
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-04T19:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
 Value: No unexplained clusters
 Rated on: No unexplained clusters under international investigation
 Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-No unexplained cluster or novel pathogen under international investigation found by 3 Dec
+No unexplained cluster or novel pathogen under international investigation found by 4 Dec
 
-Why it's at this level: International outbreak reporting in late November concerns known pathogens, chiefly Bundibugyo Ebola in DR Congo (WHO, 20 Nov). Searches on 3 Dec found no unexplained cluster or novel pathogen under international investigation, so Normal holds.
+Why it's at this level: UKHSA's travel health surveillance to 1 Dec lists outbreaks of known pathogens, including Ebola in DR Congo, Chapare fever in Bolivia, diphtheria in Senegal and Lassa fever in Nigeria, with no undiagnosed illness or novel pathogen (NaTHNaC). Searches on 4 Dec found no unexplained cluster under international investigation, so Normal holds.
 
-What this means for you: No new disease threat identified; follow UKHSA and NHS guidance as usual.
+What this means for you: No novel outbreak threat. Travellers can check NaTHNaC country pages before going abroad.
 
 Why it matters: The next pandemic will start as an unexplained cluster; early signals matter.
 What moves it: Surveillance reports, unknown illnesses, new pathogens.
@@ -18,4 +18,4 @@ What moves it: Surveillance reports, unknown illnesses, new pathogens.
 Rubric — Alert: A novel pathogen with evidence of human-to-human spread across borders. | Watch: An unexplained cluster or novel pathogen under investigation. | Normal: No unexplained clusters under international investigation.
 
 Sources:
-- WHO — Disease Outbreak News: Bundibugyo Ebola, DR Congo, Kenya and Nigeria (2026-11-20) https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630
+- NaTHNaC — Outbreak surveillance (2026-12-01) https://travelhealthpro.org.uk/outbreaks

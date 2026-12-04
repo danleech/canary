@@ -1,16 +1,16 @@
 # US–China / Taiwan — WATCH (stable)
-id us-china · Geopolitics · horizon acute · checked 2026-12-03T23:42Z · text written 2026-12-03T05:47Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-04T13:42Z
+id us-china · Geopolitics · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-04T19:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
-Value: Section 301 tariffs proposed; space weapon test
-Rated on: Major new trade measures and military tension; no blockade or clash = Watch
+Value: 301 tariffs up to 40% proposed; no drills
+Rated on: Major new US tariffs proposed on China = Watch; no blockade, clash or severed channels
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Pentagon confirmed on 1 Dec a Chinese space-weapon test; US Section 301 tariff proposals on China under consultation
+US proposed Section 301 tariffs on China of up to 40% on 2 Dec; Taiwan sees no sign of major PLA drills
 
-Why it's at this level: The Pentagon confirmed on 1 Dec that China recently tested a space-based weapon system (Just Security). USTR's proposed Section 301 tariffs on 14 economies, including China, remain at consultation stage (KPMG). Taiwan's defence ministry reported elevated PLA sorties around its 28 Nov local elections. No blockade, clash or severed channel was found to 3 Dec, so Watch holds.
+Why it's at this level: Taiwan's defence ministry said on 1 Dec it saw no unusual signs that the PLA is preparing large-scale drills, after a Chinese coast guard patrol east of Taiwan on 30 Nov (Focus Taiwan). USTR proposed on 2 Dec Section 301 duties on China of up to 20%, or up to 40% if engagement is judged inadequate, with comments due by 5 Jan (KPMG). Major new trade measures keep Watch; no blockade or clash.
 
-What this means for you: US–China tension affects supply of electronics and other goods made in Asia; there is no immediate disruption to trade routes.
+What this means for you: US–China tension affects electronics, shipping and supply chains. People travelling to Taiwan or China can check FCDO travel advice.
 
 Why it matters: The world's two largest economies; a Taiwan crisis would halt most advanced chip supply and risk great-power war.
 What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan politics, South China Sea incidents.
@@ -18,5 +18,5 @@ What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan polit
 Rubric — Alert: Blockade or 'quarantine' of Taiwan, military clash, or severed diplomatic channels. | Watch: Large-scale PLA exercises around Taiwan, major new sanctions/controls, or a naval/air incident. | Normal: Managed relations; dialogue channels open; routine PLA activity.
 
 Sources:
-- Just Security — Early Edition: 2 December 2026 (2026-12-02) https://www.justsecurity.org/166508/early-edition-december-2-2026/
-- KPMG — USTR proposes Section 301 tariffs on 14 economies (2026-12-01) https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html
+- Focus Taiwan — Taiwan military sees no immediate sign of PLA planning major drills (2026-12-01) https://focustaiwan.tw/politics/202612010012
+- KPMG — USTR proposes Section 301 tariffs on 14 economies over structural excess capacity (2026-12-02) https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html
