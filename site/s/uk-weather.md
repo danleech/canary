@@ -1,5 +1,5 @@
 # UK weather warnings — NORMAL (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-04T17:50Z · text written 2026-12-04T05:48Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-05T07:50Z
+id uk-weather · UK Watch · horizon acute · checked 2026-12-04T23:43Z · text written 2026-12-04T05:48Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-05T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
 Value: No warnings

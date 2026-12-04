@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-04T17:50Z · next run ~23:40 UK · stale after 2026-12-05T07:50Z (36h for daily-tier signals)
+as_of 2026-12-04T23:43Z · next run ~05:40 UK · stale after 2026-12-05T13:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 27 measured from open data, 9 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-04T23:43Z Crypto stress [crypto]: WATCH→ALERT — Bitcoin fell below $46,000 on 4 Dec, 47% under its 52-week high, past the 45% Alert line
 - 2026-12-02T23:42Z Bond market volatility [bond-volatility]: WATCH→NORMAL — Treasury volatility index MOVE at 89 on 2 Dec, below the 100 line; US 10-year yield 5.08%
 - 2026-12-02T17:57Z UK weather warnings [uk-weather]: WATCH→NORMAL — No Met Office weather warnings in force at 17:41 UTC on 2 Dec after the amber rain warning for Wales lapsed
 - 2026-12-02T17:57Z Extreme heat [heat]: NORMAL→WATCH — Bureau of Meteorology issues extreme heatwave warning for Sydney and the NSW coast, peaking 4 Dec; no deaths reported
@@ -14,4 +15,3 @@ Basis: 27 measured from open data, 9 follow a published figure, 53 are AI judgem
 - 2026-11-29T05:46Z UK weather warnings [uk-weather]: NORMAL→WATCH — Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber
 - 2026-11-28T17:52Z Atmospheric CO₂ [co2]: WATCH→ALERT — CO₂ 430.07 ppm at Mauna Loa in the week of 22 Nov, up 3.24 ppm on a year, above the 3.0 ppm Alert line
 - 2026-11-28T05:54Z Internet & cloud outages [outages]: NORMAL→WATCH — Lloyds, Halifax and Bank of Scotland apps down for hours on 27 Nov; Allstate's site and app down since 23 Nov
-- 2026-11-27T23:43Z Dollar funding stress [funding-stress]: NORMAL→WATCH — Fed overnight repo operations jump to $22.8bn in the latest reading to 27 Nov, above the $15bn Watch line
