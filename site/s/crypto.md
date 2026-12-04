@@ -1,10 +1,10 @@
 # Crypto stress — WATCH (worsening)
-id crypto · Markets · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-11-14T23:42Z · stale after 2026-12-04T19:48Z
+id crypto · Markets · horizon acute · checked 2026-12-04T11:41Z · text written 2026-12-04T05:48Z · at this level since 2026-11-14T23:42Z · stale after 2026-12-05T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/crypto
 
-Value: BTC $51,552, -40% from high
-Rated on: BTC drawdown 40.5% in 25–45% Watch band
-Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 40.47). Anyone can reproduce it from the public metrics file.
+Value: BTC $51,079, -41% from high
+Rated on: BTC drawdown 41% ≥ 25% Watch line
+Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 41.02). Anyone can reproduce it from the public metrics file.
 
 Bitcoin hit its lowest since August 2024 on 3 Dec, 40% below its 52-week high after a 14% weekly fall
 

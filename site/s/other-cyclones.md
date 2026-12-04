@@ -1,9 +1,9 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-04T19:48Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-04T11:41Z · text written 2026-12-04T05:48Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-05T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
 Value: Xavier (green), Solomon Islands
-Rated on: No GDACS orange/red tropical cyclone alerts
+Rated on: GDACS cyclone: 0 red / 0 orange
 Basis: measured — Set by a fixed rule applied to open data (GDACS cyclone: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
 GDACS lists Tropical Cyclone Xavier near the Solomon Islands at green level on 4 Dec; no orange or red alerts

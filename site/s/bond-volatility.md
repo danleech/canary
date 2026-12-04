@@ -1,9 +1,9 @@
 # Bond market volatility — NORMAL (stable)
-id bond-volatility · Markets · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-04T19:48Z
+id bond-volatility · Markets · horizon acute · checked 2026-12-04T11:41Z · text written 2026-12-04T05:48Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-05T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 93, 10y 5.08%
-Rated on: MOVE 93 < 100; US 10y +18bp in a month < 40bp
+Rated on: MOVE 92.7 below the 100 Watch line; US10y 1m move 18.2bp below the 40bp Watch line
 Basis: measured — Set by a fixed rule applied to open data (MOVE = 92.72 · US10y 1m move bp = 18.20). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 

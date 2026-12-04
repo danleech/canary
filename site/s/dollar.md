@@ -1,10 +1,10 @@
 # US dollar — WATCH (worsening)
-id dollar · Markets · horizon acute · checked 2026-12-04T05:48Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-04T19:48Z
+id dollar · Markets · horizon acute · checked 2026-12-04T11:41Z · text written 2026-12-04T05:48Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-05T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/dollar
 
-Value: DXY 105.1, 3m +6.3%
-Rated on: DXY 3-month move +6.3% in 5–8% Watch band
-Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 6.31). Anyone can reproduce it from the public metrics file.
+Value: DXY 105.2, 3m +6.5%
+Rated on: DXY 3m move 6.46% ≥ 5% Watch line
+Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 6.46). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
 Dollar index at a 52-week high of 105.1 on 4 Dec, up 6.3% in three months, past the 5% Watch line
