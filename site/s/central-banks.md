@@ -1,17 +1,17 @@
-# Central bank stress — WATCH (worsening)
-id central-banks · Economy · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T05:53Z
+# Central bank stress — WATCH (stable)
+id central-banks · Economy · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-06T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/central-banks
 
-Value: Yen 161.47/$ (2 Dec); Japan-US FX talks
-Rated on: Open threat of G7 FX intervention with yen past 160 and stagflationary dilemma meets Watch; no actual or coordinated intervention (Alert)
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: Yen ~160.6/$ (4 Dec); Japan-US FX coordination
+Rated on: Watch: G7 FX intervention threat (Japan near 161 yen/$, coordinated with US); no emergency moves or coordinated intervention for Alert
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Dollar hit 161.47 yen on 2 Dec; Japan's Katayama and US Treasury's Bessent agreed on 3 Dec to keep close FX coordination
+Dollar near 161 yen in early December; Japan warns it is ready to act and agrees close FX coordination with the US
 
-Why it's at this level: The dollar rose to a four-month high of 161.47 yen on 2 Dec before easing below 161 when talks were announced; Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent held an online meeting on 3 Dec and agreed to keep close coordination on currencies, with Katayama saying Tokyo would not hesitate to take decisive action (Reuters via The Edge Malaysia, 3 Dec). Governor Ueda's remarks on 1 Dec pointed to a possible BoJ rise at the meeting ending 18 Dec. No emergency move, actual intervention or attempt to remove a central-bank head was found as of 3 Dec.
+Why it's at this level: The dollar hit a four-month high near 161 yen around 2 Dec and was about 160.6 yen on 4 Dec (Yahoo Finance data). Finance Minister Satsuki Katayama said Tokyo was prepared to act decisively and agreed with US Treasury Secretary Scott Bessent to keep close coordination on currencies, while the Bank of Japan is widely expected to raise rates in December (Trading Economics, 2–4 Dec). No emergency inter-meeting move, actual intervention or attempt to remove a central-bank head was found as of 4 Dec.
 
-What this means for you: Travellers and importers dealing in yen face sharp currency swings if Japan intervenes. Borrowers in the US and Japan are exposed to further rate rises expected in December.
+What this means for you: A weak yen raises import costs in Japan and can bring sudden currency swings if authorities step in. Travellers and businesses dealing in yen are most exposed to sharp moves.
 
 Why it matters: Central banks are the shock absorbers; when they are boxed in or their independence is challenged, markets lose their backstop.
 What moves it: Inflation vs growth trade-off, political pressure, currency moves, financial stability.
@@ -19,4 +19,5 @@ What moves it: Inflation vs growth trade-off, political pressure, currency moves
 Rubric — Alert: Emergency inter-meeting moves, attempt to remove a central-bank head, or coordinated intervention. | Watch: Stagflationary dilemma, open political pressure on a major central bank, or FX intervention by a G7 bank. | Normal: Fed, ECB and BoJ acting orderly and on schedule; independence unquestioned.
 
 Sources:
-- The Edge Malaysia (Reuters) — Japan, US finance chiefs reaffirm FX cooperation as yen slumps (2026-12-03) https://theedgemalaysia.com/node/828436
+- Trading Economics — Japanese yen news (2026-12-04) https://tradingeconomics.com/japan/currency/news/586815
+- Yahoo Finance — USD/JPY (2026-12-04) https://finance.yahoo.com/quote/JPY%3DX

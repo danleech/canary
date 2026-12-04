@@ -1,16 +1,16 @@
 # DR Congo (east) — WATCH (worsening)
-id drc-east · Armed Conflict · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T05:53Z
+id drc-east · Armed Conflict · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-06T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drc-east
 
 Value: FRN holds Luvungi; Uvira still under govt
-Rated on: Active fighting near Uvira meets Watch; no major city captured and no confirmed direct interstate fighting (Alert line)
+Rated on: Watch: active fighting (Luvungi taken 30 Nov); Alert needs capture of a major city such as Uvira, not reached as of 4 Dec
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Kabila-led FRN rebels hold Luvungi north of Uvira; advance paused but Kabila orders forces to act on 1 Dec
+Kabila-led FRN rebels hold Luvungi, 65 km north of Uvira, after 30 Nov; no major city has fallen as of 4 Dec
 
-Why it's at this level: FRN rebels led by former President Joseph Kabila seized Luvungi around 30 Nov and then paused their advance towards Uvira, while fighting with the army continued; Sange, 38 km north of Uvira, stayed under government control (Reuters via ThePrint, 1 Dec). On 1 Dec in Goma, Kabila ordered FRN forces to do everything necessary to protect civilians, accusing government-aligned forces and Burundian troops of ceasefire violations (The New Times). No major city has fallen as of 3 Dec, so Watch holds, trending up.
+Why it's at this level: Fighters of the FRN, a coalition formed in October by former President Joseph Kabila that includes M23, seized Luvungi about 65 km north of Uvira on 30 Nov after overnight clashes with government forces, residents said; the government did not comment (AP, 1 Dec). Reuters reported on 1 Dec that the rebels had paused their southward advance while fighting continued. Uvira remains under government control as of 4 Dec, so the Alert line is not crossed; Watch holds, trending up.
 
-What this means for you: The FCDO advises against all travel to North and South Kivu. Aid groups and firms with staff in South Kivu or near the Burundi border are most exposed.
+What this means for you: Residents of South Kivu around Sange and Uvira are exposed to fighting and displacement. FCDO advises against all travel to North and South Kivu. Advances towards Uvira tend to push refugees into Burundi.
 
 Why it matters: A long war over mineral-rich territory, drawing in Rwanda and threatening a wider Great Lakes conflict.
 What moves it: M23/AFC advances, Rwanda involvement, peace deals, mineral trade.
@@ -18,5 +18,5 @@ What moves it: M23/AFC advances, Rwanda involvement, peace deals, mineral trade.
 Rubric — Alert: Capture of a major city, or direct interstate fighting. | Watch: Active fighting or a fragile ceasefire. | Normal: Peace agreements holding; no major offensives.
 
 Sources:
-- Reuters via ThePrint — Congo rebels pause southern advance towards strategic city after key gains (2026-12-01) https://theprint.in/world/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains/3114727/
-- The New Times — Kabila orders FRN forces to 'do everything necessary' to protect civilians (2026-12-01) https://www.newtimes.co.rw/article/40884/news/africa/kabila-orders-frn-forces-to-do-everything-necessary-to-protect-civilians/amp
+- AP via La Nación — Rebels advance toward key city in eastern Congo, sending residents fleeing (2026-12-01) https://www.lanacion.com.ar/usa/rebels-advance-toward-key-city-in-eastern-congo-sending-residents-fleeing-nid30112026/
+- The Star (Reuters) — Congo rebels pause southern advance towards strategic city after key gains (2026-12-01) https://www.thestar.com.my/news/world/2026/12/01/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains

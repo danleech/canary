@@ -1,16 +1,16 @@
 # Medicine shortages — WATCH (stable)
-id medicine-shortages · Global Health · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-05T05:53Z
+id medicine-shortages · Global Health · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-06T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/medicine-shortages
 
-Value: 87% of English pharmacies expect delays
-Rated on: Shortages of essential medicines across several countries with UK supply pressure = Watch; no widespread rationing
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: UK pharmacies to swap out-of-stock strengths
+Rated on: Watch: shortages of essential medicines across several systems, with no widespread rationing or cancelled treatment (Alert line not met)
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Pharmacy owners in England expect longer waits for medicines this winter; government plans dispensing flexibility
+UK to let pharmacists supply another strength or form of out-of-stock medicines; shortages persist but no rationing
 
-Why it's at this level: A Community Pharmacy England survey published on 2 Dec found 87% of pharmacy owners expect patients to wait longer for medicines this winter because of supply problems, and 65% call market instability their biggest pressure (Pharmaceutical Journal). On 28 Nov the government said pharmacists will be able to supply a different strength or form when a prescribed medicine is out of stock, subject to legislation (DHSC). No widespread rationing or cancelled treatment across major health systems was found as of 3 Dec, so Watch holds.
+Why it's at this level: On 28 Nov DHSC said pharmacists across the UK will be able to supply a different strength or form of a prescribed medicine when it is out of stock, once legislation passes (DHSC). The National Pharmacy Association said the change does not fix the underlying causes of shortages (Irish News, PA, 28 Nov). DHSC figures in August showed fewer supply notifications in early 2026 but record price concessions (Pharmaceutical Journal). No widespread rationing or cancelled treatment across major health systems was found as of 4 Dec, so Watch holds.
 
-What this means for you: Patients on regular medicines in England may face waits at pharmacies this winter. NHS guidance is to order repeat prescriptions in good time and to speak to a pharmacist or GP if a medicine is unavailable.
+What this means for you: People on regular prescriptions may face delays or substitutions at pharmacies. If a medicine is unavailable, speak to your pharmacist or GP before changing or stopping treatment, and follow NHS guidance.
 
 Why it matters: Shipping disruption, factory failures and export curbs can leave essential medicines short, as with US IV fluids after Hurricane Helene in 2024.
 What moves it: Manufacturing concentrated in India and China, shipping, raw materials, demand spikes, regulation.
@@ -18,5 +18,6 @@ What moves it: Manufacturing concentrated in India and China, shipping, raw mate
 Rubric — Alert: Shortages forcing widespread rationing or cancelled treatment across major health systems. | Watch: A shortage of an essential medicine or supply across several countries, or a UK Serious Shortage Protocol for a widely used medicine. | Normal: No widespread shortages of essential medicines in major health systems.
 
 Sources:
-- Pharmaceutical Journal — Majority of owners expect patients will wait for medicines owing to shortages this winter (2026-12-02) https://pharmaceutical-journal.com/article/news/majority-of-owners-expect-patients-will-wait-for-medicines-owing-to-shortages-this-winter-survey-finds
 - GOV.UK (DHSC) — Pharmacy shake-up to save patients repeat trips for medicines (2026-11-28) https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines
+- Irish News — Pharmacies can swap out-of-stock medicines for suitable alternatives (2026-11-28) https://www.irishnews.com/news/uk/pharmacies-can-swap-out-of-stock-medicines-for-suitable-alternatives-QWEJY7NFMJLUJAABPMZ53QIQAM/
+- Pharmaceutical Journal — Pharma companies reported fewer medicine supply issues in 2026 (2026-08-06) https://pharmaceutical-journal.com/article/news/pharma-companies-reported-fewer-medicine-supply-issues-in-2026

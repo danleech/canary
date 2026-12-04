@@ -1,5 +1,5 @@
 # Iran nuclear programme — WATCH (stable)
-id iran-nuclear · Geopolitics · horizon acute · checked 2026-12-04T11:41Z · text written 2026-12-04T05:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T01:41Z
+id iran-nuclear · Geopolitics · horizon acute · checked 2026-12-04T17:50Z · text written 2026-12-04T05:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T07:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/iran-nuclear
 
 Value: No IAEA access; Pickaxe strike threats

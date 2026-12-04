@@ -1,16 +1,16 @@
 # Myanmar — ALERT (stable)
-id myanmar · Armed Conflict · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-11-30T17:54Z · stale after 2026-12-05T05:53Z
+id myanmar · Armed Conflict · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-30T17:54Z · stale after 2026-12-06T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/myanmar
 
-Value: About 80 killed in strikes since 26 Nov (UN)
-Rated on: Mass-casualty airstrikes: about 80 civilians killed from 26 Nov (UN) meets Alert
+Value: Nearly 80 killed in strikes since 26 Nov (UN)
+Rated on: Alert: mass-casualty airstrikes, nearly 80 civilians killed from 26 Nov per UN rights chief
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-UN rights chief says about 80 civilians killed in military strikes from 26 Nov, hitting a school, wedding and Mrauk-U
+UN rights chief says military strikes killed nearly 80 civilians from 26 Nov; military says Magway strike hit rebels
 
-Why it's at this level: Military air and artillery strikes killed 29 people at a religious ceremony in Magway on 26 Nov, 21 at a wedding venue in Shan state and at least 24 in Mrauk-U, Rakhine, on 28 Nov, local officials and rescuers said; the military did not comment (AP via Al Jazeera, 29 Nov). UN rights chief Volker Türk said on 30 Nov that about 80 civilians had been reported killed since 26 Nov (AFP via Malay Mail). Mass-casualty airstrikes keep the Alert.
+Why it's at this level: UN human rights chief Volker Türk said military attacks on a wedding venue, a residential area and a school killed nearly 80 people, including children, from 26 Nov (Reuters, 1 Dec). Opposition groups said at least 20 civilians died in the Magway school strike; the military said on 30 Nov it targeted a People's Defence Force gathering and harmed no civilians. Strikes in Magway, Shan and Rakhine on 26 and 28 Nov killed over 70, local officials said (Al Jazeera, 29 Nov). Mass-casualty airstrikes keep the Alert.
 
-What this means for you: The FCDO advises against all travel to much of Myanmar. Rakhine, Shan and Magway are among the areas hit; aid groups operating there are most exposed.
+What this means for you: Civilians in Sagaing, Magway, Shan and Rakhine are most exposed to air strikes. FCDO advises against travel to much of Myanmar. Escalation tends to push displacement towards Thailand, India and Bangladesh.
 
 Why it matters: A multi-sided civil war affecting 50 million people, with spillover to China, Thailand, India and Bangladesh.
 What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elections, humanitarian access.
@@ -18,5 +18,5 @@ What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elect
 Rubric — Alert: Major city falls, mass-casualty airstrikes, or cross-border escalation. | Watch: Civil war at sustained intensity. | Normal: Nationwide ceasefire holding.
 
 Sources:
-- AFP via Malay Mail — UN appalled by Myanmar's continuing bloodshed days after landmark genocide ruling (2026-12-01) https://www.malaymail.com/news/world/2026/12/01/un-appalled-by-myanmars-continuing-bloodshed-days-after-landmark-genocide-ruling/245456
+- New Straits Times (Reuters) — Myanmar military strikes central heartland to crush resistance (2026-12-01) https://www.nst.com.my/amp/world/region/2026/12/1590116/myanmar-military-strikes-central-heartland-crush-resistance
 - Al Jazeera — Myanmar air raids kill at least 70 civilians, including children (2026-11-29) https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children

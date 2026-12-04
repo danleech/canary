@@ -1,16 +1,16 @@
 # Sovereign debt stress — WATCH (improving)
-id sovereign-debt · Economy · horizon acute · checked 2026-12-03T17:53Z · at this level since 2026-11-19T17:49Z · stale after 2026-12-05T05:53Z
+id sovereign-debt · Economy · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-19T17:49Z · stale after 2026-12-06T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sovereign-debt
 
-Value: France-Bund 124–131bp (3 Dec)
-Rated on: France–Bund ~128bp within 80–150bp Watch band; Italy–Bund ~101bp below 150bp; no failed auction (Alert)
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: France-Bund ~138bp (1 Dec); OAT ~4.6% (3 Dec)
+Rated on: Watch: France-Bund ~138bp inside 80–150bp band; Italy-Bund ~100bp below 150bp; no failed auction
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-France-Bund 10-year spread narrowed to about 124–131bp on 3 Dec, tightest since early October; Italy-Bund near 101bp
+France-Bund spread about 138bp on 1 Dec; OAT yield eased to about 4.6% by 3 Dec; S&P outlook on France negative
 
-Why it's at this level: The 10-year France-Bund spread closed at 128bp on 2 Dec, the tightest since 6 Oct, and traded around 124–131bp on 3 Dec as a centre-right candidate gained in polls, with the OAT near 4.58% (France Epargne; Reuters via Boursorama). It had peaked at 177.7bp on 22 Oct. The Italy-Bund spread was about 101bp on 3 Dec (ANSA). France stays inside the 80–150bp Watch band; no failed G7 auction or emergency central-bank buying was found as of 3 Dec.
+Why it's at this level: The 10-year France-Bund spread was about 138bp on 1 Dec, with the OAT at 4.68%, the Bund at 3.31% and the BTP at 4.31%, putting Italy-Bund near 100bp (ABC Bourse, 1 Dec). The OAT yield then eased to about 4.6%, its lowest since 22 Sep, and S&P revised France's outlook to negative, which is not a downgrade (Trading Economics, 2–3 Dec). France stays inside the 80–150bp Watch band; no failed G7 auction or emergency central-bank buying was found as of 4 Dec.
 
-What this means for you: French borrowing costs have eased from October's highs but remain well above Germany's. Holders of French government debt and borrowers with rates linked to euro yields remain exposed to political news.
+What this means for you: Higher French government borrowing costs feed through to mortgage and business loan rates in France over time. Italian spreads remain within the Normal range.
 
 Why it matters: When big governments struggle to borrow, it raises everyone's costs and can force sudden austerity or money-printing.
 What moves it: Deficits, auction demand, ratings actions, political shocks, long-end yields.
@@ -18,6 +18,5 @@ What moves it: Deficits, auction demand, ratings actions, political shocks, long
 Rubric — Alert: Failed G7 auction, emergency central-bank purchases, France–Bund > 150bp, or Italy–Bund > 250bp. | Watch: G7 30-year yields at multi-decade highs, a G7 downgrade, or France–Bund 80–150bp / Italy–Bund 150–250bp. | Normal: Auctions orderly; France–Bund spread < 80bp; Italy–Bund < 150bp; no G7 downgrades this month.
 
 Sources:
-- France Epargne — Lisnard progresse : l'OAT à 10 ans sous 4,6 % jeudi (2026-12-03) https://www.france-epargne.fr/news/percee-de-david-lisnard-dans-les-sondages-le-taux-demprunt-francais-au-plus-bas-depuis-septembre
-- Boursorama (Reuters) — Les flux OAT montrent que le faible coût ne suffit pas toujours (2026-12-03) https://www.boursorama.com/bourse/actualites/les-flux-oat-montrent-que-le-faible-cout-ne-suffit-pas-toujours-cf623ef7684aced67d87603585e8789d
-- ANSA — Lo spread Btp-Bund a 100,7 punti (2026-12-03) https://www.ansa.it/sito/notizie/topnews/2026/12/03/lo-spread-btp-bund-a-1007-punti_90916d0c-f624-4392-89ae-735fc87d44ea.html
+- ABC Bourse — Les taux se tendent, le regain d'appétit pour le risque se confirme (2026-12-01) https://www.abcbourse.com/marches/les-taux-se-tendent-le-regain-d-appetit-pour-le-risque-se-confirme_706916
+- Trading Economics — French bond yields news (2026-12-03) https://tradingeconomics.com/france/government-bond-yield/news/600708
