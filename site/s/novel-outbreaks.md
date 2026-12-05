@@ -1,16 +1,16 @@
 # Novel / unexplained outbreaks — NORMAL (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-04T23:43Z · text written 2026-12-04T05:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T13:43Z
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-05T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
 Value: No unexplained clusters
 Rated on: No unexplained clusters under international investigation
 Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-No unexplained cluster or novel pathogen under international investigation found by 4 Dec
+No unexplained cluster or novel pathogen under international investigation found by 5 Dec
 
-Why it's at this level: UKHSA's travel health surveillance to 1 Dec lists outbreaks of known pathogens, including Ebola in DR Congo, Chapare fever in Bolivia, diphtheria in Senegal and Lassa fever in Nigeria, with no undiagnosed illness or novel pathogen (NaTHNaC). Searches on 4 Dec found no unexplained cluster under international investigation, so Normal holds.
+Why it's at this level: UKHSA's outbreak monitoring to 22 Nov lists Ebola in DR Congo, H5 influenza in the US, cholera in South Korea, CCHF in Afghanistan and pneumonic plague in Madagascar, all known pathogens (UKHSA). Searches on 5 Dec found no unexplained cluster or novel pathogen under international investigation, so Normal holds.
 
-What this means for you: No novel outbreak threat. Travellers can check NaTHNaC country pages before going abroad.
+What this means for you: No action needed. Check NaTHNaC travel health pages before travelling.
 
 Why it matters: The next pandemic will start as an unexplained cluster; early signals matter.
 What moves it: Surveillance reports, unknown illnesses, new pathogens.
@@ -18,4 +18,4 @@ What moves it: Surveillance reports, unknown illnesses, new pathogens.
 Rubric — Alert: A novel pathogen with evidence of human-to-human spread across borders. | Watch: An unexplained cluster or novel pathogen under investigation. | Normal: No unexplained clusters under international investigation.
 
 Sources:
-- NaTHNaC — Outbreak surveillance (2026-12-01) https://travelhealthpro.org.uk/outbreaks
+- UKHSA — Outbreaks under monitoring, week 47 (2026-11-27) https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-47-week-ending-22-november-2026

@@ -1,16 +1,16 @@
 # India–Pakistan — WATCH (stable)
-id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-04T23:43Z · text written 2026-12-04T05:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T13:43Z
+id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-05T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/india-pakistan
 
-Value: Airspace bans in force to 24 Dec
-Rated on: Treaty and airspace suspensions in force = Watch; no strikes
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: Suspensions in force; no strikes
+Rated on: Treaty suspensions in force = Watch; no cross-border strikes
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Pakistan's ban on Indian aircraft runs to 24 Dec; no cross-border strike or mobilisation found to 4 Dec
+Attack in Pakistan-administered Kashmir killed a police officer on 2 Dec; no cross-border strike found
 
-Why it's at this level: Pakistan extended its ban on Indian aircraft, including military flights, to 24 Dec by a NOTAM reported on 19 Nov; reciprocal airspace closures date from April 2025 (Deccan Herald). No cross-border strike, Line of Control clash or mobilisation was found in searches to 4 Dec, so Watch holds on the continuing suspensions.
+Why it's at this level: Police said an attack in Pakistan-administered Kashmir on 2 Dec killed an officer and wounded four (Al Arabiya). Treaty and airspace suspensions between India and Pakistan dating from 2025 remain in force (CFR). No cross-border strike, Line of Control clash or mobilisation was found in searches to 5 Dec, so Watch holds.
 
-What this means for you: Flights between Europe and South Asia may take longer routes. Travellers can check FCDO advice for India and Pakistan, especially near the Line of Control.
+What this means for you: Follow FCDO travel advice for Kashmir and border areas of India and Pakistan.
 
 Why it matters: Two nuclear-armed neighbours with a history of rapid escalation after terrorist attacks.
 What moves it: Kashmir attacks, Line of Control firing, water disputes (Indus), domestic politics.
@@ -18,4 +18,5 @@ What moves it: Kashmir attacks, Line of Control firing, water disputes (Indus), 
 Rubric — Alert: Cross-border military strikes or mobilisation. | Watch: Ceasefire violations, a major terrorist attack with blame assigned, or treaty suspensions. | Normal: Ceasefire holding along the Line of Control; no major attacks.
 
 Sources:
-- Deccan Herald — Pakistan extends airspace ban on Indian aircraft till December 24 (2026-11-19) https://www.deccanherald.com/world/pakistan/pakistan-extends-airspace-ban-on-indian-aircraft-till-december-24-4224135
+- Al Arabiya — Attack in Pakistan-administered Kashmir kills officer, wounds four (2026-12-02) https://english.alarabiya.net/News/world/2026/12/02/attack-in-pakistanadministered-kashmir-kills-officer-wounds-four-police
+- CFR — Conflict between India and Pakistan (2026-12-05) https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan

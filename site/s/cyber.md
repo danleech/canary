@@ -1,16 +1,16 @@
 # Major cyber incidents — WATCH (stable)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-04T23:43Z · text written 2026-12-04T05:48Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-05T13:43Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-05T05:51Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-05T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
-Value: DWP services partly restored
+Value: DWP services returning in phases
 Rated on: Attack disrupting a critical public service = Watch
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-DWP says the attack that took services offline from 26 Nov was AI-enabled; Universal Credit back, others phased
+DWP is restoring services after an AI-enabled cyber attack detected on 26 Nov; no data loss found so far
 
-Why it's at this level: DWP said on 3 Dec that investigators found a deliberate cyber attack enabled by AI tools, detected on 26 Nov; Universal Credit online access returned on 2 Dec and other services are returning in phases (GOV.UK). The attacker accessed some back-end credentials, but DWP has found no evidence that customer data or passwords were accessed. Disruption to a critical public service keeps Watch.
+Why it's at this level: The Department for Work and Pensions took online services down after a serious cyber incident detected on 26 Nov, which minister Pat McFadden described to Parliament (Irish News). DWP said the attack was likely enabled by AI tools; Universal Credit access returned on 2 Dec and other services are coming back in phases, with no evidence so far of customer data loss (The Cyber Express). Disruption to a critical public service keeps Watch.
 
-What this means for you: DWP says benefit and pension payments continue. Use only official GOV.UK channels, and be wary of calls or messages claiming to be from DWP.
+What this means for you: Use only official GOV.UK channels for DWP services and be wary of messages claiming to be from DWP. Follow NCSC advice on scams.
 
 Why it matters: Ransomware and state hacking now shut down hospitals, retailers, carmakers and airports for weeks.
 What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromises.
@@ -18,4 +18,5 @@ What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromis
 Rubric — Alert: National-scale attack on critical infrastructure (power, health, finance), or a destructive state-attributed attack. | Watch: Ransomware or attack disrupting a large company or critical service, or a mass-exploited zero-day. | Normal: No major incidents disrupting critical services this week.
 
 Sources:
-- GOV.UK — Temporary disruption to some DWP online services (2026-12-03) https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services
+- Irish News — Serious cyber incident forced DWP to take down online systems (2026-12-01) https://www.irishnews.com/news/uk/serious-cyber-incident-forced-dwp-to-take-down-online-systems-mcfadden-3QHRTQ2IVNJQPHUQWYH35DUM4U/
+- The Cyber Express — DWP cyberattack likely AI-enabled (2026-12-03) https://thecyberexpress.com/dwp-cyberattack-likely-ai-enabled/
