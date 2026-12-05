@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-05T17:51Z · next run ~23:40 UK · stale after 2026-12-06T07:51Z (36h for daily-tier signals)
+as_of 2026-12-05T23:42Z · next run ~05:40 UK · stale after 2026-12-06T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -15,4 +15,3 @@ Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judge
 - 2026-11-30T17:54Z Myanmar [myanmar]: WATCH→ALERT — Military airstrikes kill over 70 people in Magway, Shan and Rakhine on 26–28 Nov, opposition groups and rescuers say
 - 2026-11-30T05:52Z Earthquakes & tsunami [earthquakes]: NORMAL→WATCH — M7.4 quake south of Alaska's Aleutian Islands on 30 Nov prompts a tsunami warning; PAGER green, no damage reported
 - 2026-11-29T05:46Z UK weather warnings [uk-weather]: NORMAL→WATCH — Eight Met Office yellow rain warnings across Scotland, north-west England and Wales on 29 Nov; no amber
-- 2026-11-28T17:52Z Atmospheric CO₂ [co2]: WATCH→ALERT — CO₂ 430.07 ppm at Mauna Loa in the week of 22 Nov, up 3.24 ppm on a year, above the 3.0 ppm Alert line

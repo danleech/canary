@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-05T17:51Z · next run ~23:40 UK · stale after 2026-12-06T07:51Z (36h for daily-tier signals)
+as_of 2026-12-05T23:42Z · next run ~05:40 UK · stale after 2026-12-06T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $44,454, -49% from high | Bitcoin near $44,800 on 5 Dec, 48% below its 52-week high and 25% lower on the week |
+| crypto | ALERT | worsening | measured | BTC $42,788, -51% from high | Bitcoin near $44,800 on 5 Dec, 48% below its 52-week high and 25% lower on the week |
 | eu-gas | ALERT | improving | measured | €80/MWh | European gas near €80/MWh on 4 Dec, 6.6% lower on the week but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; mine claims 1–4 Dec | IRGC claims more tankers hit mines in Hormuz on 4 Dec; US says it struck an Iranian mine-laying drone |
 | freight | ALERT | worsening | published | WCI $4,308/FEU (3 Dec), +7% w/w | Drewry container index $4,308 per 40ft on 3 Dec, above the $4,000 Alert line; next reading due 10 Dec |
@@ -28,7 +28,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | gold | WATCH | stable | measured | $3,783, 3m -14.8% | Gold near $3,783 on 4 Dec, 3.2% higher on the week but 14.8% lower over three months |
 | funding-stress | WATCH | improving | measured | SOFR–IORB +3bp, repo $22.4bn | SOFR 3bp above the Fed's IORB on 3 Dec after a 13bp peak; repo use near zero on 4 Dec after $22.4bn |
 | private-credit | WATCH | stable | judged | Cliffwater requests ~15%, 5% repaid (Q4) | Cliffwater's $30bn private credit fund capped withdrawals at 5% for a fourth quarter as requests hit about 15% |
-| us-recession | WATCH | worsening | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November with September and October revised down 78,000; Sahm indicator stays low |
+| us-recession | WATCH | worsening | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; Sahm indicator stays far below its Alert line |
 | us-inflation | WATCH | worsening | measured | CPI 4.1% y/y (Oct); rising 3 months | US CPI inflation 4.1% in October, rising for a third month; November figure due 10 Dec |
 | china-economy | WATCH | stable | judged | NBS factory PMI 49.4; RatingDog 51.6 (Nov) | China's official factory PMI contracted for a second month in November; Vanke seeks another bond extension |
 | central-banks | WATCH | stable | judged | Yen hit 161.47/$ (2 Dec); US-Japan FX talks | Dollar touched 161.47 yen on 2 Dec; Japan and US reaffirm FX cooperation; Fed decides on 9 Dec, BoJ on 18 Dec |
@@ -47,7 +47,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | drc-east | WATCH | worsening | judged | FRN near Uvira; govt counterattacks 2 Dec | Kabila-led FRN rebels hold the Ruzizi plain north of Uvira; fighting resumed 2 Dec and thousands fled to Burundi |
 | sahel | WATCH | stable | judged | 13 guards killed in Tillabéri, Niger (26 Nov) | Insurgency steady: attacks on Niger posts killed 10 on 24 Nov and 13 on 26 Nov; no capital or coastal escalation found |
 | india-pakistan | WATCH | stable | judged | Suspensions in force; no strikes | Attack in Pakistan-administered Kashmir killed a police officer on 2 Dec; no cross-border strike found |
-| nuclear-risk | WATCH | stable | judged | Medvedev threats; Kim tactical nukes push | Medvedev warned of preventive nuclear strikes on 23 Nov; Kim urged wider tactical nuclear use on 25 Nov |
+| nuclear-risk | WATCH | stable | judged | Medvedev threats 23 Nov and 3 Dec | Medvedev threatened nuclear strikes on European states on 3 Dec, after a preventive-strike warning on 23 Nov |
 | other-conflicts | WATCH | worsening | judged | Ethiopia-Tigray fighting near Eritrea border | Ethiopian forces fight Tigrayan troops near Badme and Irob; Abiy warned Eritrea on 26 Nov; drone strike reported 1 Dec |
 | heat | WATCH | stable | judged | Extreme heatwave warnings, Sydney (to 5 Dec) | Extreme heatwave warnings for Sydney, Illawarra and the NSW South Coast; Pilbara, Kimberley and NT in the low-to-mid 40s |
 | earthquakes | WATCH | stable | measured | Max M7.4, 5× M6+ (7d) | M7.4 off Alaska's Aleutians on 30 Nov keeps Watch; M6.4 in the Fiji region on 4 Dec; all PAGER green |

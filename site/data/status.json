@@ -20,7 +20,7 @@
    ],
    "value": "VIX 21.7, S&P -6.7%",
    "value_num": 21.67,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "VIX 21.7 ≥ 20 Watch line; S&P drawdown 6.67% ≥ 5% Watch line",
    "basis": "measured",
@@ -42,7 +42,7 @@
    ],
    "value": "10,976, -0.0% from high",
    "value_num": 10976.26,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 0% below the 5% Watch line",
    "basis": "measured",
@@ -69,7 +69,7 @@
    ],
    "value": "MOVE 90, 10y 5.02%",
    "value_num": 90.428,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-02T23:42:22Z",
    "rubric_hit": "MOVE 90.4 below the 100 Watch line; US10y 1m move 18.5bp below the 40bp Watch line",
    "basis": "measured",
@@ -91,7 +91,7 @@
    ],
    "value": "HY OAS 3.48%",
    "value_num": 3.48,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.48% below the 4% Watch line",
    "basis": "measured",
@@ -113,7 +113,7 @@
    ],
    "value": "DXY 104.9, 3m +6.2%",
    "value_num": 104.945,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-01T17:53:40Z",
    "rubric_hit": "DXY 3m move 6.18% ≥ 5% Watch line",
    "basis": "measured",
@@ -140,7 +140,7 @@
    ],
    "value": "STLFSI -0.14, CISS 0.03",
    "value_num": -0.143,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.14 below the 0 Watch line; ECB CISS 0.03 below the 0.25 Watch line",
    "basis": "measured",
@@ -162,7 +162,7 @@
    ],
    "value": "$3,783, 3m -14.8%",
    "value_num": 3783.3,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-23T05:53:09Z",
    "rubric_hit": "3m fall -14.8% (Watch)",
    "basis": "measured",
@@ -192,41 +192,36 @@
      "date": "2026-12-04"
     }
    ],
-   "value": "BTC $44,454, -49% from high",
-   "value_num": 44453.54,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "value": "BTC $42,788, -51% from high",
+   "value_num": 42788.03,
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 48.7% > 45% Alert line",
+   "rubric_hit": "BTC drawdown 50.6% > 45% Alert line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=48.67",
+   "basis_detail": "BTC drawdown %=50.59",
    "assessed_at": "2026-12-05T05:51:46Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "up",
-   "summary": "US payrolls fell 6,000 in November with September and October revised down 78,000; Sahm indicator stays low",
-   "state": "The BLS reported on 4 Dec that nonfarm payrolls fell by 6,000 in November, with September and October revised down by a combined 78,000, while unemployment was 4.0% (BLS). A negative payroll release meets the rubric's Watch line. The real-time Sahm indicator was -0.03 on November data (FRED), far below the 0.50 Alert line, and no negative GDP quarter has been reported.",
-   "for_you": "A single negative jobs month does not mean recession, but it tends to precede slower hiring and more cautious lending. Workers in cyclical sectors such as retail, construction and manufacturing are usually most exposed.",
+   "summary": "US payrolls fell 6,000 in November, a negative release; Sahm indicator stays far below its Alert line",
+   "state": "The November jobs report on 4 Dec showed nonfarm payrolls down 6,000, with September and October revised lower, while unemployment dipped to 4.0% (CNBC). A negative payroll release meets the rubric's Watch line. The real-time Sahm indicator is -0.03, far below the 0.50 Alert line, and no negative GDP quarter has been reported as of 5 Dec.",
+   "for_you": "A negative jobs print often precedes slower hiring and weaker wage growth, which tends to hit new job seekers and contract workers first. It is one data point, not a recession call.",
    "sources": [
     {
-     "title": "BLS — The Employment Situation, November 2026",
-     "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+     "title": "CNBC — Jobs report November 2026: payrolls drop 6,000, unemployment 4%",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
      "date": "2026-12-04"
-    },
-    {
-     "title": "FRED — Real-time Sahm Rule Recession Indicator",
-     "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-     "date": "2026-12-05"
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -6000,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-05T05:51:46Z",
-   "rubric_hit": "Watch: payrolls negative in a release (Nov -6,000); Sahm -0.03 is below 0.30",
+   "rubric_hit": "Negative payroll release (Nov -6,000) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-05T17:51:16Z"
+   "assessed_at": "2026-12-05T23:42:15Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -410,7 +405,7 @@
    ],
    "value": "$91.6, 1m -7%",
    "value_num": 91.63,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-06T17:59:39Z",
    "rubric_hit": "Brent $91.6 ≥ $85 Watch line",
    "basis": "measured",
@@ -437,7 +432,7 @@
    ],
    "value": "€80/MWh",
    "value_num": 80.203,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €80.2/MWh > €70/MWh Alert line",
    "basis": "measured",
@@ -467,7 +462,7 @@
      "date": "2026-11-24"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz impeded; mine claims 1–4 Dec",
    "rubric_hit": "Hormuz traffic materially impeded = Alert",
@@ -560,7 +555,7 @@
      "date": "2026-12-03"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "301 tariffs up to 40% proposed; no drills",
    "rubric_hit": "Major new trade measures proposed = Watch; no blockade or clash",
@@ -587,7 +582,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No Article 4; Poland intercept debate",
    "rubric_hit": "Explicit threats against members and airspace violations = Watch; no Article 4",
@@ -614,7 +609,7 @@
      "date": "2026-12-04"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access; strike options weighed",
    "rubric_hit": "Inspector access curtailed and credible strike threats = Watch",
@@ -641,7 +636,7 @@
      "date": "2026-11-01"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-19T05:51:11Z",
    "value": "No missile launch found since early Nov",
    "rubric_hit": "No missile launch in two weeks; no border incident",
@@ -673,7 +668,7 @@
      "date": "2026-12-03"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Section 301 tariffs proposed; none in force",
    "rubric_hit": "New major tariffs proposed between large economies = Watch",
@@ -759,7 +754,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "123 drones, 25 cruise missiles on 5 Dec",
    "value_num": 148,
@@ -791,7 +786,7 @@
      "date": "2026-12-03"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Houthi drone at Riyadh intercepted 5 Dec",
    "rubric_hit": "Multi-front escalation: Houthi missile and drone attacks on Riyadh 4-5 Dec alongside US-Iran hostilities = Alert",
@@ -940,7 +935,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Suspensions in force; no strikes",
    "rubric_hit": "Treaty suspensions in force = Watch; no cross-border strikes",
@@ -951,28 +946,28 @@
   "nuclear-risk": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Medvedev warned of preventive nuclear strikes on 23 Nov; Kim urged wider tactical nuclear use on 25 Nov",
-   "state": "Dmitry Medvedev, deputy head of Russia's Security Council, said on 23 Nov that Ukraine and NATO actions could prompt Russia to consider a preventive nuclear strike (Outlook India). North Korea's Kim Jong Un called for wider use of tactical nuclear weapons and more fissile material output on 25 Nov (Korea Times). These are explicit threats; no test or alert-level change was found to 5 Dec.",
-   "for_you": "No action needed for the public. Official guidance in a nuclear emergency comes from national governments.",
+   "summary": "Medvedev threatened nuclear strikes on European states on 3 Dec, after a preventive-strike warning on 23 Nov",
+   "state": "Dmitry Medvedev, deputy head of Russia's Security Council, said on 3 Dec that Russia would use nuclear weapons against European countries, naming Britain, France and Germany, if they tried to take Kaliningrad or Crimea; he was reacting to an unverified call transcript (The Moscow Times). On 23 Nov he said NATO and Ukraine actions could prompt a preventive strike (Outlook India). These are explicit threats; no test or alert-level change was found to 5 Dec.",
+   "for_you": "Rhetoric of this kind has recurred throughout the war without a change in Russia's declared alert posture. Official civil-protection guidance in your country is the place to look if that changes.",
    "sources": [
+    {
+     "title": "The Moscow Times — Medvedev threatens nuclear strike on Europe after transcript publication",
+     "url": "https://ru.themoscowtimes.com/2026/12/03/medvedev-prigrozil-nanesti-yadernyy-udar-po-evrope-posle-publikacii-rasshifrovki-a813496",
+     "date": "2026-12-03"
+    },
     {
      "title": "Outlook India — Medvedev warns of preventive nuclear attack",
      "url": "https://www.outlookindia.com/international/russia-nuclear-threat-medvedev-warns-preventive-nuclear-attack-ukraine-nato-red-lines",
      "date": "2026-11-23"
-    },
-    {
-     "title": "Korea Times — Kim urges wider tactical nuclear weapons deployment",
-     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261126/north-koreas-kim-urges-wider-tactical-nuclear-weapons-deployment-on-facility-tour-kcna-says",
-     "date": "2026-11-26"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Medvedev threats; Kim tactical nukes push",
-   "rubric_hit": "Explicit nuclear threats = Watch; no test or alert change",
+   "value": "Medvedev threats 23 Nov and 3 Dec",
+   "rubric_hit": "Explicit nuclear threats (Medvedev, 3 Dec) = Watch; no test or alert change",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-05T05:51:46Z"
+   "assessed_at": "2026-12-05T23:42:15Z"
   },
   "atlantic-cyclones": {
    "status": "green",
@@ -987,7 +982,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane threatening land within 5 days",
@@ -1009,7 +1004,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "Xavier, Bertrand (green)",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1058,7 +1053,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1080,7 +1075,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1109,7 +1104,7 @@
    ],
    "value": "Max M7.4, 5× M6+ (7d)",
    "value_num": 7.4,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-30T05:52:18Z",
    "rubric_hit": "max magnitude 7.4 ≥ 7 Watch line; 1× M7+ this week (Watch)",
    "basis": "measured",
@@ -1185,7 +1180,7 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
@@ -1325,7 +1320,7 @@
      "date": "2026-11-20"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1352,7 +1347,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Over 12,000 cases, 6,090 deaths (week 48)",
    "value_num": 12021,
@@ -1379,7 +1374,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Sporadic animal-linked cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1487,7 +1482,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation",
@@ -1514,7 +1509,7 @@
      "date": "2026-12-03"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "DWP services returning in phases",
    "rubric_hit": "Attack disrupting a critical public service = Watch",
@@ -1536,7 +1531,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "value": "No major outage in 48h",
    "rubric_hit": "No major multi-hour outage in past 48h",
@@ -1744,7 +1739,7 @@
      "date": "2026-12-04"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "10y 5.18%, 30y 5.62% (4 Dec)",
    "value_num": 5.18,
@@ -1794,7 +1789,7 @@
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
    "rubric_hit": "worst warning: none",
@@ -1894,7 +1889,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-27T23:43:31Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=13.00; Fed repo ops 5d max $bn=22.35",
@@ -1943,7 +1938,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.72; USD/JPY 1m move %=2.04",
@@ -2082,7 +2077,7 @@
      "date": "2026-11-27"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2114,7 +2109,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2234,7 +2229,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-12-02T05:47:41Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=6.00",
@@ -2305,15 +2300,15 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-05T17:51:16Z",
+   "checked_at": "2026-12-05T23:42:15Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
    "assessed_at": "2026-12-05T05:51:46Z"
   }
  },
- "headline": "Russia struck Kyiv and the Kaniv dam area on 5 Dec; a US F-16 went down near Hormuz as Iran claims tanker mine hits. Sudan's war widens in Blue Nile, and global temperature stays at record highs under a very strong El Niño.",
- "generated_at": "2026-12-05T17:51:16Z",
+ "headline": "The US–Iran war keeps Hormuz impeded and Gulf states under Houthi fire, while Russia's daily mass strikes on Ukraine keep that war at Alert. DR Congo's Ebola outbreak has passed 12,000 cases.",
+ "generated_at": "2026-12-05T23:42:15Z",
  "world": {
   "score": 42,
   "band": "Strained",

@@ -1,5 +1,5 @@
 # Earthquakes & tsunami — WATCH (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-05T17:51Z · text written 2026-12-05T05:51Z · at this level since 2026-11-30T05:52Z · stale after 2026-12-06T07:51Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-05T23:42Z · text written 2026-12-05T05:51Z · at this level since 2026-11-30T05:52Z · stale after 2026-12-06T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
 Value: Max M7.4, 5× M6+ (7d)
