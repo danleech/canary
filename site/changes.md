@@ -1,7 +1,7 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-05T11:46Z · next run ~17:40 UK · stale after 2026-12-06T01:46Z (36h for daily-tier signals)
+as_of 2026-12-05T17:51Z · next run ~23:40 UK · stale after 2026-12-06T07:51Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 - 2026-12-05T05:51Z Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage found in the 48 hours to 5 Dec
 - 2026-12-05T05:51Z US recession risk [us-recession]: NORMAL→WATCH — US payrolls fell 6,000 in November, below an 80,000 forecast; the Sahm indicator stays low

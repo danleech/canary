@@ -1,5 +1,5 @@
 # Trade war & tariffs — WATCH (stable)
-id trade-war · Geopolitics · horizon acute · checked 2026-12-05T11:46Z · text written 2026-12-05T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-06T01:46Z
+id trade-war · Geopolitics · horizon acute · checked 2026-12-05T17:51Z · text written 2026-12-05T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-06T07:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/trade-war
 
 Value: Section 301 tariffs proposed; none in force

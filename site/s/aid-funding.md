@@ -1,16 +1,16 @@
 # Humanitarian funding gap — WATCH (stable)
-id aid-funding · Humanitarian · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-06T05:50Z
+id aid-funding · Humanitarian · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-07T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/aid-funding
 
-Value: Food aid funding down 62% since 2022 (FAO-WFP)
-Rated on: Watch: funding well behind recent years (hotspot aid down 62%, 2022–2025); no pipeline break forcing large-scale suspension for Alert
+Value: UNHCR 2026 appeal $2.9bn of $8.5bn funded
+Rated on: UNHCR 2026 appeal 34% funded vs 49% in 2024: more than 10 points behind = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-FAO-WFP say aid to the five worst hotspots fell from $5.1bn in 2022 to $2bn in 2025; WFP seeks $12bn for 2027
+UNHCR has raised $2.9bn of its $8.5bn 2026 appeal and seeks a reduced $7.1bn for 2027; UN 2027 appeal not yet out
 
-Why it's at this level: The FAO-WFP Hunger Hotspots report of 27 Nov says humanitarian assistance to the five most at-risk countries fell by nearly two-thirds, from $5.1 billion in 2022 to $2 billion in 2025 (Al Jazeera). WFP set out on 20 Nov a 2027 plan to assist 91 million people at a cost of just over $12 billion (WFP). Deep shortfalls keep Watch; no new large-scale suspension of food or health aid in a famine-risk country was found as of 4 Dec, and the 2027 UN global appeal had not launched.
+Why it's at this level: UNHCR said on 27 Nov that only $2.9 billion of its $8.5 billion 2026 appeal had been raised, against $5.3 billion of $10.8 billion in 2024, and cut its 2027 appeal to $7.1 billion (Al-Monitor, AFP). FAO and WFP said on 27 Nov that aid to the five gravest hunger hotspots fell by about two-thirds from 2022 to 2025; WFP set out a 2027 plan on 20 Nov to assist 91 million people (WFP). The UN 2027 Global Humanitarian Overview had not launched as of 5 Dec. Deep shortfalls keep Watch; no new large-scale suspension was found.
 
-What this means for you: People relying on food aid in Sudan, Yemen, Somalia and South Sudan are most exposed to cuts. Funding gaps tend to show first as smaller rations and fewer people reached.
+What this means for you: There is no direct effect on people in the UK. Funding gaps tend to mean smaller rations, fewer people reached and weaker disease response in crisis zones.
 
 Why it matters: When appeals go unfunded, food aid and health services are cut first; funding gaps lead famine and displacement by months.
 What moves it: Donor budgets and aid cuts, new crises competing for funds, access constraints.
@@ -18,5 +18,5 @@ What moves it: Donor budgets and aid cuts, new crises competing for funds, acces
 Rubric — Alert: Pipeline breaks forcing large-scale suspension of food or health aid in famine-risk countries. | Watch: Funding more than 10 percentage points behind recent years at the same point, or major ration cuts announced. | Normal: UN global appeal funding in line with recent years; no major ration cuts.
 
 Sources:
-- Al Jazeera — Famine expected to rise due to global conflict, El Niño, warns UN (2026-11-27) https://aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un
+- Al-Monitor (AFP) — UN refugee agency seeks $7.1 bn for 2027 (2026-11-27) https://www.al-monitor.com/originals/2026/11/un-refugee-agency-seeks-71-bn-2027
 - WFP — World Food Programme sets out 2027 plan to assist 91 million people in need as food crisis looms (2026-11-20) https://www.wfp.org/news/world-food-programme-sets-out-2027-plan-assist-91-million-people-need-food-crisis-looms

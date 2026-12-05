@@ -1,16 +1,16 @@
 # Extreme heat — WATCH (stable)
-id heat · Weather & Hazards · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-06T05:50Z
+id heat · Weather & Hazards · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-07T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/heat
 
-Value: NSW heatwave peaking 4 Dec; WA low-to-mid 40s
-Rated on: Watch: heatwave warnings across a major region (NSW, Australia); no deadly heatwave with top-tier warnings over a large population
-Basis: judged — The AI assessor's reading of 3 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Extreme heatwave warnings, Sydney (to 5 Dec)
+Rated on: Heatwave warnings across a major region (extreme warnings for Sydney, Illawarra, South Coast): Watch; no deadly heatwave reported
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-First heatwave of the Australian summer covers much of NSW, peaking 4 Dec; Pilbara and Kimberley in the low-to-mid 40s
+Extreme heatwave warnings for Sydney, Illawarra and the NSW South Coast; Pilbara, Kimberley and NT in the low-to-mid 40s
 
-Why it's at this level: The Bureau of Meteorology said on 1 Dec that the season's first heatwave would hit parts of New South Wales, with the east coast hotter still on 3 and 4 Dec and Canberra in the 30s for four days; Newman, Karratha and Kununurra were forecast at 41–43°C. Heatwave warnings cover much of NSW, with Sydney forecast at 38°C and its western suburbs in the low 40s on 4 Dec (The Nightly, 1 Dec). Penrith reached 36.0°C on 2 Dec (Bureau of Meteorology). Warnings across a major region keep Watch; no heat deaths were reported as of 4 Dec.
+Why it's at this level: The Bureau of Meteorology issued extreme heatwave warnings for the Sydney metropolitan, Illawarra and South Coast districts and severe warnings for the Hunter, Mid North Coast and Tablelands, with Sydney's heat peaking on 4-5 Dec (The Nightly, 3 Dec). Heatwave warnings also cover the Kimberley, Pilbara and parts of the Northern Territory, with Birdsville forecast at 46C and up to 14C above average in places (IBTimes, 2 Dec). Warnings across a major region keep Watch; no heat deaths were reported as of 5 Dec, so the Alert line is not met.
 
-What this means for you: Older people, young children, outdoor workers and people with heart or lung conditions are most exposed during heatwaves. Anyone in or travelling to New South Wales should follow Bureau of Meteorology warnings and NSW Health heat advice; fire danger and total fire bans tend to follow such heat.
+What this means for you: Older people, young children, pregnant women and outdoor workers in eastern and northern Australia are most exposed. Follow Bureau of Meteorology heatwave warnings and NSW Health advice; fire danger is also elevated in parts of NSW, Victoria and South Australia.
 
 Why it matters: Heat is the deadliest weather hazard globally, straining power grids, crops and health systems.
 What moves it: Heat domes, climate warming, season, humidity, urban heat islands.
@@ -18,6 +18,5 @@ What moves it: Heat domes, climate warming, season, humidity, urban heat islands
 Rubric — Alert: Deadly heatwave with top-tier official warnings across a large population. | Watch: Heatwave warnings across a major region, or national temperature records. | Normal: No major heatwaves affecting large populations.
 
 Sources:
-- Bureau of Meteorology — National weather forecast: widespread heat to kick off summer (2026-12-01) https://www.bom.gov.au/video/national-weather-forecast-widespread-heat-to-kick-off-summer
-- The Nightly — Millions of Aussies face 40C heatwave as temperatures soar across NSW, Western Australia (2026-12-02) https://thenightly.com.au/australia/eather-millions-of-aussies-face-40c-heatwave-as-temperatures-soar-across-nsw-western-australia-c-23239306
-- Bureau of Meteorology — Daily weather observations, Penrith, December 2026 (2026-12-04) https://www.bom.gov.au/climate/dwo/202612/pdf/IDCJDW2111.202612.pdf
+- The Nightly — Australia weather: Major heatwave to send temperatures soaring in all mainland states (2026-12-03) https://thenightly.com.au/australia/australia-weather-major-heatwave-to-send-temperatures-soaring-in-all-mainland-states-c-23240317
+- IBTimes Singapore — Why Australia's first summer heatwave could be more dangerous than the 40C forecasts suggest (2026-12-02) https://www.ibtimes.sg/A000PDq

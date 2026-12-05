@@ -1,16 +1,16 @@
 # Private credit stress — WATCH (stable)
-id private-credit · Markets · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-06T05:50Z
+id private-credit · Markets · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-07T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/private-credit
 
-Value: Requests near 10% vs 5% caps; no gating wave
-Rated on: Watch: large funds limiting redemptions to 5% caps; no several-fund gating, forced sales or bank/insurer losses for Alert
+Value: Cliffwater requests ~15%, 5% repaid (Q4)
+Rated on: Watch: a large fund limits redemptions (Cliffwater repaid 5% against about 15% requested); no multi-fund gating or bank losses for Alert
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Non-traded private credit funds still cap quarterly withdrawals at 5%; no multi-fund gating wave found as of 4 Dec
+Cliffwater's $30bn private credit fund capped withdrawals at 5% for a fourth quarter as requests hit about 15%
 
-Why it's at this level: Redemption requests across 13 of 15 perpetual non-traded BDCs averaged 9.8% of shares in Q3, down from 10.3% in Q2, and these funds keep limiting repurchases to 5% a quarter (Fitch via InvestmentNews, 13 Oct). Blue Owl investors sought about $4.2bn in Q3, down from about $4.7bn (DealStreetAsia, 2 Oct). Fourth-quarter tender results are still pending; no simultaneous gating by several large funds, forced asset sales or losses spreading to banks or insurers were found as of 4 Dec, so Watch holds.
+Why it's at this level: Cliffwater's roughly $30bn Corporate Lending Fund received redemption requests of about 15% of shares in its fourth-quarter offer, priced on 1 Dec, and repurchased 5%, its fourth consecutive capped quarter; S&P cut the fund one notch to A- in late November citing higher leverage (StockAnalysis, 3 Dec). S&P Global described private credit funds testing liquidity limits as redemptions surge (23 Nov). Large funds limiting redemptions keep Watch; no simultaneous gating wave, forced asset sales or losses spreading to banks or insurers were found as of 5 Dec.
 
-What this means for you: Holders of non-traded private credit funds and BDCs may find only part of a withdrawal request met each quarter while caps apply. Banks and insurers lending to the sector are where wider strain would show first.
+What this means for you: Investors in semi-liquid private credit funds may receive only part of any withdrawal requested each quarter. Strain here tends to show first in fund limits and credit ratings before reaching wider lending.
 
 Why it matters: Private credit has grown fast outside bank regulation; its losses surface late and can spill into banks, insurers and pension funds.
 What moves it: Defaults among leveraged mid-sized borrowers, payment-in-kind interest, fund redemption requests, bank lending to funds.
@@ -18,5 +18,5 @@ What moves it: Defaults among leveraged mid-sized borrowers, payment-in-kind int
 Rubric — Alert: Several large funds gate at once, forced asset sales, or losses spreading to banks or insurers. | Watch: A large fund limits redemptions, listed BDCs trade at wide discounts to NAV, or a cluster of borrower defaults with heavy losses. | Normal: No notable fund gates, defaults or markdowns beyond the routine.
 
 Sources:
-- InvestmentNews — Pace of investors selling nontraded BDCs slows but remains significant, says Fitch (2026-10-13) https://www.investmentnews.com/alternatives/pace-of-investors-selling-nontraded-bdcs-slows-but-remains-significant-according-to-fitch/268574
-- DealStreetAsia — Withdrawal requests from Blue Owl's flagship fund slow as private credit turmoil eases (2026-10-02) https://www.dealstreetasia.com/stories/blue-owl-flagship-fund-withdrawal-requests-497019
+- StockAnalysis — Cliffwater again caps withdrawals from its $30B private credit fund at 5% (2026-12-03) https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/
+- S&P Global Market Intelligence — Private credit funds test liquidity limits as redemptions surge (2026-11-23) https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/private-credit-funds-test-liquidity-limits-as-redemptions-surge-s-p-webinar-108416033

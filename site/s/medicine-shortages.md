@@ -1,16 +1,16 @@
 # Medicine shortages — WATCH (stable)
-id medicine-shortages · Global Health · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-06T05:50Z
+id medicine-shortages · Global Health · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-07T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/medicine-shortages
 
-Value: UK pharmacies to swap out-of-stock strengths
-Rated on: Watch: shortages of essential medicines across several systems, with no widespread rationing or cancelled treatment (Alert line not met)
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: UK SSPs active for Creon, Estradot, lansoprazole
+Rated on: UK Serious Shortage Protocols in force for widely used medicines (Creon, Estradot) = Watch
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-UK to let pharmacists supply another strength or form of out-of-stock medicines; shortages persist but no rationing
+UK Serious Shortage Protocols remain in force for Creon, HRT patches and lansoprazole; no widespread rationing
 
-Why it's at this level: On 28 Nov DHSC said pharmacists across the UK will be able to supply a different strength or form of a prescribed medicine when it is out of stock, once legislation passes (DHSC). The National Pharmacy Association said the change does not fix the underlying causes of shortages (Irish News, PA, 28 Nov). DHSC figures in August showed fewer supply notifications in early 2026 but record price concessions (Pharmaceutical Journal). No widespread rationing or cancelled treatment across major health systems was found as of 4 Dec, so Watch holds.
+Why it's at this level: NHSBSA lists active Serious Shortage Protocols for Creon 25000 capsules and Estradot HRT patches, extended to 8 Jan 2027, and for lansoprazole orodispersible tablets to 15 Jan 2027; no new protocol had been issued in November or December as of 5 Dec (NHSBSA). No widespread rationing or cancelled treatment across major health systems was found, so Watch holds.
 
-What this means for you: People on regular prescriptions may face delays or substitutions at pharmacies. If a medicine is unavailable, speak to your pharmacist or GP before changing or stopping treatment, and follow NHS guidance.
+What this means for you: Patients on Creon, Estradot patches or lansoprazole may be given an alternative by their pharmacist under an official protocol. NHS guidance is to speak to a pharmacist or GP rather than stop a medicine if it is unavailable.
 
 Why it matters: Shipping disruption, factory failures and export curbs can leave essential medicines short, as with US IV fluids after Hurricane Helene in 2024.
 What moves it: Manufacturing concentrated in India and China, shipping, raw materials, demand spikes, regulation.
@@ -18,6 +18,4 @@ What moves it: Manufacturing concentrated in India and China, shipping, raw mate
 Rubric — Alert: Shortages forcing widespread rationing or cancelled treatment across major health systems. | Watch: A shortage of an essential medicine or supply across several countries, or a UK Serious Shortage Protocol for a widely used medicine. | Normal: No widespread shortages of essential medicines in major health systems.
 
 Sources:
-- GOV.UK (DHSC) — Pharmacy shake-up to save patients repeat trips for medicines (2026-11-28) https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines
-- Irish News — Pharmacies can swap out-of-stock medicines for suitable alternatives (2026-11-28) https://www.irishnews.com/news/uk/pharmacies-can-swap-out-of-stock-medicines-for-suitable-alternatives-QWEJY7NFMJLUJAABPMZ53QIQAM/
-- Pharmaceutical Journal — Pharma companies reported fewer medicine supply issues in 2026 (2026-08-06) https://pharmaceutical-journal.com/article/news/pharma-companies-reported-fewer-medicine-supply-issues-in-2026
+- NHSBSA — Serious Shortage Protocols (SSPs) (2026-12-05) https://www.nhsbsa.nhs.uk/index%2ephp/pharmacies-gp-practices-and-appliance-contractors/serious-shortage-protocols-ssps

@@ -1,16 +1,16 @@
 # Other armed conflicts — WATCH (worsening)
-id other-conflicts · Armed Conflict · horizon acute · checked 2026-12-04T17:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-06T05:50Z
+id other-conflicts · Armed Conflict · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-07T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-conflicts
 
 Value: Ethiopia-Tigray fighting near Eritrea border
-Rated on: Watch: significant deterioration in Ethiopia-Tigray conflict; Alert needs a new interstate war, not confirmed as of 4 Dec
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Rated on: CrisisWatch-level deterioration: Ethiopia-Tigray fighting near Eritrea border = Watch; no interstate war confirmed
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Ethiopian forces fight Tigrayan troops near Badme and Zalambessa; Abiy warns Eritrea on 26 Nov
+Ethiopian forces fight Tigrayan troops near Badme and Irob; Abiy warned Eritrea on 26 Nov; drone strike reported 1 Dec
 
-Why it's at this level: Ethiopian federal forces clashed with Tigrayan forces around Gomahalo near Badme, taking the village by 27 Nov with fighting continuing after 28 Nov, and on the Zalambessa–Adigrat road, according to ACLED and conflict trackers cited by the Critical Threats Project (1 Dec). On 26 Nov Abiy Ahmed told parliament that Eritrea must stop backing Ethiopian rebels or face destruction; Eritrea condemned the remarks on 27 Nov. Direct Ethiopia–Eritrea fighting is unconfirmed as of 4 Dec, so Watch holds, trending up.
+Why it's at this level: Ethiopian federal forces took Gomahalo near Badme by 27 Nov and pushed towards the Eritrean border town of Sembel, while clashes and drone strikes continued in Irob, including a strike on 1 Dec, according to ACLED and trackers cited by the Critical Threats Project (1 Dec). Abiy Ahmed told parliament on 26 Nov that Eritrea must stop backing Ethiopian rebels; Eritrea condemned the remarks. Direct Ethiopia–Eritrea fighting is unconfirmed as of 5 Dec, so Watch holds, trending up.
 
-What this means for you: Civilians in Tigray, Amhara and border areas with Eritrea face fighting and disrupted flights and aid. FCDO advises against travel to Tigray and parts of Amhara. Wider war would tend to affect Red Sea routes and Sudan.
+What this means for you: FCDO advises against travel to parts of northern Ethiopia, including Tigray and areas near the Eritrean border. Those with links there should follow its travel advice.
 
 Why it matters: Wars and flashpoints outside Canary's named list — such as Yemen, Haiti, Ethiopia–Eritrea, Afghanistan–Pakistan, Libya and Somalia — can escalate with little warning.
 What moves it: Coups, border clashes, insurgencies, state collapse, outside intervention.
@@ -18,4 +18,5 @@ What moves it: Coups, border clashes, insurgencies, state collapse, outside inte
 Rubric — Alert: A new interstate war, a capital under attack, or mass-atrocity warnings in a conflict not tracked elsewhere. | Watch: Crisis Group's CrisisWatch or credible reporting shows a significant deterioration in a conflict not tracked elsewhere. | Normal: No conflict outside the named list is escalating sharply.
 
 Sources:
-- Critical Threats Project — Ethiopia War Security Review, 1 December 2026 (2026-12-01) https://www.criticalthreats.org/briefs/ethiopia-war-security-review
+- Critical Threats — Ethiopia War Security Review, 1 December 2026 (2026-12-01) https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026
+- Sudan Tribune — Sudan army says it detected military buildups along Ethiopian border near Gedaref (2026-12-02) https://sudantribune.com/article/321900
