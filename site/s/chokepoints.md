@@ -1,5 +1,5 @@
 # Shipping chokepoints — ALERT (stable)
-id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-05T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-05T19:51Z
+id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-05T11:46Z · text written 2026-12-05T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-06T01:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
 Value: Hormuz impeded; mine claims 1–4 Dec

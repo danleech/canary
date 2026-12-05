@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-05T05:51Z · next run ~11:40 UK · stale after 2026-12-05T19:51Z (36h for daily-tier signals)
+as_of 2026-12-05T11:46Z · next run ~17:40 UK · stale after 2026-12-06T01:46Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 46 Watch · 27 Normal
-Headline: US–Iran war keeps Hormuz impeded, with IRGC mine claims on 4 Dec; Russian strikes on Kyiv ran four days; Ebola tops 12,000 cases. US payrolls fell in November, and bitcoin is 48% off its high.
+Headline: Gulf and Ukraine wars keep the board at Alert: Iran claims more tankers mined in Hormuz on 4 Dec and Russian strikes hit Kyiv four days running. Ebola in DR Congo tops 12,000 cases; US payrolls fell 6,000 in November.
 
 ## Situations (6 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: IRGC claims three tankers hit mines in Hormuz on 4 Dec; US struck an Iranian mine-laying drone; coalition intercepted a Houthi missile at Riyadh on 4 Dec. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors

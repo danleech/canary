@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-05T05:51Z · next run ~11:40 UK · stale after 2026-12-05T19:51Z (36h for daily-tier signals)
+as_of 2026-12-05T11:46Z · next run ~17:40 UK · stale after 2026-12-06T01:46Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 9 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $44,785, -48% from high | Bitcoin near $44,800 on 5 Dec, 48% below its 52-week high and 25% lower on the week |
+| crypto | ALERT | worsening | measured | BTC $43,879, -49% from high | Bitcoin near $44,800 on 5 Dec, 48% below its 52-week high and 25% lower on the week |
 | eu-gas | ALERT | improving | measured | €80/MWh | European gas near €80/MWh on 4 Dec, 6.6% lower on the week but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; mine claims 1–4 Dec | IRGC claims more tankers hit mines in Hormuz on 4 Dec; US says it struck an Iranian mine-laying drone |
 | freight | ALERT | worsening | published | WCI $4,308/FEU (3 Dec), +7% w/w | Drewry container index $4,308 per 40ft on 3 Dec, above the $4,000 Alert line; Asia-Europe rates expected to rise further |
@@ -26,9 +26,9 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | equity-stress | WATCH | stable | measured | VIX 21.7, S&P -6.7% | VIX 21.7 on 4 Dec, back above the 20 line; S&P 500 6.7% below its 52-week high keeps Watch |
 | dollar | WATCH | stable | measured | DXY 104.9, 3m +6.2% | Dollar index near 104.9 on 4 Dec, close to its 52-week high and up 6.2% in three months |
 | gold | WATCH | stable | measured | $3,783, 3m -14.8% | Gold near $3,783 on 4 Dec, 3.2% higher on the week but 14.8% lower over three months |
-| funding-stress | WATCH | improving | measured | SOFR–IORB +3bp, repo $22.4bn (5d max) | SOFR 3bp above the Fed's IORB on 3 Dec after a 13bp peak; repo use near zero on 4 Dec after $22.4bn |
+| funding-stress | WATCH | improving | measured | SOFR–IORB +3bp, repo $22.4bn | SOFR 3bp above the Fed's IORB on 3 Dec after a 13bp peak; repo use near zero on 4 Dec after $22.4bn |
 | private-credit | WATCH | stable | judged | Requests near 10% vs 5% caps; no gating wave | Non-traded private credit funds still cap quarterly withdrawals at 5%; no multi-fund gating wave found as of 4 Dec |
-| us-recession | WATCH | worsening | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, below an 80,000 forecast; the Sahm indicator stays low |
+| us-recession | WATCH | worsening | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, missing forecasts, with earlier months revised lower; Sahm indicator stays low |
 | us-inflation | WATCH | worsening | measured | CPI 4.1% y/y (Oct); rising 3 months | US CPI inflation 4.1% in October, rising for a third month; November figure due 10 Dec |
 | china-economy | WATCH | stable | judged | NBS factory PMI 49.4 (Nov); developer strain | China's official factory PMI contracted for a second month at 49.4 in November; Vanke seeks another bond extension |
 | central-banks | WATCH | stable | judged | Yen ~160.6/$ (4 Dec); Japan-US FX coordination | Dollar near 161 yen in early December; Japan warns it is ready to act and agrees close FX coordination with the US |
@@ -50,7 +50,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nuclear-risk | WATCH | stable | judged | Medvedev threats; Kim tactical nukes push | Medvedev warned of preventive nuclear strikes on 23 Nov; Kim urged wider tactical nuclear use on 25 Nov |
 | other-conflicts | WATCH | worsening | judged | Ethiopia-Tigray fighting near Eritrea border | Ethiopian forces fight Tigrayan troops near Badme and Zalambessa; Abiy warns Eritrea on 26 Nov |
 | heat | WATCH | stable | judged | NSW heatwave peaking 4 Dec; WA low-to-mid 40s | First heatwave of the Australian summer covers much of NSW, peaking 4 Dec; Pilbara and Kimberley in the low-to-mid 40s |
-| earthquakes | WATCH | stable | measured | Max M7.4, 5× M6+ (7d) | M7.4 off Alaska's Aleutians on 30 Nov keeps Watch; M6.4 in the Fiji region on 4 Dec; all PAGER green |
+| earthquakes | WATCH | stable | measured | Max M7.4, 6× M6+ (7d) | M7.4 off Alaska's Aleutians on 30 Nov keeps Watch; M6.4 in the Fiji region on 4 Dec; all PAGER green |
 | drought | WATCH | stable | judged | El Niño drought, Central America; S Africa risk | El Niño drought cut Central American maize and beans; South Africa's maize area at an 8-year low as dry risk persists |
 | sea-ice | WATCH (c) | stable | measured | Arctic -1.84, Antarctic -1.41M km² (3 Dec) | Arctic sea ice 1.84M km² and Antarctic 1.41M km² below average on 3 Dec; neither at a record low |
 | who-emergencies | WATCH | stable | published | Ebola PHEIC in force | WHO keeps Bundibugyo Ebola in DR Congo a PHEIC, with updated recommendations on 25 Nov; no new emergency in 30 days |
@@ -69,7 +69,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | gilts | WATCH | stable | judged | 10y 5.18%, 30y 5.62% (4 Dec) | 10-year gilt 5.18% on 4 Dec after weak US jobs data; 30-year 5.62%, near multi-decade highs |
 | nhs-pressure | WATCH | worsening | published | Flu admissions 8.98/100k, moderate, rising | Flu admissions in England rose about 79% in a week to 8.98 per 100,000; UKHSA rates activity moderate and rising |
 | uk-supply-margins | WATCH | stable | judged | NESO margin notices 24–26 Nov; none found now | NESO issued margin notices on three consecutive days from 24 Nov amid Scottish network limits; no gas warnings found |
-| ftse | NORMAL | stable | measured | 10,976, at 52-week high | FTSE 100 closed at a 52-week high near 10,976 on 4 Dec, 2.6% higher on the week |
+| ftse | NORMAL | stable | measured | 10,976, -0.0% from high | FTSE 100 closed at a 52-week high near 10,976 on 4 Dec, 2.6% higher on the week |
 | bond-volatility | NORMAL | stable | measured | MOVE 90, 10y 5.02% | Treasury volatility index MOVE near 90 on 4 Dec, below the 100 line; US 10-year yield 5.02% |
 | credit-spreads | NORMAL | stable | measured | HY OAS 3.48% | US high-yield spreads 3.48% on 3 Dec, 16bp wider on the month and inside the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.14, CISS 0.03 | Stress gauges below Watch lines: St Louis Fed index -0.14 in week to 27 Nov, ECB indicator 0.030 on 3 Dec |

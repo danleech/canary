@@ -1,9 +1,9 @@
 # Earthquakes & tsunami — WATCH (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-05T05:51Z · at this level since 2026-11-30T05:52Z · stale after 2026-12-05T19:51Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-05T11:46Z · text written 2026-12-05T05:51Z · at this level since 2026-11-30T05:52Z · stale after 2026-12-06T01:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
-Value: Max M7.4, 5× M6+ (7d)
-Rated on: M7.4 in past 7 days = Watch; PAGER green
+Value: Max M7.4, 6× M6+ (7d)
+Rated on: max magnitude 7.4 ≥ 7 Watch line; 1× M7+ this week (Watch)
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 7.40 · 1× M7+ this week). Anyone can reproduce it from the public metrics file.
 
 M7.4 off Alaska's Aleutians on 30 Nov keeps Watch; M6.4 in the Fiji region on 4 Dec; all PAGER green
