@@ -1,5 +1,5 @@
 # European gas (TTF) — ALERT (improving)
-id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-06T17:51Z · text written 2026-12-06T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-07T07:51Z
+id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-06T23:41Z · text written 2026-12-06T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-07T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/eu-gas
 
 Value: €80/MWh
