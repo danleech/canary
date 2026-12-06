@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-06T05:46Z · next run ~11:40 UK · stale after 2026-12-06T19:46Z (36h for daily-tier signals)
+as_of 2026-12-06T11:43Z · next run ~17:40 UK · stale after 2026-12-07T01:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,15 +7,15 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $43,848, -49% from high | Bitcoin near $43,850 on 6 Dec, 49% below its 52-week high and 26% lower on the week |
+| crypto | ALERT | worsening | measured | BTC $45,008, -48% from high | Bitcoin near $43,850 on 6 Dec, 49% below its 52-week high and 26% lower on the week |
 | eu-gas | ALERT | improving | measured | €80/MWh | European gas near €80/MWh on 4 Dec, 6.6% lower on the week but still above the €70 Alert line |
-| chokepoints | ALERT | stable | judged | Hormuz impeded; Bab al-Mandeb at risk | Hormuz traffic still well below pre-crisis levels; US destroyed another Iranian mine-laying drone on 5 Dec |
+| chokepoints | ALERT | worsening | judged | Hormuz impeded; tankers hit off UAE | Tankers hit near Hormuz on 4–5 Dec as IRGC claims five ships set alight; Hormuz traffic still well below normal |
 | freight | ALERT | worsening | published | WCI $4,308/FEU (3 Dec), +7% w/w | Drewry container index $4,308 per 40ft on 3 Dec, above the $4,000 Alert line; next reading due 10 Dec |
 | russia-ukraine | ALERT | worsening | judged | 148+ drones and missiles on 5 Dec | Russian strikes killed at least 12 in Ukraine on 5 Dec, hitting Kyiv and the Kaniv dam; EU raises war crimes |
 | middle-east | ALERT | stable | judged | Houthi strikes on Saudi; coalition responds | Houthi missile hit Saudi Farasan port on 5 Dec; Saudi-led coalition launched a response; Hezbollah protests go on |
 | sudan | ALERT | worsening | judged | 19 killed in Blue Nile strikes (24 Nov) | RSF pushes towards Damazin in Blue Nile after drone strikes killed 19; Sudan's army warns of buildup on Ethiopian border |
 | myanmar | ALERT | stable | judged | Nearly 80 killed in strikes since 26 Nov (UN) | UN rights chief says military strikes killed nearly 80 civilians from 26 Nov; Guterres calls for accountability |
-| gulf-iran | ALERT | worsening | judged | US F-16 down near Hormuz; drone strikes | US F-16 went down near Hormuz on 4 Dec, cause under investigation; US forces keep striking Iranian drones |
+| gulf-iran | ALERT | worsening | judged | Tankers hit off Fujairah; US F-16 down | Iran's IRGC said five tankers caught fire in Hormuz on 5 Dec; UKMTO reported tankers hit off Fujairah on 4–5 Dec |
 | global-temp | ALERT (c) | stable | measured | +2.20°C vs pre-industrial (29 Nov) | Global temperature 2.20°C above pre-industrial on 29 Nov, a record for the date and above the 1.6°C Alert line |
 | co2 | ALERT (c) | stable | measured | 430.6 ppm, +3.52/yr (29 Nov) | CO₂ 430.6 ppm at Mauna Loa in the week of 29 Nov, up 3.52 ppm on a year, above the 3.0 ppm Alert line |
 | enso | ALERT (s) | worsening | measured | ONI +2.73 (El Niño, Sep-Nov) | Very strong El Niño: NOAA's Oceanic Niño Index +2.73°C for Sep-Nov, up from +2.51°C and far above the +1.5°C line |

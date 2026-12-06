@@ -1,9 +1,9 @@
 # US equity stress — WATCH (stable)
-id equity-stress · Markets · horizon acute · checked 2026-12-06T05:46Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-06T19:46Z
+id equity-stress · Markets · horizon acute · checked 2026-12-06T11:43Z · text written 2026-12-06T05:46Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-07T01:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/equity-stress
 
 Value: VIX 21.7, S&P -6.7%
-Rated on: VIX 21.7 in 20–30 band; S&P drawdown 6.7% in 5–15% Watch band
+Rated on: VIX 21.7 ≥ 20 Watch line; S&P drawdown 6.67% ≥ 5% Watch line
 Basis: measured — Set by a fixed rule applied to open data (VIX = 21.67 · S&P drawdown % = 6.67). Anyone can reproduce it from the public metrics file.
 
 VIX 21.7 at the 4 Dec close, above the 20 line; S&P 500 6.7% below its 52-week high keeps Watch

@@ -1,13 +1,13 @@
 # Canary — world risk status
-as_of 2026-12-06T05:46Z · next run ~11:40 UK · stale after 2026-12-06T19:46Z (36h for daily-tier signals)
+as_of 2026-12-06T11:43Z · next run ~17:40 UK · stale after 2026-12-07T01:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 46 Watch · 27 Normal
-Headline: Gulf war persists: a US F-16 went down near Hormuz on 4 Dec and Houthi strikes hit Saudi Arabia. Russian strikes killed 12 in Ukraine on 5 Dec, Ebola passes 12,500 cases, and bitcoin is 49% below its high.
+Headline: Tankers were hit near Hormuz on 4–5 Dec and Iran's IRGC claims five ships set alight, keeping Gulf shipping on Alert; Russia–Ukraine strikes and DR Congo's Ebola epidemic remain at Alert.
 
 ## Situations (6 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: US F-16 went down near Hormuz on 4 Dec, cause under investigation; US destroyed a mine-laying drone on 5 Dec; Houthi missile hit Saudi port on 5 Dec. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Tankers hit off Fujairah on 4–5 Dec and IRGC claims five ships set alight in Hormuz; US F-16 went down near Hormuz on 4 Dec; Houthis hit Saudi port 5 Dec. → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
 - Russia–Ukraine war and NATO's flank [ALERT, worsening]: Russian strikes killed at least 12 in Ukraine on 5 Dec, hitting Kyiv and the Kaniv dam; Kremlin warned Poland on 3 Dec over missile intercepts. → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73 for Sep–Nov; global temperature 2.20°C above pre-industrial on 29 Nov, a record for the date; CO₂ up 3.52 ppm a year. → alert: enso, global-temp, co2; watch: drought
 - Ebola outbreak, DR Congo [ALERT, worsening]: WHO counts 12,550 confirmed Ebola cases and 6,209 deaths in DR Congo to 2 Dec; PHEIC remains; Kenya and Nigeria have cases without community spread. → alert: ebola; watch: who-emergencies
@@ -21,8 +21,7 @@ Headline: Gulf war persists: a US F-16 went down near Hormuz on 4 Dec and Houthi
 - UK terrorism threat level [uk-threat-level] stable, AI-judged: UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 5 Dec
 
 ## Changed in last 24h
-- Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage found in the 48 hours to 5 Dec (2026-12-05T05:51Z)
-- US recession risk [us-recession]: NORMAL→WATCH — US payrolls fell 6,000 in November, below an 80,000 forecast; the Sahm indicator stays low (2026-12-05T05:51Z)
+- No status changes.
 
 ## Emerging (outside the catalogue; provisional)
 - Cuba crisis under US fuel blockade [WATCH]: Planes dropped leaflets over Havana calling for free elections on 4 Dec; Díaz-Canel called it a provocation as fuel shortages persist under US pressure
