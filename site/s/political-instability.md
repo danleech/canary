@@ -1,16 +1,16 @@
 # Political instability — NORMAL (stable)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-07T05:51Z
+id political-instability · Geopolitics · horizon acute · checked 2026-12-06T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-08T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
 Value: No G20 collapse or coup in past month
-Rated on: No G20 government collapse, contested election or coup in past month = Normal
+Rated on: Normal: no G20 government collapse, contested election or coup in past month
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No G20 collapse or coup found to 5 Dec; South Africa coalition strained; Eisenkot faces 6 Dec deadline
+No G20 collapse or coup found to 6 Dec; South Africa's DA weighing its place in the unity government
 
-Why it's at this level: South Africa's coalition is under strain: President Ramaphosa said on 3 Dec the future of the unity government was in the Democratic Alliance's hands after its leader raised leaving (TimesLIVE). In Israel, not a G20 member, Gadi Eisenkot was in coalition talks on 5 Dec with his mandate due to expire on 6 Dec (Times of Israel). No G20 government has collapsed and no contested election or coup was found in the past month, so Normal holds.
+Why it's at this level: South Africa's coalition is under strain: DA leader Geordin Hill-Lewis said on 29 Nov the party would carefully consider its future in the unity government after losing Gauteng metro coalitions (IOL), and President Ramaphosa said on 4 Dec the ball was in the DA's court (The Citizen). The DA said it would reflect over the festive season, so no exit is imminent. No G20 government has collapsed and no contested election or coup was found in the past month, so Normal holds.
 
-What this means for you: No direct effect for most readers. A break-up of South Africa's coalition would mainly affect people and firms with interests there.
+What this means for you: No action is needed. A DA exit from South Africa's coalition would mainly affect investors and businesses exposed to South Africa.
 
 Why it matters: Coups, contested elections and constitutional crises in large economies unsettle markets, alliances and policy.
 What moves it: Elections, government collapses, coups, emergency rule, mass protest movements.
@@ -18,5 +18,5 @@ What moves it: Elections, government collapses, coups, emergency rule, mass prot
 Rubric — Alert: Coup or constitutional crisis in a G20 country, or deadly unrest threatening a G20 government. | Watch: Government collapse or contested election in a G20 country, or a coup anywhere. | Normal: No G20 government collapse, contested election or coup in the past month.
 
 Sources:
-- TimesLIVE — Ball in DA's court on future of coalition, says Ramaphosa (2026-12-03) https://www.timeslive.co.za/politics/2026-12-03-ball-in-das-court-on-future-of-coalition-says-ramaphosa/
-- Times of Israel — Eisenkot said in 'intense' coalition talks as mandate to form government set to expire (2026-12-05) https://www.timesofisrael.com/liveblog-december-05-2026/
+- The Citizen — Ramaphosa fires back at DA: ANC won't be 'lame ducks' over GNU threat (2026-12-04) https://www.citizen.co.za/news/south-africa/politics/ramaphosa-fires-back-da-anc-wont-be-lame-ducks-over-gnu-threat/
+- IOL — Hill-Lewis says DA will 'carefully' consider its future in GNU after Gauteng metro coalition losses (2026-11-29) https://iol.co.za/news/politics/2026-11-29-hill-lewis-says-da-will-carefully-consider-its-future-in-gnu-after-gauteng-metro-coalition-losses/

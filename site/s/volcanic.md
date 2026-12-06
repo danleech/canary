@@ -1,16 +1,16 @@
-# Volcanic & aviation ash — NORMAL (worsening)
-id volcanic · Weather & Hazards · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-07T05:51Z
+# Volcanic & aviation ash — WATCH (stable)
+id volcanic · Weather & Hazards · horizon acute · checked 2026-12-06T17:51Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-08T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/volcanic
 
-Value: Ash advisories, 12 volcanoes; max FL340 (4 Dec)
-Rated on: No red aviation colour code, no VEI 4+ eruption and no major airspace closure: Normal
-Basis: published — Follows Volcano observatories' aviation colour codes, VAACs and Smithsonian GVP, read from the cited source by the AI assessor and checked against the rubric.
+Value: Sheveluch code raised to red (4 Dec)
+Rated on: Watch: aviation colour code red at Sheveluch (4 Dec), near North Pacific air routes; ash to FL340
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Ash advisories on 4 Dec for 12 volcanoes, highest FL340 over Sheveluch; no red codes or airspace closures found
+Kamchatka's Sheveluch sent ash to about 10 km on 4 Dec and its aviation code was raised to red; no airspace closures
 
-Why it's at this level: Volcanic ash advisories issued on 4 Dec covered Sheveluch, Semeru, Sangay, Puracé, Fuego, Reventador, Santa María, Ibu, Dukono, Karangetang, Marapi and Nevados de Chillán (Bureau of Meteorology). The highest was FL340 over Sheveluch in Kamchatka, up from FL200 for the highest plume on 3 Dec; the others reached FL220 or lower. No red aviation colour code, VEI 4+ eruption or major airspace closure was found as of 5 Dec, so Normal holds, with Sheveluch activity rising.
+Why it's at this level: Sheveluch in Kamchatka erupted on 4 Dec, sending ash to about 10 km, possibly 12 km, and its aviation colour code was raised from orange to red, according to reports citing KVERT (Nature World News, 4 Dec). Ash advisories put the plume at FL340 on 5 Dec, and a later advisory reported no further ash; other advisories on 5-6 Dec, for volcanoes including Sangay, Purace and Popocatepetl, reached FL250 or lower (Bureau of Meteorology). A red code at a volcano under North Pacific air routes meets Watch; no VEI 4+ eruption or major airspace closure was found as of 6 Dec.
 
-What this means for you: Flights over Kamchatka, Indonesia and the Andes can face short reroutes when ash is reported. Airlines and aviation authorities manage these; check with your airline if flying near an active volcano.
+What this means for you: Flights between Asia and North America that cross the North Pacific can be rerouted or delayed when Kamchatka ash reaches cruising altitude. Disruption depends on where the ash drifts; airlines decide on rerouting using the ash advisories.
 
 Why it matters: Major eruptions ground flights (Iceland 2010) and can cool the climate for years.
 What moves it: Volcanic unrest; impact depends on ash plume height and jet-stream direction.
@@ -18,5 +18,5 @@ What moves it: Volcanic unrest; impact depends on ash plume height and jet-strea
 Rubric — Alert: Major airspace closures from ash, or a VEI 4+ eruption. | Watch: Aviation colour code orange/red at a volcano near major air routes, or a large eruption. | Normal: No aviation colour code red; no large eruptions.
 
 Sources:
-- Bureau of Meteorology — Volcanic Ash Advisories received in last 7 days (2026-12-04) https://www.bom.gov.au/products/Volc_ash_recent.shtml
-- Smithsonian Global Volcanism Program — Weekly Volcanic Activity Report (2026-12-05) https://volcano.si.edu/reports_weekly.cfm
+- Nature World News — Kamchatka's Shiveluch volcano erupts, sending ash about 10 km high, triggering red code (2026-12-04) https://www.natureworldnews.com/articles/74247/20261204/kamchatkas-shiveluch-volcano-erupts-sending-ash-about-10-kilometres-high-triggering-red.htm
+- Bureau of Meteorology — Volcanic ash advisories received in last 7 days (2026-12-06) https://www.bom.gov.au/products/Volc_ash_recent.shtml?pagewanted=all

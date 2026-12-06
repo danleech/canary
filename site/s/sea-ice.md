@@ -1,16 +1,17 @@
-# Polar sea ice — WATCH (stable)
-id sea-ice · Climate · horizon chronic · checked 2026-12-05T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-07T05:51Z
+# Polar sea ice — ALERT (worsening)
+id sea-ice · Climate · horizon chronic · checked 2026-12-06T17:51Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-08T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sea-ice
 
-Value: Arctic -1.84, Antarctic -1.41M km² (3 Dec)
-Rated on: Arctic anomaly -1.84M km² below the -1.0M km² Watch line; no record low for the date
-Basis: measured — Set by a fixed rule applied to open data (worst anomaly -1.84M km²). Anyone can reproduce it from the public metrics file.
+Value: Arctic -2.04M km², record low (5 Dec)
+Rated on: Arctic extent record low for calendar date (anomaly -2.04M km²) = Alert
+Basis: measured — Set by a fixed rule applied to open data (worst anomaly -2.04M km² · record low for date). Anyone can reproduce it from the public metrics file.
+Situation: Super El Niño [super-el-nino]
 
-Arctic sea ice 1.84M km² and Antarctic 1.41M km² below average on 3 Dec; neither at a record low
+Arctic sea ice at a record low for the date on 5 Dec, 2.04M km² below average; Antarctic 1.56M km² below
 
-Why it's at this level: On 3 Dec Arctic sea-ice extent was 10.14 million km², about 1.84 million km² below the 1981-2010 average and the second lowest for the date (NSIDC, fetched 5 Dec). Antarctic extent was 11.87 million km², about 1.41 million km² below average and the third lowest for the date. Both are past the -1.0 million km² Watch line, and neither pole is at a record low.
+Why it's at this level: On 5 Dec Arctic sea-ice extent was 10.11 million km², about 2.04 million km² below the 1981-2010 average and the lowest on record for the date (NSIDC, fetched 6 Dec), down from second lowest on 3 Dec. Antarctic extent was about 1.56 million km² below average. A record low for the date at either pole meets the Alert line.
 
-What this means for you: Low sea ice mostly affects polar ecosystems, Arctic communities and shipping routes; it also adds to longer-term warming as dark ocean absorbs more heat.
+What this means for you: Low sea ice speeds up polar warming and can affect weather patterns further south, though effects on any one country's winter are uncertain. This is a long-term climate signal rather than an immediate hazard.
 
 Why it matters: Sea ice reflects sunlight and regulates ocean circulation; record lows accelerate warming.
 What moves it: Air and ocean temperatures, winds, season.
@@ -18,4 +19,4 @@ What moves it: Air and ocean temperatures, winds, season.
 Rubric — Alert: Either pole at a record low for the calendar date. | Watch: Either pole below −1.0 million km². | Normal: Arctic and Antarctic extent anomalies both above −1.0 million km² vs 1981–2010.
 
 Sources:
-- NSIDC — Sea ice tools (Charctic) (2026-12-05) https://nsidc.org/arcticseaicenews/sea-ice-tools/
+- NSIDC — Sea Ice Index (2026-12-06) https://nsidc.org/data/seaice_index

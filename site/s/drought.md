@@ -1,17 +1,17 @@
 # Drought — WATCH (stable)
-id drought · Weather & Hazards · horizon acute · checked 2026-12-05T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-07T05:51Z
+id drought · Weather & Hazards · horizon acute · checked 2026-12-06T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-08T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drought
 
-Value: El Niño crop losses: Philippines, S Africa risk
-Rated on: Severe drought in major crop regions (El Niño losses in the Philippines, South Africa risk): Watch; no harvest failure at a major exporter
+Value: El Niño dryness: Sudan, Sahel, Philippines
+Rated on: Watch: severe drought in major crop regions (South Sudan driest on record; Philippine losses P10.59bn)
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Super El Niño [super-el-nino]
 
-El Niño dryness cost Philippine farms P10.6bn by 2 Dec; South Africa's maize area at an 8-year low as dry risk persists
+Crop Monitor (3 Dec): driest season on record across much of South Sudan; Philippine El Niño farm losses at P10.59bn
 
-Why it's at this level: The Philippine Department of Agriculture's 2 Dec bulletin put El Niño farm and fisheries losses at about P10.59 billion across 16 regions, including 164,162 tonnes of corn and 134,168 tonnes of rice, under 2% of targets (Daily Tribune, 3 Dec). In South Africa, early rains improved soil moisture, but maize plantings are estimated at 2.4 million hectares, down 12%, with El Niño heat and dryness expected to April 2027 (Daily Maverick, 30 Nov). Severe drought in crop regions keeps Watch; no famine or major exporter's harvest failure was found as of 5 Dec.
+Why it's at this level: The GEOGLAM Crop Monitor of 3 Dec says the June-September rains ranked as the driest on record across large areas of South Sudan, with crop failure in Sudan, severe deficits in Chad, Niger and Mali, and a 50-80% chance of below-normal December-March rain in southern Africa (Crop Monitor). The Philippine Department of Agriculture put El Niño farm and fisheries losses at P10.59 billion across 16 regions as of 3 Dec (GMA News). Severe drought in crop regions keeps Watch; no major exporter's harvest failure or drought-driven famine declaration was found as of 6 Dec.
 
-What this means for you: Farmers and rural households in the Philippines, southern Africa and Central America are most exposed. Drought-hit harvests tend to raise local food prices in the following months; national disaster and agriculture agencies publish assistance information.
+What this means for you: Farmers and food-importing households in East Africa, the Sahel, southern Africa and South-East Asia are most exposed. Poor harvests in an El Niño year tend to raise local food prices and humanitarian needs in the following months.
 
 Why it matters: Drought slowly destroys harvests, hydropower and river shipping, and drives famine and migration.
 What moves it: Rainfall deficits, heat, ENSO, groundwater depletion.
@@ -19,5 +19,5 @@ What moves it: Rainfall deficits, heat, ENSO, groundwater depletion.
 Rubric — Alert: Drought driving famine conditions, a major exporter's harvest failure, or monsoon failure across a major breadbasket. | Watch: Severe drought in a major crop region, a major river at record low, or a monsoon running more than 20% below normal. | Normal: No major breadbasket in severe drought.
 
 Sources:
-- Daily Tribune — Farms, fisheries suffer P10.59-B El Niño blow (2026-12-03) https://tribune.net.ph/2026/12/03/farms-fisheries-suffer-p1059-b-el-niño-blow
-- Daily Maverick — SA's crops get welcome early boost despite El Niño fears (2026-11-30) https://www.dailymaverick.co.za/article/2026-11-30-sas-crops-get-welcome-early-boost-despite-el-nino-fears.md
+- GEOGLAM Crop Monitor — Crop Monitor for Early Warning No. 122 (2026-12-03) https://cropmonitor.org/crop-monitor-for-early-warning
+- GMA News — DA: Agri damage due to El Niño hits P10.59 B (2026-12-03) https://www.gmanetwork.com/news/money/economy/1011541/da-agri-damage-due-to-el-ni-o-hits-p10-59-b/story/
