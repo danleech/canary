@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-07T05:47Z · next run ~11:40 UK · stale after 2026-12-07T19:47Z (36h for daily-tier signals)
+as_of 2026-12-07T11:43Z · next run ~17:40 UK · stale after 2026-12-08T01:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 25 measured from open data, 10 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 43/100 (Strained) · 17 Alert · 46 Watch · 26 Normal
-Headline: Gulf war keeps shipping and gas on Alert as Iran says more tankers hit mines in Hormuz on 7 Dec; a Houthi drone hit Riyadh on 6 Dec. Russia's strikes on Ukraine continue, bitcoin sits 45% off its high and Ebola cases pass 12,500.
+Headline: The US–Iran war keeps Hormuz shipping under daily attack and EU gas above its Alert line; Russia's strikes on Ukraine and Ebola in DR Congo stay at Alert. No status changes since the 05:47 run on 7 Dec.
 
 ## Situations (6 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: IRGC says two more tankers hit mines in Hormuz on 7 Dec; a tanker was hit off Khor Fakkan on 6 Dec; 27 ships hit or disabled in November → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -35,6 +35,6 @@ equity-stress, dollar, gold, funding-stress, private-credit, us-recession, us-in
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-06; number = % of past weeks less negative): brighter: conflict (22), energy (23), climate (14), disasters (7), health (16), migration (17); typical: economy, trade, tech
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-10), GBR 98.9 (2026-10), USA 96.0 (2026-10), EA20 97.9 (2026-10), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.5× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) higher than 84% of the past year
+Uncertainty: US policy uncertainty 1.5× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) higher than 85% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.
