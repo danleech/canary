@@ -1,16 +1,16 @@
 # Yen & carry trade — NORMAL (stable)
-id yen-carry · Markets · horizon acute · checked 2026-12-06T23:41Z · text written 2026-12-06T05:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-07T13:41Z
+id yen-carry · Markets · horizon acute · checked 2026-12-07T05:47Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-07T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/yen-carry
 
-Value: ¥160.7/$, 1w +0.7%
-Rated on: USD/JPY 1w move 0.71% below the 3% Watch line; USD/JPY 1m move 2.03% below the 6% Watch line
-Basis: measured — Set by a fixed rule applied to open data (USD/JPY 1w move % = 0.71 · USD/JPY 1m move % = 2.03). Anyone can reproduce it from the public metrics file.
+Value: ¥160.8/$, 1w +0.8%
+Rated on: USD/JPY 1w +0.8% < 3%; 1m +2.1% < 6%
+Basis: measured — Set by a fixed rule applied to open data (USD/JPY 1w move % = 0.78 · USD/JPY 1m move % = 2.10). Anyone can reproduce it from the public metrics file.
 
-Yen near ¥160.7 per dollar on 4 Dec, 0.7% weaker on the week and 2.0% weaker on the month
+Yen near ¥160.8 per dollar on 7 Dec, 0.8% weaker on the week and 2.1% weaker on the month
 
-Why it's at this level: The dollar was near ¥160.7 on 4 Dec, 0.7% higher on the week and 2.0% higher on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). The yen is about 1.9% stronger than its 52-week low near ¥163.9, and the data show no sharp move consistent with currency intervention.
+Why it's at this level: The dollar was near ¥160.8 early on 7 Dec, 0.8% higher on the week and 2.1% higher on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). The yen is about 1.9% stronger than its 52-week low near ¥163.9, and no Japanese currency intervention has been reported to 7 Dec.
 
-What this means for you: The yen is weak but moving gradually; a sudden reversal would mainly affect investors and funds that borrow in yen.
+What this means for you: A weak yen makes travel to Japan cheaper for visitors; moves remain gradual, with no sign of the sharp swings that unsettle wider markets.
 
 Why it matters: Cheap yen borrowing funds positions worldwide; a sharp yen rally forces those trades to unwind, as in the global sell-off of August 2024.
 What moves it: Bank of Japan policy, the US–Japan rate gap, JGB yields, currency intervention, risk appetite.
@@ -18,4 +18,4 @@ What moves it: Bank of Japan policy, the US–Japan rate gap, JGB yields, curren
 Rubric — Alert: A move of more than 5% in a week or 10% in a month, with stress spreading to other markets. | Watch: A 3–5% move in a week, a 6–10% move in a month, or Japanese currency intervention. | Normal: The yen moves less than 3% against the dollar in a week and less than 6% in a month.
 
 Sources:
-- Yahoo Finance — USD/JPY (2026-12-04) https://finance.yahoo.com/quote/JPY%3DX
+- Yahoo Finance — USD/JPY (2026-12-07) https://finance.yahoo.com/quote/JPY%3DX

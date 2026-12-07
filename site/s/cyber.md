@@ -1,16 +1,16 @@
-# Major cyber incidents — WATCH (stable)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-06T23:41Z · text written 2026-12-06T05:46Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-07T13:41Z
+# Major cyber incidents — WATCH (worsening)
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-07T05:47Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-07T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
-Value: DWP services returning in phases
-Rated on: Attack disrupting a critical public service (DWP) = Watch
+Value: LG Energy Solution halts plants 6 Dec
+Rated on: Attack disrupting a large company (LG Energy Solution) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-DWP restored state pension and child maintenance services on 4 Dec after the cyber attack detected 26 Nov
+Cyber attack detected on 6 Dec halted LG Energy Solution's battery factories worldwide; restart in phases
 
-Why it's at this level: The Department for Work and Pensions brought state pension and child maintenance platforms back online on 4 Dec, after Universal Credit returned earlier that week; recovery is phased and access may be intermittent (LBC). DWP is working with the NCSC, ministers have linked the attack to AI tools, and no customer data loss has been found so far (The Register, 3 Dec). Disruption to a critical public service keeps Watch.
+Why it's at this level: LG Energy Solution suspended production at its factories worldwide after detecting an external cyber attack early on 6 Dec; sites accounting for nearly a third of its revenue were affected and restarts will follow safety checks (AP via WMTW). LG CNS said it shut down cloud systems used by some LG affiliates (Seoul Economic Daily, 7 Dec). Disruption to a large company keeps Watch.
 
-What this means for you: DWP says benefit and pension payments continue as normal. Use only official gov.uk channels and be wary of calls or messages claiming to be from DWP.
+What this means for you: Supply of EV batteries to carmakers including Tesla and GM may be delayed. In the UK, report cyber incidents to the NCSC and follow its guidance.
 
 Why it matters: Ransomware and state hacking now shut down hospitals, retailers, carmakers and airports for weeks.
 What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromises.
@@ -18,5 +18,5 @@ What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromis
 Rubric — Alert: National-scale attack on critical infrastructure (power, health, finance), or a destructive state-attributed attack. | Watch: Ransomware or attack disrupting a large company or critical service, or a mass-exploited zero-day. | Normal: No major incidents disrupting critical services this week.
 
 Sources:
-- LBC — DWP brings more services back online after cyber attack (2026-12-04) https://www.lbc.co.uk/article/dwp-cyber-attack-services-online-5Hjdp49_2/
-- The Register — DWP restores Universal Credit after cyberattack (2026-12-03) https://www.theregister.com/a/5314203
+- WMTW (AP) — LG Energy Solution halts global production after cyberattack (2026-12-06) https://www.wmtw.com/article/south-korea-lg-energy-solution-cyberattack/74625966
+- Seoul Economic Daily — LG CNS activates emergency response after LG Energy Solution hack (2026-12-07) https://en.sedaily.com/business/2026/12/07/lg-cns-activates-emergency-response-after-lg-energy

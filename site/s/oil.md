@@ -1,17 +1,17 @@
 # Oil (Brent) — WATCH (improving)
-id oil · Energy & Commodities · horizon acute · checked 2026-12-06T23:41Z · text written 2026-12-06T05:46Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-07T13:41Z
+id oil · Energy & Commodities · horizon acute · checked 2026-12-07T05:47Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-07T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/oil
 
-Value: $91.4, 1m -7%
-Rated on: Brent $91.4 ≥ $85 Watch line
-Basis: measured — Set by a fixed rule applied to open data (Brent $ = 91.43 · Brent 1m % = -6.98). Anyone can reproduce it from the public metrics file.
+Value: $93.1, 1m -5%
+Rated on: Brent $93.1 in $85–110 Watch band; 1m -5.3%
+Basis: measured — Set by a fixed rule applied to open data (Brent $ = 93.10 · Brent 1m % = -5.31). Anyone can reproduce it from the public metrics file.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Brent near $91.6 at the 4 Dec close, 4.2% lower on the week, inside the $85–110 Watch band
+Brent near $93 on 7 Dec, 1.8% lower on the week, inside the $85–110 Watch band
 
-Why it's at this level: Brent was near $91.6 at the 4 Dec close, 4.2% lower on the week and 6.8% lower on the month, inside the $85–110 Watch band (Yahoo Finance). A US F-16 went down near Hormuz on 4 Dec and US forces destroyed another Iranian mine-laying sea drone on 5 Dec (RFE/RL). No new outage above 2 mb/d is confirmed.
+Why it's at this level: Brent was near $93.1 early on 7 Dec, 1.8% lower on the week and 5.3% lower on the month, inside the $85–110 Watch band (Yahoo Finance). Iran's IRGC said on 7 Dec that two more tankers were on fire after hitting mines in Hormuz (Al Arabiya), but no new outage above 2 mb/d is confirmed.
 
-What this means for you: Fuel and heating oil prices remain above normal; changes in crude usually reach UK pump prices within a few weeks.
+What this means for you: Fuel and heating costs stay elevated while the Gulf conflict disrupts supply; pump prices tend to follow crude with a lag of a few weeks.
 
 Why it matters: Oil feeds inflation, transport and household budgets; price spikes have preceded most post-war recessions.
 What moves it: OPEC+ output, Middle East supply risk, sanctions, demand, inventories, shipping disruption.
@@ -19,5 +19,5 @@ What moves it: OPEC+ output, Middle East supply risk, sanctions, demand, invento
 Rubric — Alert: Brent > $110, or 1-month change > +30%, or a major physical supply outage (> 2 mb/d). | Watch: Brent $85–110, or 1-month change +15–30%. | Normal: Brent < $85 and 1-month change < +15%.
 
 Sources:
-- Yahoo Finance — Brent crude futures (2026-12-04) https://finance.yahoo.com/quote/BZ%3DF
-- RFE/RL — Trump warns Iran as US pilot rescued after F-16 crashes near Hormuz (2026-12-05) https://www.rferl.org/a/us-f16-crash-hormuz-pilot-rescue-iran-trump/33913798.html
+- Yahoo Finance — Brent crude futures (2026-12-07) https://finance.yahoo.com/quote/BZ%3DF
+- Al Arabiya — Iran says two tankers on fire after hitting mines in Hormuz (2026-12-07) https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz
