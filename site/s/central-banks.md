@@ -1,17 +1,17 @@
 # Central bank stress — WATCH (stable)
-id central-banks · Economy · horizon acute · checked 2026-12-06T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-08T05:51Z
+id central-banks · Economy · horizon acute · checked 2026-12-07T17:58Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-09T05:58Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/central-banks
 
-Value: Yen hit 161.47/$ (2 Dec); Fed seen hiking 9 Dec
-Rated on: Watch: stagflationary dilemma (Fed seen hiking with payrolls -6,000) and G7 FX-intervention warnings (yen 161.47/$)
+Value: Yen near 160/$; Fed seen hiking 9 Dec
+Rated on: Stagflationary dilemma (Fed hike expected with payrolls -6,000) meets Watch; no emergency move for Alert
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Japan and US reaffirm FX cooperation after yen hit 161.47; Fed expected to raise rates on 9 Dec despite job losses
+Japan and US warn on yen near 160; Fed expected to raise rates on 9 Dec despite job losses
 
-Why it's at this level: The dollar hit a four-month high of 161.47 yen on 2 Dec, and Finance Minister Satsuki Katayama agreed with US Treasury Secretary Scott Bessent on 3 Dec to stay closely coordinated, saying Tokyo would not hesitate to take firm action (The Edge Malaysia, 3 Dec). Governor Kazuo Ueda has signalled a possible rate rise at the BoJ meeting ending 18 Dec. The Fed is expected to raise rates by a quarter point on 9 Dec even as November payrolls fell 6,000 (StockAnalysis, 4 Dec), a stagflationary dilemma. No emergency move or actual intervention was found as of 6 Dec.
+Why it's at this level: Japan and the US sent a joint warning as the dollar neared 160 yen (BabyPips, 4 Dec); Finance Minister Satsuki Katayama and Treasury Secretary Scott Bessent agreed on 3 Dec to stay closely coordinated. The Fed is expected to raise rates by a quarter point on 9 Dec even as November payrolls fell 6,000 (StockAnalysis, 4 Dec), a stagflationary dilemma. The BoJ meeting ends on 18 Dec. No emergency move or actual intervention was found as of 7 Dec.
 
-What this means for you: A Fed rate rise would tend to keep US and global borrowing costs high for mortgage holders and businesses. Travellers and importers dealing in yen face sharp swings if Japan intervenes in currency markets.
+What this means for you: Descriptive only: a rate rise alongside falling payrolls and a weak yen affects borrowers, importers and travellers paid in yen. Official statements come from the Federal Reserve and Bank of Japan.
 
 Why it matters: Central banks are the shock absorbers; when they are boxed in or their independence is challenged, markets lose their backstop.
 What moves it: Inflation vs growth trade-off, political pressure, currency moves, financial stability.
@@ -19,5 +19,5 @@ What moves it: Inflation vs growth trade-off, political pressure, currency moves
 Rubric — Alert: Emergency inter-meeting moves, attempt to remove a central-bank head, or coordinated intervention. | Watch: Stagflationary dilemma, open political pressure on a major central bank, or FX intervention by a G7 bank. | Normal: Fed, ECB and BoJ acting orderly and on schedule; independence unquestioned.
 
 Sources:
-- The Edge Malaysia — Japan, US finance chiefs reaffirm FX cooperation as yen slumps (2026-12-03) https://theedgemalaysia.com/node/828436
-- StockAnalysis — US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (2026-12-04) https://stockanalysis.com/news/us-jobs-report-november-2026/
+- BabyPips — Japan, US send warning as USD/JPY nears 160 (2026-12-04) https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04
+- StockAnalysis — US economy unexpectedly loses 6,000 jobs in November (2026-12-04) https://stockanalysis.com/news/us-jobs-report-november-2026/

@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-07T11:43Z · text written 2026-12-07T05:47Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-08T01:43Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-07T17:58Z · text written 2026-12-07T05:47Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-08T07:58Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: LG Energy Solution halts plants 6 Dec

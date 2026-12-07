@@ -1,17 +1,17 @@
-# Nuclear plant safety — WATCH (improving)
-id nuclear-plants · Energy & Commodities · horizon acute · checked 2026-12-06T17:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-08T05:51Z
+# Nuclear plant safety — WATCH (stable)
+id nuclear-plants · Energy & Commodities · horizon acute · checked 2026-12-07T17:58Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-09T05:58Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-plants
 
-Value: Zaporizhzhia off-site power back 5 Dec
-Rated on: Watch: plant lost all off-site power 25 Nov–5 Dec; still on one line, IAEA concern
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: Off-site power lost 25 Nov; truce for repairs
+Rated on: Plant lost all off-site power on 25 Nov (Watch line); no safety-critical damage or INES 2+ event
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Zaporizhzhia regained off-site power on 5 Dec after 10 days on diesel, via an IAEA-brokered truce; one line left
+Zaporizhzhia lost its last off-site line on 25 Nov, its 28th total loss; IAEA brokering a ninth local truce for repairs
 
-Why it's at this level: Zaporizhzhia was reconnected to the grid on the evening of 5 Dec via the 330 kV Ferosplavna-1 line, after 10 days on emergency diesel generators, following a ninth IAEA-brokered local ceasefire for repairs (Latin Times, 6 Dec). The outage began on 25 Nov, the plant's 28th complete loss of off-site power since 2022 (World Nuclear News). The plant still depends on a single line, as the 750 kV Dniprovska line awaits substation repairs, and the IAEA has voiced mounting concern, so Watch holds.
+Why it's at this level: Zaporizhzhia lost its only remaining external line, the 330 kV Ferosplavna-1, on 25 Nov, the 28th time it has fallen back on emergency diesel generators since the war began; the IAEA attributed it to military activity (ANS, 2 Dec). The IAEA said it was brokering a ninth local ceasefire to allow repairs, and its staff heard military activity daily in late November. No damage to safety-critical systems or radiological release was reported as of 7 Dec, so Watch holds.
 
-What this means for you: There is no radiological risk to the public reported. People in Ukraine should follow national civil protection guidance; UK travellers should check FCDO travel advice for Ukraine.
+What this means for you: No radiation risk to the public has been reported. Official updates come from the IAEA and Ukraine's regulator; UKHSA and FCDO publish guidance for UK residents.
 
 Why it matters: Fighting near nuclear power plants risks a radiological release; the IAEA reports on Zaporizhzhia and other plants in or near war zones.
 What moves it: Off-site power losses, strikes near plants, staffing, cooling water, military occupation.
@@ -19,6 +19,4 @@ What moves it: Off-site power losses, strikes near plants, staffing, cooling wat
 Rubric — Alert: Damage to safety-critical systems, an INES level 2 or higher event, or a radiological release. | Watch: A plant loses all off-site power, strikes land near a plant, or the IAEA reports a deteriorating safety situation. | Normal: No new IAEA safety concerns at plants in or near conflict zones.
 
 Sources:
-- Latin Times — Zaporizhzhia nuclear plant restores external power after 10 days on generators and a local truce (2026-12-06) https://www.latintimes.com/iaea-truce-restores-zaporizhzhia-grid-power-602305
-- World Nuclear News — IAEA seeks fresh local ceasefire for Zaporizhzhia power line repairs (2026-11-27) https://www.world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs
-- American Nuclear Society — Latest localized ceasefire in the works at Zaporizhzhia (2026-12-02) https://www.ans.org/news/2026-12-02/article-8627/latest-localized-ceasefire-in-the-works-at-zaporizhzhia/
+- ANS — Latest localized ceasefire in the works at Zaporizhzhia (2026-12-02) https://www.ans.org/news/2026-12-02/article-8627/latest-localized-ceasefire-in-the-works-at-zaporizhzhia/
