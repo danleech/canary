@@ -1,16 +1,16 @@
 # Korean peninsula — NORMAL (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-07T17:58Z · text written 2026-12-07T05:47Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-08T07:58Z
+id korea · Geopolitics · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-09T07:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
-Value: No missile launch found since early Nov
-Rated on: No missile launch in two weeks; no test or border incident = Normal
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: No missile launch found in two weeks
+Rated on: Normal: no missile launch in two weeks and no border incident found
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No North Korean missile launch found in the two weeks to 7 Dec; no nuclear test or border clash
+No North Korean missile launch found in the two weeks to 8 Dec; Kim returned from a China state visit on 4 Dec
 
-Why it's at this level: The latest North Korean weapons test found was a warhead test reported by state media on 3 Nov (Arms Control Association, December issue). Searches to 7 Dec found no missile launch in the past two weeks, no nuclear test and no border clash, so Normal holds.
+Why it's at this level: Kim Jong Un returned to North Korea on 4 Dec after a four-day state visit to China, where he met Xi Jinping (NK News). South Korea and the US hold nuclear deterrence talks in Washington on 7–8 Dec (Korea Herald). Searches to 8 Dec found no missile launch in the past two weeks, no nuclear test and no border clash, so Normal holds.
 
-What this means for you: No change to travel advice for South Korea or Japan as of 7 Dec.
+What this means for you: No change for residents or travellers. For travel to South Korea, follow FCDO travel advice.
 
 Why it matters: North Korea is a nuclear state with ICBMs; tension here involves the US, China, Japan and Russia simultaneously.
 What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exercises, border incidents.
@@ -18,4 +18,5 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- Arms Control Association — North Korea tests cruise missiles with cluster munitions (2026-12-01) https://www.armscontrol.org/act/2026-12/news/north-korea-tests-cruise-missiles-cluster-munitions
+- NK News — Kim Jong Un returns to North Korea after four-day state visit to China (2026-12-04) https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/
+- Korea Herald — S. Korea, US to hold strategic talks on N.K. nuclear deterrence (2026-12-04) https://www.koreaherald.com/article/10959043

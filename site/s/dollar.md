@@ -1,17 +1,17 @@
 # US dollar — WATCH (stable)
-id dollar · Markets · horizon acute · checked 2026-12-07T17:58Z · text written 2026-12-07T05:47Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-08T07:58Z
+id dollar · Markets · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-09T07:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/dollar
 
-Value: DXY 104.7, 3m +6.0%
-Rated on: DXY 3m move 5.99% ≥ 5% Watch line
-Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 5.99). Anyone can reproduce it from the public metrics file.
+Value: DXY 104.7, 3m +5.7%
+Rated on: DXY 3m move +5.7% in 5-8% Watch band
+Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 5.65). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Dollar index near 105.0 on 7 Dec, at its 52-week high and 6.3% higher over three months
+Dollar index near 104.7 on 8 Dec, just under its 52-week high and 5.7% higher over three months
 
-Why it's at this level: The DXY dollar index was near 105.0 early on 7 Dec, just under its 52-week high of 105.04, 0.2% higher on the week, 2.6% on the month and 6.3% over three months (Yahoo Finance). The three-month rise is past the 5% Watch line, though the level stays inside the 90–108 range. No material Fed swap-line use was found to 7 Dec.
+Why it's at this level: The DXY dollar index was near 104.7 on 8 Dec, just under its 52-week high of 105.04, 0.2% lower on the week, 3.0% higher on the month and 5.7% higher over three months (Yahoo Finance). The three-month rise is past the 5% Watch line, though the level stays inside the 90-108 range. Markets expect a Fed hike on 9 Dec; no material Fed swap-line use was found to 8 Dec.
 
-What this means for you: A strong dollar raises the cost of dollar-priced goods such as fuel for importers and travellers outside the US, and strains dollar borrowers abroad.
+What this means for you: A strong dollar raises the cost of dollar-priced goods such as fuel and commodities for buyers outside the US, and adds pressure on countries and firms with dollar debts.
 
 Why it matters: The dollar is the world's funding currency; violent moves squeeze emerging markets and anyone with dollar debts.
 What moves it: Fed vs other central banks, safe-haven demand, trade policy, reserve diversification.
@@ -19,4 +19,4 @@ What moves it: Fed vs other central banks, safe-haven demand, trade policy, rese
 Rubric — Alert: DXY moved > 8% in 3 months, or dollar funding stress (Fed swap lines drawn materially). | Watch: DXY moved 5–8% in 3 months, or outside 90–108. | Normal: DXY moved < 5% over 3 months and is between 90 and 108.
 
 Sources:
-- Yahoo Finance — US Dollar Index (2026-12-07) https://finance.yahoo.com/quote/DX-Y.NYB
+- Yahoo Finance — US Dollar Index (DX-Y.NYB) (2026-12-08) https://finance.yahoo.com/quote/DX-Y.NYB

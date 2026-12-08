@@ -1,16 +1,16 @@
-# Political instability — NORMAL (stable)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-07T17:58Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-09T05:58Z
+# Political instability — NORMAL (worsening)
+id political-instability · Geopolitics · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
-Value: No G20 collapse or coup in past month
-Rated on: No G20 government collapse, contested election or coup in past month = Normal
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: France faces no-confidence vote 11 Dec
+Rated on: Normal: no G20 government collapse, contested election or coup in the past month; France vote pending
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-No G20 government collapse, coup or contested election found to 7 Dec; Thailand PM faces no-confidence debate
+No G20 collapse or coup found to 8 Dec; French PM Lecornu faces no-confidence motions due to be voted on 11 Dec
 
-Why it's at this level: Thailand's Prime Minister Anutin Charnvirakul faced a no-confidence debate in parliament from 7 Dec after opposition corruption allegations (Al Jazeera, 7 Dec); Thailand is not a G20 member. No G20 government collapse, contested election or coup was found in searches to 7 Dec, so Normal holds. South Africa's unity-government strain, noted on 6 Dec, has no exit imminent.
+Why it's at this level: French Prime Minister Sébastien Lecornu was expected to use Article 49.3 on 8 Dec to pass the 2027 social security budget without a vote, and opposition no-confidence motions are due to be voted on 11 Dec (The Local, 8 Dec). The government falls if a majority of deputies back a motion; the National Rally bloc is decisive. No G20 government collapse, contested election or coup was found to 8 Dec, so Normal holds, trending up.
 
-What this means for you: Descriptive only: instability mostly affects residents and local businesses. UK travellers can check FCDO travel advice for any country before travel.
+What this means for you: A fall of the French government would delay its budget. For travel to France during protests, follow FCDO travel advice.
 
 Why it matters: Coups, contested elections and constitutional crises in large economies unsettle markets, alliances and policy.
 What moves it: Elections, government collapses, coups, emergency rule, mass protest movements.
@@ -18,5 +18,4 @@ What moves it: Elections, government collapses, coups, emergency rule, mass prot
 Rubric — Alert: Coup or constitutional crisis in a G20 country, or deadly unrest threatening a G20 government. | Watch: Government collapse or contested election in a G20 country, or a coup anywhere. | Normal: No G20 government collapse, contested election or coup in the past month.
 
 Sources:
-- Al Jazeera — Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament (2026-12-07) https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament
-- US News — Thai prime minister faces no-confidence vote in parliament (2026-12-06) https://www.usnews.com/news/world/articles/2026-12-06/thai-prime-minister-faces-no-confidence-vote-in-parliament-as-opposition-accuses-him-of-corruption
+- The Local France — French budget crisis: PM faces key week in parliament (2026-12-08) https://www.thelocal.fr/20261208/french-budget-crisis-pm-faces-key-week-in-parliament
