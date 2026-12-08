@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-08T17:51Z · next run ~23:40 UK · stale after 2026-12-09T07:51Z (36h for daily-tier signals)
+as_of 2026-12-08T23:41Z · next run ~05:40 UK · stale after 2026-12-09T13:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,8 +7,8 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $46,911, -46% from high | Bitcoin near $46,900 on 8 Dec, 46% below its 52-week high and past the 45% Alert line |
-| eu-gas | ALERT | improving | measured | €76/MWh, 1m -12% | European gas near €76/MWh on 7 Dec, 9.8% lower on the week but still above the €70 Alert line |
+| crypto | ALERT | stable | measured | BTC $47,449, -45% from high | Bitcoin near $46,900 on 8 Dec, 46% below its 52-week high and past the 45% Alert line |
+| eu-gas | ALERT | improving | measured | €76/MWh | European gas near €76/MWh on 7 Dec, 9.8% lower on the week but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz 107 transits wk to 29 Nov; attacks | Hormuz transits fell to 107 in the week to 29 Nov as tanker attacks continue; IMO counts 150+ incidents since March |
 | freight | ALERT | worsening | published | WCI $4,308/FEU (3 Dec), +7% w/w | Drewry container index $4,308 per 40ft on 3 Dec, above the $4,000 Alert line; next reading due 10 Dec |
 | russia-ukraine | ALERT | stable | judged | 129 drones 8 Dec; 7 killed, 49 hurt in a day | Russia launched 129 drones overnight to 8 Dec; attacks killed 7 and injured 49 in a day, and a Vinnytsia strike killed 3 |
@@ -24,17 +24,17 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cholera-dengue | ALERT | stable | judged | 2,953 cholera deaths in 2026 (ECDC, 24 Nov) | Cholera has killed 2,953 people worldwide in 2026, ECDC says; DR Congo's conflict-hit east has most new deaths |
 | uk-energy-cap | ALERT | stable | published | Cap £2,166/yr from 1 Jan, up 26% | Ofgem cap rises 26% to a typical £2,166 a year from 1 Jan 2027; Cornwall Insight sees about 1% lower by April |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 8 Dec |
-| equity-stress | WATCH | stable | measured | VIX 22.4, S&P -7.5% | VIX 22.4 on 8 Dec, above the 20 line; S&P 500 7.5% below its 52-week high ahead of the 9 Dec Fed decision |
-| dollar | WATCH | stable | measured | DXY 104.7, 3m +5.7% | Dollar index near 104.7 on 8 Dec, just under its 52-week high and 5.7% higher over three months |
-| gold | WATCH | stable | measured | $3,800, 3m -13.8% | Gold near $3,800 on 8 Dec, 3.3% higher on the week but 13.8% lower over three months |
-| funding-stress | WATCH | improving | measured | SOFR–IORB +1bp, repo $22.4bn | SOFR 1bp above the Fed's IORB on 7 Dec after a 12bp peak; Fed repo use near zero after $22.4bn earlier |
+| equity-stress | WATCH | stable | measured | VIX 21.8, S&P -7.2% | VIX 22.4 on 8 Dec, above the 20 line; S&P 500 7.5% below its 52-week high ahead of the 9 Dec Fed decision |
+| dollar | WATCH | stable | measured | DXY 104.8, 3m +5.7% | Dollar index near 104.7 on 8 Dec, just under its 52-week high and 5.7% higher over three months |
+| gold | WATCH | stable | measured | $3,779, 3m -14.2% | Gold near $3,800 on 8 Dec, 3.3% higher on the week but 13.8% lower over three months |
+| funding-stress | WATCH | improving | measured | SOFR–IORB +1bp, repo $2.5bn | SOFR 1bp above the Fed's IORB on 7 Dec after a 12bp peak; Fed repo use near zero after $22.4bn earlier |
 | private-credit | WATCH | stable | judged | BCRED requests ~9%, 5% repaid (Q4) | Blackstone's $74.5bn credit fund to repay 5% of shares against requests of about 9%; Cliffwater also capped at 5% |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; Sahm indicator stays far below its Alert line |
 | us-inflation | WATCH | worsening | measured | CPI 4.1% y/y (Oct); rising 3 months | US CPI inflation 4.1% in October, rising for a third month; November figure due 10 Dec |
 | china-economy | WATCH | stable | judged | NBS factory PMI 49.4 (Nov); Vanke extension bid | China's official factory PMI contracted for a second month in November; Vanke seeks extension on bond due 15 Dec |
 | central-banks | WATCH | stable | judged | Yen near 160/$; Fed seen hiking 9 Dec | Japan warns on yen near 160 after US talks; Fed expected to raise rates on 9 Dec despite November job losses |
 | sovereign-debt | WATCH | improving | judged | France–Bund ~138bp (30 Nov); Italy 98bp | France-Bund spread narrowed to about 138bp by 30 Nov, still in the Watch band; Italy-Bund at 98bp on 2 Dec |
-| oil | WATCH | improving | measured | $89.7, 1m -3% | Brent near $89.7 on 8 Dec, 5.9% lower on the week, inside the $85–110 Watch band |
+| oil | WATCH | improving | measured | $90.7, 1m -2% | Brent near $89.7 on 8 Dec, 5.9% lower on the week, inside the $85–110 Watch band |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index fell to 132.0 in November, 1.3% down on the month but 5.4% up on a year |
 | critical-minerals | WATCH | stable | judged | China curbs paused to Jan 2027; licences stay | China's pause on gallium, germanium and antimony curbs to the US runs to 27 Jan 2027; licensing regime remains |
 | fertiliser | WATCH | stable | judged | US retail urea $656/t, -2% m/m, +11% y/y | US retail urea about $656 a ton in late November, slightly down on the month; Gulf shipping attacks keep export risk |
@@ -71,10 +71,10 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nhs-pressure | WATCH | worsening | published | Flu admissions 12.62/100k, moderate, rising | Flu admissions in England hit 12.62 per 100,000 in the week to 29 Nov; UKHSA rates flu and RSV moderate, rising |
 | uk-supply-margins | WATCH | improving | published | Margin notices 24-26 Nov; none found since | NESO issued margin notices on three consecutive days from 24 Nov; none newer and no gas warnings found to 8 Dec |
 | ftse | NORMAL | stable | measured | 10,952, -0.2% from high | FTSE 100 near 10,952 on 8 Dec, 0.2% below its 52-week high; no daily fall near the 2.5% line |
-| bond-volatility | NORMAL | stable | measured | MOVE 96, 10y 4.98% | Treasury volatility index MOVE near 96 on 8 Dec, below the 100 line; US 10-year yield 4.98% |
+| bond-volatility | NORMAL | stable | measured | MOVE 94, 10y 5.00% | Treasury volatility index MOVE near 96 on 8 Dec, below the 100 line; US 10-year yield 4.98% |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.63% | US high-yield spreads 3.63% on 7 Dec, 21bp wider on the month and near their one-year high, inside the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.14, CISS 0.03 | Stress gauges below Watch lines: St Louis Fed index -0.14 in week to 27 Nov, ECB indicator 0.031 on 4 Dec |
-| yen-carry | NORMAL | stable | measured | ¥160.7/$, 1w 0.0% | Yen near ¥160.7 per dollar on 8 Dec, flat on the week and 1.7% weaker on the month; no intervention |
+| yen-carry | NORMAL | stable | measured | ¥160.7/$, 1w +0.0% | Yen near ¥160.7 per dollar on 8 Dec, flat on the week and 1.7% weaker on the month; no intervention |
 | euro-growth | NORMAL | stable | judged | Q3 GDP +0.4%; PMI points to +0.3% Q4 | Euro-area GDP grew 0.4% in Q3; November PMI shows growth edging up and points to about 0.3% in Q4 |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI slipped to a five-month low of 52.4 in November, still above the 51 Watch line |
 | jobless-claims | NORMAL | stable | measured | 181k; 4wk avg 194,000, at 52w low | US initial jobless claims 181,000 in the week to 28 Nov; 4-week average 194,000, a 52-week low |

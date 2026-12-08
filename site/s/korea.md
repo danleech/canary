@@ -1,5 +1,5 @@
 # Korean peninsula — NORMAL (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-09T07:51Z
+id korea · Geopolitics · horizon acute · checked 2026-12-08T23:41Z · text written 2026-12-08T17:51Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-09T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
 Value: No missile launch found in two weeks

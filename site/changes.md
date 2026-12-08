@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-08T17:51Z · next run ~23:40 UK · stale after 2026-12-09T07:51Z (36h for daily-tier signals)
+as_of 2026-12-08T23:41Z · next run ~05:40 UK · stale after 2026-12-09T13:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -14,5 +14,3 @@ Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judge
 - 2026-12-02T17:57Z UK weather warnings [uk-weather]: WATCH→NORMAL — No Met Office weather warnings in force at 17:41 UTC on 2 Dec after the amber rain warning for Wales lapsed
 - 2026-12-02T17:57Z Extreme heat [heat]: NORMAL→WATCH — Bureau of Meteorology issues extreme heatwave warning for Sydney and the NSW coast, peaking 4 Dec; no deaths reported
 - 2026-12-02T05:47Z Exploited vulnerabilities [exploited-vulns]: WATCH→NORMAL — CISA added 5 known-exploited vulnerabilities in the seven days to 30 Nov, below the 11-a-week Watch line
-- 2026-12-01T17:53Z GB energy supply margins [uk-supply-margins]: NORMAL→WATCH — NESO issued Electricity Margin Notices on four consecutive days, 24-27 Nov, during a cold snap; none in force on 1 Dec
-- 2026-12-01T17:53Z US dollar [dollar]: NORMAL→WATCH — Dollar index at a 52-week high of 104.7 on 1 Dec, up 5.1% in three months and past the 5% Watch line

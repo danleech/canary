@@ -1,10 +1,10 @@
 # Oil (Brent) — WATCH (improving)
-id oil · Energy & Commodities · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-09T07:51Z
+id oil · Energy & Commodities · horizon acute · checked 2026-12-08T23:41Z · text written 2026-12-08T17:51Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-09T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/oil
 
-Value: $89.7, 1m -3%
-Rated on: Brent $89.7 within $85–110 Watch band; 1-month change -3% below +15%
-Basis: measured — Set by a fixed rule applied to open data (Brent $ = 89.73 · Brent 1m % = -3.07). Anyone can reproduce it from the public metrics file.
+Value: $90.7, 1m -2%
+Rated on: Brent $90.7 ≥ $85 Watch line
+Basis: measured — Set by a fixed rule applied to open data (Brent $ = 90.67 · Brent 1m % = -2.05). Anyone can reproduce it from the public metrics file.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
 Brent near $89.7 on 8 Dec, 5.9% lower on the week, inside the $85–110 Watch band
