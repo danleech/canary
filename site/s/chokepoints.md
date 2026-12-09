@@ -1,17 +1,17 @@
 # Shipping chokepoints — ALERT (stable)
-id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-08T23:41Z · text written 2026-12-08T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-09T13:41Z
+id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-09T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-09T19:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
-Value: Hormuz 107 transits wk to 29 Nov; attacks
+Value: 7 tankers hit 4–7 Dec; JMIC Hormuz Severe
 Rated on: Hormuz traffic materially impeded = Alert
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Hormuz transits fell to 107 in the week to 29 Nov as tanker attacks continue; IMO counts 150+ incidents since March
+Seven tankers were attacked around Hormuz from 4 to 7 Dec; JMIC rates the strait's threat Severe
 
-Why it's at this level: MarineTraffic counted 107 Hormuz crossings in the week to 29 Nov, down 18% on the week before, and the IMO has confirmed at least 150 incidents involving commercial ships since March (Al Jazeera, 4 Dec). UKMTO reported an LNG tanker hit on 2 Dec, and Iran's IRGC said three tankers struck mines on 1 Dec, which has not been independently confirmed (IBTimes, 1 Dec). JMIC counted 17 tankers struck from 1 Nov and about 218 ships waiting east of the strait (Khaleej Times, 27 Nov).
+Why it's at this level: Five tankers were attacked off the UAE from 4 to 6 Dec and two more near Hormuz on 7 Dec, and JMIC rates the threat in the strait as Severe and in the Gulf of Oman as Substantial (gCaptain, 7 Dec). Iran's IRGC navy said five oil tankers caught fire in the strait on 5 Dec (Al Jazeera). US-assisted transits ran at about 33 a day on 3–5 Dec. Hormuz remains materially impeded.
 
-What this means for you: Disruption at Hormuz keeps shipping, insurance and energy costs high and can delay goods. Mariners should follow UKMTO and JMIC advisories; travellers to the Gulf should check FCDO travel advice.
+What this means for you: Shipping delays and higher insurance costs can feed through to fuel and goods prices. Mariners should follow UKMTO guidance.
 
 Why it matters: Around 30% of seaborne oil and much container trade passes Hormuz, Bab el-Mandeb/Suez, Panama and Malacca; disruption raises prices worldwide.
 What moves it: Houthi/Iran attacks, war-risk insurance, drought (Panama), naval incidents, piracy.
@@ -19,6 +19,5 @@ What moves it: Houthi/Iran attacks, war-risk insurance, drought (Panama), naval 
 Rubric — Alert: Hormuz traffic materially impeded, or any chokepoint closed, or two or more disrupted at once. | Watch: One chokepoint disrupted (attacks, large-scale diversions, draught restrictions). | Normal: All major chokepoints operating normally.
 
 Sources:
-- Al Jazeera — Why are attacks intensifying in the Strait of Hormuz and what's next? (2026-12-04) https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next
-- Khaleej Times — Is Strait of Hormuz open today? Ships still crossing as tanker attacks disrupt traffic (2026-11-27) https://khaleejtimes.com/world/mena/is-strait-of-hormuz-open-today-ships-still-crossing-as-tanker-attacks-disrupt-traffic
-- IBTimes UK — Iran reports more tanker blasts near Strait of Hormuz (2026-12-01) https://www.ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039
+- gCaptain — Six tankers attacked in four days near Hormuz (2026-12-07) https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/
+- Al Jazeera — Five oil tankers catch fire in Strait of Hormuz, Iran says (2026-12-05) https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says

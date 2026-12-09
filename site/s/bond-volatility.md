@@ -1,17 +1,17 @@
 # Bond market volatility — NORMAL (stable)
-id bond-volatility · Markets · horizon acute · checked 2026-12-08T23:41Z · text written 2026-12-08T17:51Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-09T13:41Z
+id bond-volatility · Markets · horizon acute · checked 2026-12-09T05:45Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-09T19:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 94, 10y 5.00%
-Rated on: MOVE 93.5 below the 100 Watch line; US10y 1m move 14bp below the 40bp Watch line
+Rated on: MOVE 93.5 < 100 and 10y 1m move 14bp < 40bp = Normal
 Basis: measured — Set by a fixed rule applied to open data (MOVE = 93.51 · US10y 1m move bp = 14.00). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Treasury volatility index MOVE near 96 on 8 Dec, below the 100 line; US 10-year yield 4.98%
+Treasury volatility index MOVE near 94 on 8 Dec, below the 100 line; US 10-year yield 5.00%
 
-Why it's at this level: The MOVE index of Treasury volatility was near 95.6 on 8 Dec, up 6.9% on the week but below the 100 Watch line (Yahoo Finance). The US 10-year yield was about 4.98%, roughly 11bp higher on the month and well inside the 40bp line. No failed auction or emergency Fed action was found to 8 Dec, the eve of the Fed decision due 9 Dec.
+Why it's at this level: The MOVE index of Treasury volatility was near 93.5 on 8 Dec, up 4.6% on the week but below the 100 Watch line (Yahoo Finance). The US 10-year yield was about 5.00%, roughly 14bp higher on the month and inside the 40bp line. Markets had fully priced a quarter-point Fed rise on 9 Dec (Journal Arta, 7 Dec); no failed auction or emergency Fed action was found.
 
-What this means for you: US government borrowing costs are high but moving in an orderly way. Bond yields feed into mortgage and loan rates internationally, so the Fed decision on 9 Dec may move them.
+What this means for you: Borrowers with US-linked rates face higher costs, but Treasury trading remains orderly by this measure.
 
 Why it matters: US Treasuries price almost every asset on earth; when the 'risk-free' market becomes volatile, funding and collateral chains strain.
 What moves it: Inflation data, Fed path, deficits and auction demand, foreign holder flows, liquidity.
@@ -20,4 +20,5 @@ Rubric — Alert: MOVE > 140, or disorderly Treasury trading (failed/tailed auct
 
 Sources:
 - Yahoo Finance — ICE BofAML MOVE Index (^MOVE) (2026-12-08) https://finance.yahoo.com/quote/%5EMOVE
-- Yahoo Finance — 10-Year Treasury yield (^TNX) (2026-12-08) https://finance.yahoo.com/quote/%5ETNX
+- Yahoo Finance — US 10-year yield (^TNX) (2026-12-08) https://finance.yahoo.com/quote/%5ETNX
+- Journal Arta — Treasury yields steady ahead of Fed rate decision (2026-12-07) https://journalarta.com/en/2026/12/07/treasury-yields-steady-ahead-of-fed-rate-decision/
