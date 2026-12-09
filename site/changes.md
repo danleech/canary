@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-09T05:45Z · next run ~11:40 UK · stale after 2026-12-09T19:45Z (36h for daily-tier signals)
+as_of 2026-12-09T11:41Z · next run ~17:40 UK · stale after 2026-12-10T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -13,4 +13,3 @@ Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judge
 - 2026-12-02T23:42Z Bond market volatility [bond-volatility]: WATCH→NORMAL — Treasury volatility index MOVE at 89 on 2 Dec, below the 100 line; US 10-year yield 5.08%
 - 2026-12-02T17:57Z UK weather warnings [uk-weather]: WATCH→NORMAL — No Met Office weather warnings in force at 17:41 UTC on 2 Dec after the amber rain warning for Wales lapsed
 - 2026-12-02T17:57Z Extreme heat [heat]: NORMAL→WATCH — Bureau of Meteorology issues extreme heatwave warning for Sydney and the NSW coast, peaking 4 Dec; no deaths reported
-- 2026-12-02T05:47Z Exploited vulnerabilities [exploited-vulns]: WATCH→NORMAL — CISA added 5 known-exploited vulnerabilities in the seven days to 30 Nov, below the 11-a-week Watch line

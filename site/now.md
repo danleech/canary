@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-09T05:45Z · next run ~11:40 UK · stale after 2026-12-09T19:45Z (36h for daily-tier signals)
+as_of 2026-12-09T11:41Z · next run ~17:40 UK · stale after 2026-12-10T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 43/100 (Strained) · 17 Alert · 46 Watch · 26 Normal
-Headline: Seven tankers were attacked around Hormuz from 4 to 7 Dec as the US blockade of Iran continues; Russia's mass drone strikes go on; the Fed decides on rates on 9 Dec; Bitcoin stays 45% below its high.
+Headline: Hormuz stays materially impeded after seven tankers were attacked 4–7 Dec, Russia's strikes on Ukraine continue and DR Congo's Ebola epidemic tops 12,000 cases; Munich Re is restoring systems after a 7 Dec cyberattack.
 
 ## Situations (6 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: Seven tankers attacked near Hormuz 4–7 Dec, including an LNG tanker set ablaze on 7 Dec; JMIC rates the strait Severe; Brent $88.5 on 9 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -31,7 +31,7 @@ equity-stress, dollar, gold, funding-stress, private-credit, us-recession, us-in
 
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-08; number = % of past weeks less negative): brighter: conflict (16), energy (18), trade (23), climate (13), disasters (6), health (15); typical: economy, tech, migration
-Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
+Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-10), GBR 98.9 (2026-10), USA 96.0 (2026-10), EA20 97.9 (2026-10), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
 Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) higher than 85% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.
