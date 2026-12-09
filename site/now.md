@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-09T17:49Z · next run ~23:40 UK · stale after 2026-12-10T07:49Z (36h for daily-tier signals)
+as_of 2026-12-09T23:42Z · next run ~05:40 UK · stale after 2026-12-10T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
-World State 43/100 (Strained) · 17 Alert · 46 Watch · 26 Normal
-Headline: Iran's near-daily attacks on Gulf shipping and a Houthi strike on Riyadh on 9 Dec keep the Gulf war at Alert; Russian strikes killed four in Ukraine; the Fed is expected to raise rates on 9 Dec.
+World State 44/100 (Strained) · 17 Alert · 47 Watch · 25 Normal
+Headline: Iran's attacks on shipping near Hormuz and Russian strikes on Ukraine keep both wars at Alert; CISA's tally of newly exploited flaws reached its Watch line on 9 Dec.
 
 ## Situations (6 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: Iran attacks shipping near Hormuz almost daily; Qatari LNG tanker set ablaze 7 Dec; Houthi strike hurt 13 in Riyadh 9 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -21,14 +21,14 @@ Headline: Iran's near-daily attacks on Gulf shipping and a Houthi strike on Riya
 - UK terrorism threat level [uk-threat-level] stable, AI-judged: UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 9 Dec
 
 ## Changed in last 24h
-- No status changes.
+- Exploited vulnerabilities [exploited-vulns]: NORMAL→WATCH — CISA added 11 known-exploited flaws in the seven days to 9 Dec, reaching the Watch line; six were added on 9 Dec (2026-12-09T23:42Z)
 
 ## Watch (ids; detail at /s/{id}.md)
-equity-stress, dollar, gold, funding-stress, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, trade-war, sanctions, hybrid-threats, drc-east, sahel, india-pakistan, nuclear-risk, other-conflicts, heat, volcanic, drought, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, outages, cables-gnss, semiconductors, ai-governance, famine, civil-unrest, aid-funding, uk-rates, gilts, nhs-pressure, uk-supply-margins
+equity-stress, dollar, gold, funding-stress, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, trade-war, sanctions, hybrid-threats, drc-east, sahel, india-pakistan, nuclear-risk, other-conflicts, heat, volcanic, drought, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, outages, cables-gnss, semiconductors, ai-governance, exploited-vulns, famine, civil-unrest, aid-funding, uk-rates, gilts, nhs-pressure, uk-supply-margins
 
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-08; number = % of past weeks less negative): brighter: conflict (16), energy (18), trade (23), climate (13), disasters (6), health (15); typical: economy, tech, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-10), GBR 98.9 (2026-10), USA 96.0 (2026-10), EA20 97.9 (2026-10), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) higher than 83% of the past year
+Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) higher than 80% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.

@@ -1,5 +1,5 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-09T17:49Z · text written 2026-12-09T05:45Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-10T07:49Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-09T23:42Z · text written 2026-12-09T05:45Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-10T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
 Value: 2 cyclones, both GDACS green

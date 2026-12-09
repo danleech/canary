@@ -1,5 +1,5 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T07:49Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-09T23:42Z · text written 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
 Value: 4 killed, 41 hurt in strikes into 9 Dec

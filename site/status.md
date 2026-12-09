@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-09T17:49Z · next run ~23:40 UK · stale after 2026-12-10T07:49Z (36h for daily-tier signals)
+as_of 2026-12-09T23:42Z · next run ~05:40 UK · stale after 2026-12-10T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $50,763, -41% from high | Bitcoin near $47,550 on 9 Dec, 45.1% below its 52-week high and past the 45% Alert line |
+| crypto | ALERT | stable | measured | BTC $50,560, -42% from high | Bitcoin near $47,550 on 9 Dec, 45.1% below its 52-week high and past the 45% Alert line |
 | eu-gas | ALERT | improving | measured | €77/MWh | European gas near €76/MWh on 7 Dec, 9.8% lower on the week but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Qatari LNG tanker hit 7 Dec; JMIC Severe | A Qatari LNG tanker caught fire after a Hormuz attack on 7 Dec; Iran has hit six ships in the Gulf of Oman in two weeks |
 | freight | ALERT | worsening | published | WCI $4,308/FEU (3 Dec), +7% w/w | Drewry container index $4,308 per 40ft on 3 Dec, above the $4,000 Alert line; next reading due 10 Dec |
@@ -24,17 +24,17 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cholera-dengue | ALERT | stable | judged | 2,953 cholera deaths in 2026 (ECDC, 24 Nov) | Cholera has killed 2,953 people worldwide in 2026, ECDC says; DR Congo's conflict-hit east has most new deaths |
 | uk-energy-cap | ALERT | stable | published | Cap £2,166/yr from 1 Jan, up 26% | Ofgem cap rises 26% to a typical £2,166 a year from 1 Jan 2027, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 9 Dec |
-| equity-stress | WATCH | stable | measured | VIX 21.5, S&P -7.4% | VIX 21.8 on 8 Dec, above the 20 line; S&P 500 7.2% below its 52-week high |
-| dollar | WATCH | stable | measured | DXY 104.7, 3m +5.7% | Dollar index near 104.7 on 9 Dec, just under its 52-week high and 5.7% higher over three months |
-| gold | WATCH | stable | measured | $3,807, 3m -13.7% | Gold near $3,790 on 9 Dec, 0.5% higher on the week but 14% lower over three months |
-| funding-stress | WATCH | improving | measured | SOFR–IORB +1bp, repo $2.5bn | SOFR 1bp above the Fed's IORB on 7 Dec after a 12bp peak in the past week; Fed repo use near zero |
+| equity-stress | WATCH | stable | measured | VIX 20.7, S&P -7.2% | VIX 21.8 on 8 Dec, above the 20 line; S&P 500 7.2% below its 52-week high |
+| dollar | WATCH | stable | measured | DXY 104.6, 3m +5.5% | Dollar index near 104.7 on 9 Dec, just under its 52-week high and 5.7% higher over three months |
+| gold | WATCH | stable | measured | $3,849, 3m -12.7% | Gold near $3,790 on 9 Dec, 0.5% higher on the week but 14% lower over three months |
+| funding-stress | WATCH | improving | measured | SOFR–IORB +1bp, repo $0.1bn | SOFR 1bp above the Fed's IORB on 7 Dec after a 12bp peak in the past week; Fed repo use near zero |
 | private-credit | WATCH | stable | judged | BCRED requests ~9%, 5% repaid (Q4) | Blackstone's BCRED to repay 5% of shares against requests of about 9%; Cliffwater caps withdrawals at 5% again |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; Sahm indicator stays far below its Alert line |
 | us-inflation | WATCH | worsening | measured | CPI 4.1% y/y (Oct); rising 3 months | US CPI inflation 4.1% in October, rising for a third month; November figure due 10 Dec |
 | china-economy | WATCH | stable | judged | NBS factory PMI 49.4 (Nov); Vanke extension bid | China's official factory PMI contracted for a second month in November; Vanke seeks a three-year bond delay |
 | central-banks | WATCH | stable | judged | Fed hike expected 9 Dec; yen near 161/$ | Fed expected to raise rates to 4.00-4.25% on 9 Dec despite November job losses; yen near 161 per dollar |
 | sovereign-debt | WATCH | improving | judged | France 10y 4.45% (8 Dec), 3-month low | French 10-year yield fell to about 4.45% on 8 Dec, a three-month low; France-Bund spread still in Watch band |
-| oil | WATCH | improving | measured | $87.9, 1m -4% | Brent near $88.5 on 9 Dec, 4.8% lower on the week, inside the $85–110 Watch band |
+| oil | WATCH | improving | measured | $88.1, 1m -4% | Brent near $88.5 on 9 Dec, 4.8% lower on the week, inside the $85–110 Watch band |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index fell to 132.0 in November, 1.3% down on the month but 5.4% up on a year |
 | critical-minerals | WATCH | stable | judged | China curbs paused to Jan 2027; licences stay | China's pause on gallium, germanium and antimony curbs to the US runs to 27 Jan 2027; licensing regime remains |
 | fertiliser | WATCH | stable | judged | US retail urea ~$656/t, -2% m/m, +11% y/y | US retail urea about $656 a ton in late November, slightly down on the month; Hormuz attacks keep export risk |
@@ -63,6 +63,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cables-gnss | WATCH | improving | judged | PEACE cable fault, Pakistan; repairs to 10 Dec | Pakistan's PEACE submarine cable repairs are due to finish on 10 Dec; no confirmed sabotage or regional isolation |
 | semiconductors | WATCH | stable | judged | New US chip controls; Megaspeed named | US added chip-diversion licence rules and entity listings in November; DOJ named Megaspeed over Nvidia chip smuggling |
 | ai-governance | WATCH | stable | judged | Deepfake fraud cases; TikTok fined (eSafety) | Deepfake fraud and impersonation cases continue; Australia fined TikTok under its under-16 social media ban |
+| exploited-vulns | WATCH | worsening | measured | 11 KEV adds (7d), 48 (30d) | CISA added 11 known-exploited flaws in the seven days to 9 Dec, reaching the Watch line; six were added on 9 Dec |
 | famine | WATCH | stable | judged | Famine risk: Sudan, Somalia, South Sudan | FAO-WFP flag famine risk in 13 Sudan areas and parts of Somalia and South Sudan; no area newly classified as Famine |
 | civil-unrest | WATCH | stable | judged | Deadly unrest: Indonesia's Papua, Bangladesh | Papua riots killed 62 from 2 Dec, police say; Bangladesh violence continues before Hasina's planned 16 Dec return |
 | aid-funding | WATCH | stable | judged | UN 2027 appeal $37bn for 148m people | UN launched a $37bn 2027 appeal on 7 Dec; 2026 shortfalls left 31 million people in severe need without help |
@@ -71,10 +72,10 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nhs-pressure | WATCH | worsening | published | Flu admissions 12.62/100k, moderate, rising | Flu admissions in England hit 12.62 per 100,000 in the week to 29 Nov; UKHSA rates flu and RSV moderate, rising |
 | uk-supply-margins | WATCH | improving | published | Margin notices 24-26 Nov; none found since | NESO issued margin notices on three days from 24 Nov; none newer and no gas warnings found to 9 Dec |
 | ftse | NORMAL | stable | measured | 10,978, +0.0% from high | FTSE 100 near 10,952 on 8 Dec, 0.2% below its 52-week high; no daily fall near the 2.5% line |
-| bond-volatility | NORMAL | stable | measured | MOVE 91, 10y 4.97% | Treasury volatility index MOVE near 94 on 8 Dec, below the 100 line; US 10-year yield 5.00% |
+| bond-volatility | NORMAL | stable | measured | MOVE 89, 10y 4.94% | Treasury volatility index MOVE near 94 on 8 Dec, below the 100 line; US 10-year yield 5.00% |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.60% | US high-yield spreads 3.63% on 7 Dec, 21bp wider on the month and near their one-year high, inside the 4% line |
-| banking-stress | NORMAL | stable | measured | STLFSI -0.14, CISS 0.03 | Stress gauges below Watch lines: St Louis Fed index -0.14 in week to 27 Nov, ECB indicator 0.031 on 4 Dec |
-| yen-carry | NORMAL | stable | measured | ¥161.2/$, 1w +0.4% | Yen near ¥161 per dollar on 9 Dec, 0.3% weaker on the week and 1.5% weaker on the month; no intervention |
+| banking-stress | NORMAL | stable | measured | STLFSI -0.45, CISS 0.03 | Stress gauges below Watch lines: St Louis Fed index -0.14 in week to 27 Nov, ECB indicator 0.031 on 4 Dec |
+| yen-carry | NORMAL | stable | measured | ¥161.1/$, 1w +0.3% | Yen near ¥161 per dollar on 9 Dec, 0.3% weaker on the week and 1.5% weaker on the month; no intervention |
 | euro-growth | NORMAL | stable | judged | Q3 GDP +0.4%; PMI points to +0.3% Q4 | Euro-area GDP grew 0.4% in Q3 with employment stable; growth positive and no ECB anti-fragmentation action |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI slipped to a five-month low of 52.4 in November, still above the 51 Watch line |
 | jobless-claims | NORMAL | stable | measured | 181k; 4wk avg 194,000, at 52w low | US initial jobless claims 181,000 in the week to 28 Nov; 4-week average 194,000, a 52-week low |
@@ -91,7 +92,6 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | coral-bleaching | NORMAL (c) | stable | published | No global bleaching event declared | NOAA has declared no new global bleaching event since the fourth ended; El Niño heat raises risk |
 | h5n1 | NORMAL | stable | judged | Sporadic animal-linked cases; no human spread | Five US dairy workers caught H5N1 from cattle in Oct–Nov; ECDC finds no spread to close contacts |
 | novel-outbreaks | NORMAL | stable | judged | No unexplained clusters | No unexplained cluster or novel pathogen under international investigation found as of 9 Dec |
-| exploited-vulns | NORMAL | stable | measured | 9 KEV adds (7d), 46 (30d) | CISA added 5 known-exploited vulnerabilities in the seven days to 8 Dec, below the 11-a-week Watch line |
 | displacement | NORMAL | stable | judged | No UN-confirmed event over 500k/month | Papua unrest displaced 11,000 and DR Congo fighting sent 1,725 to Burundi; no 500,000-a-month event found |
 | uk-weather | NORMAL | stable | measured | No warnings | No Met Office weather warnings in force at 05:40 UTC on 9 Dec |
 | uk-disruption | NORMAL | worsening | judged | Civil service strike 17 Dec; Tube 17, 19 Dec | PCS civil service strike set for 17 Dec and RMT Tube strikes 17 and 19 Dec; no national-scale action this week |
