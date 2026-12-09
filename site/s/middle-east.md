@@ -1,17 +1,17 @@
 # Israel, Gaza & region — ALERT (worsening)
-id middle-east · Armed Conflict · horizon acute · checked 2026-12-09T11:41Z · text written 2026-12-09T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T01:41Z
+id middle-east · Armed Conflict · horizon acute · checked 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/middle-east
 
-Value: Houthi–Saudi strikes; Israel strikes Gaza
-Rated on: Major cross-border strikes on several fronts = Alert
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Houthi strike on Riyadh hurt 13 (9 Dec)
+Rated on: Major cross-border strikes (Houthi-Saudi, Riyadh hit 9 Dec) = Alert
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Houthis say Saudi strikes killed 9 on 7 Dec after a drone hit a Riyadh tower; Israel struck Gaza City on 7 Dec
+A Houthi strike hit Riyadh's Kingdom Tower on 9 Dec, injuring 13; Saudi-led strikes in Yemen killed at least five
 
-Why it's at this level: The Houthis said Saudi-led airstrikes killed nine people in Sanaa, Taiz, Dhaleh and Ibb on 7 Dec, after a Houthi drone hit Riyadh's Al Faisaliah Tower on 6 Dec; Saudi authorities said a Houthi missile was intercepted over Riyadh on 7 Dec (Al-Monitor, AFP). An Israeli strike in Gaza City on 7 Dec killed at least two people; Gaza's health ministry says 1,739 have been killed since the October 2025 truce (Al Jazeera). Cross-border strikes keep the Alert.
+Why it's at this level: A projectile struck the base of Riyadh's Kingdom Tower early on 9 Dec, injuring 13 people, Saudi Civil Defence said; the Saudi-led coalition attributed the attack to the Houthis, after airstrikes in Yemen that Houthi health officials said killed at least five (Gulf News; The National, 9 Dec). In Lebanon, Hezbollah supporters blocked Beirut roads on 9 Dec in a ninth day of protests. Repeated cross-border strikes between Saudi Arabia and the Houthis keep the Alert.
 
-What this means for you: Follow FCDO travel advice for Israel, Lebanon, Saudi Arabia and Yemen.
+What this means for you: Follow FCDO travel advice for Saudi Arabia, Yemen, Israel, Lebanon and the Gulf, and register for alerts if you are in the region.
 
 Why it matters: Conflict involving Israel, Gaza, Lebanon, Syria and Yemen threatens civilians, shipping and wider escalation. Direct hostilities with Iran are tracked under Gulf / US–Iran war.
 What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian access, US posture.
@@ -19,5 +19,6 @@ What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian
 Rubric — Alert: Multi-front escalation, major cross-border strikes between Israel and its neighbours, or mass-casualty events. | Watch: Ongoing hostilities on one front, or a ceasefire repeatedly violated. | Normal: Ceasefires holding across fronts (Gaza, Lebanon, Syria, Yemen).
 
 Sources:
-- Al-Monitor (AFP) — Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit (2026-12-07) https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
-- Al Jazeera — Israeli air strike in Gaza kills at least two Palestinians (2026-12-07) https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians
+- Gulf News — 13 hurt in Riyadh attack; US tightens Iran sanctions (2026-12-09) https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439
+- Just Security — Early Edition: December 9, 2026 (2026-12-09) https://www.justsecurity.org/177705/early-edition-december-9-2026/
+- The National — At least 13 injured as Houthi attack damages landmark tower in Riyadh (2026-12-09) https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/

@@ -1,17 +1,17 @@
 # Chip supply — WATCH (stable)
-id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T05:51Z
+id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T05:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/semiconductors
 
-Value: New US AI chip rules; memory supply tight
-Rated on: New export controls and shortages in key segments (memory) = Watch
+Value: New US chip controls; Megaspeed named
+Rated on: New export controls on chips = Watch; no TSMC/Samsung disruption
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-New US chip export rules paused some China shipments at TSMC and Samsung; memory supply stays tight into 2027
+US added chip-diversion licence rules and entity listings in November; DOJ named Megaspeed over Nvidia chip smuggling
 
-Why it's at this level: Under narrowed US licence exemptions, TSMC and Samsung reportedly paused some China consumer-chip shipments, with 16nm orders affected (TrendForce, 20 Nov). IDC said in November that new limits on chip access are reshaping how scarce supply is allocated. New controls and tight memory supply keep Watch; no major disruption to TSMC or Samsung output was found as of 8 Dec.
+Why it's at this level: In November BIS added licence requirements for advanced chips to five Southeast Asian and Latin American countries over diversion risk, controls on remote access to US chips, and seven Entity List additions effective 23 Nov (CRS, 2 Dec). The Justice Department publicly named Singapore-based Megaspeed over smuggling Nvidia AI chips to China (Just Security, 9 Dec). New controls keep Watch; no major disruption to TSMC or Samsung output was found as of 9 Dec.
 
-What this means for you: Manufacturers that rely on memory chips and Chinese supply chains face longer lead times and higher component costs; consumer device prices may reflect this.
+What this means for you: Chip-dependent manufacturers may face longer lead times. Consumer effects tend to show later as higher prices for some electronics.
 
 Why it matters: Advanced chips underpin everything from phones to AI to weapons; supply is concentrated in Taiwan and Korea.
 What moves it: Export controls, Taiwan risk, fab outages, AI demand, materials.
@@ -19,5 +19,5 @@ What moves it: Export controls, Taiwan risk, fab outages, AI demand, materials.
 Rubric — Alert: Major disruption to TSMC/Samsung output, or controls halting a major supply chain. | Watch: New export controls, shortages reported in key segments, or a fab outage. | Normal: Supply normal; no new major controls.
 
 Sources:
-- TrendForce — TSMC, Samsung reportedly pause China consumer chip shipments under new US rules (2026-11-20) https://trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected
-- IDC — Inside Semicon: new limits on chip access, November 2026 (2026-11-30) https://www.idc.com/ap/resource-center/semicon/2026-november-new-limits-on-chip-access/
+- Congressional Research Service — U.S. Export Controls and China: Advanced Semiconductors (2026-12-02) https://www.everycrsreport.com/files/2026-12-02_R48642_4669e0b3dfc3d3e41628409ea90b59e7fd8138e3.html
+- Just Security — Early Edition: December 9, 2026 (2026-12-09) https://www.justsecurity.org/177705/early-edition-december-9-2026/

@@ -1,16 +1,16 @@
 # Forced displacement — NORMAL (stable)
-id displacement · Humanitarian · horizon acute · checked 2026-12-08T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T05:51Z
+id displacement · Humanitarian · horizon acute · checked 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T05:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/displacement
 
 Value: No UN-confirmed event over 500k/month
-Rated on: No new event displacing > 500,000 people this month = Normal
+Rated on: No new event displacing > 500,000 in a month = Normal
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Papua unrest displaced more than 11,000 people in early December; no new 500,000-a-month displacement found
+Papua unrest displaced 11,000 and DR Congo fighting sent 1,725 to Burundi; no 500,000-a-month event found
 
-Why it's at this level: Indonesian police said on 4 Dec that more than 11,000 people were displaced by riots across the Papua region from 2 Dec (AP). UNHCR reported on 1 Dec that forced displacement stood at 117.8 million at the end of 2025, down from 123.2 million (Arab News). Searches to 8 Dec found no UN-confirmed new event displacing more than 500,000 people within a month, so Normal holds.
+Why it's at this level: Indonesian authorities evacuated hundreds from riot-hit Papuan cities on 7 Dec after unrest that displaced about 11,000 people (Business Today Malaysia; Katadata). Fighting near Uvira sent at least 1,725 Congolese into Burundi in the week to 3 Dec, the IRC said. Searches to 9 Dec found no UN-confirmed new event displacing more than 500,000 people within a month, so Normal holds.
 
-What this means for you: No new mass displacement event is confirmed. UNHCR and IOM publish official figures for ongoing crises.
+What this means for you: UNHCR and IOM publish displacement figures and appeals.
 
 Why it matters: Over 120 million people are forcibly displaced; new mass displacement drives regional instability and migration politics.
 What moves it: Conflict, disasters, persecution, economic collapse.
@@ -18,5 +18,5 @@ What moves it: Conflict, disasters, persecution, economic collapse.
 Rubric — Alert: A new event displacing > 1 million in a month. | Watch: A new event displacing > 500,000 people in a month. | Normal: No new mass displacement events this month.
 
 Sources:
-- AP via WSB-TV — Death toll rises to 62 in unrest in Indonesia's Papua region (2026-12-04) https://www.wsbtv.com/news/world/death-toll-rises-62/LQGMX5XSW43MJMSZFF6UAE5ONE/
-- Arab News (AFP) — UNHCR gets more than $1.5bn in pledges for 2027 (2026-12-01) https://www.arabnews.com/world/unhcr-gets-more-than-15-bn-in-pledges-for-2027-3014812
+- Business Today Malaysia — Indonesia evacuates hundreds from unrest-hit Papua (2026-12-07) https://www.businesstoday.com.my/2026/12/07/indonesia-evacuates-hundreds-from-unrest-hit-papua/
+- Katadata — Kerusuhan Papua tewaskan 62 orang dan paksa 11 ribu warga mengungsi (2026-12-09) https://katadata.co.id/berita/nasional/6b128a37e7de0/kerusuhan-papua-tewaskan-62-orang-dan-paksa-11-ribu-warga-mengungsi

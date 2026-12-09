@@ -1,7 +1,7 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-09T11:41Z · next run ~17:40 UK · stale after 2026-12-10T01:41Z (36h for daily-tier signals)
+as_of 2026-12-09T17:49Z · next run ~23:40 UK · stale after 2026-12-10T07:49Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 - 2026-12-07T05:47Z Internet & cloud outages [outages]: NORMAL→WATCH — Standard Chartered digital banking disrupted for over 24 hours in Hong Kong, Singapore, India and Nigeria from 5 Dec
 - 2026-12-07T05:47Z Earthquakes & tsunami [earthquakes]: WATCH→NORMAL — No M7+ quake in the seven days to 7 Dec; largest M6.8 near Nueva Palestina, Mexico, on 30 Nov, PAGER green

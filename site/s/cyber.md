@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (stable)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-09T11:41Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-10T01:41Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-09T17:49Z · text written 2026-12-09T11:41Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-10T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: Attacks hit Munich Re, Transnet, StanChart
