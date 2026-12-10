@@ -1,9 +1,9 @@
 # UK weather warnings — NORMAL (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-10T05:46Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-10T19:46Z
+id uk-weather · UK Watch · horizon acute · checked 2026-12-10T11:44Z · text written 2026-12-10T05:46Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-11T01:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
 Value: No warnings
-Rated on: No Met Office warnings = Normal
+Rated on: worst warning: none
 Basis: measured — Set by a fixed rule applied to open data (worst warning: none). Anyone can reproduce it from the public metrics file.
 
 No Met Office weather warnings in force at 05:40 UTC on 10 Dec
