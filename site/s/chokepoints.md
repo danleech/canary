@@ -1,17 +1,17 @@
 # Shipping chokepoints — ALERT (stable)
-id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-09T23:42Z · text written 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T13:42Z
+id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-10T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-10T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
-Value: Qatari LNG tanker hit 7 Dec; JMIC Severe
-Rated on: Hormuz traffic materially impeded by repeated attacks on shipping = Alert
+Value: JMIC Hormuz Severe; ~33 transits/day
+Rated on: Hormuz traffic materially impeded (JMIC Severe, attacks on tankers) = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-A Qatari LNG tanker caught fire after a Hormuz attack on 7 Dec; Iran has hit six ships in the Gulf of Oman in two weeks
+Hormuz remains materially impeded: six tankers attacked 4-7 Dec and a Qatari LNG carrier set ablaze on 7 Dec
 
-Why it's at this level: UKMTO said an LNG carrier was struck by an unknown projectile about 17 km north-east of Khasab, Oman, on 7 Dec and the fire was not contained (The Star, citing Bloomberg, 9 Dec); Qatar blamed Iran for the attack on the carrier Umm Slal (Al Jazeera, 8 Dec). JMIC says Iran attacked six vessels in the Gulf of Oman over two weeks and raised that area's threat to Substantial; Qatar's LNG shipments ran at about two-thirds of pre-war levels in early December (Insurance Journal, 9 Dec). Hormuz remains materially impeded.
+Why it's at this level: JMIC keeps the Strait of Hormuz threat at Severe and raised the Gulf of Oman to Substantial on 6 Dec after six Iranian attacks in two weeks; US-assisted transits ran at about 33 a day from 3 to 5 Dec (gCaptain, 7 Dec). UKMTO reported the LNG carrier Umm Slal hit by a projectile north-east of Khasab on 7 Dec, with fire on board (Maritime Executive). Tankers off Fujairah and Dibba were hit on 4 and 5 Dec (Al Jazeera). Hormuz remains materially impeded.
 
-What this means for you: Shipping disruption around Hormuz raises energy and freight costs. Mariners should follow UKMTO and JMIC advisories; travellers to the Gulf should check FCDO travel advice.
+What this means for you: Shipping through the Gulf faces regular attacks, which raises freight and insurance costs and can delay energy deliveries. Mariners should follow UKMTO and JMIC advisories.
 
 Why it matters: Around 30% of seaborne oil and much container trade passes Hormuz, Bab el-Mandeb/Suez, Panama and Malacca; disruption raises prices worldwide.
 What moves it: Houthi/Iran attacks, war-risk insurance, drought (Panama), naval incidents, piracy.
@@ -19,6 +19,6 @@ What moves it: Houthi/Iran attacks, war-risk insurance, drought (Panama), naval 
 Rubric — Alert: Hormuz traffic materially impeded, or any chokepoint closed, or two or more disrupted at once. | Watch: One chokepoint disrupted (attacks, large-scale diversions, draught restrictions). | Normal: All major chokepoints operating normally.
 
 Sources:
-- The Star — Qatari vessel catches fire after Hormuz attack (2026-12-09) https://www.thestar.com.my/business/business-news/2026/12/09/qatari-vessel-catches-fire-after-hormuz-attack
-- Insurance Journal — Rising attacks outside Strait of Hormuz pressure Gulf oil and gas (2026-12-09) https://www.insurancejournal.com/news/international/2026/12/09/895103.htm
-- Al Jazeera — Qatar condemns Iran's attacks on gas carrier Umm Slal (2026-12-08) https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm
+- gCaptain — Six tankers attacked in four days near Hormuz (2026-12-07) https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/
+- Maritime Executive — Q-Max LNG carrier burns in Strait of Hormuz (2026-12-07) https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz
+- Al Jazeera — Five oil tankers catch fire in Strait of Hormuz, Iran says (2026-12-05) https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says

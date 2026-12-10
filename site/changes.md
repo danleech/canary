@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-09T23:42Z · next run ~05:40 UK · stale after 2026-12-10T13:42Z (36h for daily-tier signals)
+as_of 2026-12-10T05:46Z · next run ~11:40 UK · stale after 2026-12-10T19:46Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -11,4 +11,3 @@ Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judge
 - 2026-12-05T05:51Z Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage found in the 48 hours to 5 Dec
 - 2026-12-05T05:51Z US recession risk [us-recession]: NORMAL→WATCH — US payrolls fell 6,000 in November, below an 80,000 forecast; the Sahm indicator stays low
 - 2026-12-04T23:43Z Crypto stress [crypto]: WATCH→ALERT — Bitcoin fell below $46,000 on 4 Dec, 47% under its 52-week high, past the 45% Alert line
-- 2026-12-02T23:42Z Bond market volatility [bond-volatility]: WATCH→NORMAL — Treasury volatility index MOVE at 89 on 2 Dec, below the 100 line; US 10-year yield 5.08%

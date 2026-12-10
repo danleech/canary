@@ -1,5 +1,58 @@
 [
  {
+  "t": "2026-12-10T05:46:22Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [
+   "sources: aljazeera.com supplies 6 of 39 news citations (15%); diversify next run (errors above 20%)",
+   "sources: maritime-executive.com supplies 4 of 39 news citations (10%); diversify next run (errors above 20%)"
+  ],
+  "note": "Full sweep. Crypto, funding-stress and exploited-vulns sit just inside their lower bands but stay at the previous status under the hysteresis margin.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 20,
+   "published": 2,
+   "judged": 19
+  },
+  "held": 0,
+  "sources": {
+   "citations": 74,
+   "news_citations": 39,
+   "outlets": 36,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     6
+    ],
+    [
+     "maritime-executive.com",
+     4
+    ],
+    [
+     "cnbc.com",
+     3
+    ],
+    [
+     "gcaptain.com",
+     3
+    ],
+    [
+     "cov.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "cyber"
+   ]
+  }
+ },
+ {
   "t": "2026-12-09T23:42:02Z",
   "applied": 41,
   "changed": [
@@ -9127,12 +9180,5 @@
   "changed": [],
   "warnings": [],
   "note": "Quiet weekend run 6h after the last; markets closed. Several qualitative signals with no new developments keep sources from the prior run."
- },
- {
-  "t": "2026-10-31T23:53:42Z",
-  "applied": 35,
-  "changed": [],
-  "warnings": [],
-  "note": "Weekend run ~6h after the previous one: markets closed, few new developments. Several qualitative signals carried forward with prior sources as searches returned nothing newer. uk-weather raised to amber on a widespread yellow fog warning."
  }
 ]
