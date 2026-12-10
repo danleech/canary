@@ -1,16 +1,16 @@
-# Korean peninsula — NORMAL (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-10T17:57Z · text written 2026-12-10T05:46Z · at this level since 2026-11-19T05:51Z · stale after 2026-12-11T07:57Z
+# Korean peninsula — WATCH (worsening)
+id korea · Geopolitics · horizon acute · checked 2026-12-10T23:46Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-11T13:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
-Value: No launch since 14 Oct
-Rated on: No missile launch in two weeks; no test or clash = Normal
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: SRBM launches 9 and 10 Dec
+Rated on: Ballistic missile launches 9-10 Dec = Watch; no nuclear test or Japan overflight
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No North Korean missile launch found since cruise missiles on 14 Oct; no test or border clash as of 10 Dec
+North Korea fired short-range ballistic missiles on 9 and 10 Dec, its first launches since mid-October
 
-Why it's at this level: North Korea's most recent launches were two submarine-launched cruise missiles on 14 Oct, after a tactical ballistic missile on 12 Oct (Arms Control Association, November issue). Searches on 10 Dec found no missile launch in the past two weeks, no nuclear test and no border clash, so Normal holds.
+Why it's at this level: South Korea's Joint Chiefs of Staff said North Korea fired several short-range ballistic missiles from the Pyongyang area on 9 Dec that flew more than 800 km into the sea, apparently an extended-range KN-23, and fired more short-range missiles on 10 Dec (Defense Post, 10 Dec). Japan called the launches unacceptable; no overflight of Japan, nuclear test or border clash was reported. Ballistic launches meet the Watch line.
 
-What this means for you: The Korean peninsula is quiet by recent standards. Travellers should check FCDO travel advice for South Korea.
+What this means for you: Travellers to South Korea and Japan can check FCDO travel advice; launches like these have not disrupted normal travel.
 
 Why it matters: North Korea is a nuclear state with ICBMs; tension here involves the US, China, Japan and Russia simultaneously.
 What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exercises, border incidents.
@@ -18,4 +18,5 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- Arms Control Association — North Korea and South Korea launch missiles amid tensions (2026-11-01) https://www.armscontrol.org/act/2026-11/news/north-korea-and-south-korea-launch-missiles-amid-tensions
+- The Defense Post — North Korea fires missiles for second straight day (2026-12-10) https://thedefensepost.com/2026/12/10/north-korea-missiles-second-day/
+- AeroTime — North Korea fires ballistic missiles two days in a row (2026-12-10) https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026

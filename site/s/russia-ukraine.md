@@ -1,17 +1,17 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-10T17:57Z · text written 2026-12-10T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T07:57Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-10T23:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T13:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: Strike on Chernihiv mall 9 Dec; 33 hurt
-Rated on: Mass-casualty strikes on cities and energy grid = Alert
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Chernihiv mall hit 9 Dec; 37 hurt
+Rated on: Mass-casualty strikes on cities continuing (Chernihiv, Taganrog 9-10 Dec) = Alert
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Russian drone hit a Chernihiv shopping centre on 9 Dec; strikes on Kyiv region and Zaporizhzhia killed four
+Russian strikes killed five and injured 60 across Ukraine in the day to 10 Dec; Ukrainian drones hit Taganrog
 
-Why it's at this level: A Russian drone struck a shopping centre in Chernihiv on 9 Dec, killing a woman; local authorities said 33 people were injured in evening attacks on the city (Kyiv Post, 10 Dec). Overnight strikes into 9 Dec on the Kyiv region and Zaporizhzhia killed four and wounded 41 (Euronews). More than 1,300 Kyiv buildings were without heat on 9 Dec after strikes on energy. Sustained mass strikes with civilian casualties keep the Alert.
+Why it's at this level: Ukrainian regional authorities said Russian attacks killed five people and injured at least 60 in the 24 hours to 10 Dec, including 37 injured in a drone attack on Chernihiv's shopping centre; Russia launched 105 drones overnight and hit infrastructure in Ternopil (Kyiv Independent, 10 Dec). Rostov's governor said a Ukrainian strike on Taganrog on 10 Dec killed nine and injured 78 (Meduza). At his 10 Dec news conference Putin gave no timeline to end the war (Euronews). Sustained mass strikes keep the Alert.
 
-What this means for you: Large-scale strikes continue across Ukraine, including on energy infrastructure. FCDO advises against all travel to Ukraine.
+What this means for you: For travel, follow FCDO advice, which warns against all travel to Ukraine and to Russia.
 
 Why it matters: Europe's largest war since 1945 shapes European security, energy, food exports and defence budgets.
 What moves it: Front-line offensives, strike campaigns on energy, Western aid, negotiations, nuclear plant safety.
@@ -19,5 +19,6 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Kyiv Post — Russian drone strike on Chernihiv mall kills woman (2026-12-10) https://www.kyivpost.com/post/92540
-- Euronews — Four killed as Russia hammers two Ukrainian regions in massive overnight strikes (2026-12-09) https://euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes
+- Kyiv Independent — Russian attacks kill 5, injure 60 across Ukraine over past day (2026-12-10) https://kyivindependent.com/russian-attacks-kill-5-injure-60-across-ukraine-over-past-day-with-strikes-reaching-western-ukraine/
+- Meduza — Ukraine launches its largest attack on Taganrog; Russia hits Chernihiv mall (2026-12-10) https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv
+- Euronews — Putin gives no timeline to end war on Ukraine (2026-12-10) https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference
