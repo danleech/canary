@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-10T11:44Z · text written 2026-12-10T05:46Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-11T01:44Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-10T17:57Z · text written 2026-12-10T05:46Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-11T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: US jobless-benefit systems hit in 17 states

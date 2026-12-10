@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-10T11:44Z · next run ~17:40 UK · stale after 2026-12-11T01:44Z (36h for daily-tier signals)
+as_of 2026-12-10T17:57Z · next run ~23:40 UK · stale after 2026-12-11T07:57Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-10T17:57Z Dollar funding stress [funding-stress]: WATCH→NORMAL — SOFR 1bp above the Fed's IORB on 9 Dec, with a five-day peak of 3bp; Fed repo use near zero
 - 2026-12-09T23:42Z Exploited vulnerabilities [exploited-vulns]: NORMAL→WATCH — CISA added 11 known-exploited flaws in the seven days to 9 Dec, reaching the Watch line; six were added on 9 Dec
 - 2026-12-07T05:47Z Internet & cloud outages [outages]: NORMAL→WATCH — Standard Chartered digital banking disrupted for over 24 hours in Hong Kong, Singapore, India and Nigeria from 5 Dec
 - 2026-12-07T05:47Z Earthquakes & tsunami [earthquakes]: WATCH→NORMAL — No M7+ quake in the seven days to 7 Dec; largest M6.8 near Nueva Palestina, Mexico, on 30 Nov, PAGER green

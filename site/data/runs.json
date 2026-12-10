@@ -1,5 +1,62 @@
 [
  {
+  "t": "2026-12-10T17:57:24Z",
+  "applied": 89,
+  "changed": [
+   "funding-stress"
+  ],
+  "warnings": [],
+  "note": "Research split across five domain helpers. GDACS fetch timed out this run. UKHSA's 10 Dec flu report and Drewry's 10 Dec index were not yet found; 3 Dec figures kept.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 26,
+   "published": 11,
+   "judged": 52
+  },
+  "held": 38,
+  "sources": {
+   "citations": 93,
+   "news_citations": 68,
+   "outlets": 72,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     3
+    ],
+    [
+     "scmp.com",
+     3
+    ],
+    [
+     "tradingeconomics.com",
+     3
+    ],
+    [
+     "africanews.com",
+     2
+    ],
+    [
+     "itv.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 62,
+   "predicted_active": 0,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "gilts",
+    "mpox",
+    "semiconductors",
+    "sovereign-debt",
+    "uk-disruption",
+    "uk-supply-margins"
+   ]
+  }
+ },
+ {
   "t": "2026-12-10T11:44:57Z",
   "applied": 41,
   "changed": [],
@@ -9198,16 +9255,5 @@
   "changed": [],
   "warnings": [],
   "note": "Situations seeded from existing signal assessments when the situations layer was introduced; no signals re-assessed."
- },
- {
-  "t": "2026-11-01T11:52:42Z",
-  "applied": 72,
-  "changed": [
-   "other-cyclones",
-   "co2",
-   "uk-weather"
-  ],
-  "warnings": [],
-  "note": "Weekend run: market metrics unchanged since 30 Oct closes. other-cyclones jumps green→red on a GDACS red alert (hard trigger). Some quiet signals carry forward sources from earlier runs where no newer report was found; GDACS report page could not be opened directly, data from the GDACS feed."
  }
 ]

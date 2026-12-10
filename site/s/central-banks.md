@@ -1,17 +1,17 @@
 # Central bank stress — WATCH (stable)
-id central-banks · Economy · horizon acute · checked 2026-12-09T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T05:49Z
+id central-banks · Economy · horizon acute · checked 2026-12-10T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T05:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/central-banks
 
-Value: Fed hike expected 9 Dec; yen near 161/$
-Rated on: Stagflationary dilemma (hikes as payrolls fall) = Watch; no emergency move
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: Fed hikes 25bp on 9 Dec; yen ~161.6/$
+Rated on: Open political pressure on a major central bank and a stagflationary dilemma (Fed hike amid job losses): Watch
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Fed expected to raise rates to 4.00-4.25% on 9 Dec despite November job losses; yen near 161 per dollar
+Fed raised rates by a quarter point on 9 Dec despite November job losses and open pressure from President Trump
 
-Why it's at this level: All 93 economists in a Reuters poll expect the Federal Reserve to raise its target range by a quarter point to 4.00-4.25% on 9 Dec, and 52 expect at least one more hike, even as November payrolls fell 6,000 (Latin Times, 7 Dec): a stagflationary dilemma. The yen traded near 161 per dollar on 9 Dec (FRED data via Canary metrics). The BoJ meets on 18 Dec and the BoE on 17 Dec. No emergency move or actual FX intervention was found as of 9 Dec.
+Why it's at this level: The Federal Reserve raised rates by 25bp on 9 Dec, its second hike in three meetings, taking the target range to 4.00-4.25% as previewed (KPMG, 7 Dec); markets read Chair Warsh's remarks as less hawkish than expected (Trading Economics, 10 Dec). President Trump posted that rates are far too high and blamed the Fed (ADN, 6 Dec): open political pressure, alongside a stagflationary mix of job losses and inflation near 3.7%. The yen was near 161.6 per dollar on 10 Dec (Canary metrics). The BoE decides on 17 Dec and the BoJ on 18 Dec; no emergency move or FX intervention was found.
 
-What this means for you: Higher policy rates tend to feed through to mortgage, loan and savings rates over the following months. Borrowers on variable rates are most exposed.
+What this means for you: Higher US policy rates tend to feed through to borrowing costs and a firmer dollar, which weighs on economies with dollar debts.
 
 Why it matters: Central banks are the shock absorbers; when they are boxed in or their independence is challenged, markets lose their backstop.
 What moves it: Inflation vs growth trade-off, political pressure, currency moves, financial stability.
@@ -19,4 +19,6 @@ What moves it: Inflation vs growth trade-off, political pressure, currency moves
 Rubric — Alert: Emergency inter-meeting moves, attempt to remove a central-bank head, or coordinated intervention. | Watch: Stagflationary dilemma, open political pressure on a major central bank, or FX intervention by a G7 bank. | Normal: Fed, ECB and BoJ acting orderly and on schedule; independence unquestioned.
 
 Sources:
-- Latin Times — All 93 economists in Reuters poll see a Fed rate hike Wednesday (2026-12-07) https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361
+- KPMG — December 2026 Fed primer (2026-12-07) https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html
+- Trading Economics — UK gilt yields ease as markets weigh Fed outlook (2026-12-10) https://tradingeconomics.com/united-kingdom/government-bond-yield/news/601531
+- Anchorage Daily News (AP) — Trump lashes out at Federal Reserve over interest rate hike expected this week (2026-12-06) https://www.adn.com/nation-world/2026/12/06/trump-lashes-out-at-federal-reserve-over-interest-rate-hike-expected-this-week/

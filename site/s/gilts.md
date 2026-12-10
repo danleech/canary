@@ -1,17 +1,17 @@
-# Gilt market — WATCH (stable)
-id gilts · UK Watch · horizon acute · checked 2026-12-10T11:44Z · text written 2026-12-10T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T01:44Z
+# Gilt market — WATCH (improving)
+id gilts · UK Watch · horizon acute · checked 2026-12-10T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
-Value: 10y 5.13%, 30y 5.57% (9 Dec)
-Rated on: 30y gilt 5.57% near multi-decade highs = Watch; 10y 1m move 7bp < 40bp
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: 30y 5.56%, 10y ~5.10% (10 Dec)
+Rated on: 30y gilt at multi-decade highs (5.56%): Watch; 10y 1-month move ~-10bp < 40bp; auction orderly (3.31x)
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-30-year gilt 5.57% on 9 Dec, near multi-decade highs; 10-year 5.13%, 7bp lower on the month
+30-year gilt 5.56% on 10 Dec, near multi-decade highs; 10-year yield eases to a four-week low near 5.10%
 
-Why it's at this level: The 30-year gilt yield was 5.57% on 9 Dec, about 9bp lower on the month but 36bp higher than a year earlier and near multi-decade highs, which keeps Watch (Trading Economics). The 10-year yield was 5.13%, about 7bp lower over the month, well inside the 40bp line. No weak DMO auction or Bank of England intervention was found as of 10 Dec, ahead of the BoE decision on 17 Dec.
+Why it's at this level: The 30-year gilt yield was 5.56% on 10 Dec, about 8bp lower on the month but 35bp higher than a year earlier and near multi-decade highs, which keeps Watch (Trading Economics). The 10-year yield fell to about 5.10%, a four-week low and roughly 10bp lower over four weeks, well inside the 40bp line. The DMO's 8 Dec sale of £4bn of the 2036 gilt was covered 3.31 times with a 0.3bp tail (DMO). No Bank of England intervention was found ahead of its 17 Dec decision.
 
-What this means for you: UK government borrowing costs remain high, which keeps mortgage and loan rates elevated. Conditions are steady rather than disorderly.
+What this means for you: Gilt yields feed into fixed mortgage pricing and annuity rates. Yields easing over the past month has not yet changed the multi-decade high level of long-term borrowing costs.
 
 Why it matters: Gilt yields set UK mortgage rates and the government's borrowing costs; the 2022 LDI crisis showed how fast it can break.
 What moves it: Fiscal credibility, BoE policy, inflation, global bond moves, pension-fund flows.
@@ -19,4 +19,5 @@ What moves it: Fiscal credibility, BoE policy, inflation, global bond moves, pen
 Rubric — Alert: BoE intervention, or 10y moved > 75bp in a month. | Watch: 30y gilt at multi-decade highs, or 10y moved 40–75bp in a month, or a weak auction. | Normal: 10y gilt moved < 40bp in a month and auctions orderly.
 
 Sources:
-- Trading Economics — UK 30-year gilt yield (2026-12-09) https://tradingeconomics.com/united-kingdom/30-year-bond-yield
+- Trading Economics — UK 30-year gilt yield (2026-12-10) https://tradingeconomics.com/united-kingdom/30-year-bond-yield
+- UK Debt Management Office — Auction result: 4 7/8% Treasury Gilt 2036 (2026-12-08) https://www.dmo.gov.uk/media/1ienzahy/081226conventional.pdf
