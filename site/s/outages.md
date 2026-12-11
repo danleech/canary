@@ -1,5 +1,5 @@
 # Internet & cloud outages — WATCH (stable)
-id outages · Technology & Cyber · horizon acute · checked 2026-12-11T17:50Z · text written 2026-12-11T05:51Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-12T07:50Z
+id outages · Technology & Cyber · horizon acute · checked 2026-12-11T23:42Z · text written 2026-12-11T05:51Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-12T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
 Value: US state benefit portals offline 9-10 Dec
