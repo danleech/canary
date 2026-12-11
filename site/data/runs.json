@@ -1,5 +1,63 @@
 [
  {
+  "t": "2026-12-11T17:50:11Z",
+  "applied": 89,
+  "changed": [
+   "nhs-pressure"
+  ],
+  "warnings": [],
+  "note": "",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 26,
+   "published": 12,
+   "judged": 51
+  },
+  "held": 39,
+  "sources": {
+   "citations": 91,
+   "news_citations": 68,
+   "outlets": 70,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     4
+    ],
+    [
+     "spglobal.com",
+     3
+    ],
+    [
+     "12actu.com",
+     2
+    ],
+    [
+     "africanews.com",
+     2
+    ],
+    [
+     "fortune.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 61,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [
+    "nhs-pressure"
+   ],
+   "quiet_but_trend_changed": [
+    "coral-bleaching",
+    "critical-minerals",
+    "famine",
+    "political-instability",
+    "uk-supply-margins"
+   ]
+  }
+ },
+ {
   "t": "2026-12-11T11:41:32Z",
   "applied": 41,
   "changed": [],
@@ -9367,48 +9425,6 @@
     [
      "pbs.org",
      3
-    ]
-   ]
-  }
- },
- {
-  "t": "2026-11-02T11:58:59Z",
-  "applied": 78,
-  "changed": [
-   "other-cyclones"
-  ],
-  "warnings": [],
-  "note": "Web fetches failed for many pages this run; several quiet signals keep sources verified in the previous run (05:52Z). Sahel and Myanmar sources replaced to drop avoid-list domains. Cyclone status follows the GDACS red alert.",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 25,
-   "published": 10,
-   "judged": 43
-  },
-  "sources": {
-   "citations": 150,
-   "news_citations": 104,
-   "outlets": 76,
-   "top_news_outlets": [
-    [
-     "aljazeera.com",
-     10
-    ],
-    [
-     "aninews.in",
-     8
-    ],
-    [
-     "clickondetroit.com",
-     6
-    ],
-    [
-     "tradingeconomics.com",
-     5
-    ],
-    [
-     "rte.ie",
-     4
     ]
    ]
   }

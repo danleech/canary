@@ -1,16 +1,16 @@
 # Forced displacement — NORMAL (stable)
-id displacement · Humanitarian · horizon acute · checked 2026-12-10T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T05:57Z
+id displacement · Humanitarian · horizon acute · checked 2026-12-11T17:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-13T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/displacement
 
 Value: No UN-confirmed event over 500k/month
-Rated on: Normal: no new event displacing more than 500,000 people in a month found
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Rated on: Normal: no new event displacing more than 500,000 people in a month (Watch line) confirmed as of 11 Dec
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-Papua riots led to 3,600+ evacuations and fighting hit Somalia's Baidoa; no 500,000-a-month displacement event found
+Fighting in South Kivu and Somalia's Baidoa displaces tens of thousands; no 500,000-a-month displacement event found
 
-Why it's at this level: Indonesia's military evacuated more than 3,600 people from a riot-hit city in Papua, it said on 8 Dec (South China Morning Post). Fighting on 6-7 Dec hit Somalia's Baidoa, which already hosts hundreds of thousands of displaced people (Defense Post, 8 Dec). Clashes near Uvira in eastern DR Congo continue to push people towards Burundi. Searches to 10 Dec found no UN-confirmed new event displacing more than 500,000 people within a month, so Normal holds.
+Why it's at this level: Renewed clashes in South Kivu around Luvungi, Sange and Uvira have displaced tens of thousands of people, Africanews reported on 8 Dec. Fighting for Somalia's Baidoa on 6-7 Dec hit a city sheltering hundreds of thousands of displaced people. Searches to 11 Dec found no UN-confirmed new event displacing more than 500,000 people within a month, so Normal holds.
 
-What this means for you: Displacement remains concentrated in eastern DR Congo, Sudan, Somalia and Indonesia's Papua. For figures, see UNHCR, IOM and IDMC updates.
+What this means for you: Displacement is concentrated in eastern DR Congo, Sudan's Kordofan and southern Somalia, where host communities and camps are under strain. No new mass movement on the Watch scale has been confirmed.
 
 Why it matters: Over 120 million people are forcibly displaced; new mass displacement drives regional instability and migration politics.
 What moves it: Conflict, disasters, persecution, economic collapse.
@@ -18,5 +18,4 @@ What moves it: Conflict, disasters, persecution, economic collapse.
 Rubric — Alert: A new event displacing > 1 million in a month. | Watch: A new event displacing > 500,000 people in a month. | Normal: No new mass displacement events this month.
 
 Sources:
-- South China Morning Post — Indonesia evacuates more than 3,600 from riot-hit Papua city, military says (2026-12-08) https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says
-- The Defense Post — Rival forces seize most of Somalia's Baidoa (2026-12-08) https://thedefensepost.com/2026/12/08/rival-forces-seize-somalia-baidoa/
+- Africanews - Renewed clashes in DR Congo's South Kivu province threaten civilians (2026-12-08) https://www.africanews.com/2026/12/08/renewed-clashes-in-dr-congos-south-kivu-province-threaten-civilians/

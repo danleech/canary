@@ -1,16 +1,16 @@
-# Political instability — NORMAL (worsening)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-10T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T05:57Z
+# Political instability — NORMAL (stable)
+id political-instability · Geopolitics · horizon acute · checked 2026-12-11T17:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-13T05:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
-Value: France censure motions debated 11 Dec
-Rated on: Normal: no G20 government collapse, contested election or coup in the past month (France vote pending 11 Dec)
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: Lecornu survives two censure votes (11 Dec)
+Rated on: Normal: no G20 government collapse, contested election or coup in the past month; French censure motions failed 11 Dec
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-French PM Lecornu used Article 49.3 on the social security budget; left-wing censure motions are due on 11 Dec
+French PM Lecornu survived two censure motions on 11 Dec, then used Article 49.3 again on the social security budget
 
-Why it's at this level: Prime Minister Sébastien Lecornu invoked Article 49.3 on 8 Dec to pass the 2027 social security budget, and left-wing deputies led by La France insoumise filed censure motions to be debated on 11 Dec; 289 votes are needed to bring the government down (LCP, 8 Dec). Further 49.3 uses and motions are expected on the budget. No G20 government collapse, contested election or coup was found to 10 Dec, so Normal holds, trending up.
+Why it's at this level: Two censure motions over the 2027 social security budget failed in France's National Assembly on 11 Dec, winning 125 and 172 votes against the 288 needed (12actu; Boursorama). Lecornu then used Article 49.3 again on the budget's revenue side, so further motions are possible before final adoption, targeted for 18-19 Dec. No G20 government collapse, contested election or coup was found as of 11 Dec, so Normal holds.
 
-What this means for you: No direct action is needed. A fall of the French government would delay its 2027 budget and could affect public services and policy timetables in France.
+What this means for you: Budget wrangling in France mainly affects public spending plans and French bond markets. Travellers to France can check FCDO travel advice for any protest-related disruption.
 
 Why it matters: Coups, contested elections and constitutional crises in large economies unsettle markets, alliances and policy.
 What moves it: Elections, government collapses, coups, emergency rule, mass protest movements.
@@ -18,4 +18,6 @@ What moves it: Elections, government collapses, coups, emergency rule, mass prot
 Rubric — Alert: Coup or constitutional crisis in a G20 country, or deadly unrest threatening a G20 government. | Watch: Government collapse or contested election in a G20 country, or a coup anywhere. | Normal: No G20 government collapse, contested election or coup in the past month.
 
 Sources:
-- LCP — Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale (2026-12-08) https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite
+- 12actu — Budget de la Sécu : Lecornu survit à deux motions de censure (2026-12-11) https://www.12actu.com/2026/12/11/budget-de-la-secu-lecornu-survit-a-deux-motions-de-censure-mais-le-texte-nest-pas-encore-adopte
+- Boursorama (Reuters) — Echec des motions de censure contre le gouvernement Lecornu (2026-12-11) https://www.boursorama.com/impots/actualites/echec-des-motions-de-censure-contre-le-gouvernement-lecornu-696fe1f28401ef3466d076653bd72053
+- LCP — Motions de censure sur le budget de la Sécu : date d'examen, conditions pour renverser le gouvernement (2026-12-09) https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le
