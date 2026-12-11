@@ -1,16 +1,16 @@
 # FTSE 100 — NORMAL (stable)
-id ftse · Markets · horizon acute · checked 2026-12-10T23:46Z · text written 2026-12-10T05:46Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-11T13:46Z
+id ftse · Markets · horizon acute · checked 2026-12-11T05:51Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-11T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ftse
 
 Value: 10,877, -0.9% from high
-Rated on: FTSE drawdown 0.92% below the 5% Watch line
+Rated on: Drawdown 0.9% < 5%; worst day -0.9% > -2.5%
 Basis: measured — Set by a fixed rule applied to open data (FTSE drawdown % = 0.92). Anyone can reproduce it from the public metrics file.
 
-FTSE 100 closed at a 52-week high near 10,978 on 9 Dec; no daily fall near the 2.5% line
+FTSE 100 near 10,877 on 10 Dec, 0.9% below its 52-week high; no daily fall near the 2.5% line
 
-Why it's at this level: The FTSE 100 closed near 10,978 on 9 Dec, at its 52-week high, 0.5% higher on the week and 1.3% higher on the month (Yahoo Finance). Its worst day in the past five sessions was a 0.2% fall, far inside the 2.5% line, so Normal holds.
+Why it's at this level: The FTSE 100 closed near 10,877 on 10 Dec, 0.9% below its 52-week high of 10,978 and 0.9% lower on the week (Yahoo Finance). Its worst day in the past five sessions was a 0.9% fall on 10 Dec, as Wall Street sold off, well inside the 2.5% line, so Normal holds.
 
-What this means for you: UK large-company shares are steady. Pension funds with UK equity exposure are not under unusual market stress.
+What this means for you: UK-listed shares have held up better than US markets this month. Large overnight falls on Wall Street can still feed through to UK pension and fund values.
 
 Why it matters: The UK's main index — a gauge of UK-listed multinationals, pensions and sterling-area sentiment.
 What moves it: Commodity prices, sterling, global risk appetite, UK policy and banking sector news.
@@ -18,4 +18,4 @@ What moves it: Commodity prices, sterling, global risk appetite, UK policy and b
 Rubric — Alert: Drawdown > 12%, or a single-day fall > 4%. | Watch: Drawdown 5–12%, or a single-day fall > 2.5% this week. | Normal: Drawdown from 52-week high < 5% and no single-day fall > 2.5% this week.
 
 Sources:
-- Yahoo Finance — FTSE 100 (^FTSE) (2026-12-10) https://finance.yahoo.com/quote/%5EFTSE
+- Yahoo Finance — FTSE 100 (2026-12-11) https://finance.yahoo.com/quote/%5EFTSE

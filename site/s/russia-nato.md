@@ -1,17 +1,17 @@
-# Russia–NATO — WATCH (stable)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-10T23:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T13:46Z
+# Russia–NATO — WATCH (improving)
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-11T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Polish jets scrambled 9 Dec; no Article 4
-Rated on: Airspace violations (Poland 21 Nov) and threats = Watch; no Article 4
+Value: Drone entered Latvia 27 Nov; no Article 4
+Rated on: Drone and missile violations of NATO airspace 20–27 Nov = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Poland scrambled jets during Russian strikes on 9 Dec, no violation confirmed; Putin vows Kaliningrad build-up
+Drone briefly entered Latvia 27 Nov after missiles and a drone fell in Poland 20 Nov; no Article 4
 
-Why it's at this level: Poland scrambled fighter jets during Russian strikes on western Ukraine on 9 Dec and said no border violation was confirmed; Russian missiles and a drone fell in Poland on 21 Nov (Newsweek via Yahoo, 9 Dec). At his 10 Dec news conference Putin pledged to strengthen forces in Kaliningrad (Euronews). Recent incursions keep Watch; no Article 4 request or direct clash was found as of 10 Dec.
+Why it's at this level: Latvia's armed forces said a drone briefly crossed into its airspace on 27 Nov as NATO jets scrambled over Latvia and Estonia (Yahoo News). Polish PM Tusk called the crash of two missiles and a drone in Poland on 20 Nov an intentional provocation (Al Jazeera). No newer confirmed violation, Article 4 request or direct clash was found as of 11 Dec; if none follows, the two-week Normal line is close.
 
-What this means for you: No change to everyday life in NATO countries; follow national government and FCDO advice if travelling near Russia's borders.
+What this means for you: Air travel in the region is running normally. People in border areas of Poland and the Baltic states should follow national civil-defence alerts.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Newsweek via Yahoo — NATO fighter jets scrambled as Russia launches fresh Ukraine attack (2026-12-09) https://www.yahoo.com/news/world/articles/nato-fighter-jets-scrambled-russia-111254787.html
-- Euronews — Putin gives no timeline to end war on Ukraine (2026-12-10) https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference
+- Yahoo News — Two NATO states sound drone alert, scramble fighter jets (2026-11-27) https://www.yahoo.com/news/world/articles/two-nato-states-sound-drone-103256802.html
+- Al Jazeera — Poland condemns Russian 'provocation' after airspace violations (2026-11-20) https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations

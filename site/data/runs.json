@@ -1,5 +1,109 @@
 [
  {
+  "t": "2026-12-11T05:51:16Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [
+   "sources: aljazeera.com supplies 7 of 44 news citations (16%); diversify next run (errors above 20%)"
+  ],
+  "note": "",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 20,
+   "published": 2,
+   "judged": 19
+  },
+  "held": 0,
+  "sources": {
+   "citations": 76,
+   "news_citations": 44,
+   "outlets": 35,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     7
+    ],
+    [
+     "justsecurity.org",
+     3
+    ],
+    [
+     "seatrade-maritime.com",
+     3
+    ],
+    [
+     "thestandard.com.hk",
+     3
+    ],
+    [
+     "fool.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": []
+  }
+ },
+ {
+  "t": "2026-12-11T05:51:12Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [
+   "sources: aljazeera.com supplies 7 of 44 news citations (16%); diversify next run (errors above 20%)"
+  ],
+  "note": "",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 20,
+   "published": 2,
+   "judged": 19
+  },
+  "held": 0,
+  "sources": {
+   "citations": 76,
+   "news_citations": 44,
+   "outlets": 35,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     7
+    ],
+    [
+     "justsecurity.org",
+     3
+    ],
+    [
+     "seatrade-maritime.com",
+     3
+    ],
+    [
+     "thestandard.com.hk",
+     3
+    ],
+    [
+     "fool.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "cyber",
+    "middle-east",
+    "russia-nato"
+   ]
+  }
+ },
+ {
   "t": "2026-12-10T23:46:50Z",
   "applied": 41,
   "changed": [
@@ -9286,21 +9390,5 @@
   ],
   "warnings": [],
   "note": "Murasu lowered red→amber after GDACS cut its alert to green. Gold raised to amber by metric floor. Crypto kept amber above a green floor on exchange stress. Some outlets (Morning Star, WSJ) unreachable this run."
- },
- {
-  "t": "2026-11-01T23:50:31Z",
-  "applied": 41,
-  "changed": [
-   "crypto"
-  ],
-  "warnings": [],
-  "note": "Quiet Sunday night run six hours after the last; markets closed. Several unchanged qualitative signals keep sources first cited in the 17:51Z run where no newer report was found."
- },
- {
-  "t": "2026-11-01T17:51:27Z",
-  "applied": 52,
-  "changed": [],
-  "warnings": [],
-  "note": "17 signals rated for the first time this run. Gilts value carried from the 30 Oct close (no trading since). IAEA and Crisis Group pages could not be fetched; nuclear-plants uses the latest confirmed ZNPP reporting (ANS, Sep)."
  }
 ]

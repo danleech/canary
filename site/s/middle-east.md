@@ -1,17 +1,17 @@
-# Israel, Gaza & region — ALERT (worsening)
-id middle-east · Armed Conflict · horizon acute · checked 2026-12-10T23:46Z · text written 2026-12-10T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T13:46Z
+# Israel, Gaza & region — ALERT (stable)
+id middle-east · Armed Conflict · horizon acute · checked 2026-12-11T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-11T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/middle-east
 
 Value: Houthi strike on Riyadh hurt 13 (9 Dec)
-Rated on: Major cross-border strikes (Houthis on Riyadh, Saudi-led strikes in Yemen) = Alert
+Rated on: Major cross-border strikes (Houthi–Saudi exchanges) = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-A Houthi projectile hit Riyadh's Kingdom Tower on 9 Dec, injuring 13; Saudi-led strikes in Yemen killed at least 13
+Houthi strike on Riyadh tower hurt 13 on 9 Dec; Saudi-led raids in Yemen go on; Eisenkot replaces Netanyahu
 
-Why it's at this level: A projectile hit Riyadh's Kingdom Tower early on 9 Dec, wounding at least 13 people, Saudi civil defence said; it was the second skyscraper hit in the capital in under a week (AP, 9 Dec). The Houthis said strikes they blamed on Saudi Arabia killed at least 13 people on 8 Dec (AP); AFP reported nine killed on 7 Dec (Al-Monitor). In Lebanon, Hezbollah supporters' protests entered a ninth day on 9 Dec. Repeated Saudi-Houthi cross-border strikes keep the Alert.
+Why it's at this level: A Houthi attack on Riyadh's Kingdom Tower injured 13 people on 9 Dec; a drone hit a gas plant in Khamis Mushait on 8 Dec, injuring four workers, Saudi Arabia's energy ministry said (Al Jazeera). The Houthi-run health ministry said raids on Sanaa on 9 Dec killed or wounded 59. In Israel, Gadi Eisenkot replaced Benjamin Netanyahu as prime minister on 10 Dec (The Standard). Repeated Saudi-Houthi cross-border strikes keep the Alert.
 
-What this means for you: Cross-border strikes between Saudi Arabia and Yemen's Houthis are hitting cities. Travellers should follow FCDO travel advice for Saudi Arabia, Yemen and Lebanon.
+What this means for you: Follow FCDO travel advice for Saudi Arabia, Yemen, Israel and Lebanon, which is being updated as the situation changes.
 
 Why it matters: Conflict involving Israel, Gaza, Lebanon, Syria and Yemen threatens civilians, shipping and wider escalation. Direct hostilities with Iran are tracked under Gulf / US–Iran war.
 What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian access, US posture.
@@ -19,6 +19,6 @@ What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian
 Rubric — Alert: Multi-front escalation, major cross-border strikes between Israel and its neighbours, or mass-casualty events. | Watch: Ongoing hostilities on one front, or a ceasefire repeatedly violated. | Normal: Ceasefires holding across fronts (Gaza, Lebanon, Syria, Yemen).
 
 Sources:
-- AP via KPRC — Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news (2026-12-09) https://www.click2houston.com/news/world/2026/12/09/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/
-- Al-Monitor (AFP) — Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit (2026-12-07) https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit
-- Al Jazeera — Houthi drone strikes iconic Riyadh tower (2026-12-06) https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower
+- Al Jazeera — Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike (2026-12-09) https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike
+- Nation Thailand — Brent rises 1% on 8 Dec after drone hits Saudi gas facility (2026-12-09) https://www.nationthailand.com/news/world/40074425
+- The Standard (HK) — Morning recap, 11 Dec 2026 (2026-12-11) https://www.thestandard.com.hk/news/article/351072/Morning-Recap-December-11-2026
