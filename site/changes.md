@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-12T05:49Z · next run ~11:40 UK · stale after 2026-12-12T19:49Z (36h for daily-tier signals)
+as_of 2026-12-12T11:41Z · next run ~17:40 UK · stale after 2026-12-13T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -11,5 +11,3 @@ Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judge
 - 2026-12-07T05:47Z Earthquakes & tsunami [earthquakes]: WATCH→NORMAL — No M7+ quake in the seven days to 7 Dec; largest M6.8 near Nueva Palestina, Mexico, on 30 Nov, PAGER green
 - 2026-12-06T17:51Z Volcanic & aviation ash [volcanic]: NORMAL→WATCH — Kamchatka's Sheveluch sent ash to about 10 km on 4 Dec and its aviation code was raised to red; no airspace closures
 - 2026-12-06T17:51Z Polar sea ice [sea-ice]: WATCH→ALERT — Arctic sea ice at a record low for the date on 5 Dec, 2.04M km² below average; Antarctic 1.56M km² below
-- 2026-12-05T05:51Z Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage found in the 48 hours to 5 Dec
-- 2026-12-05T05:51Z US recession risk [us-recession]: NORMAL→WATCH — US payrolls fell 6,000 in November, below an 80,000 forecast; the Sahm indicator stays low

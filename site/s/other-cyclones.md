@@ -1,9 +1,9 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-12T05:49Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-12T19:49Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-12T11:41Z · text written 2026-12-12T05:49Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-13T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
 Value: 3 cyclones, all GDACS green
-Rated on: No GDACS orange/red cyclone alerts = Normal
+Rated on: GDACS cyclone: 0 red / 0 orange
 Basis: measured — Set by a fixed rule applied to open data (GDACS cyclone: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
 GDACS lists three tropical cyclones on 12 Dec, Bertrand, Seven and Kaani, all green; no orange or red alerts

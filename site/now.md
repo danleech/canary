@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-12T05:49Z · next run ~11:40 UK · stale after 2026-12-12T19:49Z (36h for daily-tier signals)
+as_of 2026-12-12T11:41Z · next run ~17:40 UK · stale after 2026-12-13T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 44/100 (Strained) · 18 Alert · 46 Watch · 25 Normal
-Headline: Brent fell 6% to about $83 on 11 Dec after a US House vote to curb the Iran war, though Hormuz stays impeded. Putin agreed to a holiday truce after a strike on a Zaporizhzhia bus killed 20; Ebola cases top 13,000.
+Headline: Gulf war keeps Hormuz shipping impeded under a US blockade; Russia agreed on 11 Dec to a holiday truce after a deadly Zaporizhzhia strike; DR Congo's Ebola epidemic tops 13,000 confirmed cases.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: IRGC claims two tankers hit mines in Hormuz 11 Dec; Iran to bar ships calling at Israeli ports from 1 Jan; US House backs war-limits resolution 10 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -28,7 +28,7 @@ Headline: Brent fell 6% to about $83 on 11 Dec after a US House vote to curb the
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, india-pakistan, nuclear-risk, other-conflicts, heat, volcanic, drought, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, outages, cables-gnss, semiconductors, ai-governance, exploited-vulns, famine, civil-unrest, aid-funding, uk-rates, gilts, uk-supply-margins
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-12-10; number = % of past weeks less negative): gloomier: tech (84); brighter: conflict (9), energy (0), climate (6), disasters (3); typical: economy, trade, health, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-12-11; number = % of past weeks less negative): gloomier: economy (78), tech (85); brighter: conflict (6), energy (1), trade (22), climate (10), disasters (2); typical: health, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
 Uncertainty: US policy uncertainty 1.6× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) higher than 85% of the past year
 

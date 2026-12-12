@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-12T05:49Z · next run ~11:40 UK · stale after 2026-12-12T19:49Z (36h for daily-tier signals)
+as_of 2026-12-12T11:41Z · next run ~17:40 UK · stale after 2026-12-13T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $47,550, -45% from high | Bitcoin near $47,550 on 12 Dec, 45.1% below its 52-week high, just past the 45% Alert line |
+| crypto | ALERT | stable | measured | BTC $47,697, -45% from high | Bitcoin near $47,550 on 12 Dec, 45.1% below its 52-week high, just past the 45% Alert line |
 | eu-gas | ALERT | improving | measured | €75/MWh | European gas near €75/MWh on 11 Dec, 19% lower on the month but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; mine strikes claimed 11 Dec | IRGC says two tankers hit mines in Hormuz on 11 Dec; Iran to bar ships calling at Israeli ports from 1 Jan |
 | freight | ALERT | worsening | published | WCI $4,358/FEU (10 Dec), +1% w/w | Drewry container index edged up 1% to $4,358 per 40ft on 10 Dec, staying above the $4,000 Alert line |
@@ -86,7 +86,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | other-cyclones | NORMAL | stable | measured | 3 cyclones, all GDACS green | GDACS lists three tropical cyclones on 12 Dec, Bertrand, Seven and Kaani, all green; no orange or red alerts |
 | wildfires | NORMAL | stable | measured | GDACS: no orange/red | No GDACS orange or red wildfire alerts on 12 Dec; 83 green-level fire events listed |
 | floods | NORMAL | stable | measured | GDACS: no orange/red | No GDACS orange or red flood alerts on 12 Dec; no flood events listed |
-| earthquakes | NORMAL | stable | measured | Max M6.1, 1× M6+ (7d) | No M7+ quake in the seven days to 12 Dec; largest M6.1 on the southern East Pacific Rise on 5 Dec, PAGER green |
+| earthquakes | NORMAL | stable | measured | Max M5.9, 0× M6+ (7d) | No M7+ quake in the seven days to 12 Dec; largest M6.1 on the southern East Pacific Rise on 5 Dec, PAGER green |
 | space-weather | NORMAL | stable | measured | G0 S0 R0 | NOAA scales at G0 S0 R0 in the 24 hours to 12 Dec; no geomagnetic storm forecast |
 | cold-storms | NORMAL | stable | judged | No top-tier regional warnings | No top-tier cold or winter-storm warnings across a major region; Met Office expects UK cold to give way to milder air |
 | coral-bleaching | NORMAL (c) | worsening | published | No global bleaching event declared | NOAA has declared no new global bleaching event; Great Barrier Reef authority reports only low bleaching so far |
