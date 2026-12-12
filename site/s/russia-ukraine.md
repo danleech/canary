@@ -1,17 +1,17 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-11T23:42Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T13:42Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-12T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: 36 missiles, 158 drones overnight 11 Dec
-Rated on: Mass combined missile and drone strike (36 missiles, 158 drones) = Alert
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Bus strike 11 Dec; holiday truce agreed
+Rated on: Mass-casualty strikes (Zaporizhzhia bus, 11 Dec) = Alert; holiday truce not yet in force
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Russia fired 36 missiles and 158 drones at Kyiv and 12 regions overnight to 11 Dec; attacks killed 8 over the day
+Russian strike on a Zaporizhzhia bus killed 20 on 11 Dec, officials said; Putin agreed to a holiday ceasefire on 11 Dec
 
-Why it's at this level: Ukraine's air force said Russia launched 36 cruise missiles, ballistic and Zircon missiles and 158 drones overnight to 11 Dec, with 34 missiles and 130 drones intercepted; Kyiv and 12 regions were hit (Kyiv Independent; h.ua). Ukrainian officials said Russian attacks killed at least eight people and injured 67 across the country over the day. At his 10 Dec news conference Putin said taking all of Donetsk is inevitable. Combined mass strikes keep the Alert.
+Why it's at this level: A Russian strike on a bus in Zaporizhzhia on 11 Dec killed 20 people, regional officials said (Al Jazeera; CP24/AP), and Zelenskyy said 16 ballistic missiles hit Kyiv and Dnipro overnight. A car bomb in Kyiv killed a Ukrainian general. Late on 11 Dec Trump said Putin had agreed to a ceasefire over New Year and Orthodox Christmas; dates were not given (ABC News). Mass-casualty strikes keep the Alert until any truce takes hold.
 
-What this means for you: Follow FCDO travel advice, which advises against all travel to Ukraine. Energy and grain markets remain exposed to strikes on infrastructure.
+What this means for you: FCDO advises against all travel to Ukraine; follow its advice if you have family or business there.
 
 Why it matters: Europe's largest war since 1945 shapes European security, energy, food exports and defence budgets.
 What moves it: Front-line offensives, strike campaigns on energy, Western aid, negotiations, nuclear plant safety.
@@ -19,5 +19,6 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Kyiv Independent — Russian attacks kill 8, injure 67 across Ukraine over past day (2026-12-11) https://kyivindependent.com/russian-attacks-kill-8-injure-67-across-ukraine-over-past-day-as-dnipropetrovsk-oblast-among-hardest-hit/
-- h.ua — Russia attacks Kyiv and 12 Ukrainian regions with missiles and drones (2026-12-11) https://en.h.ua/2026/12/11/russia-attacks-kyiv-12-ukrainian-regions-missiles-drones
+- Al Jazeera — Russian strike on bus kills 20 in Ukraine's Zaporizhzhia (2026-12-11) https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia
+- CP24/AP — 20 killed in Russian strike on a bus in southeastern Ukraine (2026-12-11) https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/
+- ABC News — Trump says Putin agreed to holiday ceasefire in Ukraine (2026-12-11) https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291

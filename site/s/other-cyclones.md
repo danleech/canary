@@ -1,16 +1,16 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-11T23:42Z · text written 2026-12-11T05:51Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-12T13:42Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-12T05:49Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-12T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
-Value: 2 cyclones, both GDACS green
-Rated on: GDACS cyclone: 0 red / 0 orange
+Value: 3 cyclones, all GDACS green
+Rated on: No GDACS orange/red cyclone alerts = Normal
 Basis: measured — Set by a fixed rule applied to open data (GDACS cyclone: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
-GDACS lists two tropical cyclones on 11 Dec, Bertrand and Kaani, both green; no orange or red alerts
+GDACS lists three tropical cyclones on 12 Dec, Bertrand, Seven and Kaani, all green; no orange or red alerts
 
-Why it's at this level: At 05:40 UTC on 11 Dec GDACS listed two tropical cyclones: Bertrand, at green level since 3 Dec, and Kaani, at green level since 8 Dec (GDACS). There were no orange or red cyclone alerts, and no typhoon or cyclone threatening a populated coast within 72 hours was found, so Normal holds.
+Why it's at this level: At 05:41 UTC on 12 Dec GDACS listed three tropical cyclones, Bertrand, at green level since 3 Dec, Kaani and the newly listed Seven, all at green alert level (GDACS). There were no orange or red cyclone alerts, and no typhoon or cyclone threatening a populated coast within 72 hours was found, so Normal holds.
 
-What this means for you: No action needed. Travellers to cyclone-prone regions can check national meteorological services for warnings.
+What this means for you: Travellers to cyclone-prone regions can check local meteorological services and FCDO advice.
 
 Why it matters: Typhoons and cyclones are the deadliest weather events, threatening densely populated coasts in Asia and the Indian Ocean.
 What moves it: Ocean heat, ENSO phase, season (W Pacific peaks Jul–Oct; N Indian Apr–Jun & Oct–Dec).
@@ -18,4 +18,4 @@ What moves it: Ocean heat, ENSO phase, season (W Pacific peaks Jul–Oct; N Indi
 Rubric — Alert: GDACS red cyclone alert, or a super-typhoon/severe cyclone landfall on a populated coast. | Watch: GDACS orange cyclone alert, or a typhoon/cyclone threatening land within 72h. | Normal: No GDACS orange/red tropical cyclone alerts.
 
 Sources:
-- GDACS — current alerts (2026-12-11) https://www.gdacs.org/
+- GDACS — current disaster alerts (2026-12-12) https://www.gdacs.org/

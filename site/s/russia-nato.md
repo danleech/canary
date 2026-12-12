@@ -1,17 +1,17 @@
 # Russia–NATO — WATCH (improving)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-11T23:42Z · text written 2026-12-11T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T13:42Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-12T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Drone entered Latvia 27 Nov; no Article 4
-Rated on: Drone and missile violations of NATO airspace 20–27 Nov = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Last confirmed violation 27 Nov; no Article 4
+Rated on: Explicit threats against members (Medvedev 3 Dec, Putin 10 Dec) = Watch; no Article 4 or clash
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Drone briefly entered Latvia 27 Nov after missiles and a drone fell in Poland 20 Nov; no Article 4
+No confirmed Russian violation of NATO airspace since 27 Nov; Putin on 10 Dec cited Russia's nuclear edge over NATO
 
-Why it's at this level: Latvia's armed forces said a drone briefly crossed into its airspace on 27 Nov as NATO jets scrambled over Latvia and Estonia (Yahoo News). Polish PM Tusk called the crash of two missiles and a drone in Poland on 20 Nov an intentional provocation (Al Jazeera). No newer confirmed violation, Article 4 request or direct clash was found as of 11 Dec; if none follows, the two-week Normal line is close.
+Why it's at this level: No confirmed Russian airspace violation of a NATO member was found after a drone entered Latvia on 27 Nov. Debris found on a Polish beach on 9 Dec was likely from a Polish drone downed in exercises, a deputy defence minister said (ThePrint/Reuters); Poland intercepted a Russian Il-20 over the Baltic on 6 Dec (Euronews). Explicit threats keep Watch: Putin said on 10 Dec Russia's tactical nuclear arsenal exceeds NATO's (Xinhua).
 
-What this means for you: Air travel in the region is running normally. People in border areas of Poland and the Baltic states should follow national civil-defence alerts.
+What this means for you: Follow FCDO travel advice for countries bordering Russia and Belarus.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,6 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Yahoo News — Two NATO states sound drone alert, scramble fighter jets (2026-11-27) https://www.yahoo.com/news/world/articles/two-nato-states-sound-drone-103256802.html
-- Al Jazeera — Poland condemns Russian 'provocation' after airspace violations (2026-11-20) https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations
+- ThePrint/Reuters — Drone fragment found in northern Poland likely Polish, deputy minister says (2026-12-09) https://theprint.in/world/drone-fragment-found-in-northern-poland-likely-polish-deputy-minister-says/3122514/
+- Euronews — Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea (2026-12-06) https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea
+- Xinhua — Putin urges West to take nuclear balance into account (2026-12-10) https://english.news.cn/europe/20261210/1bbab01bf9a94796a997a982901cfd1c/c.html

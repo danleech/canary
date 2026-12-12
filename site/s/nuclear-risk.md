@@ -1,16 +1,16 @@
 # Nuclear risk — WATCH (stable)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-11T23:42Z · text written 2026-12-11T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T13:42Z
+id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-12T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
-Value: Medvedev threats 2-3 Dec; no test
-Rated on: Explicit nuclear threats = Watch; no test or alert change
+Value: Putin cites nuclear edge 10 Dec; no test
+Rated on: Explicit nuclear threats (Medvedev, Putin 10 Dec) = Watch; no test or alert-level change
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Medvedev threatened nuclear strikes on European states in early December; blast at a Russian weapons lab 4 Dec; no test
+Putin on 10 Dec told the West to weigh the nuclear balance; Medvedev threatened European states in early December
 
-Why it's at this level: Former Russian president Dmitry Medvedev threatened nuclear strikes on European countries on 3 Dec (Moscow Times). An explosion at Russia's main nuclear weapons research centre killed five staff on 4 Dec, with no wider radiation risk reported (Irish News). Explicit threats keep Watch; no nuclear test or change in alert levels was found as of 11 Dec.
+Why it's at this level: At his 10 Dec news conference Putin urged Western countries to take the nuclear balance into account and said Russia's tactical nuclear arsenal is several times larger than NATO's, while saying Russia had no intention of attacking Europe (Xinhua). Former president Dmitry Medvedev threatened nuclear strikes on three European countries in early December (UNN). Explicit threats keep Watch; no nuclear test or change in alert levels was found.
 
-What this means for you: No official public-protection advice has changed. National emergency agencies publish guidance on radiation emergencies.
+What this means for you: Official guidance has not changed; the UK government's Prepare site covers general emergency preparedness.
 
 Why it matters: Nuclear use anywhere would be a civilisational shock; arms-control treaties are weaker than at any time since the 1960s.
 What moves it: Threats in active wars, testing, doctrine changes, arms-control collapse, proliferation.
@@ -18,5 +18,5 @@ What moves it: Threats in active wars, testing, doctrine changes, arms-control c
 Rubric — Alert: A nuclear test, changes in deployment/alert levels, or threatened use in an active conflict. | Watch: Explicit threats, unusual exercises, doctrine changes, or arms-control lapses without replacement. | Normal: No explicit nuclear threats or tests; arms-control dialogue active.
 
 Sources:
-- Moscow Times — Medvedev threatens nuclear strike on Europe (2026-12-03) https://ru.themoscowtimes.com/2026/12/03/medvedev-prigrozil-nanesti-yadernyy-udar-po-evrope-posle-publikacii-rasshifrovki-a813496
-- Irish News — Blast inside Russia's main nuclear research centre kills five (2026-12-04) https://www.irishnews.com/news/world/blast-inside-russias-main-nuclear-research-centre-kills-five-RQFLY7KELJMS3CGXTCVEBGOJVQ/
+- Xinhua — Putin urges West to take nuclear balance into account (2026-12-10) https://english.news.cn/europe/20261210/1bbab01bf9a94796a997a982901cfd1c/c.html
+- UNN — Medvedev threatened nuclear strikes on three European countries (2026-12-03) https://unn.ua/en/news/you-think-thousands-of-years-of-radiationmedvedev-threatened-nuclear-strikes-on-three-european-countries

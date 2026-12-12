@@ -1,17 +1,17 @@
 # European gas (TTF) — ALERT (improving)
-id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-11T23:42Z · text written 2026-12-11T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T13:42Z
+id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-12T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-12T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/eu-gas
 
-Value: €74/MWh
-Rated on: TTF €73.6/MWh > €70/MWh Alert line
-Basis: measured — Set by a fixed rule applied to open data (TTF €/MWh = 73.58). Anyone can reproduce it from the public metrics file.
+Value: €75/MWh
+Rated on: TTF €74.7/MWh > €70 Alert line
+Basis: measured — Set by a fixed rule applied to open data (TTF €/MWh = 74.67). Anyone can reproduce it from the public metrics file.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-European gas near €76/MWh on 9 Dec, at its lowest since early October but above the €70 Alert line
+European gas near €75/MWh on 11 Dec, 19% lower on the month but still above the €70 Alert line
 
-Why it's at this level: Dutch TTF gas futures fell about 4% to near €75.8/MWh on 9 Dec, their lowest since early October, erasing a rebound on 8 Dec (XTB); the latest settlement in Canary's feed is €74.2 (Yahoo Finance). Both are above the €70 Alert line. Gulf LNG supply risk persists after a projectile set an LNG tanker on fire north of Khasab on 7 Dec (Seatrade Maritime).
+Why it's at this level: Dutch TTF gas futures settled near €74.7/MWh on 11 Dec, little changed on the week and 19% lower on the month, still above the €70 Alert line (Yahoo Finance). Gulf LNG supply risk persists as Iran's IRGC claimed two tankers exploded after hitting mines in Hormuz on 11 Dec and Iran shut schools in several provinces to save energy (Al Jazeera).
 
-What this means for you: Wholesale gas prices feed into household energy bills over months. In the UK, Ofgem's price cap sets most standard tariffs; its website explains how the cap works.
+What this means for you: Wholesale gas prices feed into energy bills over months via price caps and supplier tariffs; Ofgem sets the GB cap quarterly.
 
 Why it matters: European gas sets UK and EU power prices and heating bills; Europe has had no cushion since losing Russian pipeline gas.
 What moves it: LNG supply, storage levels, weather, Norwegian outages, Middle East LNG routes.
@@ -19,6 +19,5 @@ What moves it: LNG supply, storage levels, weather, Norwegian outages, Middle Ea
 Rubric — Alert: TTF > €70/MWh, or a major supply cut-off (e.g. Qatar LNG or Norway outage > 1 week). | Watch: TTF €40–70/MWh, or storage > 10 points below seasonal norm. | Normal: TTF < €40/MWh and EU storage at or above seasonal norm.
 
 Sources:
-- Yahoo Finance — Dutch TTF gas (2026-12-11) https://finance.yahoo.com/quote/TTF%3DF
-- XTB — Gas prices in Europe at their lowest since early October (2026-12-09) https://www.xtb.com/en/market-analysis/gas-prices-in-europe-at-their-lowest-since-early-october
-- Seatrade Maritime — Sinokor VLCC struck, LNG tanker ablaze in Hormuz (2026-12-08) https://seatrade-maritime.com/security/sinokor-vlcc-struck-lng-tanker-ablaze-in-hormuz
+- Yahoo Finance — Dutch TTF natural gas futures (TTF=F) (2026-12-11) https://finance.yahoo.com/quote/TTF%3DF
+- Al Jazeera — Iran war live: IRGC says 2 'rogue' tankers exploded in Strait of Hormuz (2026-12-11) https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?update=5234385
