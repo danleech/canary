@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-12T17:47Z · next run ~23:40 UK · stale after 2026-12-13T07:47Z (36h for daily-tier signals)
+as_of 2026-12-12T23:42Z · next run ~05:40 UK · stale after 2026-12-13T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,12 +7,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $47,877, -45% from high | Bitcoin near $47,550 on 12 Dec, 45.1% below its 52-week high, just past the 45% Alert line |
+| crypto | ALERT | stable | measured | BTC $47,590, -45% from high | Bitcoin near $47,550 on 12 Dec, 45.1% below its 52-week high, just past the 45% Alert line |
 | eu-gas | ALERT | improving | measured | €75/MWh | European gas near €75/MWh on 11 Dec, 19% lower on the month but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; mine strikes claimed 11 Dec | IRGC says two tankers hit mines in Hormuz on 11 Dec; Iran to bar ships calling at Israeli ports from 1 Jan |
 | freight | ALERT | stable | published | WCI $4,358/FEU (10 Dec), +1% w/w | Drewry container index at $4,358 per 40ft on 10 Dec, above the $4,000 Alert line; Asia-Europe rates lead gains |
-| russia-ukraine | ALERT | stable | judged | Bus strike 11 Dec; holiday truce agreed | Russian strike on a Zaporizhzhia bus killed 20 on 11 Dec, officials said; Putin agreed to a holiday ceasefire on 11 Dec |
-| middle-east | ALERT | stable | judged | Saudi-Houthi strikes; 10 killed in Gaza 11 Dec | Saudi-led raids on Sanaa and Houthi drones at Riyadh on 11 Dec; Gaza civil defence says Israeli strikes killed 10 |
+| russia-ukraine | ALERT | stable | judged | 27 killed in bus strikes; holiday truce mooted | Ukraine says Russian drone strikes on Zaporizhzhia buses killed 27 on 11 Dec; EU welcomes a mooted holiday ceasefire |
+| middle-east | ALERT | stable | judged | Gaza strikes 12 Dec; Saudi-Houthi exchanges | Emergency workers say Israeli strikes killed at least four in Gaza on 12 Dec; Saudi-Houthi strikes continue in Yemen |
 | sudan | ALERT | stable | judged | Drone strike killed 23 in West Kordofan | Drone strike on a West Kordofan road killed 23 civilians, a rights group says; RSF raids in South Kordofan killed 14 |
 | myanmar | ALERT | stable | judged | ~70 killed in airstrikes 26-28 Nov | Military airstrikes killed more than 70 civilians in late November, opposition groups and AP report |
 | gulf-iran | ALERT | stable | judged | Attacks on shipping; US blockade | IRGC claims two tankers hit mines in Hormuz 11 Dec; US House narrowly backs resolution to halt the Iran war |
@@ -29,7 +29,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | dollar | WATCH | stable | measured | DXY 105.5, 3m +5.9% | Dollar index near 105.5 on 11 Dec, close to its 52-week high and 5.9% higher over three months |
 | gold | WATCH | stable | measured | $3,744, 3m -13.6% | Gold near $3,744 on 11 Dec, 1.1% lower on the week and 13.6% lower over three months |
 | private-credit | WATCH | stable | judged | BCRED requests ~9%, Cliffwater ~15%; both 5% | Blackstone's BCRED and Cliffwater's flagship fund cap quarterly withdrawals at 5%; no wider gating wave found |
-| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; Q3 GDP grew 4.3% and the Sahm indicator is near zero |
+| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; Q3 GDP grew and the Sahm indicator is near zero |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | stable | judged | Nov CPI +0.6%; Vanke debt strain | China's prices are rising again and trade surged in November; developer Vanke still seeks to delay bond repayments |
 | central-banks | WATCH | stable | judged | Fed hikes to 4.00-4.25%; yen ~161.4/$ | Fed raised rates 25bp on 9 Dec despite President Trump's call for a large cut; BoE and BoJ decide on 17-18 Dec |

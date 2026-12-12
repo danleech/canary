@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-12T17:47Z · next run ~23:40 UK · stale after 2026-12-13T07:47Z (36h for daily-tier signals)
+as_of 2026-12-12T23:42Z · next run ~05:40 UK · stale after 2026-12-13T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 44/100 (Strained) · 18 Alert · 45 Watch · 26 Normal
-Headline: The US-Iran war keeps Hormuz shipping impeded and container freight above Alert levels; Russia's strikes on Ukraine continue ahead of a promised holiday truce. England's flu surge deepens, with hospital flu cases up 51% in a week.
+Headline: Russia–Ukraine stays at Alert after Zaporizhzhia bus strikes killed 27 on 11 Dec, as a holiday ceasefire is mooted; Hormuz shipping attacks, Gaza and Yemen strikes and DR Congo's Ebola epidemic keep other Alerts in place.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: IRGC claims two tankers hit mines in Hormuz 11 Dec; Iran to bar ships calling at Israeli ports from 1 Jan; US House backs war-limits resolution 10 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -23,7 +23,6 @@ Headline: The US-Iran war keeps Hormuz shipping impeded and container freight ab
 
 ## Changed in last 24h
 - Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage in the 48 hours to 12 Dec; US benefit portals mostly restored (2026-12-12T17:47Z)
-- NHS & respiratory [nhs-pressure]: WATCH→ALERT — UKHSA says flu is circulating at high levels in England; admissions reached 14.93 per 100,000, in the high impact range (2026-12-11T17:50Z)
 
 ## Watch (ids; detail at /s/{id}.md)
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, india-pakistan, nuclear-risk, other-conflicts, heat, volcanic, drought, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, exploited-vulns, famine, civil-unrest, aid-funding, uk-rates, gilts, uk-supply-margins

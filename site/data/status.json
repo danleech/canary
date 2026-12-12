@@ -20,7 +20,7 @@
    ],
    "value": "VIX 23.2, S&P -9.6%",
    "value_num": 23.25,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "VIX 23.2 ≥ 20 Watch line; S&P drawdown 9.63% ≥ 5% Watch line",
    "basis": "measured",
@@ -42,7 +42,7 @@
    ],
    "value": "10,791, -1.7% from high",
    "value_num": 10790.92,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 1.71% below the 5% Watch line",
    "basis": "measured",
@@ -69,7 +69,7 @@
    ],
    "value": "MOVE 88, 10y 4.88%",
    "value_num": 87.5938,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-02T23:42:22Z",
    "rubric_hit": "MOVE 87.6 below the 100 Watch line; US10y 1m move 22bp below the 40bp Watch line",
    "basis": "measured",
@@ -91,7 +91,7 @@
    ],
    "value": "HY OAS 3.76%",
    "value_num": 3.76,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.76% below the 4% Watch line",
    "basis": "measured",
@@ -113,7 +113,7 @@
    ],
    "value": "DXY 105.5, 3m +5.9%",
    "value_num": 105.493,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-01T17:53:40Z",
    "rubric_hit": "DXY 3m move 5.86% ≥ 5% Watch line",
    "basis": "measured",
@@ -140,7 +140,7 @@
    ],
    "value": "STLFSI -0.45, CISS 0.02",
    "value_num": -0.4519,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.45 below the 0 Watch line; ECB CISS 0.02 below the 0.25 Watch line",
    "basis": "measured",
@@ -167,7 +167,7 @@
    ],
    "value": "$3,744, 3m -13.6%",
    "value_num": 3743.7,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-23T05:53:09Z",
    "rubric_hit": "3m fall -13.6% (Watch)",
    "basis": "measured",
@@ -187,21 +187,21 @@
      "date": "2026-12-12"
     }
    ],
-   "value": "BTC $47,877, -45% from high",
-   "value_num": 47876.58,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "value": "BTC $47,590, -45% from high",
+   "value_num": 47590.2,
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 44.7% has not yet cleared the 40.5% exit line, so Alert holds",
+   "rubric_hit": "BTC drawdown 45% > 45% Alert line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=44.72",
+   "basis_detail": "BTC drawdown %=45.05",
    "assessed_at": "2026-12-12T05:49:00Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
-   "summary": "US payrolls fell 6,000 in November, a negative release; Q3 GDP grew 4.3% and the Sahm indicator is near zero",
-   "state": "The November jobs report on 4 Dec showed nonfarm payrolls falling by 6,000 against expectations of a gain (Fox Business); it remains the latest release as of 12 Dec, and a negative payrolls print meets the Watch line. Q3 real GDP grew at a 4.3% annual rate, so there is no negative quarter. The real-time Sahm indicator is -0.03, far below the 0.50 Alert line (FRED).",
-   "for_you": "Job losses tend to hit hiring and wage growth first. Workers in cyclical sectors are most exposed if the labour market weakens further.",
+   "summary": "US payrolls fell 6,000 in November, a negative release; Q3 GDP grew and the Sahm indicator is near zero",
+   "state": "The November jobs report released on 4 Dec showed nonfarm payrolls falling by 6,000 while the unemployment rate fell to 4.0% (Fox Business; Stateline). It remains the latest release as of 12 Dec, and a negative payrolls print meets the Watch line. There is no negative GDP quarter in the latest releases, and the real-time Sahm indicator is -0.03, far below the 0.50 Alert line (FRED).",
+   "for_you": "A weaker hiring picture tends to show up first in fewer vacancies and slower pay growth; households and firms exposed to US demand are most affected.",
    "sources": [
     {
      "title": "Fox Business — US economy unexpectedly shed 6,000 jobs in November",
@@ -209,19 +209,24 @@
      "date": "2026-12-04"
     },
     {
-     "title": "FRED — Real-time Sahm Rule Recession Indicator",
+     "title": "Stateline — Jobs shed nationwide last month, government report shows",
+     "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "FRED — Real-time Sahm rule recession indicator",
      "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
      "date": "2026-12-12"
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
-   "value_num": -6000,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "value_num": -0.03,
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-05T05:51:46Z",
-   "rubric_hit": "Payrolls negative in a release (Nov -6,000) = Watch; Sahm -0.03 < 0.50",
+   "rubric_hit": "November payrolls -6,000 = negative release (Watch line); Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-12T17:47:59Z"
+   "assessed_at": "2026-12-12T23:42:22Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -405,7 +410,7 @@
    ],
    "value": "$83.0, 1m -13%",
    "value_num": 83.04,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-06T17:59:39Z",
    "rubric_hit": "Brent $83 has not yet cleared the $76.5 exit line, so Watch holds",
    "basis": "measured",
@@ -432,7 +437,7 @@
    ],
    "value": "€75/MWh",
    "value_num": 74.666,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €74.7/MWh > €70/MWh Alert line",
    "basis": "measured",
@@ -462,7 +467,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz impeded; mine strikes claimed 11 Dec",
    "rubric_hit": "Hormuz traffic materially impeded = Alert",
@@ -575,7 +580,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "Truce to be extended; 301 tariffs proposed",
    "rubric_hit": "Major new US tariffs on China proposed (Section 301) = Watch; no blockade or clash",
@@ -607,7 +612,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Last confirmed violation 27 Nov; no Article 4",
    "rubric_hit": "Explicit threats against members (Medvedev 3 Dec, Putin 10 Dec) = Watch; no Article 4 or clash",
@@ -629,7 +634,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access to bombed sites",
    "rubric_hit": "Inspector access curtailed = Watch; no new strikes on nuclear sites or NPT exit",
@@ -656,7 +661,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "SRBM launches 9 and 10 Dec",
    "rubric_hit": "Ballistic missile launches 9-10 Dec = Watch; no nuclear test or overflight",
@@ -688,7 +693,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Section 301 tariffs proposed; none in force",
    "rubric_hit": "Major new tariffs threatened between large economies (Section 301 proposal) = Watch",
@@ -754,61 +759,66 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "flat",
-   "summary": "Russian strike on a Zaporizhzhia bus killed 20 on 11 Dec, officials said; Putin agreed to a holiday ceasefire on 11 Dec",
-   "state": "A Russian strike on a bus in Zaporizhzhia on 11 Dec killed 20 people, regional officials said (Al Jazeera; CP24/AP), and Zelenskyy said 16 ballistic missiles hit Kyiv and Dnipro overnight. A car bomb in Kyiv killed a Ukrainian general. Late on 11 Dec Trump said Putin had agreed to a ceasefire over New Year and Orthodox Christmas; dates were not given (ABC News). Mass-casualty strikes keep the Alert until any truce takes hold.",
-   "for_you": "FCDO advises against all travel to Ukraine; follow its advice if you have family or business there.",
+   "summary": "Ukraine says Russian drone strikes on Zaporizhzhia buses killed 27 on 11 Dec; EU welcomes a mooted holiday ceasefire",
+   "state": "Ukrainian officials said Russian drone strikes on two buses in Zaporizhzhia on 11 Dec killed 27 people, and the region declared 12 Dec a day of mourning (The Defense Post; Kyiv Independent). Nationwide, Russian attacks killed 31 over the day, and a car bomb in Kyiv killed a senior general. Trump said on 11 Dec that Putin had agreed to a New Year and Orthodox Christmas ceasefire, and on 12 Dec EU Council President Costa welcomed the prospect; no dates are set. Mass-casualty strikes keep the Alert.",
+   "for_you": "For travel to Ukraine and neighbouring areas, follow FCDO travel advice, which currently advises against all travel to Ukraine.",
    "sources": [
     {
-     "title": "Al Jazeera — Russian strike on bus kills 20 in Ukraine's Zaporizhzhia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia",
-     "date": "2026-12-11"
+     "title": "The Defense Post — Ukraine says Russian drone strikes on buses killed 27 in Zaporizhzhia",
+     "url": "https://thedefensepost.com/2026/12/12/ukraine-says-russian-drone-strikes-on-buses-killed-27-in-zaporizhzhia/",
+     "date": "2026-12-12"
     },
     {
-     "title": "CP24/AP — 20 killed in Russian strike on a bus in southeastern Ukraine",
-     "url": "https://www.cp24.com/news/world/2026/12/11/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/",
-     "date": "2026-12-11"
+     "title": "Kyiv Independent — Russian attacks kill 31, injure 92 across Ukraine over past day",
+     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/",
+     "date": "2026-12-12"
     },
     {
-     "title": "ABC News — Trump says Putin agreed to holiday ceasefire in Ukraine",
-     "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
-     "date": "2026-12-11"
+     "title": "Malay Mail — Russia kills 25 in Ukraine bus strikes as Putin agrees to holiday truce",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
+     "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Bus strike 11 Dec; holiday truce agreed",
-   "value_num": 158,
-   "rubric_hit": "Mass-casualty strikes (Zaporizhzhia bus, 11 Dec) = Alert; holiday truce not yet in force",
+   "value": "27 killed in bus strikes; holiday truce mooted",
+   "value_num": 27,
+   "rubric_hit": "Mass-casualty strikes: 27 killed in Zaporizhzhia bus strikes on 11 Dec = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-12T05:49:00Z"
+   "assessed_at": "2026-12-12T23:42:22Z"
   },
   "middle-east": {
    "status": "red",
    "trend": "flat",
-   "summary": "Saudi-led raids on Sanaa and Houthi drones at Riyadh on 11 Dec; Gaza civil defence says Israeli strikes killed 10",
-   "state": "Gaza's civil defence agency said Israeli strikes killed 10 people on 11 Dec, the first full day of Gadi Eisenkot's government; Israel's military acknowledged three strikes (Arab News/AFP). In Yemen, Saudi-led coalition raids hit Sanaa on 10 and 11 Dec and the coalition said it intercepted two drones aimed at the Riyadh region, after a Houthi strike on Riyadh's Kingdom Tower injured 13 on 9 Dec (Al Jazeera). Multi-front strikes keep the Alert.",
-   "for_you": "FCDO advises against travel to Gaza, Yemen and parts of Israel and Saudi Arabia; check its advice before travelling in the region.",
+   "summary": "Emergency workers say Israeli strikes killed at least four in Gaza on 12 Dec; Saudi-Houthi strikes continue in Yemen",
+   "state": "Gaza's civil defence said Israeli strikes killed at least four people at dawn on 12 Dec, a day after it reported 10 killed on 11 Dec (France 24/AFP; 24 News HD). In Yemen, Saudi-led coalition raids hit Sanaa on 10 and 11 Dec after a Houthi strike on Riyadh's Kingdom Tower injured 13 on 9 Dec, and the coalition said it intercepted drones aimed at the Riyadh region (Al Jazeera). Strikes on several fronts keep the Alert.",
+   "for_you": "For travel to Israel, the Palestinian territories, Yemen, Saudi Arabia and the wider region, check FCDO travel advice, which is being updated as the situation changes.",
    "sources": [
     {
-     "title": "Arab News — Israeli strikes kill 10 in Gaza hours after new government takes office",
-     "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123",
-     "date": "2026-12-11"
+     "title": "France 24 — Israeli strikes kill four in Gaza: emergency workers",
+     "url": "https://www.france24.com/en/live-news/20261212-israeli-strikes-kill-four-in-gaza-emergency-workers",
+     "date": "2026-12-12"
     },
     {
-     "title": "Al Jazeera — Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-     "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten",
-     "date": "2026-12-11"
+     "title": "24 News HD — Israeli strikes kill four Palestinians in Gaza",
+     "url": "https://www.24newshd.tv/12-Dec-2026/israeli-strikes-kill-four-palestinians-gaza",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Al Jazeera — Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+     "url": "https://aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+     "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Saudi-Houthi strikes; 10 killed in Gaza 11 Dec",
-   "rubric_hit": "Major cross-border strikes (Saudi-Houthi) and multi-front hostilities = Alert",
+   "value": "Gaza strikes 12 Dec; Saudi-Houthi exchanges",
+   "rubric_hit": "Multi-front escalation: Israeli strikes in Gaza plus Saudi-Houthi cross-border strikes = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-12T05:49:00Z",
-   "value_num": 32
+   "assessed_at": "2026-12-12T23:42:22Z",
+   "value_num": 4
   },
   "sudan": {
    "status": "red",
@@ -940,7 +950,7 @@
      "date": "2026-12-07"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No strikes; suspensions in place since 2025",
    "rubric_hit": "Major attack with blame assigned (Reko Diq) and treaty suspensions = Watch; no cross-border strikes",
@@ -966,7 +976,7 @@
      "date": "2026-12-03"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Putin cites nuclear edge 10 Dec; no test",
    "rubric_hit": "Explicit nuclear threats (Medvedev, Putin 10 Dec) = Watch; no test or alert-level change",
@@ -987,7 +997,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No Atlantic storm threatening land within 5 days = Normal",
@@ -1009,7 +1019,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "3 cyclones, all GDACS green",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1058,7 +1068,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1080,7 +1090,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1104,7 +1114,7 @@
    ],
    "value": "Max M5.9, 0× M6+ (7d)",
    "value_num": 5.9,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-07T05:47:12Z",
    "rubric_hit": "max magnitude 5.9 below the 7 Watch line",
    "basis": "measured",
@@ -1175,7 +1185,7 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
@@ -1315,7 +1325,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1347,7 +1357,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "13,037 cases, 6,495 deaths (11 Dec)",
    "value_num": 13037,
@@ -1374,7 +1384,7 @@
      "date": "2026-12-01"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Sporadic animal-linked cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1477,7 +1487,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation = Normal",
@@ -1504,7 +1514,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "US jobless-benefit systems hit in 17 states",
    "rubric_hit": "Attack disrupting a critical public service (US benefit systems) = Watch",
@@ -1531,7 +1541,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-12T17:47:40Z",
    "value": "No major outage in 48h to 12 Dec",
    "rubric_hit": "No major multi-hour outage in the past 48h = Normal",
@@ -1739,7 +1749,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "30y 5.52%, lowest since July (11 Dec)",
    "value_num": 5.516,
@@ -1789,7 +1799,7 @@
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
    "rubric_hit": "worst warning: none",
@@ -1899,7 +1909,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=1.00; Fed repo ops 5d max $bn=0.10",
@@ -1948,7 +1958,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.39; USD/JPY 1m move %=0.94",
@@ -2077,7 +2087,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2109,7 +2119,7 @@
      "date": "2026-12-11"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2229,7 +2239,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-12-09T23:42:02Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=12.00",
@@ -2310,15 +2320,15 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-12T17:47:59Z",
+   "checked_at": "2026-12-12T23:42:22Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
    "assessed_at": "2026-12-12T05:49:00Z"
   }
  },
- "headline": "The US-Iran war keeps Hormuz shipping impeded and container freight above Alert levels; Russia's strikes on Ukraine continue ahead of a promised holiday truce. England's flu surge deepens, with hospital flu cases up 51% in a week.",
- "generated_at": "2026-12-12T17:47:59Z",
+ "headline": "Russia–Ukraine stays at Alert after Zaporizhzhia bus strikes killed 27 on 11 Dec, as a holiday ceasefire is mooted; Hormuz shipping attacks, Gaza and Yemen strikes and DR Congo's Ebola epidemic keep other Alerts in place.",
+ "generated_at": "2026-12-12T23:42:22Z",
  "world": {
   "score": 44,
   "band": "Strained",
