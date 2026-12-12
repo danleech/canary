@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-12T11:41Z · next run ~17:40 UK · stale after 2026-12-13T01:41Z (36h for daily-tier signals)
+as_of 2026-12-12T17:47Z · next run ~23:40 UK · stale after 2026-12-13T07:47Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-12T17:47Z Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage in the 48 hours to 12 Dec; US benefit portals mostly restored
 - 2026-12-11T17:50Z NHS & respiratory [nhs-pressure]: WATCH→ALERT — UKHSA says flu is circulating at high levels in England; admissions reached 14.93 per 100,000, in the high impact range
 - 2026-12-10T23:46Z Korean peninsula [korea]: NORMAL→WATCH — North Korea fired short-range ballistic missiles on 9 and 10 Dec, its first launches since mid-October
 - 2026-12-10T17:57Z Dollar funding stress [funding-stress]: WATCH→NORMAL — SOFR 1bp above the Fed's IORB on 9 Dec, with a five-day peak of 3bp; Fed repo use near zero

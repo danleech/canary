@@ -1,16 +1,16 @@
 # Volcanic & aviation ash — WATCH (stable)
-id volcanic · Weather & Hazards · horizon acute · checked 2026-12-11T17:50Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-13T05:50Z
+id volcanic · Weather & Hazards · horizon acute · checked 2026-12-12T17:47Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-14T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/volcanic
 
 Value: Sheveluch ash to 11 km; Kilauea code orange
-Rated on: Watch: aviation code orange at Sheveluch, Kilauea and Great Sitkin near major air routes; no VEI 4+ or major airspace closure
+Rated on: Aviation code orange at volcanoes near major air routes = Watch
 Basis: published — Follows Volcano observatories' aviation colour codes, VAACs and Smithsonian GVP, read from the cited source by the AI assessor and checked against the rubric.
 
-Sheveluch ash reached about 11 km on 4 and 7 Dec; Kilauea raised to aviation code orange on 8 Dec; no VEI 4+ found
+Sheveluch ash reached 10-11 km on 4, 7 and 8 Dec; Kilauea raised to aviation code orange on 8 Dec; no VEI 4+ found
 
-Why it's at this level: The Smithsonian/USGS weekly report for 3-9 Dec says Sheveluch in Kamchatka sent ash to about 11 km on 4 Dec, when its aviation code briefly went red before returning to orange, and again on 7 Dec, with ash drifting over 1,000 km. Kilauea in Hawaii was raised to aviation code orange on 8 Dec and Great Sitkin in Alaska remains orange; Semeru in Indonesia caused about a dozen flight diversions or cancellations on 3 Dec. Elevated codes under North Pacific air routes keep Watch; no VEI 4+ eruption or major airspace closure was found as of 11 Dec.
+Why it's at this level: The Smithsonian/USGS weekly report for 3-9 Dec says Sheveluch in Kamchatka sent ash to about 11 km on 4 and 7 Dec and 10.3 km on 8 Dec; its aviation code briefly went red on 4 Dec before returning to orange. Kilauea was raised to aviation code orange on 8 Dec and Great Sitkin remains orange; Semeru ash diverted or cancelled about a dozen flights on 3 Dec. Elevated codes under North Pacific air routes keep Watch; no VEI 4+ eruption or major airspace closure was found as of 12 Dec.
 
-What this means for you: Ash can delay or reroute flights on North Pacific routes between Asia and North America and in Indonesia. Travellers can check their airline and FCDO travel advice; people near active volcanoes should follow local authority instructions.
+What this means for you: Air travellers on North Pacific routes may see occasional reroutes. Check airline updates if flying near active volcanoes.
 
 Why it matters: Major eruptions ground flights (Iceland 2010) and can cool the climate for years.
 What moves it: Volcanic unrest; impact depends on ash plume height and jet-stream direction.
@@ -18,4 +18,4 @@ What moves it: Volcanic unrest; impact depends on ash plume height and jet-strea
 Rubric — Alert: Major airspace closures from ash, or a VEI 4+ eruption. | Watch: Aviation colour code orange/red at a volcano near major air routes, or a large eruption. | Normal: No aviation colour code red; no large eruptions.
 
 Sources:
-- Smithsonian GVP - Weekly Volcanic Activity Report, 3-9 December 2026 (2026-12-09) https://volcano.si.edu/reports_weekly.cfm
+- Smithsonian GVP / USGS — Weekly Volcanic Activity Report, 3-9 December 2026 (2026-12-10) https://volcano.si.edu/reports_weekly.cfm
