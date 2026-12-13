@@ -1,17 +1,17 @@
 # Chip supply — WATCH (worsening)
-id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-12T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-14T05:47Z
+id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-13T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/semiconductors
 
 Value: TSMC reportedly pauses some China shipments
 Rated on: New export controls with reported shipment pauses = Watch
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Basis: judged — The AI assessor's reading of 2 sources from 1 outlet against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
 New US licence rules led TSMC to reportedly pause some Chinese shipments; wafer starts at risk in early 2027
 
-Why it's at this level: TrendForce reported on 8 Dec that November US rules require licences for many Chinese-designed chips at 16/14nm and below, that TSMC has reportedly halted shipments to some Chinese customers until licences are approved, and that wafer starts for affected orders could freeze from the first quarter of 2027. New controls with reported shipment pauses keep Watch; no major disruption to TSMC or Samsung output was found as of 12 Dec.
+Why it's at this level: TrendForce reported on 8 Dec that November US rules require licences for many Chinese-designed chips at 16/14nm and below, that TSMC has reportedly halted shipments to some Chinese customers until licences are approved, and that wafer starts for affected orders could freeze from the first quarter of 2027 (TrendForce). It had reported on 20 Nov that TSMC and Samsung paused some China consumer-chip shipments. New controls with reported shipment pauses keep Watch; no major disruption to TSMC or Samsung output was found as of 13 Dec.
 
-What this means for you: Chip designers serving Chinese customers are most exposed; consumer device supply is not reported to be affected.
+What this means for you: Consumer electronics makers relying on Chinese chip designers may face delays in early 2027.
 
 Why it matters: Advanced chips underpin everything from phones to AI to weapons; supply is concentrated in Taiwan and Korea.
 What moves it: Export controls, Taiwan risk, fab outages, AI demand, materials.
@@ -20,3 +20,4 @@ Rubric — Alert: Major disruption to TSMC/Samsung output, or controls halting a
 
 Sources:
 - TrendForce — New US curbs hit Taiwan's ASIC design houses as TSMC reportedly pauses Chinese shipments (2026-12-08) https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/
+- TrendForce — TSMC, Samsung reportedly pause China consumer chip shipments under new US rules (2026-11-20) https://trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected

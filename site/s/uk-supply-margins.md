@@ -1,5 +1,5 @@
 # GB energy supply margins — WATCH (improving)
-id uk-supply-margins · UK Watch · horizon acute · checked 2026-12-12T17:47Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-14T05:47Z
+id uk-supply-margins · UK Watch · horizon acute · checked 2026-12-13T17:51Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-15T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-supply-margins
 
 Value: NESO margin notices to 8 Dec; none since
@@ -8,9 +8,9 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 NESO issued Electricity Margin Notices on 7 and 8 Dec; none found since, and no gas warning
 
-Why it's at this level: NESO issued Electricity Margin Notices on consecutive days, 7 and 8 Dec, the sixth set in a fortnight (IBTimes UK, 8 Dec). NESO has said recent notices mostly reflect network constraints rather than overall supply, and its winter outlook expects supplies to remain secure (NESO). No further notice, Gas Deficit Warning or demand-control notice was found from 9 to 12 Dec; the recent run of notices keeps Watch, with risk easing in milder weather.
+Why it's at this level: NESO issued Electricity Margin Notices on consecutive days, 7 and 8 Dec (IBTimes UK). NESO has said recent notices mostly reflect network constraints rather than overall supply shortfall, and its winter outlook expects supplies to remain secure (NESO). No further notice, Gas Deficit Warning or demand-control notice was found from 9 to 13 Dec; the recent run of notices keeps Watch, with risk easing in milder weather.
 
-What this means for you: No action needed by households. NESO notices are signals to the market, not warnings of power cuts.
+What this means for you: Households are unlikely to see supply interruptions; margin notices ask generators to make more capacity available.
 
 Why it matters: When gas or electricity margins tighten, Britain risks price spikes and, at worst, controlled disconnections in winter.
 What moves it: Gas imports and storage, wind output, interconnectors, plant outages, cold weather.
@@ -19,4 +19,4 @@ Rubric — Alert: A Gas Deficit Warning, a high risk of demand control notice, o
 
 Sources:
 - IBTimes UK — Great Britain faces second day of Electricity Margin Notices (2026-12-08) https://www.ibtimes.co.uk/neso-electricity-margin-notices-second-day-1837390
-- NESO — Why have we seen more electricity notices and higher balancing costs (2026-12-12) https://www.neso.energy/news/why-have-we-seen-more-electricity-notices-and-higher-balancing-costs
+- NESO — Why have we seen more electricity notices and higher balancing costs (2026-12-01) https://www.neso.energy/news/why-have-we-seen-more-electricity-notices-and-higher-balancing-costs

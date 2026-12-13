@@ -1,16 +1,16 @@
 # Forced displacement — NORMAL (stable)
-id displacement · Humanitarian · horizon acute · checked 2026-12-12T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-14T05:47Z
+id displacement · Humanitarian · horizon acute · checked 2026-12-13T17:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T05:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/displacement
 
 Value: No UN-confirmed event over 500k/month
 Rated on: No new event displacing > 500,000 in a month = Normal
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Fighting in South Kivu and Somalia's Baidoa displaces tens of thousands; no 500,000-a-month displacement event found
+Fighting in Kordofan, South Kivu and Somalia's Baidoa displaces tens of thousands; no 500,000-a-month event found
 
-Why it's at this level: Renewed clashes in South Kivu around Luvungi, Sange and Uvira have displaced civilians, Africanews reported on 8 Dec. Fighting for Somalia's Baidoa on 6-8 Dec hit a city sheltering more than half a million people already displaced by conflict and drought (Dawan Africa). Searches on 12 Dec found no UN-confirmed new event displacing more than 500,000 people within a month, so Normal holds.
+Why it's at this level: About 7,000 people fleeing a new front in South Kordofan reached Um Rawaba by 11 Dec (Sudan Tribune), and fighting near Uvira in South Kivu has sent refugees into Burundi (HRW, 11 Dec). Fighting for Somalia's Baidoa on 6-8 Dec hit a city already sheltering many displaced people. Searches on 13 Dec found no UN-confirmed new event displacing more than 500,000 people within a month, so Normal holds.
 
-What this means for you: Aid agencies lead the response; neighbouring countries may see more arrivals.
+What this means for you: UNHCR and IOM publish displacement figures; host communities near conflict zones bear most of the strain.
 
 Why it matters: Over 120 million people are forcibly displaced; new mass displacement drives regional instability and migration politics.
 What moves it: Conflict, disasters, persecution, economic collapse.
@@ -18,5 +18,5 @@ What moves it: Conflict, disasters, persecution, economic collapse.
 Rubric — Alert: A new event displacing > 1 million in a month. | Watch: A new event displacing > 500,000 people in a month. | Normal: No new mass displacement events this month.
 
 Sources:
-- Africanews — Renewed clashes in DR Congo's South Kivu province threaten civilians (2026-12-08) https://www.africanews.com/2026/12/08/renewed-clashes-in-dr-congos-south-kivu-province-threaten-civilians/
-- Dawan Africa — UK condemns attacks in Baidoa (2026-12-08) https://www.dawan.africa/news/uk-condemns-attacks-in-baidoa-warns-of-worsening-humanitarian-crisis
+- Sudan Tribune — Renewed fighting in Sudan's Kordofan displaces thousands to North Kordofan (2026-12-11) https://sudantribune.com/article/322258
+- Human Rights Watch — New fighting in DR Congo renews concerns for protection of civilians (2026-12-11) https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians
