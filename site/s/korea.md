@@ -1,5 +1,5 @@
 # Korean peninsula — WATCH (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-13T17:51Z · text written 2026-12-13T05:49Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-14T07:51Z
+id korea · Geopolitics · horizon acute · checked 2026-12-13T23:41Z · text written 2026-12-13T05:49Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-14T13:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
 Value: SRBM launches 9 and 10 Dec

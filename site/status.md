@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-13T17:51Z · next run ~23:40 UK · stale after 2026-12-14T07:51Z (36h for daily-tier signals)
+as_of 2026-12-13T23:41Z · next run ~05:40 UK · stale after 2026-12-14T13:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $47,855, -45% from high | Bitcoin near $48,470 on 13 Dec, 44% below its 52-week high, just inside the Alert exit band after a slide since autumn |
+| crypto | ALERT | stable | measured | BTC $47,704, -45% from high | Bitcoin near $48,470 on 13 Dec, 44% below its 52-week high, just inside the Alert exit band after a slide since autumn |
 | eu-gas | ALERT | improving | measured | €75/MWh | European gas near €75/MWh on 11 Dec, 19% lower on the month but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; mine strikes claimed 11 Dec | IRGC says two tankers exploded in Hormuz on 11 Dec; Iran to bar ships calling at Israeli ports from 1 Jan for 24 months |
 | freight | ALERT | stable | published | WCI $4,358/FEU (10 Dec), +1% w/w | Drewry container index at $4,358 per 40ft on 10 Dec, above the $4,000 Alert line; Asia-Europe rates lead gains |
@@ -25,15 +25,15 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nhs-pressure | ALERT | worsening | published | 5,793 flu patients/day, +51% w/w | Flu patients in English hospitals up 51% in a week to 5,793 a day; UKHSA rates flu activity high |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 13 Dec |
 | equity-stress | WATCH | stable | measured | VIX 23.2, S&P -9.6% | S&P 500 closed 11 Dec at 7,066, 9.6% below its high; VIX 23.2, inside the 20-30 Watch band |
-| dollar | WATCH | stable | measured | DXY 105.5, 3m +5.9% | Dollar index near 105.5 on 11 Dec, close to its 52-week high and 5.9% higher over three months |
-| gold | WATCH | stable | measured | $3,744, 3m -13.6% | Gold near $3,744 on 11 Dec, 1.1% lower on the week and 13.6% lower over three months |
+| dollar | WATCH | stable | measured | DXY 105.5, 3m +5.2% | Dollar index near 105.5 on 11 Dec, close to its 52-week high and 5.9% higher over three months |
+| gold | WATCH | stable | measured | $3,758, 3m -13.3% | Gold near $3,744 on 11 Dec, 1.1% lower on the week and 13.6% lower over three months |
 | private-credit | WATCH | stable | judged | BCRED ~9% requests, Cliffwater ~15%; both 5% | Blackstone's BCRED and Cliffwater's flagship fund cap quarterly withdrawals at 5%; no wider gating wave found |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; no negative GDP quarter and the Sahm indicator is near zero |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | stable | judged | Nov CPI +0.6%; Vanke debt strain | China's leaders made boosting domestic demand the top 2027 priority on 10 Dec; developer Vanke's debt strain persists |
 | central-banks | WATCH | stable | judged | Fed 4.00-4.25%; yen ~161.4/$ | Fed raised rates 25bp on 9 Dec despite President Trump's call for a large cut; BoE and BoJ decide on 17-18 Dec |
 | sovereign-debt | WATCH | improving | judged | France-Bund ~125bp (9 Dec); UK 30y high | France-Bund spread near 125bp, lowest since September; French budget adoption targeted for 18-19 Dec |
-| oil | WATCH | improving | measured | $83.0, 1m -13% | Brent near $83 after a 6% fall on 11 Dec on de-escalation hopes; US says blockade cut Iran's oil exports to China |
+| oil | WATCH | improving | measured | $83.2, 1m -13% | Brent near $83 after a 6% fall on 11 Dec on de-escalation hopes; US says blockade cut Iran's oil exports to China |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down 1.3% on the month but 5.4% up on a year; next reading 8 Jan |
 | critical-minerals | WATCH | improving | judged | 1st US gallium cargo approved; licences stay | China cleared its first gallium shipment to the US since 2023; licensing and the 27 Jan pause deadline remain |
 | fertiliser | WATCH | stable | judged | US retail urea ~$655/t, -1% m/m | US retail urea about $655 a ton in early December, slightly down on the month; Gulf shipping attacks keep export risk |
