@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-13T05:49Z · next run ~11:40 UK · stale after 2026-12-13T19:49Z (36h for daily-tier signals)
+as_of 2026-12-13T11:50Z · next run ~17:40 UK · stale after 2026-12-14T01:50Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 44/100 (Strained) · 18 Alert · 45 Watch · 26 Normal
-Headline: The US-Iran war keeps Gulf shipping and European gas at Alert, though Brent has fallen to about $83. Russia's 11 Dec strike in Zaporizhzhia killed 27 as holiday truces are set; Ebola in DR Congo nears 13,000 cases.
+Headline: Alerts persist on the US–Iran war and Hormuz shipping, Russia–Ukraine after deadly 11 Dec strikes, Middle East fronts including fighting around Yemen's Taiz, and Ebola in DR Congo above 12,900 cases. A Czech cyberattack on 11 Dec shut citizen portals.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, stable]: IRGC says two tankers exploded in Hormuz 11 Dec; US says on 13 Dec its blockade has cut Iran's oil exports to China; Brent near $83 → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors

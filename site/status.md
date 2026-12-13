@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-13T05:49Z · next run ~11:40 UK · stale after 2026-12-13T19:49Z (36h for daily-tier signals)
+as_of 2026-12-13T11:50Z · next run ~17:40 UK · stale after 2026-12-14T01:50Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,12 +7,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $48,468, -44% from high | Bitcoin near $48,470 on 13 Dec, 44% below its 52-week high, just inside the Alert exit band after a slide since autumn |
+| crypto | ALERT | stable | measured | BTC $47,650, -45% from high | Bitcoin near $48,470 on 13 Dec, 44% below its 52-week high, just inside the Alert exit band after a slide since autumn |
 | eu-gas | ALERT | improving | measured | €75/MWh | European gas near €75/MWh on 11 Dec, 19% lower on the month but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; mine strikes claimed 11 Dec | IRGC says two tankers exploded in Hormuz on 11 Dec; Iran to bar ships calling at Israeli ports from 1 Jan for 24 months |
 | freight | ALERT | stable | published | WCI $4,358/FEU (10 Dec), +1% w/w | Drewry container index at $4,358 per 40ft on 10 Dec, above the $4,000 Alert line; Asia-Europe rates lead gains |
 | russia-ukraine | ALERT | stable | judged | 27 killed in bus strike; holiday truces set | Russian strike on Zaporizhzhia buses killed 27 on 11 Dec; Trump says truces set for 31 Dec-2 Jan and 6-8 Jan |
-| middle-east | ALERT | stable | judged | Gaza strikes 11-12 Dec; Saudi-Houthi exchanges | Israeli strikes killed at least eight in Gaza on 11 Dec, emergency workers said; Saudi-Houthi strikes continue in Yemen |
+| middle-east | ALERT | stable | judged | Gaza strikes; 100+ killed near Taiz 11 Dec | Israeli strikes killed at least eight in Gaza on 11 Dec; over 100 fighters killed near Yemen's Taiz the same day |
 | sudan | ALERT | stable | judged | Drone strike killed 23 in West Kordofan | Drone strike on a West Kordofan road killed 23 civilians, a rights group says; RSF raids in South Kordofan killed 14 |
 | myanmar | ALERT | stable | judged | ~70 killed in airstrikes 26-28 Nov | Military airstrikes killed more than 70 civilians in late November, opposition groups and AP report |
 | gulf-iran | ALERT | stable | judged | Attacks on shipping; US blockade | IRGC says two tankers exploded in Hormuz 11 Dec; US says on 13 Dec its blockade cut Iran's oil exports to China |
@@ -59,7 +59,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | measles | WATCH | worsening | judged | US 6,943 cases, 12 deaths; Americas 60,752 | PAHO counts 60,752 measles cases and 90 deaths in the Americas in 2026; US cases at 6,943, the most in decades |
 | respiratory | WATCH | worsening | judged | England flu beds 5,793/day, +51% w/w | England's early flu season deepens: hospital flu patients up 51% in a week to 5,793 a day; no variant of concern |
 | medicine-shortages | WATCH | stable | published | UK SSPs active for Creon, Estradot, lansoprazole | Seven UK Serious Shortage Protocols remain in force for Creon, HRT patches and lansoprazole; no widespread rationing |
-| cyber | WATCH | stable | judged | US jobless-benefit systems hit in 17 states | Cyberattacks hit unemployment systems in at least 17 US states from 4 Dec; Labor Department criminal investigation open |
+| cyber | WATCH | stable | judged | Czech ID portals down; US benefit systems hit | Czech interior ministry took citizen portals offline after an 11 Dec cyberattack; US benefit systems hit since 4 Dec |
 | cables-gnss | WATCH | improving | judged | PEACE repair due 10 Dec; no new cuts | Pakistan's PEACE cable repair was due to finish 10 Dec; SMW5 restored 28 Nov; no new cut or sabotage found |
 | semiconductors | WATCH | worsening | judged | TSMC reportedly pauses some China shipments | New US licence rules led TSMC to reportedly pause some Chinese shipments; wafer starts at risk in early 2027 |
 | ai-governance | WATCH | stable | judged | AI-linked attacks on US benefit systems | Attacks described as AI-driven hit unemployment systems in at least 17 US states; deepfakes of UK figures circulate |

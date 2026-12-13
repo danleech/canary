@@ -1,9 +1,9 @@
 # Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-13T05:49Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-13T19:49Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-13T11:50Z · text written 2026-12-13T05:49Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-14T01:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
 Value: Max M5.9, 0× M6+ (7d)
-Rated on: No M7+ in 7 days; max PAGER green
+Rated on: max magnitude 5.9 below the 7 Watch line
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 5.90). Anyone can reproduce it from the public metrics file.
 
 No M6+ quake in the seven days to 13 Dec; largest M5.9 on the western Indian-Antarctic Ridge on 9 Dec, PAGER green
