@@ -1,16 +1,16 @@
 # Europe hybrid attacks — WATCH (stable)
-id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-12T23:42Z · text written 2026-12-12T05:49Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-13T13:42Z
+id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-13T05:49Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-13T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/hybrid-threats
 
-Value: Russia-linked sabotage network broken up
-Rated on: Sabotage attributed to a state (Russian network, 10 Dec) = Watch; no casualties or major outage
+Value: Russia-run sabotage network exposed
+Rated on: Sabotage attributed to a state (Russia) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Poland and Ukraine say they broke up a Russian-run sabotage network; Polish police detained a suspect on 10 Dec
+Ukraine and EU partners say they exposed a Russian-run sabotage network in early December; IISS finds sabotage rising
 
-Why it's at this level: Ukraine's SBU and Polish police said a joint operation exposed a sabotage and spy network run by Russia's FSB and GRU, with 42 members identified in Ukraine and plots aimed at several EU states; Polish police detained a 17-year-old suspect near Warsaw (Interfax-Ukraine; NV, 10 Dec). An IISS study on 27 Nov found alleged Russia-directed sabotage in Europe up 16% in a year. No attack causing casualties, a major outage or an airport closure was found.
+Why it's at this level: Ukrainian and EU investigators said on 4 Dec they had exposed a Russian-run sabotage network operating in Ukraine and several EU states (DH/Belga). An IISS study reported on 28 Nov found alleged Russia-directed sabotage in Europe rising, with railways and energy networks at growing risk (The Defense Post). No attack causing casualties, a major outage or an airport closure was found as of 13 Dec.
 
-What this means for you: Report suspicious activity near infrastructure to the police; follow MI5 and NPSA guidance for organisations.
+What this means for you: Report suspicious activity near infrastructure to the police; MI5 and NPSA publish guidance for organisations.
 
 Why it matters: Sabotage, arson and drone incursions over airports and bases are how state confrontation reaches daily life in the UK and Europe.
 What moves it: Russia–NATO tensions, drone and cyber capabilities, proxy recruitment, elections.
@@ -18,5 +18,5 @@ What moves it: Russia–NATO tensions, drone and cyber capabilities, proxy recru
 Rubric — Alert: Repeated airport or infrastructure shutdowns across several countries, or sabotage causing casualties or a major outage. | Watch: Drone incursions close an airport or military base, or a sabotage incident is attributed to a state. | Normal: No significant attributed sabotage or airspace incursions in Europe this week.
 
 Sources:
-- Interfax-Ukraine — Ukraine and Poland expose Russian intelligence network (2026-12-10) https://en.interfax.com.ua/news/general/1247180.html
-- NV — Ukraine and Poland expose Russian spy network plotting killings and terrorist attacks (2026-12-10) https://english.nv.ua/nation/ukraine-and-poland-expose-russian-intelligence-network-50665273.html
+- DH — Mise au jour d'un réseau de sabotage russe en Ukraine et dans l'UE (2026-12-04) https://www.dhnet.be/dernieres-depeches/2026/12/04/invasion-de-lukraine-mise-au-jour-dun-reseau-de-sabotage-russe-en-ukraine-et-dans-lue-N7MDILNJYJA3BMG3GWTRLZ5VYI/
+- The Defense Post — IISS on Russian sabotage in Europe (2026-11-28) https://thedefensepost.com/2026/11/28/iiss-russian-sabotage-europe/amp/

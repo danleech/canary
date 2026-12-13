@@ -1,17 +1,17 @@
 # Gilt market — WATCH (improving)
-id gilts · UK Watch · horizon acute · checked 2026-12-12T23:42Z · text written 2026-12-12T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-13T13:42Z
+id gilts · UK Watch · horizon acute · checked 2026-12-13T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-13T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
-Value: 30y 5.52%, lowest since July (11 Dec)
-Rated on: 30y gilt near multi-decade highs = Watch; 10y 1m move < 40bp; no BoE intervention
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: 10y about 5.1%, lowest since August
+Rated on: 30y gilt near multi-decade highs = Watch; 10y 1m move < 40bp
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-30-year gilt yield fell to 5.52% on 11 Dec, lowest since July; 10-year touched 5.05%, lowest since late August
+10-year gilt yield fell to about 5.1% on 10-11 Dec, lowest since late August; long-dated yields near multi-decade highs
 
-Why it's at this level: The 30-year gilt yield fell to 5.516% on 11 Dec, its lowest since 6 Jul, and the 10-year touched 5.046%, its lowest since 28 Aug, as weaker energy prices pulled borrowing costs down (Global Banking & Finance Review; Trading Economics). The 10-year's monthly move is well inside the 40bp line. Long-dated yields remain near multi-decade highs, which keeps Watch. No Bank of England intervention was found ahead of its 17 Dec decision.
+Why it's at this level: The 10-year gilt yield fell to about 5.1% on 10-11 Dec, its lowest since late August, after rising above 5.35% in mid-November on expectations of further Bank of England rate rises (Trading Economics). The monthly move is inside the 40bp line and auctions have been orderly. Long-dated yields remain near multi-decade highs, which keeps Watch; no Bank of England intervention was found as of 13 Dec.
 
-What this means for you: Gilt yields feed into fixed mortgage pricing and annuity rates over time; this describes market conditions only.
+What this means for you: Gilt yields feed into fixed mortgage rates and annuity prices; recent falls ease some pressure on new fixed-rate deals.
 
 Why it matters: Gilt yields set UK mortgage rates and the government's borrowing costs; the 2022 LDI crisis showed how fast it can break.
 What moves it: Fiscal credibility, BoE policy, inflation, global bond moves, pension-fund flows.
@@ -19,5 +19,4 @@ What moves it: Fiscal credibility, BoE policy, inflation, global bond moves, pen
 Rubric — Alert: BoE intervention, or 10y moved > 75bp in a month. | Watch: 30y gilt at multi-decade highs, or 10y moved 40–75bp in a month, or a weak auction. | Normal: 10y gilt moved < 40bp in a month and auctions orderly.
 
 Sources:
-- Global Banking & Finance Review — UK long-term borrowing costs hit lowest levels since July (2026-12-11) https://www.globalbankingandfinance.com/uk-long-term-borrowing-costs-fall-lowest-since-july/
-- Trading Economics — UK 30-year gilt yield (2026-12-11) https://tradingeconomics.com/united-kingdom/30-year-bond-yield
+- Trading Economics — UK gilt yields news (2026-12-11) https://tradingeconomics.com/united-kingdom/government-bond-yield/news/601531

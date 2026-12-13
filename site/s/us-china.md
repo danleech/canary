@@ -1,16 +1,16 @@
 # US–China / Taiwan — WATCH (stable)
-id us-china · Geopolitics · horizon acute · checked 2026-12-12T23:42Z · text written 2026-12-12T05:49Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-13T13:42Z
+id us-china · Geopolitics · horizon acute · checked 2026-12-13T05:49Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-13T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
-Value: Truce to be extended; 301 tariffs proposed
-Rated on: Major new US tariffs on China proposed (Section 301) = Watch; no blockade or clash
+Value: Truce holds; 301 tariffs proposed
+Rated on: Major new US trade measures proposed = Watch; PLA activity routine
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Trump says US-China trade truce will run past 10 Jan before meeting Xi at the G20 in Miami; 301 tariffs still proposed
+US-China trade truce holds, but proposed Section 301 tariffs covering China stay open for comment; PLA activity routine
 
-Why it's at this level: Trump said on 10 Dec the US-China trade truce would be extended past 10 Jan ahead of a meeting with Xi Jinping at the G20 in Miami later in December (Al Jazeera; Transport Topics). USTR's proposed Section 301 tariffs, with China among 14 economies, remain open for comment, and on 8 Dec US prosecutors widened a case over Nvidia-chip servers sent to China (AEI). No large-scale PLA drill or clash around Taiwan was found as of 12 Dec.
+Why it's at this level: USTR's proposed Section 301 tariffs on 14 economies including China, announced in early December, remain open for comment, and analysts question whether they put the US-China trade truce at risk (Covington; South China Morning Post). Taiwan's defence ministry reported routine Chinese activity, averaging seven to eight aircraft and ships a day over 30 days to 6 Dec (Northeast News). No large-scale PLA drill or clash was found as of 13 Dec.
 
-What this means for you: US-China tensions mostly reach households through prices and availability of electronics and other traded goods.
+What this means for you: No direct effect on the UK public. New US-China trade measures can affect electronics prices and supply chains.
 
 Why it matters: The world's two largest economies; a Taiwan crisis would halt most advanced chip supply and risk great-power war.
 What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan politics, South China Sea incidents.
@@ -18,6 +18,6 @@ What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan polit
 Rubric — Alert: Blockade or 'quarantine' of Taiwan, military clash, or severed diplomatic channels. | Watch: Large-scale PLA exercises around Taiwan, major new sanctions/controls, or a naval/air incident. | Normal: Managed relations; dialogue channels open; routine PLA activity.
 
 Sources:
-- Al Jazeera — Trump says US will extend trade truce with China (2026-12-10) https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china
-- Transport Topics — Trump says US, China to extend trade truce past Jan. 10 (2026-12-10) https://ttnews.com/articles/trump-china-extend-truce
-- AEI — China & Taiwan Update, December 11, 2026 (2026-12-11) https://www.aei.org/commentary/china-taiwan-update-december-11-2026/
+- Covington — USTR announces findings and calls for comments on new Section 301 tariffs (2026-12-03) https://www.cov.com/news-and-insights/insights/2026/12/ustr-announces-findings-and-calls-for-comments-on-new-tariffs-in-section-301-investigation-on-excess-capacity
+- South China Morning Post — Could potential US tariffs put the US-China trade truce at risk? (2026-12-05) https://scmp.com/economy/global-economy/article/3375790/could-potential-us-tariffs-put-us-china-trade-truce-risk
+- Northeast News — Taiwan detects Chinese military aircraft, 8 vessels around island (2026-12-06) https://nenews.in/neighbours/taiwan-detects-chinese-military-aircraft-8-vessels-around-island/73422/

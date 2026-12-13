@@ -1,17 +1,17 @@
-# Russia–NATO — WATCH (improving)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-12T23:42Z · text written 2026-12-12T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-13T13:42Z
+# Russia–NATO — WATCH (stable)
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-13T05:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-13T19:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Last confirmed violation 27 Nov; no Article 4
-Rated on: Explicit threats against members (Medvedev 3 Dec, Putin 10 Dec) = Watch; no Article 4 or clash
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: Missiles fell in Poland in Nov; no Article 4
+Rated on: Airspace violations and explicit threats against members = Watch
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-No confirmed Russian violation of NATO airspace since 27 Nov; Putin on 10 Dec cited Russia's nuclear edge over NATO
+Poland asks NATO to down Russian missiles over Ukraine after November incursions; Russia threatens; no Article 4
 
-Why it's at this level: No confirmed Russian airspace violation of a NATO member was found after a drone entered Latvia on 27 Nov. Debris found on a Polish beach on 9 Dec was likely from a Polish drone downed in exercises, a deputy defence minister said (ThePrint/Reuters); Poland intercepted a Russian Il-20 over the Baltic on 6 Dec (Euronews). Explicit threats keep Watch: Putin said on 10 Dec Russia's tactical nuclear arsenal exceeds NATO's (Xinhua).
+Why it's at this level: After three Russian cruise missiles fell in Poland in November, which Prime Minister Tusk called a deliberate provocation, Poland urged allies to shoot down Russian missiles and drones over Ukraine; NATO foreign ministers reached no consensus, and Russia threatened appropriate measures (LRT, 10 Dec). A Russian drone briefly entered Polish airspace on 23 Nov (Kyiv Independent). No new violation or Article 4 request was found as of 13 Dec.
 
-What this means for you: Follow FCDO travel advice for countries bordering Russia and Belarus.
+What this means for you: No direct effect on the UK public. Travellers to Poland and the Baltic states should follow FCDO travel advice.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,6 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- ThePrint/Reuters — Drone fragment found in northern Poland likely Polish, deputy minister says (2026-12-09) https://theprint.in/world/drone-fragment-found-in-northern-poland-likely-polish-deputy-minister-says/3122514/
-- Euronews — Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea (2026-12-06) https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea
-- Xinhua — Putin urges West to take nuclear balance into account (2026-12-10) https://english.news.cn/europe/20261210/1bbab01bf9a94796a997a982901cfd1c/c.html
+- LRT — Baltics and Poland urge NATO to shoot down missiles over Ukraine (2026-12-10) https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work
+- Kyiv Independent — Russian drone violates Polish airspace days after missile incursion (2026-11-24) https://kyivindependent.com/russian-unmanned-aerial-vehicle-violates-polish-airspace-days-after-missile-incursion/
