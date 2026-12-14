@@ -1,8 +1,10 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-14T11:41Z · next run ~17:40 UK · stale after 2026-12-15T01:41Z (36h for daily-tier signals)
+as_of 2026-12-14T17:52Z · next run ~23:40 UK · stale after 2026-12-15T07:52Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-14T17:52Z Myanmar [myanmar]: ALERT→WATCH — Air strikes killed 70+ civilians on 26-28 Nov; no comparable mass-casualty strike found since; civil war continues
+- 2026-12-14T17:52Z GB energy supply margins [uk-supply-margins]: WATCH→NORMAL — No NESO Electricity Margin Notice since 8 Dec; minimum de-rated margin about 13.3 GW on 12 Dec
 - 2026-12-13T17:51Z Polar sea ice [sea-ice]: ALERT→WATCH — Arctic sea ice 1.71M km2 below average on 12 Dec, second lowest for the date; no longer a daily record low
 - 2026-12-12T17:47Z Internet & cloud outages [outages]: WATCH→NORMAL — No major multi-hour cloud, CDN or payments outage in the 48 hours to 12 Dec; US benefit portals mostly restored
 - 2026-12-11T17:50Z NHS & respiratory [nhs-pressure]: WATCH→ALERT — UKHSA says flu is circulating at high levels in England; admissions reached 14.93 per 100,000, in the high impact range

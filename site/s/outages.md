@@ -1,5 +1,5 @@
 # Internet & cloud outages — NORMAL (stable)
-id outages · Technology & Cyber · horizon acute · checked 2026-12-14T11:41Z · text written 2026-12-14T05:55Z · at this level since 2026-12-12T17:47Z · stale after 2026-12-15T01:41Z
+id outages · Technology & Cyber · horizon acute · checked 2026-12-14T17:52Z · text written 2026-12-14T05:55Z · at this level since 2026-12-12T17:47Z · stale after 2026-12-15T07:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
 Value: No major outage in 48h to 14 Dec
