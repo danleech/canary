@@ -1,5 +1,5 @@
 # Gilt market — WATCH (improving)
-id gilts · UK Watch · horizon acute · checked 2026-12-14T17:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T07:52Z
+id gilts · UK Watch · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T17:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
 Value: 10y ~5.0%, lowest since Aug; 30y ~5.5%
