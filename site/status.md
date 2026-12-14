@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-14T05:55Z · next run ~11:40 UK · stale after 2026-12-14T19:55Z (36h for daily-tier signals)
+as_of 2026-12-14T11:41Z · next run ~17:40 UK · stale after 2026-12-15T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $47,292, -45% from high | Bitcoin near $47,300 on 14 Dec, 45.4% below its 52-week high and back past the Alert line after a 6% weekly fall |
+| crypto | ALERT | worsening | measured | BTC $46,870, -46% from high | Bitcoin near $47,300 on 14 Dec, 45.4% below its 52-week high and back past the Alert line after a 6% weekly fall |
 | eu-gas | ALERT | improving | measured | €74/MWh | European gas near €74/MWh on 11 Dec, 20% lower on the month but still above the €70 Alert line |
 | chokepoints | ALERT | stable | judged | Hormuz impeded; 118 crossings week to 6 Dec | Hormuz crossings 118 in week to 6 Dec; IMO counts 156 incidents; Iran bars Israel-calling ships from 1 Jan |
 | freight | ALERT | stable | published | WCI $4,358/FEU (10 Dec), +1% w/w | Drewry container index at $4,358 per 40ft on 10 Dec, above the $4,000 Alert line; Asia-Europe rates lead gains |
@@ -24,16 +24,16 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-energy-cap | ALERT | stable | published | Cap £2,166/yr from 1 Jan, up 26% | Ofgem cap rises 26% to a typical £2,166 a year from 1 Jan 2027, above the 20% Alert line |
 | nhs-pressure | ALERT | worsening | published | 5,793 flu patients/day, +51% w/w | Flu patients in English hospitals up 51% in a week to 5,793 a day; UKHSA rates flu activity high |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 13 Dec |
-| equity-stress | WATCH | stable | measured | VIX 23.2, S&P -9.6% | S&P 500 closed 11 Dec at 7,066, 9.6% below its high; VIX 23.2, inside the 20-30 Watch band |
-| dollar | WATCH | stable | measured | DXY 105.5, 3m +5.2% | Dollar index near 105.5 on 14 Dec, just under its 52-week high and 5.2% higher over three months |
-| gold | WATCH | stable | measured | $3,728, 3m -15.0% | Gold near $3,728 on 14 Dec, 1.8% lower on the week and 15% lower over three months |
+| equity-stress | WATCH | stable | measured | VIX 23.5, S&P -9.6% | S&P 500 closed 11 Dec at 7,066, 9.6% below its high; VIX 23.2, inside the 20-30 Watch band |
+| dollar | WATCH | stable | measured | DXY 105.8, 3m +5.5% | Dollar index near 105.5 on 14 Dec, just under its 52-week high and 5.2% higher over three months |
+| gold | WATCH | stable | measured | $3,708, 3m -15.5% | Gold near $3,728 on 14 Dec, 1.8% lower on the week and 15% lower over three months |
 | private-credit | WATCH | stable | judged | BCRED ~9% requests, Cliffwater ~15%; both 5% | Blackstone's BCRED and Cliffwater's flagship fund cap quarterly withdrawals at 5%; no wider gating wave found |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release; no negative GDP quarter and the Sahm indicator is near zero |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | stable | judged | Nov CPI +0.6%; Vanke debt strain | China's leaders made boosting domestic demand the top 2027 priority on 10 Dec; developer Vanke's debt strain persists |
 | central-banks | WATCH | stable | judged | Fed 4.00-4.25%; yen ~161.4/$ | Fed raised rates 25bp on 9 Dec despite President Trump's call for a large cut; BoE and BoJ decide on 17-18 Dec |
 | sovereign-debt | WATCH | improving | judged | France-Bund ~125bp (9 Dec); UK 30y high | France-Bund spread near 125bp, lowest since September; French budget adoption targeted for 18-19 Dec |
-| oil | WATCH | improving | measured | $84.0, 1m -12% | Brent near $84 on 14 Dec, 7% lower on the week on de-escalation hopes and supply surplus forecasts |
+| oil | WATCH | improving | measured | $85.9, 1m -10% | Brent near $84 on 14 Dec, 7% lower on the week on de-escalation hopes and supply surplus forecasts |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down 1.3% on the month but 5.4% up on a year; next reading 8 Jan |
 | critical-minerals | WATCH | improving | judged | 1st US gallium cargo approved; licences stay | China cleared its first gallium shipment to the US since 2023; licensing and the 27 Jan pause deadline remain |
 | fertiliser | WATCH | stable | judged | US retail urea ~$655/t, -1% m/m | US retail urea about $655 a ton in early December, slightly down on the month; Gulf shipping attacks keep export risk |
@@ -70,12 +70,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-rates | WATCH | worsening | judged | CPI 3.6% (Oct); Bank Rate 4%, decision 17 Dec | UK CPI inflation 3.6% in October; Bank Rate 4% after the November rise; November CPI on 16 Dec, decision 17 Dec |
 | gilts | WATCH | improving | judged | 10y below 5.15%, lowest since August | 10-year gilt yield below 5.15% in early December, lowest since late August; long-dated yields near multi-decade highs |
 | uk-supply-margins | WATCH | improving | judged | NESO margin notices to 8 Dec; none since | NESO issued Electricity Margin Notices on 7 and 8 Dec; none found since, and no gas warning |
-| ftse | NORMAL | stable | measured | 10,791, -1.7% from high | FTSE 100 closed at 10,791 on 11 Dec, 1.7% below its 52-week high; worst day in five sessions a 0.9% fall |
+| ftse | NORMAL | stable | measured | 10,794, -1.7% from high | FTSE 100 closed at 10,791 on 11 Dec, 1.7% below its 52-week high; worst day in five sessions a 0.9% fall |
 | bond-volatility | NORMAL | stable | measured | MOVE 88, 10y 4.88% | Treasury volatility index MOVE near 88 on 11 Dec, below the 100 line; 10-year yield 4.88%, 22bp lower on the month |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.76% | US high-yield spreads 3.76% on 10 Dec, a one-year high and 46bp wider on the month, still under the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.45, CISS 0.02 | Stress gauges below Watch lines: St Louis Fed index -0.45 in week to 4 Dec, ECB indicator 0.016 on 10 Dec |
 | funding-stress | NORMAL | stable | measured | SOFR–IORB +0bp, repo $0.1bn | SOFR level with the Fed's IORB at 4.15% on 10 Dec, five-day peak 1bp; Fed repo use near zero |
-| yen-carry | NORMAL | stable | measured | ¥161.5/$, 1w +0.5% | Yen near ¥161.5 per dollar on 14 Dec, 0.5% weaker on the week; no intervention reported |
+| yen-carry | NORMAL | stable | measured | ¥161.9/$, 1w +0.8% | Yen near ¥161.5 per dollar on 14 Dec, 0.5% weaker on the week; no intervention reported |
 | euro-growth | NORMAL | improving | judged | Q3 GDP +0.4%; composite PMI 51.9 (Nov) | Euro-area GDP grew in Q3 and Nov composite PMI was 51.9; ING sees a soft patch, with France in recession |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI slipped to a five-month low of 52.4 in November, still above the 51 Watch line |
 | jobless-claims | NORMAL | stable | measured | 193k; 4wk avg 191,750, at 52w low | US initial jobless claims 193,000 in the week to 5 Dec; four-week average 191,750, a 52-week low |
