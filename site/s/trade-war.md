@@ -1,16 +1,16 @@
 # Trade war & tariffs — WATCH (stable)
-id trade-war · Geopolitics · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T19:59Z
+id trade-war · Geopolitics · horizon acute · checked 2026-12-15T11:44Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T01:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/trade-war
 
-Value: Tariffs on 14 economies proposed
-Rated on: Major new US tariffs proposed on 14 economies, not in force; no retaliation = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: US-India interim deal; China truce to 10 Jan
+Rated on: New major tariffs threatened between large economies, none newly in force = Watch
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Proposed US tariffs on 14 economies stay open for comment to 5 Jan; US-China truce expires on 10 Jan
+US and India signed interim trade terms on 14 Dec; Trump and Xi due to discuss their truce, which expires on 10 Jan
 
-Why it's at this level: The US proposes new tariffs of 15% to 35% on 13 economies over excess capacity, and a general 20% rate on China, with comments due by 5 Jan and hearings from 25 Jan (Covington). The US-China truce expires on 10 Jan, and Presidents Trump and Xi were due to discuss extending it on 15 Dec (AsiaOne/Reuters). None of the proposals is in force and no retaliation was found as of 15 Dec, so Watch holds.
+Why it's at this level: The US and India signed interim trade terms at the G20 in Florida on 14 Dec, but disclosed no final tariff rate, and the deal still needs domestic procedures before it takes effect (AP; Al Jazeera). Presidents Trump and Xi were due to hold trade talks on 15 Dec; their truce nears its 10 Jan expiry and Trump has predicted it will be extended (Reuters). US overcapacity investigations that could lead to new tariffs continue. No new broad tariffs in force or retaliation were found as of 15 Dec.
 
-What this means for you: Importers and exporters dealing with the 14 named economies face uncertainty over costs while the proposals are under consultation.
+What this means for you: Importers, exporters and buyers of goods traded between the US, China and India are most exposed to tariff changes. Any new rates would tend to reach prices over several months.
 
 Why it matters: Tariffs raise prices, reroute supply chains and slow growth; escalation cycles hurt export-heavy economies like the UK's partners.
 What moves it: US tariff policy, retaliation, court rulings, trade deals, WTO disputes.
@@ -18,5 +18,6 @@ What moves it: US tariff policy, retaliation, court rulings, trade deals, WTO di
 Rubric — Alert: Broad new tariffs in force with retaliation under way, or US average effective tariff rising sharply. | Watch: New major tariffs announced or threatened between large economies. | Normal: Tariff regime stable; no new major measures in the past two weeks.
 
 Sources:
-- Covington — USTR calls for comments on new Section 301 tariffs (2026-12-05) https://www.cov.com/news-and-insights/insights/2026/12/ustr-announces-findings-and-calls-for-comments-on-new-tariffs-in-section-301-investigation-on-excess-capacity
-- AsiaOne — Xi, Trump split on tariffs ahead of trade talks at G20 summit (2026-12-14) https://www.asiaone.com/china/xi-trump-split-tariffs-ahead-trade-talks-g20-summit
+- AP via News4Jax — India and the US ink an interim trade deal (2026-12-15) https://www.news4jax.com/business/2026/12/15/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs/
+- Al Jazeera — US and India announce trade deal at G20 (2026-12-14) https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit
+- KFGO/Reuters — Trump, Xi take centre stage at G20 (2026-12-15) https://kfgo.com/2026/12/15/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry/
