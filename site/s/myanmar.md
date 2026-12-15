@@ -1,14 +1,14 @@
-# Myanmar — WATCH (improving)
-id myanmar · Armed Conflict · horizon acute · checked 2026-12-14T17:52Z · at this level since 2026-12-14T17:52Z · stale after 2026-12-16T05:52Z
+# Myanmar — WATCH (stable)
+id myanmar · Armed Conflict · horizon acute · checked 2026-12-15T18:03Z · at this level since 2026-12-14T17:52Z · stale after 2026-12-17T06:03Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/myanmar
 
-Value: No mass-casualty strike found since 28 Nov
-Rated on: Watch: civil war at sustained intensity; last mass-casualty air strikes (Alert criterion) were 26-28 Nov, none found since
+Value: Air strikes continue; no mass-casualty event
+Rated on: Watch: civil war at sustained intensity; no new mass-casualty air strike, city fall or cross-border escalation found
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Air strikes killed 70+ civilians on 26-28 Nov; no comparable mass-casualty strike found since; civil war continues
+Civil war continues with air raids; an 11 Dec report says two died in Paletwa; no new mass-casualty strike found
 
-Why it's at this level: Military air strikes between 26 and 28 Nov on Mrauk-U in Rakhine State, a wedding in Kayah State and a school in Magway killed more than 70 civilians, local groups said (Reuters via The Star, 2 Dec; Al Jazeera, 29 Nov). Searches on 14 Dec found no comparable mass-casualty strike, city capture or cross-border escalation since 28 Nov, so the status returns to Watch: civil war at sustained intensity, with air raids continuing.
+Why it's at this level: Local monitors said on 12 Dec that military attacks killed at least 13 civilians and injured more than 50 in Mon State during November (Independent Mon News Agency). An air strike on Paletwa township killed two people, one a child, and injured six, reported on 11 Dec (Narinjara). Searches on 15 Dec found no mass-casualty strike since late November, no major city captured and no cross-border escalation, so Watch holds.
 
 What this means for you: FCDO advises against all or all but essential travel to most of Myanmar. Continued air raids drive displacement inside the country and towards Thailand, India and Bangladesh.
 
@@ -18,5 +18,5 @@ What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elect
 Rubric — Alert: Major city falls, mass-casualty airstrikes, or cross-border escalation. | Watch: Civil war at sustained intensity. | Normal: Nationwide ceasefire holding.
 
 Sources:
-- The Star (Reuters) — Military strikes kill dozens in Rakhine and Kayah states (2026-12-02) https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/military-strikes-kill-dozens-in-rakhine-and-kayah-states
-- Al Jazeera — Myanmar air raids kill at least 70 civilians, including children (2026-11-29) https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children
+- Independent Mon News Agency — Military attacks kill at least 13 civilians in Mon State (2026-12-12) https://monnews.org/2026/12/12/military-attacks-kill-at-least-13-civilians-injure-more-than-50-in-mon-state/
+- Narinjara — Myanmar Air Force bombing in Paletwa leaves 2 dead, 6 injured (2026-12-11) https://www.narinjara.com/news/detail/6b1c2b01a0a991180763c8ab

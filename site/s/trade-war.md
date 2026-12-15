@@ -1,5 +1,5 @@
 # Trade war & tariffs — WATCH (stable)
-id trade-war · Geopolitics · horizon acute · checked 2026-12-15T11:44Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T01:44Z
+id trade-war · Geopolitics · horizon acute · checked 2026-12-15T18:03Z · text written 2026-12-15T11:44Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T08:03Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/trade-war
 
 Value: US-India interim deal; China truce to 10 Jan

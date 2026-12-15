@@ -1,5 +1,69 @@
 [
  {
+  "t": "2026-12-15T18:03:33Z",
+  "applied": 89,
+  "changed": [],
+  "warnings": [],
+  "note": "GDACS fetch timed out; cyclone, flood and wildfire holds use its 11:40 UTC reading. MI5's page was not readable live, so the threat level cites GOV.UK. China cold wave judged below the top-tier warning line.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 25,
+   "published": 11,
+   "judged": 53
+  },
+  "held": 33,
+  "sources": {
+   "citations": 118,
+   "news_citations": 75,
+   "outlets": 74,
+   "top_news_outlets": [
+    [
+     "tradingeconomics.com",
+     7
+    ],
+    [
+     "africanews.com",
+     3
+    ],
+    [
+     "bbc.co.uk",
+     3
+    ],
+    [
+     "news.cn",
+     3
+    ],
+    [
+     "afreeque.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 59,
+   "predicted_active": 3,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "ai-governance",
+    "china-economy",
+    "cholera-dengue",
+    "civil-unrest",
+    "cold-storms",
+    "critical-minerals",
+    "displacement",
+    "fertiliser",
+    "freight",
+    "measles",
+    "nhs-pressure",
+    "semiconductors",
+    "sovereign-debt",
+    "sudan",
+    "uk-disruption"
+   ]
+  }
+ },
+ {
   "t": "2026-12-15T11:44:16Z",
   "applied": 41,
   "changed": [],
@@ -9431,54 +9495,6 @@
    "method": "persistence-v0",
    "predicted_quiet": 19,
    "predicted_active": 1,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
-  }
- },
- {
-  "t": "2026-11-08T17:55:43Z",
-  "applied": 89,
-  "changed": [],
-  "warnings": [],
-  "note": "Search budget ran out mid-run. CrisisWatch could not be opened, so the surprise check was partial; russia-ukraine held pending a full rewrite; direct fetches of mi5.gov.uk, drewry.co.uk, ipcinfo.org and some official pages failed.",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 27,
-   "published": 11,
-   "judged": 51
-  },
-  "held": 34,
-  "sources": {
-   "citations": 119,
-   "news_citations": 81,
-   "outlets": 93,
-   "top_news_outlets": [
-    [
-     "tradingeconomics.com",
-     3
-    ],
-    [
-     "aa.com.tr",
-     2
-    ],
-    [
-     "abc.net.au",
-     2
-    ],
-    [
-     "aljazeera.com",
-     2
-    ],
-    [
-     "criticalthreats.org",
-     2
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 57,
-   "predicted_active": 5,
    "quiet_but_status_changed": [],
    "quiet_but_trend_changed": []
   }

@@ -1,14 +1,14 @@
-# Measles & vaccine-preventable — WATCH (stable)
-id measles · Global Health · horizon acute · checked 2026-12-14T17:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T05:52Z
+# Measles & vaccine-preventable — WATCH (worsening)
+id measles · Global Health · horizon acute · checked 2026-12-15T18:03Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T06:03Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/measles
 
-Value: Americas 60,752 cases, 90 deaths (7 Dec)
-Rated on: Large outbreaks in high-income countries (US 6,943, Canada 1,128 cases) = Watch
+Value: US 7,828 cases in 2026 (10 Dec)
+Rated on: Large outbreaks in high-income countries (US 7,828 cases) = Watch
 Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-PAHO counts 60,752 measles cases and 90 deaths in the Americas in 2026; US at 6,943 cases and 12 deaths
+US confirms 7,828 measles cases in 2026 as of 10 Dec, reported by 47 jurisdictions
 
-Why it's at this level: PAHO's situation report of 7 Dec counts 60,752 confirmed measles cases and 90 deaths across 17 countries in the Americas in 2026, led by Mexico (14,167 cases, 23 deaths), the US (6,943 cases, 12 deaths) and Canada (1,128 cases) (PAHO). Large outbreaks in high-income countries keep Watch; deaths remain low relative to cases and no polio or diphtheria resurgence in high-income countries was found as of 14 Dec.
+Why it's at this level: The US CDC counted 7,828 confirmed measles cases in 2026 as of 10 Dec, reported by 47 jurisdictions, against 285 in the whole of 2024. Large outbreaks in a high-income country keep Watch. No multi-country surge with rising deaths, and no polio or diphtheria resurgence in high-income countries, was found as of 15 Dec.
 
 What this means for you: Measles spreads easily among unvaccinated people. The NHS advises checking that you and your children have had two doses of the MMR vaccine, especially before travel to affected countries.
 
@@ -18,4 +18,4 @@ What moves it: Vaccine coverage, misinformation, health-system disruption.
 Rubric — Alert: Multi-country surge with rising deaths, or polio/diphtheria resurgence in high-income countries. | Watch: Large outbreaks in high-income countries, or loss of elimination status. | Normal: No large outbreaks in high-income countries.
 
 Sources:
-- PAHO — Measles in the Americas, Regional Situation Report No. 17 (2026-12-07) https://www.paho.org/sites/default/files/2026/12/pahomeaslessitrep17eng.pdf
+- US CDC — Measles cases and outbreaks (2026-12-10) https://www.cdc.gov/measles/data-research/index.html

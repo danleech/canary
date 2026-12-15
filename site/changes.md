@@ -1,7 +1,7 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-15T11:44Z · next run ~17:40 UK · stale after 2026-12-16T01:44Z (36h for daily-tier signals)
+as_of 2026-12-15T18:03Z · next run ~23:40 UK · stale after 2026-12-16T08:03Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 25 measured from open data, 13 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 25 measured from open data, 11 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 - 2026-12-15T05:59Z Exploited vulnerabilities [exploited-vulns]: WATCH→ALERT — Microsoft IIS flaw NemesIIS is mass exploited: 3,346 servers at 3,029 organisations affected; CISA set a 12 Dec deadline
 - 2026-12-15T05:59Z Internet & cloud outages [outages]: NORMAL→WATCH — Microsoft Azure storage failed for about 11 hours on 13-14 Dec; IndiGo cancelled over 270 flights; now restored
