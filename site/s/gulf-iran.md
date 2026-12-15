@@ -1,17 +1,17 @@
-# Gulf / US–Iran war — ALERT (stable)
-id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-14T23:42Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-15T13:42Z
+# Gulf / US–Iran war — ALERT (worsening)
+id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
-Value: Attacks on shipping; US blockade
-Rated on: Attacks on Gulf shipping and state-on-state hostilities = Alert
+Value: Drones at Kuwait base; tanker hit
+Rated on: Active state-on-state strikes (Kuwait, 14 Dec) and attacks on Gulf shipping = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-IRGC claims mine hits on three tankers and a US drone downed (13 Dec); Houthis threaten Riyadh as Saudi strikes go on
+Iran claimed a drone strike on a US-used base in Kuwait on 14 Dec; US says it was intercepted; tanker hit off Oman
 
-Why it's at this level: Iran's Revolutionary Guards said on 13 Dec that three US-escorted tankers hit mines in Hormuz and that they downed a US MQ-9 over Bushehr; US Central Command denied any mine strikes in traffic lanes (The Defense Post). The Houthis threatened Riyadh's financial district on 11 Dec after a Saudi strike on a Yemeni prison (Le Temps). Iran also plans to bar ships calling at Israeli ports from Hormuz from 1 Jan (Al Jazeera). Attacks on shipping keep the Alert.
+Why it's at this level: Iran's Revolutionary Guards said they struck Ali Al Salem air base in Kuwait on 14 Dec after a reported US strike on Hengam Island; a US official said the drones were intercepted and damage claims were false (Fox News). Kuwait called it a dangerous escalation, the first such Iranian attack since November, and a tanker was hit off Oman (Arab News). President Trump said the US may go on the offensive (Gulf News). Active strikes between states keep the Alert.
 
-What this means for you: Follow FCDO travel advice for Iran, Iraq and the Gulf states. Disruption to Gulf energy and shipping can feed through to fuel prices.
+What this means for you: Follow FCDO travel advice for Iran, Iraq, Kuwait and the Gulf states. Disruption to Gulf energy and shipping can feed through to fuel prices.
 
 Why it matters: Direct hostilities between Iran and the US or Israel threaten Gulf energy infrastructure, the Strait of Hormuz and the wider region.
 What moves it: Strikes and retaliation, attacks on shipping and Gulf states, mediation and ceasefire talks, US force posture.
@@ -19,6 +19,6 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- The Defense Post — Iran's Guards say US-escorted tankers struck sea mines in Hormuz (2026-12-13) https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/
-- Le Temps — Live Middle East: strikes kill four more people in Gaza (2026-12-13) https://www.letemps.ch/en/world/live-middle-east-as-the-eisenkot-government-vows-to-curb-settler-violence-in-the-west-bank-strikes-kill-four-more-people-in-gaza
-- Al Jazeera — Iran's 24-month Hormuz ban on ships visiting Israeli ports: what we know (2026-12-11) https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know
+- Fox News — US fends off Iran strike on American forces in Kuwait (2026-12-14) https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack
+- Arab News — Kuwait calls Iranian drone attack dangerous escalation (2026-12-14) https://www.arabnews.com/middle-east/kuwait-calls-iranian-drone-attack-dangerous-escalation-3016381
+- Al Jazeera — Why are attacks intensifying in the Strait of Hormuz? (2026-12-04) https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next

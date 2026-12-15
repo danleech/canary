@@ -1,14 +1,14 @@
-# Korean peninsula — WATCH (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-15T13:42Z
+# Korean peninsula — WATCH (worsening)
+id korea · Geopolitics · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
-Value: SRBM launches 9 and 10 Dec
-Rated on: Ballistic missile launches 9-10 Dec = Watch
+Value: Launches 9-10 Dec; nuclear plans revised
+Rated on: Ballistic missile launches on 9 and 10 Dec = Watch; no nuclear test or Japan overflight
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-North Korea fired ballistic missiles on 9 and 10 Dec, its first launches since mid-October; none reported since
+North Korea said on 15 Dec it will revise nuclear build-up plans and called Japan a target; missiles fired 9-10 Dec
 
-Why it's at this level: South Korea's Joint Chiefs of Staff said North Korea fired short-range ballistic missiles towards the East Sea on 9 Dec and again on 10 Dec, days after Kim Jong Un visited China (Korea JoongAng Daily; South China Morning Post). No further launch, Japan overflight, nuclear test or border clash was reported as of 14 Dec. Ballistic launches within the past fortnight keep Watch.
+Why it's at this level: North Korean state media said on 15 Dec that Kim Jong Un visited a nuclear weapons base on 14 Dec and that build-up plans will be revised, with more measures due at a year-end party meeting. A senior official called Japan an important target after Tokyo deployed new missiles in Hokkaido (Al Jazeera). Pyongyang fired ballistic missiles on 9 and 10 Dec (SCMP). No nuclear test, ICBM overflight of Japan or clash was found as of 15 Dec.
 
 What this means for you: Follow FCDO travel advice for South Korea and Japan; daily life there has not been disrupted.
 
@@ -18,5 +18,5 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- Korea JoongAng Daily — JCS confirms North Korea fired ballistic missile toward East Sea (2026-12-09) https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798
-- SCMP — North Korea fires multiple ballistic missiles towards East Sea (2026-12-10) https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says
+- Al Jazeera — North Korea sets nuclear programme goals, defying calls to denuclearise (2026-12-15) https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise
+- SCMP — North Korea fires ballistic missiles for second straight day (2026-12-10) https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul

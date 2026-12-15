@@ -1,14 +1,14 @@
 # Crypto stress — ALERT (worsening)
-id crypto · Markets · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-12-04T23:43Z · stale after 2026-12-15T13:42Z
+id crypto · Markets · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-12-04T23:43Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/crypto
 
-Value: BTC $45,626, -47% from high
-Rated on: BTC drawdown 47.3% > 45% Alert line
-Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 47.32). Anyone can reproduce it from the public metrics file.
+Value: BTC $44,384, -49% from high
+Rated on: Bitcoin drawdown 48.8% > 45% Alert line
+Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 48.75). Anyone can reproduce it from the public metrics file.
 
-Bitcoin near $47,300 on 14 Dec, 45.4% below its 52-week high and back past the Alert line after a 6% weekly fall
+Bitcoin near $44,400 on 15 Dec, a 52-week low and 49% below its high; major stablecoins hold their pegs
 
-Why it's at this level: Bitcoin was near $47,300 at 05:40 UTC on 14 Dec, 45.4% below its 52-week high of about $86,600, 6.2% lower on the week, 23% on the month and 42% over three months (Yahoo Finance). The drawdown is back above the 45% Alert line after easing to 44% on 13 Dec. No major stablecoin de-peg or top-10 exchange failure was found as of 14 Dec.
+Why it's at this level: Bitcoin was near $44,400 at 05:40 UTC on 15 Dec, its lowest in 52 weeks and 48.8% below its high of about $86,600, with falls of 5% on the week, 26% on the month and 47% over three months (Yahoo Finance). The drawdown is past the 45% Alert line. Tether and USDC were trading at their $1 pegs on 14 Dec, when liquidations topped $320m in 24 hours (Motley Fool). No top-10 exchange failure was found.
 
 What this means for you: Crypto prices have fallen sharply this autumn. Anyone holding crypto assets is exposed to further large swings; these assets are not covered by the FSCS.
 
@@ -18,4 +18,5 @@ What moves it: Liquidity, leverage, regulation, stablecoin reserves, exchange so
 Rubric — Alert: Drawdown > 45%, or a major stablecoin de-pegs (> 3% for > 24h), or a top-10 exchange fails. | Watch: Drawdown 25–45%, or a top-10 exchange/stablecoin under stress. | Normal: Bitcoin drawdown from 52-week high < 25% and no major stablecoin/exchange incidents.
 
 Sources:
-- Yahoo Finance — Bitcoin USD (BTC-USD) (2026-12-14) https://finance.yahoo.com/quote/BTC-USD
+- Yahoo Finance — Bitcoin USD (BTC-USD) (2026-12-15) https://finance.yahoo.com/quote/BTC-USD
+- Motley Fool — Crypto Market Today, Dec. 14 (2026-12-14) https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/

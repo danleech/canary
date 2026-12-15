@@ -1,17 +1,17 @@
 # Bond market volatility — NORMAL (stable)
-id bond-volatility · Markets · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-15T13:42Z
+id bond-volatility · Markets · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 92, 10y 4.86%
-Rated on: MOVE 92.4 below the 100 Watch line; US10y 1m move 29.5bp below the 40bp Watch line
+Rated on: MOVE 92 < 100; US 10y moved 30bp in a month < 40bp
 Basis: measured — Set by a fixed rule applied to open data (MOVE = 92.36 · US10y 1m move bp = 29.50). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Treasury volatility index MOVE near 88 on 11 Dec, below the 100 line; 10-year yield 4.88%, 22bp lower on the month
+Treasury volatility index MOVE at 92 on 14 Dec, below the 100 line; 10-year yield 4.86%, 30bp lower on the month
 
-Why it's at this level: The MOVE index of Treasury volatility was 87.6 on 11 Dec, 7% lower on the week and 11% on the month, below the 100 Watch line (Yahoo Finance). The US 10-year yield closed at 4.88%, about 22bp lower than a month earlier and inside the 40bp line. No failed auction or emergency Fed action was found as of 14 Dec.
+Why it's at this level: The MOVE index of Treasury volatility was 92.4 on 14 Dec, up from 87.6 on 11 Dec but 6.5% lower on the month and below the 100 Watch line (Yahoo Finance). The US 10-year yield closed at 4.86%, about 30bp lower than a month earlier and inside the 40bp line. No emergency Fed action was found as of 15 Dec.
 
-What this means for you: US government bond markets are calm, which tends to keep borrowing costs that track Treasury yields, such as some mortgage rates, steadier.
+What this means for you: US government bond markets are fairly calm, which tends to keep borrowing costs that track Treasury yields, such as some mortgage rates, steadier.
 
 Why it matters: US Treasuries price almost every asset on earth; when the 'risk-free' market becomes volatile, funding and collateral chains strain.
 What moves it: Inflation data, Fed path, deficits and auction demand, foreign holder flows, liquidity.

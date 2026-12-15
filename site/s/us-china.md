@@ -1,14 +1,14 @@
 # US–China / Taiwan — WATCH (stable)
-id us-china · Geopolitics · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-15T13:42Z
+id us-china · Geopolitics · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
-Value: Truce holds; 301 tariffs proposed
-Rated on: Major new trade measures proposed = Watch; no blockade or clash
+Value: Truce to 10 Jan; leaders meet 15 Dec
+Rated on: Proposed US tariffs covering China and a PLA joint exercise on 5 Dec = Watch; no blockade, clash or severed channels
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-US-China trade truce holds while proposed Section 301 tariffs covering China stay open for comment; PLA activity routine
+Trump and Xi due to discuss extending the trade truce on 15 Dec; PLA held a joint exercise near Taiwan on 5 Dec
 
-Why it's at this level: USTR's affirmative Section 301 findings on structural excess capacity propose new tariffs on 14 trading partners including China, with comments invited (Covington, December). Taiwan's defence ministry reported routine Chinese activity around the island in early December, with daily reports of single-digit aircraft and ship counts (DefCon Level, 9 Dec). No large-scale PLA drill, blockade or clash was found as of 14 Dec.
+Why it's at this level: Presidents Trump and Xi were due to discuss extending the US-China trade truce, which expires on 10 Jan, at the G20 in Florida on 15 Dec, a day after trading criticism over tariffs (AsiaOne/Reuters). Taiwan's defence ministry counted 78 Chinese military sorties from 30 Nov to 6 Dec, including 42 on 5 Dec in a joint air and naval exercise (Zona Militar). Activity has since fallen back, and no blockade or clash was found as of 15 Dec.
 
 What this means for you: Firms trading with China or Taiwan face continuing uncertainty over tariffs and export controls; follow FCDO travel advice for both.
 
@@ -18,5 +18,5 @@ What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan polit
 Rubric — Alert: Blockade or 'quarantine' of Taiwan, military clash, or severed diplomatic channels. | Watch: Large-scale PLA exercises around Taiwan, major new sanctions/controls, or a naval/air incident. | Normal: Managed relations; dialogue channels open; routine PLA activity.
 
 Sources:
-- Covington — USTR announces findings and calls for comments on new Section 301 tariffs (2026-12-05) https://www.cov.com/news-and-insights/insights/2026/12/ustr-announces-findings-and-calls-for-comments-on-new-tariffs-in-section-301-investigation-on-excess-capacity
-- DefCon Level — PLA activities in the waters and airspace around Taiwan (2026-12-09) https://www.defconlevel.com/alert/2026-12-09-pla-activities-in-the-waters-and-airspace-around-taiwan-1
+- AsiaOne — Xi, Trump split on tariffs ahead of trade talks at G20 summit (2026-12-14) https://www.asiaone.com/china/xi-trump-split-tariffs-ahead-trade-talks-g20-summit
+- Zona Militar — Taiwan recorded 78 Chinese military aircraft sorties in seven days (2026-12-10) https://www.zona-militar.com/en/2026/12/10/from-j-16-fighters-to-h-6k-bombers-taiwan-recorded-78-chinese-military-aircraft-sorties-in-just-seven-days/

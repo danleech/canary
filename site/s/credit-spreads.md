@@ -1,14 +1,14 @@
 # Credit spreads — NORMAL (worsening)
-id credit-spreads · Markets · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T13:42Z
+id credit-spreads · Markets · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/credit-spreads
 
 Value: HY OAS 3.80%
-Rated on: HY OAS 3.8% below the 4% Watch line
+Rated on: HY OAS 3.80% < 4.0%; +60bp in a month < 100bp
 Basis: measured — Set by a fixed rule applied to open data (HY OAS % = 3.80). Anyone can reproduce it from the public metrics file.
 
-US high-yield spreads 3.76% on 10 Dec, a one-year high and 46bp wider on the month, still under the 4% line
+US high-yield spreads 3.80% on 11 Dec, a one-year high and 60bp wider on the month, near the 4% Watch line
 
-Why it's at this level: The US high-yield option-adjusted spread was 3.76% on 10 Dec, its one-year high, about 46bp wider than a month earlier and 39% wider than three months ago (FRED). The level is under the 4% Watch line and the monthly widening under 100bp, so Normal holds, but spreads have widened for several weeks.
+Why it's at this level: The US high-yield option-adjusted spread rose to 3.80% on 11 Dec, its one-year high, 60bp wider than a month earlier and 38% wider than three months ago (FRED). The level is 20bp short of the 4% Watch line and the monthly widening is under 100bp, so Normal holds, but spreads have widened steadily.
 
 What this means for you: Riskier US companies are paying more to borrow than at any point this year. Holders of high-yield bond funds are exposed if spreads keep widening.
 
@@ -18,4 +18,4 @@ What moves it: Default expectations, risk appetite, rates, private-credit stress
 Rubric — Alert: HY OAS > 6.0%, or widened > 200bp in a month. | Watch: HY OAS 4.0–6.0%, or widened > 100bp in a month. | Normal: US HY option-adjusted spread < 4.0%.
 
 Sources:
-- FRED — ICE BofA US High Yield OAS (BAMLH0A0HYM2) (2026-12-14) https://fred.stlouisfed.org/series/BAMLH0A0HYM2
+- FRED — ICE BofA US High Yield OAS (BAMLH0A0HYM2) (2026-12-11) https://fred.stlouisfed.org/series/BAMLH0A0HYM2

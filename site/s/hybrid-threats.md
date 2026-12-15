@@ -1,14 +1,14 @@
 # Europe hybrid attacks — WATCH (stable)
-id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-15T13:42Z
+id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/hybrid-threats
 
-Value: Russia-run sabotage network exposed
-Rated on: Sabotage attributed to a state (network exposed 4 Dec) = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: UK warns of more Russian hybrid attacks
+Rated on: State-attributed sabotage reported within recent weeks = Watch; no multi-country shutdowns or attributed casualties
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Ukraine and EU partners said on 4 Dec they exposed a Russian-run sabotage network; IISS finds sabotage rising
+UK intelligence expects more Russian hybrid attacks in Europe; cause of Serbian explosives plant blast not known
 
-Why it's at this level: Ukrainian and EU investigators said on 4 Dec they had exposed a Russian-run sabotage network operating in Ukraine and several EU states. An IISS study published in late November found alleged Russia-directed sabotage in Europe evolving and rising, with railways and energy networks at growing risk (United24; Al Jazeera, 27 Nov). No attack causing casualties, a major outage or an airport closure was found as of 14 Dec.
+Why it's at this level: The UK's Joint Intelligence Committee expects Russia to intensify hybrid attacks in Europe in 2027, in an assessment reported on 14 Dec (AP), and an IISS study in late November warned of a possible mass-casualty event (CNN). Separately, blasts at an explosives plant in Baric, Serbia, on 12 Dec killed 14; officials have not ruled out sabotage but warned against speculation (AP). No attributed attack or airport closure was found in the week to 15 Dec.
 
 What this means for you: Report suspicious activity near infrastructure to the police. In the UK, follow police and MI5 guidance on staying alert.
 
@@ -18,5 +18,6 @@ What moves it: Russia–NATO tensions, drone and cyber capabilities, proxy recru
 Rubric — Alert: Repeated airport or infrastructure shutdowns across several countries, or sabotage causing casualties or a major outage. | Watch: Drone incursions close an airport or military base, or a sabotage incident is attributed to a state. | Normal: No significant attributed sabotage or airspace incursions in Europe this week.
 
 Sources:
-- United24 — Europe faces growing risk of Russian sabotage, IISS warns (2026-11-28) https://united24media.com/world/europe-faces-growing-risk-of-russian-sabotage-targeting-railways-and-energy-networks-iiss-warns-24759
-- Al Jazeera — Russia's hybrid war on Europe evolving, but failing: IISS (2026-11-27) https://aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss
+- ABC News/AP — UK intelligence on Russia, Ukraine and NATO (2026-12-14) https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979
+- CNN — Alleged Russia-directed sabotage in Europe risks mass-casualty event (2026-11-26) https://www.cnn.com/2026/11/26/europe/russias-europe-ukraine-iiss-report-intl-hnk-ml
+- Click2Houston/AP — Serbia grapples with aftermath of explosives factory blast (2026-12-14) https://www.click2houston.com/news/world/2026/12/14/serbia-grapples-with-aftermath-of-massive-explosives-factory-blast-that-killed-14-people/

@@ -1,14 +1,14 @@
 # Novel / unexplained outbreaks — NORMAL (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T13:42Z
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
 Value: No unexplained clusters
-Rated on: No unexplained clusters under international investigation
+Rated on: No unexplained cluster under international investigation = Normal
 Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-No unexplained cluster or novel pathogen under international investigation found as of 14 Dec
+No unexplained cluster or novel pathogen under international investigation found as of 15 Dec
 
-Why it's at this level: UKHSA's outbreaks-under-monitoring summary for the week to 6 Dec covers known pathogens only: Bundibugyo Ebola, avian influenza A(H5) in the US and a travel-linked mpox case in Bangladesh, and flags no unexplained cluster (UKHSA). Searches on 14 Dec found no novel pathogen under international investigation, so Normal holds.
+Why it's at this level: UKHSA's outbreaks-under-monitoring summary for the week to 6 Dec covers known pathogens only: Bundibugyo Ebola, avian influenza A(H5) in the US and a travel-linked mpox case in Bangladesh (UKHSA). Searches on 15 Dec found no current unexplained cluster or novel pathogen under international investigation, so Normal holds.
 
 What this means for you: No action needed.
 

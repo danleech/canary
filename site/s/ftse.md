@@ -1,14 +1,14 @@
 # FTSE 100 — NORMAL (stable)
-id ftse · Markets · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-15T13:42Z
+id ftse · Markets · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ftse
 
 Value: 10,758, -2.0% from high
-Rated on: FTSE drawdown 2.01% below the 5% Watch line
+Rated on: Drawdown 2.0% < 5%; worst day in five sessions -0.9%
 Basis: measured — Set by a fixed rule applied to open data (FTSE drawdown % = 2.01). Anyone can reproduce it from the public metrics file.
 
-FTSE 100 closed at 10,791 on 11 Dec, 1.7% below its 52-week high; worst day in five sessions a 0.9% fall
+FTSE 100 closed at 10,758 on 14 Dec, 2.0% below its 52-week high; no large daily falls
 
-Why it's at this level: The FTSE 100 closed at 10,791 on 11 Dec, 1.7% below its 52-week high of 10,978 and 1.7% lower on the week (Yahoo Finance). Its worst session in the past five was a 0.9% fall, well inside the 2.5% single-day line, and the drawdown is far from the 5% Watch line, so Normal holds.
+Why it's at this level: The FTSE 100 closed at 10,758 on 14 Dec, 2.0% below its 52-week high of 10,978 and 1.8% lower on the week (Yahoo Finance). Its worst session in the past five was a 0.9% fall, well inside the 2.5% single-day line, and the drawdown is far from the 5% Watch line, so Normal holds.
 
 What this means for you: UK large-company shares are close to their highs, so pensions and investments tracking the FTSE 100 have seen little stress this month.
 

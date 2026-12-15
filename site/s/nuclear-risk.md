@@ -1,14 +1,14 @@
-# Nuclear risk — WATCH (stable)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T05:55Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T13:42Z
+# Nuclear risk — WATCH (worsening)
+id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
 Value: Explicit threats; no test
-Rated on: Explicit nuclear threats by senior officials = Watch
+Rated on: Explicit nuclear threats (3 Dec) and revised North Korean plans = Watch; no test or alert-level change found
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Medvedev threatened nuclear strikes on European states on 3 Dec; no nuclear test or alert-level change found
+North Korea said on 15 Dec it will revise nuclear build-up plans; Medvedev threatened European states on 3 Dec
 
-Why it's at this level: Former Russian president Dmitry Medvedev threatened nuclear strikes on three European countries on 3 Dec (UNN), after saying in late November that NATO had created situations in which Russia may consider a nuclear strike (Newsweek, 23 Nov). Explicit threats by senior officials keep Watch. No nuclear test, change in deployment or alert levels, or threatened use beyond rhetoric was found as of 14 Dec.
+Why it's at this level: North Korean state media said on 15 Dec that the country's nuclear build-up plans will be revised and named Japan as a target, a day after Kim Jong Un visited a nuclear weapons base (Al Jazeera). Dmitry Medvedev, deputy chairman of Russia's Security Council, threatened the UK, France and Germany with a nuclear first strike on 3 Dec (Militär Aktuell). Explicit threats keep Watch. No nuclear test or change in alert levels was found as of 15 Dec.
 
 What this means for you: There is no official advice to change plans. In the UK, government emergency guidance is at gov.uk/prepare.
 
@@ -18,5 +18,5 @@ What moves it: Threats in active wars, testing, doctrine changes, arms-control c
 Rubric — Alert: A nuclear test, changes in deployment/alert levels, or threatened use in an active conflict. | Watch: Explicit threats, unusual exercises, doctrine changes, or arms-control lapses without replacement. | Normal: No explicit nuclear threats or tests; arms-control dialogue active.
 
 Sources:
-- UNN — Medvedev threatened nuclear strikes on three European countries (2026-12-03) https://unn.ua/en/amp/you-think-thousands-of-years-of-radiationmedvedev-threatened-nuclear-strikes-on-three-european-countries
-- Newsweek — Putin ally warns NATO crossed Russia's nuclear strike red line (2026-11-23) https://newsweek.com/putin-ally-warns-nato-crossed-russias-nuclear-strike-red-line-12755634
+- Al Jazeera — North Korea sets nuclear programme goals, defying calls to denuclearise (2026-12-15) https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise
+- Militär Aktuell — Medvedev threatens Europe with a nuclear strike (2026-12-03) https://militaeraktuell.at/en/medvedev-threatens-europe-with-a-nuclear-strike/

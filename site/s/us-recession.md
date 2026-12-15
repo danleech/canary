@@ -1,14 +1,14 @@
 # US recession risk — WATCH (stable)
-id us-recession · Economy · horizon acute · checked 2026-12-14T23:42Z · text written 2026-12-14T17:52Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-15T13:42Z
+id us-recession · Economy · horizon acute · checked 2026-12-15T05:59Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-15T19:59Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-recession
 
 Value: Nov payrolls -6,000; Sahm -0.03
-Rated on: Watch: payrolls negative in a release (Nov -6,000); Sahm -0.03 < 0.30
+Rated on: November payrolls -6,000: a negative release = Watch; Sahm -0.03 < 0.30
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. The data alone would rate it lower; it was raised on reported events. Check the sources before relying on it.
 
-US payrolls fell 6,000 in November, a negative release; no negative GDP quarter and the Sahm indicator is near zero
+US payrolls fell 6,000 in November, a negative release; the Sahm indicator is near zero
 
-Why it's at this level: The November jobs report released on 4 Dec showed US employers shed 6,000 jobs while unemployment fell to 4.0%, and it remains the latest release as of 14 Dec (StockAnalysis). A negative payrolls release meets the Watch line, which holds the signal above its Normal data floor. The real-time Sahm indicator is -0.03 and the 10y-2y spread +0.14 as of 11 Dec (FRED); no negative GDP quarter appears in the latest releases.
+Why it's at this level: The November jobs report, released on 4 Dec, showed US employers shed 6,000 jobs while unemployment fell to 4.0% (StockAnalysis); it remains the latest release as of 15 Dec. A negative payrolls release meets the Watch line, which holds the signal above its Normal data floor. The real-time Sahm indicator is -0.03 for November and the 10y-2y spread was +0.14 on 14 Dec (FRED).
 
 What this means for you: Workers in sectors that are cutting jobs and people looking for work are most exposed if hiring stays weak. The December jobs report, due in early January, will show whether the November fall was a one-off.
 
@@ -18,5 +18,5 @@ What moves it: Labour market, consumer spending, credit conditions, rates and fi
 Rubric — Alert: Sahm ≥ 0.50, or two consecutive negative GDP quarters, or NBER declares recession. | Watch: Sahm 0.30–0.49, or one negative GDP quarter, or payrolls negative in a release. | Normal: Sahm rule indicator < 0.30 and no negative GDP quarter in the latest two releases.
 
 Sources:
-- StockAnalysis — US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (2026-12-04) https://stockanalysis.com/news/us-jobs-report-november-2026/
-- FRED — Real-time Sahm Rule Recession Indicator (SAHMREALTIME) (2026-12-14) https://fred.stlouisfed.org/series/SAHMREALTIME
+- StockAnalysis — US economy unexpectedly loses 6,000 jobs in November (2026-12-04) https://stockanalysis.com/news/us-jobs-report-november-2026/
+- FRED — Real-time Sahm Rule Recession Indicator (SAHMREALTIME) (2026-12-04) https://fred.stlouisfed.org/series/SAHMREALTIME
