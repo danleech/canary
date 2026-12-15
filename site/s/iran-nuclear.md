@@ -1,5 +1,5 @@
 # Iran nuclear programme — WATCH (stable)
-id iran-nuclear · Geopolitics · horizon acute · checked 2026-12-15T18:03Z · text written 2026-12-15T05:59Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T08:03Z
+id iran-nuclear · Geopolitics · horizon acute · checked 2026-12-15T23:43Z · text written 2026-12-15T05:59Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/iran-nuclear
 
 Value: No IAEA access; US threat on 14 Dec

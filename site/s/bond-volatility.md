@@ -1,10 +1,10 @@
 # Bond market volatility — NORMAL (stable)
-id bond-volatility · Markets · horizon acute · checked 2026-12-15T18:03Z · text written 2026-12-15T05:59Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-16T08:03Z
+id bond-volatility · Markets · horizon acute · checked 2026-12-15T23:43Z · text written 2026-12-15T05:59Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-16T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
-Value: MOVE 92, 10y 4.84%
-Rated on: MOVE 92.2 below the 100 Watch line; US10y 1m move 28bp below the 40bp Watch line
-Basis: measured — Set by a fixed rule applied to open data (MOVE = 92.15 · US10y 1m move bp = 28.00). Anyone can reproduce it from the public metrics file.
+Value: MOVE 93, 10y 4.84%
+Rated on: MOVE 92.6 below the 100 Watch line; US10y 1m move 28.2bp below the 40bp Watch line
+Basis: measured — Set by a fixed rule applied to open data (MOVE = 92.60 · US10y 1m move bp = 28.20). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
 Treasury volatility index MOVE at 92 on 14 Dec, below the 100 line; 10-year yield 4.86%, 30bp lower on the month
