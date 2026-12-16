@@ -1,5 +1,5 @@
 # Korean peninsula — WATCH (worsening)
-id korea · Geopolitics · horizon acute · checked 2026-12-16T17:57Z · text written 2026-12-16T11:55Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-17T07:57Z
+id korea · Geopolitics · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T11:55Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-17T13:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
 Value: Third launch day in a week, 16 Dec

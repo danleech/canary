@@ -23,13 +23,13 @@
      "date": "2026-12-15"
     }
    ],
-   "value": "VIX 24.4, S&P -11.3%",
-   "value_num": 24.35,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "value": "VIX 23.8, S&P -10.8%",
+   "value_num": 23.77,
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "VIX 24.4 ≥ 20 Watch line; S&P drawdown 11.3% ≥ 5% Watch line",
+   "rubric_hit": "VIX 23.8 ≥ 20 Watch line; S&P drawdown 10.8% ≥ 5% Watch line",
    "basis": "measured",
-   "basis_detail": "VIX=24.35; S&P drawdown %=11.27",
+   "basis_detail": "VIX=23.77; S&P drawdown %=10.81",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "ftse": {
@@ -47,7 +47,7 @@
    ],
    "value": "10,497, -4.4% from high",
    "value_num": 10496.61,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 4.39% below the 5% Watch line",
    "basis": "measured",
@@ -72,13 +72,13 @@
      "date": "2026-12-15"
     }
    ],
-   "value": "MOVE 88, 10y 4.89%",
-   "value_num": 88.109,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "value": "MOVE 87, 10y 4.89%",
+   "value_num": 86.562,
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-02T23:42:22Z",
-   "rubric_hit": "MOVE 88.1 below the 100 Watch line; US10y 1m move 21bp below the 40bp Watch line",
+   "rubric_hit": "MOVE 86.6 below the 100 Watch line; US10y 1m move 20.8bp below the 40bp Watch line",
    "basis": "measured",
-   "basis_detail": "MOVE=88.11; US10y 1m move bp=21.00",
+   "basis_detail": "MOVE=86.56; US10y 1m move bp=20.80",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "credit-spreads": {
@@ -96,7 +96,7 @@
    ],
    "value": "HY OAS 3.91%",
    "value_num": 3.91,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.91% below the 4% Watch line",
    "basis": "measured",
@@ -122,8 +122,8 @@
     }
    ],
    "value": "DXY 106.6, 3m +6.3%",
-   "value_num": 106.588,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "value_num": 106.586,
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-01T17:53:40Z",
    "rubric_hit": "DXY 3m move 6.35% ≥ 5% Watch line",
    "basis": "measured",
@@ -155,7 +155,7 @@
    ],
    "value": "STLFSI -0.22, CISS 0.01",
    "value_num": -0.2243,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.22 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
@@ -175,13 +175,13 @@
      "date": "2026-12-16"
     }
    ],
-   "value": "$3,642, 3m -17.7%",
-   "value_num": 3642.3,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "value": "$3,690, 3m -16.6%",
+   "value_num": 3690.3,
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "3m fall -17.7% (Watch)",
+   "rubric_hit": "3m fall -16.6% (Watch)",
    "basis": "measured",
-   "basis_detail": "Gold 3m gain %=-17.69; 3m fall -17.7%",
+   "basis_detail": "Gold 3m gain %=-16.60; 3m fall -16.6%",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "crypto": {
@@ -202,46 +202,41 @@
      "date": "2026-12-15"
     }
    ],
-   "value": "BTC $42,789, -51% from high",
-   "value_num": 42789.39,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "value": "BTC $43,893, -49% from high",
+   "value_num": 43893.49,
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 50.6% > 45% Alert line",
+   "rubric_hit": "BTC drawdown 49.3% > 45% Alert line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=50.59",
+   "basis_detail": "BTC drawdown %=49.32",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
-   "summary": "US payrolls fell 6,000 in November, a negative release, while GDP grew 4.3% in the third quarter",
-   "state": "US payrolls fell by 6,000 in November, in data released on 4 Dec, against forecasts of a 90,000 gain; unemployment edged down to 4.0% (Reuters). Output is stronger: real GDP grew at a 4.3% annual rate in the third quarter after 2.2% in the second, with the next estimate due on 23 Dec (BEA). One recession model put the chance of a downturn starting within 12 months at 7.7% on 15 Dec, up from 6.8% a week earlier (CycleWatch). One negative payrolls release meets the Watch line despite a Sahm reading of -0.03.",
+   "summary": "November payrolls fell 6,000, meeting Watch; retail sales were flat but core spending rose 0.7%",
+   "state": "US payrolls fell by 6,000 in November, in data released on 4 Dec, and one negative release meets the Watch line. Other data are firmer. Retail sales were unchanged in November, but the core measure rose 0.7%, according to figures published on 16 Dec; fourth-quarter growth estimates range from 1.5% to 2.3% at an annual rate, after 4.3% in the third quarter (Reuters). Manufacturing output fell 0.2% in November. The Sahm indicator is -0.03, far below its 0.30 line.",
    "for_you": "A slowing US jobs market tends to affect exporters and firms with US customers first.",
    "sources": [
     {
-     "title": "Reuters via Yahoo Finance — US suffers surprise job losses in November",
-     "url": "https://finance.yahoo.com/economy/articles/us-economy-unexpectedly-shed-jobs-134117983.html",
-     "date": "2026-12-04"
+     "title": "Reuters via AOL — Lower gasoline prices curb US retail sales in November",
+     "url": "https://www.aol.com/articles/us-retail-sales-unchanged-november-134556000.html",
+     "date": "2026-12-16"
     },
     {
-     "title": "BEA — GDP second estimate, Q3 2026",
-     "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-     "date": "2026-11-25"
-    },
-    {
-     "title": "CycleWatch — 15 Dec edition",
-     "url": "https://cyclewatch.org/recession/editions/2026-12-15.html",
-     "date": "2026-12-15"
+     "title": "FRED — Sahm rule real-time indicator",
+     "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
+     "date": "2026-12-16"
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -0.03,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "rubric_hit": "One negative payrolls release (-6,000 in November) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-16T11:55:14Z"
+   "assessed_at": "2026-12-16T23:48:28Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -423,13 +418,13 @@
      "date": "2026-12-16"
     }
    ],
-   "value": "$84.5, 1m -9%",
-   "value_num": 84.45,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "value": "$84.9, 1m -9%",
+   "value_num": 84.87,
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $84.5 has not yet cleared the $76.5 exit line, so Watch holds",
+   "rubric_hit": "Brent $84.9 has not yet cleared the $76.5 exit line, so Watch holds",
    "basis": "measured",
-   "basis_detail": "Brent $=84.45; Brent 1m %=-9.33",
+   "basis_detail": "Brent $=84.87; Brent 1m %=-8.88",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "eu-gas": {
@@ -457,7 +452,7 @@
    ],
    "value": "€67/MWh",
    "value_num": 66.965,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €67/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
@@ -467,34 +462,34 @@
   "chokepoints": {
    "status": "red",
    "trend": "up",
-   "summary": "Tanker Acers abandoned after being hit leaving Hormuz on 14 Dec; a Qatari LNG carrier was also damaged",
-   "state": "The tanker Acers was abandoned after an unidentified projectile hit it leaving the Strait of Hormuz on 14 Dec; its crew were taken to Oman (Cyprus Mail). The Qatari LNG carrier Al Kharsaah and a bulk carrier were also hit that day, and drones struck the tanker Pure Point off Basra, Iraq, on 15 Dec (Splash247). The IMO had counted 163 confirmed maritime security incidents in the Middle East by 15 Dec. On 16 Dec an Iranian general said vessels would be stopped from transiting without Iran's permission (Al Arabiya). Traffic remains materially impeded, which keeps the Alert.",
-   "for_you": "Goods, fuel and freight that pass through the Gulf can face delays and higher costs. Mariners can follow UKMTO advisories.",
+   "summary": "A tanker sank off Djibouti after being hit on 16 Dec; attacks around Hormuz and in the Gulf continue",
+   "state": "The tanker Lilac sank on 16 Dec after a projectile hit it 33 nautical miles off Djibouti, near the Bab el-Mandeb strait; 19 of 23 crew were rescued and four were missing. UKMTO did not say who was responsible; a maritime intelligence firm called a Houthi attack likely (Reuters). Another tanker was hit that day about 96 nautical miles east of Ras Al Khafji, Saudi Arabia (gCaptain). Iran said four tankers caught fire in Hormuz on 16 Dec, which Reuters could not verify. The US energy secretary says Gulf oil flows other than Iran's are near pre-crisis levels. Disruption at two chokepoints keeps the Alert.",
+   "for_you": "Goods, fuel and freight that pass through the Gulf and Red Sea can face delays and higher costs. Mariners can follow UKMTO advisories.",
    "sources": [
     {
-     "title": "Cyprus Mail — Greek-managed tanker abandoned after second attack",
-     "url": "https://cyprus-mail.com/2026/12/16/greek-managed-tanker-abandoned-after-second-attack-in-two-months",
+     "title": "Reuters via Arab News — Tanker sinks off Djibouti",
+     "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747",
      "date": "2026-12-16"
     },
     {
-     "title": "Splash247 — Shipping battered by fresh wave of Middle East attacks",
-     "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks/",
+     "title": "gCaptain — Tanker sinks after attack off Djibouti",
+     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
      "date": "2026-12-16"
     },
     {
-     "title": "Al Arabiya — Iranian general on US vessels and blockade",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade",
+     "title": "Al Jazeera — Tanker hit, sinks off Djibouti",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "163 incidents in region to 15 Dec (IMO)",
-   "rubric_hit": "Hormuz traffic materially impeded by repeated attacks and a naval blockade = Alert",
+   "value": "Tanker sunk off Djibouti; Hormuz impeded",
+   "rubric_hit": "Two chokepoints disrupted at once: attacks around Hormuz and near Bab el-Mandeb = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 163,
-   "assessed_at": "2026-12-16T11:55:14Z"
+   "assessed_at": "2026-12-16T23:48:28Z"
   },
   "freight": {
    "status": "red",
@@ -599,7 +594,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "Truce to 10 Jan; no extension confirmed",
    "rubric_hit": "Major new tariffs proposed and a PLA exercise on 5 Dec = Watch; no blockade, clash or severed channels",
@@ -626,7 +621,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Romania scrambles jets; no Article 4",
    "rubric_hit": "Recent airspace violations against a member = Watch; no Article 4 consultations or clash",
@@ -653,7 +648,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Strike threat; no IAEA access since June 2025",
    "rubric_hit": "Inspector access curtailed and a credible strike threat = Watch; no strikes on nuclear sites found",
@@ -680,7 +675,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Third launch day in a week, 16 Dec",
    "rubric_hit": "Ballistic missile launches on 9, 10 and 16 Dec = Watch; no nuclear test, overflight or clash",
@@ -707,7 +702,7 @@
      "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "14 economies face proposed tariffs",
    "rubric_hit": "Major new tariffs threatened between large economies = Watch; not in force, no retaliation found",
@@ -783,7 +778,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "At least 11 killed; prisoner swap completed",
    "value_num": 27,
@@ -795,19 +790,19 @@
   "middle-east": {
    "status": "red",
    "trend": "up",
-   "summary": "Saudi Arabia said it intercepted a Houthi cruise missile aimed at Riyadh on 16 Dec",
-   "state": "Saudi Arabia said on 16 Dec that it intercepted a cruise missile fired towards Riyadh by the Houthis, a day after it reported destroying a missile and three drones; Houthi-run media reported overnight airstrikes, which the group blamed on Saudi Arabia (AP). The Houthis claimed six attacks on Saudi sites on 15 Dec, including Jeddah port and a Riyadh refinery (The New Arab). Israel struck Hezbollah sites in eastern Lebanon on 14 Dec, with no casualties immediately reported (Al Jazeera). Cross-border strikes on several fronts keep the Alert.",
+   "summary": "The Saudi-led coalition says a Houthi projectile hit a power plant in Jazan on 16 Dec and vows a response",
+   "state": "The Saudi-led coalition said a Houthi projectile hit a power plant in Jazan, south-west Saudi Arabia, on 16 Dec and that such attacks would receive a response; damage and casualties were not disclosed. Earlier that day Saudi Arabia said it intercepted a cruise missile aimed at Riyadh, and the Houthis reported overnight airstrikes on areas they hold, which they blamed on Saudi Arabia (AP). Israel struck eastern Lebanon on 14 Dec, its first attack there under the new government. Cross-border strikes on several fronts keep the Alert.",
    "for_you": "FCDO travel advice covers Saudi Arabia, Yemen, Lebanon and Israel and can change at short notice.",
    "sources": [
+    {
+     "title": "Times of Israel — Coalition says Houthi projectile targeted Jazan power plant",
+     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthi-projectile-targeted-power-plant-in-jazan/",
+     "date": "2026-12-16"
+    },
     {
      "title": "AP via KSAT — Saudi Arabia intercepts cruise missile fired by Houthis",
      "url": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
      "date": "2026-12-16"
-    },
-    {
-     "title": "The New Arab — Houthis say launched six attacks on Saudi Arabia",
-     "url": "https://newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
-     "date": "2026-12-15"
     },
     {
      "title": "Al Jazeera — Israel strikes Lebanon in first attack under new government",
@@ -815,13 +810,13 @@
      "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Missile fired at Riyadh intercepted 16 Dec",
+   "value": "Houthi strike on Saudi power plant, 16 Dec",
    "rubric_hit": "Multi-front escalation: Yemen-Saudi cross-border strikes and Israeli strikes on Lebanon = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z",
+   "assessed_at": "2026-12-16T23:48:28Z",
    "value_num": 50
   },
   "sudan": {
@@ -940,7 +935,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Pasni attack blamed on India-backed group",
    "rubric_hit": "Major attack with blame assigned = Watch; no cross-border strikes or mobilisation",
@@ -966,7 +961,7 @@
      "date": "2026-12-02"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Explicit threats; no test",
    "rubric_hit": "Explicit nuclear threats = Watch; no test or change in alert levels found",
@@ -992,7 +987,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days = Normal",
@@ -1019,7 +1014,7 @@
      "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "2 cyclones, both GDACS green",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1063,7 +1058,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1090,7 +1085,7 @@
      "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1124,7 +1119,7 @@
    ],
    "value": "Max M5.7, 0× M6+ (7d)",
    "value_num": 5.7,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-07T05:47:12Z",
    "rubric_hit": "max magnitude 5.7 below the 7 Watch line",
    "basis": "measured",
@@ -1198,7 +1193,7 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
@@ -1337,7 +1332,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1369,7 +1364,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "13,309 confirmed, 6,639 deaths",
    "value_num": 13309,
@@ -1396,7 +1391,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "5 US dairy workers infected; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only; no infected close contacts = Normal",
@@ -1499,7 +1494,7 @@
      "date": "2026-12-05"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation = Normal",
@@ -1511,28 +1506,28 @@
   "cyber": {
    "status": "amber",
    "trend": "up",
-   "summary": "A US Justice Department alert system is reported breached, after attacks on 17 state unemployment systems",
-   "state": "Forbes reports that a US Justice Department emergency alert system was breached in the wave of attacks on Microsoft web servers (Newsquawk, 16 Dec). Researchers had found malicious code on 81 US government servers at about 65 bodies, and say the attacker probably speaks Chinese (SecurityWeek, 14 Dec). At least 17 state unemployment systems have been targeted since early December. No national outage in power, health or finance and no formal state attribution was found, so Watch holds, close to Alert.",
+   "summary": "A US Justice Department alert system was taken offline after a reported breach; Microsoft confirmed a worm",
+   "state": "A US Justice Department emergency notification system was taken offline after a reported breach, part of attacks on Microsoft web servers; the department said on 16 Dec it is still assessing the impact and has not confirmed data theft (Decrypt, citing Forbes). Microsoft confirmed on 15 Dec that a self-spreading worm is using the flaw, and Trend Micro said data was stolen from its partner portal (The Record). Neither Microsoft nor ESET named a responsible group. No national outage in power, health or finance was found, so Watch holds, close to Alert.",
    "for_you": "People claiming benefits in affected US states may face delays; state agencies post updates. The NCSC and CISA publish security advice for organisations.",
    "sources": [
     {
-     "title": "Newsquawk — DoJ hit in AI-powered cyberattack wave, Forbes reports",
-     "url": "https://www.newsquawk.com/headlines/the-doj-was-hit-in-an-ai-powered-cyberattack-wave",
+     "title": "Decrypt via Yahoo News — US Justice Department hit by AI-powered hackers",
+     "url": "https://www.yahoo.com/news/us/articles/us-justice-department-hit-ai-181929662.html",
      "date": "2026-12-16"
     },
     {
-     "title": "SecurityWeek — US government servers hacked via NemesIIS flaw",
-     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-     "date": "2026-12-14"
+     "title": "The Record — Microsoft confirms self-spreading worm",
+     "url": "https://therecord.media/nemesiis-autohunt",
+     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-16T05:51:59Z",
-   "value": "17+ US states; Justice Dept system hit",
-   "rubric_hit": "Attacks disrupting critical public services = Watch; no national power, health or finance outage or state attribution",
+   "value": "DoJ alert system offline; worm confirmed",
+   "rubric_hit": "Attacks disrupting public services = Watch; no national power, health or finance outage or state attribution",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T17:57:54Z",
+   "assessed_at": "2026-12-16T23:48:28Z",
    "value_num": 17
   },
   "outages": {
@@ -1548,7 +1543,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-16T17:57:41Z",
    "value": "No major outage found (16 Dec)",
    "rubric_hit": "Normal: no major multi-hour outage found in the past 48h (last: Microsoft, 14 Dec)",
@@ -1771,7 +1766,7 @@
      "date": "2026-12-14"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "10y 4.96%, 1m -43bp",
    "value_num": 4.96,
@@ -1819,7 +1814,7 @@
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
    "rubric_hit": "worst warning: none",
@@ -1911,7 +1906,7 @@
    "summary": "SOFR 1bp below the Fed's IORB on 14 Dec, five-day peak 1bp above it; Fed repo use near zero",
    "state": "SOFR was 4.14% on 14 Dec, 1bp below the Fed's 4.15% interest on reserves, and its five-day peak spread was 1bp, well under the 10bp Watch line (FRED). Fed overnight repo operations were about zero on 15 Dec and peaked at $0.005bn over five days, far below $15bn (FRED). No emergency Fed liquidity facility was found as of 16 Dec.",
    "for_you": "This is a gauge of how easily banks and funds borrow dollars overnight; it is currently calm.",
-   "rubric_hit": "SOFR–IORB 5d max 5bp below the 10bp Watch line; Fed repo ops 5d max $0.01bn below the $15bn Watch line",
+   "rubric_hit": "SOFR–IORB 5d max 5bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line",
    "sources": [
     {
      "title": "FRED — Secured Overnight Financing Rate",
@@ -1924,10 +1919,10 @@
      "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
-   "basis_detail": "SOFR–IORB 5d max bp=5.00; Fed repo ops 5d max $bn=0.01",
+   "basis_detail": "SOFR–IORB 5d max bp=5.00; Fed repo ops 5d max $bn=0.00",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "private-credit": {
@@ -1961,11 +1956,11 @@
    "status": "green",
    "trend": "flat",
    "value": "¥162.2/$, 1w +0.7%",
-   "value_num": 162.213,
+   "value_num": 162.159,
    "summary": "Yen near ¥162 per dollar on 16 Dec, 0.6% weaker on the week; Tokyo repeats warnings, no intervention found",
    "state": "The dollar was near ¥162.0 early on 16 Dec, 0.6% higher on the week and 1.6% on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). Finance Minister Satsuki Katayama said Tokyo would take decisive measures when necessary, and the Bank of Japan is expected to raise its rate to 1.50% on 18 Dec (FXStreet). No intervention was found since the joint US-Japan action in late July.",
    "for_you": "A sudden yen rise can spread volatility to other markets; travellers and importers see the effect in exchange rates.",
-   "rubric_hit": "USD/JPY 1w move 0.69% below the 3% Watch line; USD/JPY 1m move 1.7% below the 6% Watch line",
+   "rubric_hit": "USD/JPY 1w move 0.66% below the 3% Watch line; USD/JPY 1m move 1.66% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY",
@@ -1978,10 +1973,10 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.69; USD/JPY 1m move %=1.70",
+   "basis_detail": "USD/JPY 1w move %=0.66; USD/JPY 1m move %=1.66",
    "assessed_at": "2026-12-16T05:56:24Z"
   },
   "jobless-claims": {
@@ -2087,55 +2082,65 @@
   "hybrid-threats": {
    "status": "amber",
    "trend": "flat",
-   "value": "UK warns of more Russian hybrid attacks",
-   "summary": "UK intelligence expects Russia to expand sabotage and other hybrid attacks in Europe; no new closure found",
-   "state": "UK Joint Intelligence Committee assessments reported on 14 Dec say Russia will expand hybrid operations in Europe, including sabotage, espionage and cyberattacks, and UK authorities have warned firms supplying Ukraine's military of a higher risk (The Week). The report cites earlier cases including explosions on Polish railway tracks and a failed airport drone attack that Germany blamed on Russia. No newly attributed attack or airport closure was found in the week to 16 Dec; Watch holds on the official warnings.",
+   "value": "UK blames FSB for June energy cyberattack",
+   "summary": "The UK blamed Russia's FSB on 14 Dec for a June cyberattack on its energy sector; Russia denies it",
+   "state": "The UK said on 14 Dec that Russia's FSB almost certainly carried out a cyberattack on its energy sector in June, the first it has attributed to a state, and sanctioned the FSB unit it holds responsible. It said the impact was limited and supply was never at risk; Russia called the claim baseless (Euronews). UK assessments released that day warn of more assertive Russian activity short of war over the next year. Serbia has not ruled out sabotage in a plant blast that killed 14 people, but has blamed no one (CBC). No airport closures across several countries were found by 16 Dec.",
    "for_you": "Report suspicious activity to the police; in the UK, the National Protective Security Authority has guidance for businesses.",
-   "rubric_hit": "State-attributed sabotage in recent months and fresh official warnings keep Watch; no multi-country shutdowns",
+   "rubric_hit": "Attack on UK energy sector attributed to a state (14 Dec) = Watch; no multi-country shutdowns",
    "sources": [
     {
-     "title": "The Week — British intelligence warns of Russian hybrid warfare",
-     "url": "https://www.theweek.in/news/world/2026/12/14/british-intel-warns-of-rising-russian-hybrid-warfare-across-europe-espionage-sabotage-assassinations.html",
+     "title": "Euronews — UK blames Russia's FSB for energy sector cyberattack",
+     "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Insurance Journal — Spies across Europe see Russia wanting chaos without wider war",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/16/896070.htm",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "CBC — Sabotage not ruled out in Serbian explosives factory blast",
+     "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939",
      "date": "2026-12-14"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-16T23:48:28Z",
    "value_num": null
   },
   "gulf-iran": {
    "status": "red",
    "trend": "up",
-   "value": "Iran warns of pre-emptive strikes on US ships",
-   "summary": "An Iranian general says pre-emptive strikes on US ships are possible soon; attacks on shipping continue",
-   "state": "Brigadier General Ahmad-Reza Pourdastan, who heads an Iranian army research centre, said on 16 Dec that Iran could strike US naval vessels pre-emptively \"in the near future\" if the blockade continues; no such strike was reported (Al Arabiya). Security chief Mohsen Rezaei says the armed forces have their orders and will act on a set timeline (Al Jazeera). President Trump renewed a threat on 15 Dec to hit Iran's Pickaxe Mountain site (Gulf News). Several ships were hit around Hormuz on 14 Dec. Attacks on shipping keep the Alert.",
+   "value": "Iran claims 4 tankers ablaze in Hormuz 16 Dec",
+   "summary": "Iran said four tankers caught fire in Hormuz on 16 Dec; drones hit two tankers near Basra",
+   "state": "Iran's Revolutionary Guards said on 16 Dec that four tankers were on fire in the Strait of Hormuz, two after hitting mines, and declared a new phase of control over the waterway; Reuters could not verify this. Drones hit two tankers loading near Basra, Iraq, setting one ablaze, and a third carrying Iraqi crude was attacked further out (Reuters). An Iranian general had warned of pre-emptive strikes on US vessels if the naval blockade of Iran's ports continues; no such strike was reported by late on 16 Dec. Attacks on Gulf shipping keep the Alert.",
    "for_you": "FCDO travel advice covers Iran, Kuwait and the Gulf states and can change at short notice.",
-   "rubric_hit": "Attacks on Gulf shipping, with several vessels hit on 14 Dec = Alert",
+   "rubric_hit": "Attacks on Gulf shipping, including tankers hit near Basra in mid-December = Alert",
    "sources": [
     {
-     "title": "Al Arabiya — Iranian general warns of possible pre-emptive strikes",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade",
+     "title": "Reuters via AsiaOne — Oil settles 3% higher on tanker attacks",
+     "url": "https://www.asiaone.com/money/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks",
      "date": "2026-12-16"
     },
     {
-     "title": "Al Jazeera — Tehran moves to break US blockade",
+     "title": "AAP — Iran says oil tankers on fire in Strait of Hormuz",
+     "url": "https://aapnews.aap.com.au/news/iran-says-oil-tankers-on-fire-in-strait-of-hormuz",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Al Jazeera — Tehran moves to break the blockade",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
-     "date": "2026-12-16"
-    },
-    {
-     "title": "Gulf News — US/Israel-Iran conflict, 16 Dec update",
-     "url": "https://gulfnews.com/uae/usisrael-iran-conflict-what-uae-residents-need-to-know-today-dec-16-1.500785338",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z",
+   "assessed_at": "2026-12-16T23:48:28Z",
    "value_num": 163
   },
   "other-conflicts": {
@@ -2242,34 +2247,34 @@
   "exploited-vulns": {
    "status": "red",
    "trend": "up",
-   "value": "NemesIIS worm; 7 KEV adds (7d)",
+   "value": "NemesIIS worm; 29 KEV adds (7d)",
    "value_num": 7,
-   "summary": "NemesIIS flaw in Microsoft web servers under mass attack; over 3,000 organisations affected",
-   "state": "Attackers are mass-exploiting NemesIIS (CVE-2026-142748), a Microsoft web server flaw patched on 8 Dec. Huntress counted at least 3,395 affected servers at 3,066 organisations by 12 Dec, and ransomware use is confirmed (SecurityWeek). ESET reported a self-spreading worm on 15 Dec (Panorays). Web shells were placed on more than 90 US government servers, and CISA gave federal agencies three days, to 12 Dec, to fix the flaw (Dark Reading), treated here as equivalent to an emergency directive. CISA added seven exploited flaws in the past week.",
+   "summary": "NemesIIS is still under mass attack; CISA added 22 more exploited flaws on 16 Dec, most due by 19 Dec",
+   "state": "CISA added 22 exploited flaws to its catalogue on 16 Dec, taking the seven-day total to 29, and gave federal agencies until 19 Dec to fix 18 of them, including one in Cisco firewalls. Mass attacks on NemesIIS, a Microsoft web server flaw patched on 8 Dec, continue: Microsoft confirmed a self-spreading worm on 15 Dec, and Sophos investigated activity on more than 1,600 servers at over 1,200 customers from 8 to 13 Dec (The Record). CISA's earlier three-day deadline for NemesIIS, to 12 Dec, is treated here as equivalent to an emergency directive, which keeps the Alert.",
    "for_you": "Organisations running Microsoft IIS servers can follow CISA and NCSC guidance on patching and checking for earlier intrusion.",
-   "rubric_hit": "CISA three-day order for mass exploitation of Microsoft IIS with confirmed widespread compromise = Alert; 7 KEV adds in 7 days",
+   "rubric_hit": "CISA three-day order for mass exploitation of Microsoft IIS, with widespread compromise = Alert; 29 KEV adds in 7 days",
    "sources": [
     {
-     "title": "SecurityWeek — US government servers hacked via NemesIIS flaw",
-     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-     "date": "2026-12-14"
+     "title": "CISA — Adds 22 known exploited vulnerabilities to catalogue",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+     "date": "2026-12-16"
     },
     {
-     "title": "Dark Reading — US government agencies hit by NemesIIS attacks",
-     "url": "https://darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-     "date": "2026-12-14"
+     "title": "The Record — Microsoft confirms self-spreading worm",
+     "url": "https://therecord.media/nemesiis-autohunt",
+     "date": "2026-12-16"
     },
     {
-     "title": "Panorays — NemesIIS threat report",
-     "url": "https://panorays.com/blog/nemesiis-threat-intel/",
-     "date": "2026-12-15"
+     "title": "Precursor Security — NemesIIS live updates",
+     "url": "https://www.precursorsecurity.com/blog/nemesiis-critical-iis-rce-vulnerability",
+     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-12-15T05:59:45Z",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-16T11:55:14Z"
+   "assessed_at": "2026-12-16T23:48:28Z"
   },
   "aid-funding": {
    "status": "amber",
@@ -2339,15 +2344,15 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T17:57:54Z",
+   "checked_at": "2026-12-16T23:48:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
    "assessed_at": "2026-12-16T05:56:24Z"
   }
  },
- "headline": "Attacks on Gulf shipping and strikes on Kyiv continue as a large Ukraine-Russia prisoner swap ends. Arctic sea ice hit a record low for the date. AI-run attacks on US government servers widen. The ECB and Bank of England decide on 17 Dec.",
- "generated_at": "2026-12-16T17:57:54Z",
+ "headline": "A tanker sank off Djibouti and a Saudi power plant was hit on 16 Dec as attacks on shipping spread beyond Hormuz. Strikes on Ukraine continue despite prisoner swaps. CISA flagged 22 more exploited flaws. The ECB and Bank of England decide on 17 Dec.",
+ "generated_at": "2026-12-16T23:48:28Z",
  "world": {
   "score": 43,
   "band": "Strained",
@@ -2378,7 +2383,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "up",
-   "summary": "Iranian general warns of pre-emptive strikes on US ships (16 Dec); tanker Acers abandoned after 14 Dec hit; Saudi Arabia intercepted a missile on 16 Dec",
+   "summary": "Tanker sunk off Djibouti, tankers hit off Iraq and Saudi Arabia and a Saudi power plant struck on 16 Dec; Iran warns of strikes on US ships",
    "signals": [
     "gulf-iran",
     "middle-east",

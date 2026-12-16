@@ -1,13 +1,13 @@
 # Canary — world risk status
-as_of 2026-12-16T17:57Z · next run ~23:40 UK · stale after 2026-12-17T07:57Z (36h for daily-tier signals)
+as_of 2026-12-16T23:48Z · next run ~05:40 UK · stale after 2026-12-17T13:48Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 10 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 43/100 (Strained) · 18 Alert · 44 Watch · 27 Normal
-Headline: Attacks on Gulf shipping and strikes on Kyiv continue as a large Ukraine-Russia prisoner swap ends. Arctic sea ice hit a record low for the date. AI-run attacks on US government servers widen. The ECB and Bank of England decide on 17 Dec.
+Headline: A tanker sank off Djibouti and a Saudi power plant was hit on 16 Dec as attacks on shipping spread beyond Hormuz. Strikes on Ukraine continue despite prisoner swaps. CISA flagged 22 more exploited flaws. The ECB and Bank of England decide on 17 Dec.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: Iranian general warns of pre-emptive strikes on US ships (16 Dec); tanker Acers abandoned after 14 Dec hit; Saudi Arabia intercepted a missile on 16 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker sunk off Djibouti, tankers hit off Iraq and Saudi Arabia and a Saudi power plant struck on 16 Dec; Iran warns of strikes on US ships → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
 - Russia–Ukraine war and NATO's flank [ALERT, stable]: Strikes killed at least 11 in Ukraine by 16 Dec; a two-day swap freed over 1,000 prisoners from each side; Christmas ceasefire agreed, not begun → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73 for Sep-Nov; global temperature 1.82C above pre-industrial on 10 Dec; Arctic sea ice at a record low for the date on 15 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
 - Ebola outbreak, DR Congo [ALERT, worsening]: US CDC: 13,309 confirmed cases and 6,639 deaths (13 Dec), nearly all in DR Congo; active transmission in 44 health zones as of 2 Dec → alert: ebola; watch: who-emergencies
@@ -18,7 +18,7 @@ Headline: Attacks on Gulf shipping and strikes on Kyiv continue as a large Ukrai
 ## Other Alerts
 - Crypto stress [crypto] worsening: Bitcoin near $44,900 on 16 Dec, 48% below its high and past the 45% Alert line
 - Cholera & mosquito-borne [cholera-dengue] improving, AI-judged: DR Congo's cholera epidemic is past its peak but still adds about 1,700 cases a week in a conflict-hit country
-- Exploited vulnerabilities [exploited-vulns] worsening, AI-judged: NemesIIS flaw in Microsoft web servers under mass attack; over 3,000 organisations affected
+- Exploited vulnerabilities [exploited-vulns] worsening, AI-judged: NemesIIS is still under mass attack; CISA added 22 more exploited flaws on 16 Dec, most due by 19 Dec
 - UK terrorism threat level [uk-threat-level] stable: UK national terrorism threat level is Severe, meaning an attack is highly likely; no change found as of 16 Dec
 
 ## Changed in last 24h
@@ -29,8 +29,8 @@ Headline: Attacks on Gulf shipping and strikes on Kyiv continue as a large Ukrai
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, other-conflicts, heat, volcanic, drought, who-emergencies, mpox, measles, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, famine, civil-unrest, aid-funding, uk-rates, gilts
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-12-15; number = % of past weeks less negative): gloomier: economy (75), tech (88); brighter: conflict (7), energy (0), trade (3), climate (7), disasters (1); typical: health, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-12-16; number = % of past weeks less negative): gloomier: tech (87); brighter: conflict (6), energy (0), trade (3), climate (6), disasters (0); typical: economy, health, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.7× its 1-year median · Market fear (VIX) higher than 88% of the past year
+Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 0.7× its 1-year median · Market fear (VIX) higher than 86% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.

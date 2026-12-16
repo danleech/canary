@@ -1,14 +1,14 @@
 # Europe hybrid attacks — WATCH (stable)
-id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-16T17:57Z · text written 2026-12-16T05:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-17T07:57Z
+id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-16T23:48Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-17T13:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/hybrid-threats
 
-Value: UK warns of more Russian hybrid attacks
-Rated on: State-attributed sabotage in recent months and fresh official warnings keep Watch; no multi-country shutdowns
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: UK blames FSB for June energy cyberattack
+Rated on: Attack on UK energy sector attributed to a state (14 Dec) = Watch; no multi-country shutdowns
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-UK intelligence expects Russia to expand sabotage and other hybrid attacks in Europe; no new closure found
+The UK blamed Russia's FSB on 14 Dec for a June cyberattack on its energy sector; Russia denies it
 
-Why it's at this level: UK Joint Intelligence Committee assessments reported on 14 Dec say Russia will expand hybrid operations in Europe, including sabotage, espionage and cyberattacks, and UK authorities have warned firms supplying Ukraine's military of a higher risk (The Week). The report cites earlier cases including explosions on Polish railway tracks and a failed airport drone attack that Germany blamed on Russia. No newly attributed attack or airport closure was found in the week to 16 Dec; Watch holds on the official warnings.
+Why it's at this level: The UK said on 14 Dec that Russia's FSB almost certainly carried out a cyberattack on its energy sector in June, the first it has attributed to a state, and sanctioned the FSB unit it holds responsible. It said the impact was limited and supply was never at risk; Russia called the claim baseless (Euronews). UK assessments released that day warn of more assertive Russian activity short of war over the next year. Serbia has not ruled out sabotage in a plant blast that killed 14 people, but has blamed no one (CBC). No airport closures across several countries were found by 16 Dec.
 
 What this means for you: Report suspicious activity to the police; in the UK, the National Protective Security Authority has guidance for businesses.
 
@@ -18,4 +18,6 @@ What moves it: Russia–NATO tensions, drone and cyber capabilities, proxy recru
 Rubric — Alert: Repeated airport or infrastructure shutdowns across several countries, or sabotage causing casualties or a major outage. | Watch: Drone incursions close an airport or military base, or a sabotage incident is attributed to a state. | Normal: No significant attributed sabotage or airspace incursions in Europe this week.
 
 Sources:
-- The Week — British intelligence warns of Russian hybrid warfare (2026-12-14) https://www.theweek.in/news/world/2026/12/14/british-intel-warns-of-rising-russian-hybrid-warfare-across-europe-espionage-sabotage-assassinations.html
+- Euronews — UK blames Russia's FSB for energy sector cyberattack (2026-12-14) https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector
+- Insurance Journal — Spies across Europe see Russia wanting chaos without wider war (2026-12-16) https://www.insurancejournal.com/news/international/2026/12/16/896070.htm
+- CBC — Sabotage not ruled out in Serbian explosives factory blast (2026-12-14) https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939
