@@ -1,5 +1,5 @@
 # US recession risk — WATCH (stable)
-id us-recession · Economy · horizon acute · checked 2026-12-16T11:55Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-17T01:55Z
+id us-recession · Economy · horizon acute · checked 2026-12-16T17:57Z · text written 2026-12-16T11:55Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-17T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-recession
 
 Value: Nov payrolls -6,000; Sahm -0.03

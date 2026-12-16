@@ -1,10 +1,10 @@
 # Dollar funding stress — NORMAL (stable)
-id funding-stress · Markets · horizon acute · checked 2026-12-16T11:55Z · text written 2026-12-16T05:56Z · at this level since 2026-12-10T17:57Z · stale after 2026-12-17T01:55Z
+id funding-stress · Markets · horizon acute · checked 2026-12-16T17:57Z · text written 2026-12-16T05:56Z · at this level since 2026-12-10T17:57Z · stale after 2026-12-17T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/funding-stress
 
-Value: SOFR–IORB -1bp, repo $0.0bn
-Rated on: SOFR–IORB 5d max 1bp below the 10bp Watch line; Fed repo ops 5d max $0.01bn below the $15bn Watch line
-Basis: measured — Set by a fixed rule applied to open data (SOFR–IORB 5d max bp = 1.00 · Fed repo ops 5d max $bn = 0.01). Anyone can reproduce it from the public metrics file.
+Value: SOFR–IORB +5bp, repo $0.0bn
+Rated on: SOFR–IORB 5d max 5bp below the 10bp Watch line; Fed repo ops 5d max $0.01bn below the $15bn Watch line
+Basis: measured — Set by a fixed rule applied to open data (SOFR–IORB 5d max bp = 5.00 · Fed repo ops 5d max $bn = 0.01). Anyone can reproduce it from the public metrics file.
 
 SOFR 1bp below the Fed's IORB on 14 Dec, five-day peak 1bp above it; Fed repo use near zero
 

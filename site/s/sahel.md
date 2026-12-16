@@ -1,14 +1,14 @@
 # Sahel insurgency — WATCH (stable)
-id sahel · Armed Conflict · horizon acute · checked 2026-12-15T18:03Z · at this level since 2026-11-04T17:53Z · stale after 2026-12-17T06:03Z
+id sahel · Armed Conflict · horizon acute · checked 2026-12-16T17:57Z · at this level since 2026-11-04T17:53Z · stale after 2026-12-18T05:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sahel
 
-Value: Mali operations 9-11 Dec; no capital blockade
-Rated on: Watch: sustained insurgency at current levels; no capital blockade or coastal-state mass-casualty attack found
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Ouagadougou blockade report unconfirmed
+Rated on: Watch: sustained insurgency; a reported blockade of Ouagadougou rests on one source, so Alert is unconfirmed
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-Insurgency steady across Mali, Burkina Faso and Niger; Mali's army reports operations against fighters on 9-11 Dec
+Insurgency persists; one outlet reports a JNIM fuel blockade on Ouagadougou, which is not confirmed elsewhere
 
-Why it's at this level: Mali's army said operations with its Russian partners on 9-11 Dec killed at least 30 armed fighters in the north, centre and west, a claim not independently confirmed (Afreeque, citing Alakhbar). ECOWAS held a first ministerial meeting with Mali, Burkina Faso and Niger on a new cooperation framework (Africanews, 14 Dec). Searches on 15 Dec found no fall or new blockade of a capital and no mass-casualty attack in a coastal state, so Watch holds.
+Why it's at this level: Africa Defense Forum, a US military publication, reports this month that the al-Qaeda affiliate JNIM has imposed a fuel blockade on Ouagadougou, Burkina Faso's capital, and bans fuel imports into Mali. A blockade of a capital would meet the Alert line, but a search on 16 Dec found no second source, so the Alert is unconfirmed and Watch holds. ACLED data it cites show deaths in Burkina Faso fell to 29 in September from 612 in June, while attack numbers stayed steady.
 
 What this means for you: FCDO advises against all travel to Mali, Burkina Faso and most of Niger. Attacks on fuel and trade routes raise prices and hardship across the region and can spill into northern coastal states.
 
@@ -18,5 +18,4 @@ What moves it: JNIM/IS-Sahel offensives, juntas, Russian forces, blockades, coas
 Rubric — Alert: Blockade or fall of a capital or major city, or mass-casualty attacks spreading to coastal states. | Watch: Sustained insurgency at current levels. | Normal: Declining violence trend.
 
 Sources:
-- Afreeque — Mali's army says it struck several armed positions across the country (2026-12-12) https://afreeque.com/en/news/malian-army-says-it-killed-30-armed-fighters
-- Africanews — ECOWAS reaches out to the Alliance of Sahel States (2026-12-14) http://www.africanews.com/2026/12/14/ecowas-reaches-out-to-the-alliance-of-sahel-states-africanews-today/
+- Africa Defense Forum — Terror deaths drop in Burkina Faso, but threat remains high () https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high/

@@ -1,16 +1,16 @@
 # Civil unrest — WATCH (worsening)
-id civil-unrest · Humanitarian · horizon acute · checked 2026-12-15T18:03Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T06:03Z
+id civil-unrest · Humanitarian · horizon acute · checked 2026-12-16T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-18T05:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/civil-unrest
 
-Value: Bangladesh: 20+ deaths linked to Hasina return
-Rated on: Watch: deadly unrest in one country (Bangladesh, at least 20 deaths); no deadly nationwide unrest or major crackdown (Alert)
+Value: Bangladesh: 11,000+ arrests in November
+Rated on: Watch: deadly unrest in one large country (Bangladesh); not nationwide
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Crisis Group warns of a dangerous wave of unrest in Bangladesh, with at least 20 deaths by early December
+Bangladesh raises security before Sheikh Hasina's planned return; police made over 11,000 arrests in November
 
-Why it's at this level: The International Crisis Group says Sheikh Hasina's campaign to return to Bangladesh between 16 and 31 Dec is fuelling a dangerous wave of unrest, with at least 20 deaths by early December and crude bomb and arson attacks in more than 20 of 64 districts since November (The Daily Star). It considers her return unlikely. Deadly unrest in one country meets the Watch line; it is not nationwide and no state crackdown on that scale was found as of 15 Dec.
+Why it's at this level: Bangladesh stepped up border patrols on 16 Dec before ousted Prime Minister Sheikh Hasina's planned return from India, which she now says will be before 31 Dec (AFP via Malay Mail). Police say they arrested over 11,000 activists of her banned party in November, and a special battalion is on its highest alert. The International Crisis Group earlier linked at least 20 deaths to the unrest. Deadly unrest in one country meets Watch; no nationwide deadly unrest was found as of 16 Dec.
 
-What this means for you: Travellers to Bangladesh should follow FCDO travel advice and avoid demonstrations; disruption is possible in the period from 16 to 31 Dec.
+What this means for you: FCDO travel advice for Bangladesh covers protests and political violence; avoid demonstrations.
 
 Why it matters: Mass protest and state crackdowns signal political fragility and can topple governments.
 What moves it: Cost of living, elections, corruption, repression, food and fuel prices.
@@ -18,5 +18,5 @@ What moves it: Cost of living, elections, corruption, repression, food and fuel 
 Rubric — Alert: Deadly nationwide unrest or a state crackdown in a major country. | Watch: Significant protests in several countries or deadly unrest in one. | Normal: No deadly mass unrest in large countries.
 
 Sources:
-- The Daily Star — Hasina's return campaign fuelling dangerous wave of unrest: Crisis Group (2026-12-15) https://www.thedailystar.net/news/news/hasinas-return-campaign-fuelling-dangerous-wave-unrest-crisis-group-4358306
-- TIME — Six killed in Bangladesh amid unrest over exiled leader's planned return (2026-12-01) https://time.com/article/2026/12/01/bangladesh-protests-unrest-political-violence-sheikh-hasina-awami-league-rahman/
+- Malay Mail/AFP — Bangladesh on edge ahead of Hasina's planned return (2026-12-16) https://www.malaymail.com/news/world/2026/12/16/bangladesh-on-edge-ahead-of-ousted-pm-sheikh-hasinas-planned-return/247372
+- Arab News — Bangladesh boosts security ahead of ex-PM Hasina's planned return (2026-12-16) https://www.arabnews.com/world/bangladesh-boosts-security-ahead-of-ex-pm-hasinas-planned-return-3016641

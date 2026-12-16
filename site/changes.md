@@ -1,8 +1,10 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-16T11:55Z · next run ~17:40 UK · stale after 2026-12-17T01:55Z (36h for daily-tier signals)
+as_of 2026-12-16T17:57Z · next run ~23:40 UK · stale after 2026-12-17T07:57Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 25 measured from open data, 11 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 25 measured from open data, 10 follow a published figure, 54 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-16T17:57Z Internet & cloud outages [outages]: WATCH→NORMAL — No major cloud or payments outage found in the 48 hours to 16 Dec, after Microsoft's faults of 13-14 Dec
+- 2026-12-16T17:57Z Polar sea ice [sea-ice]: WATCH→ALERT — Arctic sea ice fell to a record low for the date on 15 Dec, 1.77M km2 below average
 - 2026-12-15T05:59Z Exploited vulnerabilities [exploited-vulns]: WATCH→ALERT — Microsoft IIS flaw NemesIIS is mass exploited: 3,346 servers at 3,029 organisations affected; CISA set a 12 Dec deadline
 - 2026-12-15T05:59Z Internet & cloud outages [outages]: NORMAL→WATCH — Microsoft Azure storage failed for about 11 hours on 13-14 Dec; IndiGo cancelled over 270 flights; now restored
 - 2026-12-14T17:52Z Myanmar [myanmar]: ALERT→WATCH — Air strikes killed 70+ civilians on 26-28 Nov; no comparable mass-casualty strike found since; civil war continues

@@ -1,5 +1,5 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-16T11:55Z · text written 2026-12-16T05:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-17T01:55Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-16T17:57Z · text written 2026-12-16T05:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-17T07:57Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
 Value: No flood warnings
