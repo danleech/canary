@@ -1,17 +1,17 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-15T23:43Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T13:43Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-16T05:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-16T19:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: Kyiv strike kills 7; 1,000 prisoners swapped
-Rated on: Mass-casualty strikes (at least 7 killed in Kyiv on 15 Dec) = Alert
+Value: Kyiv strike kills 7; prisoner swap under way
+Rated on: Mass-casualty strike on Kyiv on 15 Dec (at least 7 killed) = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-A Russian missile strike on Kyiv killed at least seven on 15 Dec, hours after the war's largest prisoner swap began
+A Russian missile strike on Kyiv killed at least seven on 15 Dec as the war's largest prisoner swap began
 
-Why it's at this level: A Russian ballistic missile attack on Kyiv on the evening of 15 Dec killed at least seven people and injured 12, and cut heating in two districts, the city's mayor said; a separate strike killed one in Dnipro, the regional governor said (AFP). Four of the dead were at a bus stop, Ukraine's ombudsman said (Meduza). Earlier that day each side freed 500 prisoners in the first stage of a larger swap. Three short truces are agreed, the first on 24-26 Dec. Continuing mass-casualty strikes keep the Alert.
+Why it's at this level: Russian ballistic missiles killed at least seven people and wounded 12 in Kyiv on the night of 15 Dec and cut heating in two districts in sub-zero temperatures, the mayor said; one person was killed in Dnipro, the regional governor said (Yahoo News; AFP). Each side freed 500 prisoners that day, and US envoys were due in Belarus on 16 Dec for a swap they hope will free 3,400. Talks continue as President Trump presses President Zelensky to hold elections. Continuing mass-casualty strikes keep the Alert.
 
-What this means for you: Follow FCDO travel advice, which advises against all travel to Ukraine. Strikes on energy and heating sites keep cuts likely across Ukraine in winter.
+What this means for you: FCDO travel advice covers Ukraine and Russia. Ukrainians abroad can find support through national governments and UNHCR.
 
 Why it matters: Europe's largest war since 1945 shapes European security, energy, food exports and defence budgets.
 What moves it: Front-line offensives, strike campaigns on energy, Western aid, negotiations, nuclear plant safety.
@@ -19,6 +19,6 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Gulf News/AFP — Russian missile attack on Kyiv kills seven: mayor (2026-12-16) https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249
-- Meduza — Russian missile strike on Kyiv kills seven, including four at a bus stop (2026-12-16) https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine
-- Euronews — Ukraine and Russia swap 500 POWs each (2026-12-15) https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says
+- Yahoo News — Russian strikes on Kyiv kill seven (2026-12-16) https://www.yahoo.com/news/world/articles/russian-strikes-kyiv-kill-seven-050732324.html
+- Free Malaysia Today/AFP — Russian missile attack on Kyiv kills 7 (2026-12-16) https://www.freemalaysiatoday.com/category/world/2026/12/16/russian-missile-attack-on-kyiv-kills-7-says-mayor
+- The Kyiv Independent — Russian ballistic missiles hit Kyiv (2026-12-15) https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/

@@ -1,17 +1,17 @@
 # Gulf / US–Iran war — ALERT (worsening)
-id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-15T23:43Z · text written 2026-12-15T18:03Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-16T13:43Z
+id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-16T05:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-16T19:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
 Value: Iran orders action against US blockade
-Rated on: Active strikes between states and attacks on Gulf shipping = Alert
+Rated on: Attacks on Gulf shipping and drones fired at forces in Kuwait = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Iran says it has ordered its forces to begin breaking the US naval blockade and threatens US warships that come close
+Iran says steps to break the US naval blockade are under way; attacks on ships and Kuwait continue
 
-Why it's at this level: Iran's security chief Mohsen Rezaei said on 14 Dec that a first order to break the US naval blockade had been given and that US warships coming within a set distance would be targeted (Euronews); the order could not be independently verified (The Defense Post). It follows Iran's claimed strike on Ali Al Salem air base in Kuwait and hits on two tankers in Hormuz on 14 Dec. President Trump said ending a war can mean entering one, citing Iran. Attacks on states and shipping keep the Alert.
+Why it's at this level: Iran's security chief Mohsen Rezaei says steps to break the US naval blockade are under way and that the armed forces will act on a set timeline (Al Jazeera, 16 Dec). On 14 Dec he said forces had been ordered to strike US ships that come too close; no such attack had been reported (Gulf News). A US official said all Iranian drones fired at US forces in Kuwait were intercepted (Iran International). An LNG carrier was hit in Hormuz on 14 Dec. Attacks on shipping and neighbouring states keep the Alert.
 
-What this means for you: Follow FCDO travel advice for Iran, Iraq, Kuwait and the Gulf states. Disruption to Gulf energy and shipping can feed through to fuel prices.
+What this means for you: FCDO travel advice covers Iran, Kuwait and the Gulf states and can change at short notice.
 
 Why it matters: Direct hostilities between Iran and the US or Israel threaten Gulf energy infrastructure, the Strait of Hormuz and the wider region.
 What moves it: Strikes and retaliation, attacks on shipping and Gulf states, mediation and ceasefire talks, US force posture.
@@ -19,6 +19,6 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- Euronews — Iran threatens US warships as it says blockade-breaking has begun (2026-12-15) https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun
-- The Defense Post — Iran says it ordered forces to strike US warships to break blockade (2026-12-15) https://thedefensepost.com/2026/12/15/iran-strike-us-warships/
-- ABC News — Iran live updates: tankers attacked in Strait of Hormuz, Kuwait reports drones (2026-12-14) https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700
+- Al Jazeera — Tehran moves to break US blockade (2026-12-16) https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out
+- Gulf News — Iran orders forces to break US naval blockade (2026-12-14) https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120
+- Iran International — US intercepted drone attacks on forces in Kuwait (2026-12-15) https://www.iranintl.com/en/202612152409
