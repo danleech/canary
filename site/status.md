@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-16T05:56Z · next run ~11:40 UK · stale after 2026-12-16T19:56Z (36h for daily-tier signals)
+as_of 2026-12-16T11:55Z · next run ~17:40 UK · stale after 2026-12-17T01:55Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 11 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,48 +7,48 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $44,942, -48% from high | Bitcoin near $44,900 on 16 Dec, 48% below its high and past the 45% Alert line |
-| eu-gas | ALERT | improving | measured | €71/MWh | European gas closed at €71/MWh on 15 Dec, just above the €70 Alert line; EU storage 57.7% full |
-| chokepoints | ALERT | worsening | judged | 8 UKMTO attack warnings, 6-14 Dec | Eight ship-attack warnings around Hormuz from 6 to 14 Dec; a Qatari LNG carrier was damaged on 14 Dec |
+| crypto | ALERT | worsening | measured | BTC $43,932, -49% from high | Bitcoin near $44,900 on 16 Dec, 48% below its high and past the 45% Alert line |
+| eu-gas | ALERT | improving | measured | €68/MWh | European gas closed at €71/MWh on 15 Dec, just above the €70 Alert line; EU storage 57.7% full |
+| chokepoints | ALERT | worsening | judged | 163 incidents in region to 15 Dec (IMO) | Tanker Acers abandoned after being hit leaving Hormuz on 14 Dec; a Qatari LNG carrier was also damaged |
 | freight | ALERT | worsening | published | WCI $4,358/FEU (10 Dec), +1% w/w | Drewry container index at $4,358 per 40ft on 10 Dec, above the $4,000 Alert line; Drewry expects further rises |
-| russia-ukraine | ALERT | stable | judged | Kyiv strike kills 7; prisoner swap under way | A Russian missile strike on Kyiv killed at least seven on 15 Dec as the war's largest prisoner swap began |
-| middle-east | ALERT | worsening | judged | Houthi-Saudi strikes; Israel hits Lebanon | Houthis and Saudi Arabia traded strikes on 15 Dec; Israel struck eastern Lebanon on 14 Dec |
+| russia-ukraine | ALERT | stable | judged | Kyiv strike kills 7; Christmas truce agreed | A strike on Kyiv killed at least seven on 15 Dec; a prisoner swap continues and a Christmas truce is agreed |
+| middle-east | ALERT | worsening | judged | Missile fired at Riyadh intercepted 16 Dec | Saudi Arabia said it intercepted a Houthi cruise missile aimed at Riyadh on 16 Dec |
 | sudan | ALERT | worsening | judged | Blue Nile: 137,000+ fled in six weeks | UN says over 137,000 people fled Blue Nile in six weeks; drone strikes and fighting continue across Kordofan |
-| gulf-iran | ALERT | worsening | judged | Iran orders action against US blockade | Iran says steps to break the US naval blockade are under way; attacks on ships and Kuwait continue |
+| gulf-iran | ALERT | worsening | judged | Iran warns of pre-emptive strikes on US ships | An Iranian general says pre-emptive strikes on US ships are possible soon; attacks on shipping continue |
 | global-temp | ALERT (c) | stable | measured | +1.80C vs pre-industrial (9 Dec) | Global temperature 1.80C above pre-industrial on 9 Dec, a record for the date and above the 1.6C Alert line |
 | co2 | ALERT (c) | stable | measured | 430.1 ppm, +2.78/yr (6 Dec) | CO2 430.1 ppm at Mauna Loa in the week of 6 Dec, up 2.78 ppm on a year; growth not yet below the exit line |
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for Sep-Nov, far above +1.5C; likely to last through January-March |
 | ebola | ALERT | worsening | published | 13,309 confirmed, 6,639 deaths | Ebola: 13,309 confirmed cases and 6,639 deaths in the latest US CDC count, nearly all in DR Congo |
 | cholera-dengue | ALERT | improving | judged | DR Congo: 1,697 cases, 12 deaths (wk 47) | DR Congo's cholera epidemic is past its peak but still adds about 1,700 cases a week in a conflict-hit country |
-| exploited-vulns | ALERT | worsening | judged | NemesIIS self-spreading; 7 KEV adds (7d) | A self-spreading worm is exploiting the NemesIIS flaw in Microsoft web servers; over 3,000 organisations affected |
+| exploited-vulns | ALERT | worsening | judged | NemesIIS worm; 7 KEV adds (7d) | NemesIIS flaw in Microsoft web servers under mass attack; over 3,000 organisations affected |
 | uk-energy-cap | ALERT | stable | published | Cap up 26% from 1 Jan (typical use) | Ofgem cap rises 26% for a typical household from 1 Jan 2027, above the 20% Alert line |
 | nhs-pressure | ALERT | stable | published | Flu admissions 14.9/100k, high | UKHSA rates flu activity high, with hospital admissions of 14.9 per 100,000; growth has slowed recently |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK national terrorism threat level is Severe, meaning an attack is highly likely; no change as of 15 Dec |
-| equity-stress | WATCH | worsening | measured | VIX 25.4, S&P -11.8% | S&P 500 fell 1.3% to 6,893 on 15 Dec, 11.8% below its high; VIX 25.4, inside the 20-30 Watch band |
-| dollar | WATCH | worsening | measured | DXY 106.0, 3m +5.8% | Dollar index at 106.0 on 16 Dec, a 52-week high and 5.8% higher over three months |
-| gold | WATCH | stable | measured | $3,708, 3m -16.2% | Gold near $3,708 on 16 Dec, 1.0% lower on the week and 16% lower over three months |
+| equity-stress | WATCH | worsening | measured | VIX 24.6, S&P -11.8% | S&P 500 fell 1.3% to 6,893 on 15 Dec, 11.8% below its high; VIX 25.4, inside the 20-30 Watch band |
+| dollar | WATCH | worsening | measured | DXY 106.3, 3m +6.1% | Dollar index at 106.0 on 16 Dec, a 52-week high and 5.8% higher over three months |
+| gold | WATCH | stable | measured | $3,676, 3m -16.9% | Gold near $3,708 on 16 Dec, 1.0% lower on the week and 16% lower over three months |
 | private-credit | WATCH | stable | judged | BCRED ~9% requests, Cliffwater ~15%; both 5% | Blackstone's BCRED and Cliffwater's flagship fund cap quarterly withdrawals at 5%; other funds' results still due |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | US payrolls fell 6,000 in November, a negative release, while GDP grew 4.3% in the third quarter |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | worsening | judged | Retail sales +0.5%, output +4.6% (Nov) | China's retail sales rose only 0.5% in November and investment fell 8.9%; Vanke bondholders rejected a delay |
 | central-banks | WATCH | stable | judged | Fed 4.00-4.25%; yen ~161.7/$ | Yen near its weakest since July's joint intervention; ECB and BoE decide on 17 Dec and the BoJ later this week |
 | sovereign-debt | WATCH | stable | judged | France 10y 4.41%; OAT-Bund ~130bp | France's 10-year yield steady at 4.41%, about 130bp above Germany's, as the 2027 budget moves forward |
-| oil | WATCH | improving | measured | $82.4, 1m -12% | Brent settled at $83.17 on 15 Dec, its lowest since 6 Aug, and was near $82.4 early on 16 Dec |
+| oil | WATCH | improving | measured | $82.8, 1m -11% | Brent settled at $83.17 on 15 Dec, its lowest since 6 Aug, and was near $82.4 early on 16 Dec |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down 1.3% on the month but 5.4% up on a year; next reading 8 Jan |
 | critical-minerals | WATCH | stable | judged | 1st US gallium cargo approved; licences stay | China cleared its first gallium shipment to the US since 2023; rare-earth pause ends 10 Jan, gallium pause 27 Jan |
 | fertiliser | WATCH | improving | judged | Urea ~$398/t (14 Dec), -5% m/m | Urea at about $398 a tonne on 14 Dec, down 5% in a month; Gulf shipping attacks still disrupt a key export route |
 | nuclear-plants | WATCH | stable | judged | ZNPP grid power lost ~2h on 9 Dec | IAEA calls Zaporizhzhia's power supply extremely vulnerable after a two-hour outage on 9 Dec, its 29th of the war |
-| us-china | WATCH | stable | judged | Truce to 10 Jan; no extension announced | Trump and Xi dined in Florida on 15 Dec; no extension of the trade truce announced; PLA activity low |
-| russia-nato | WATCH | stable | judged | Poland seeks intercepts; no Article 4 | Poland urges allies to intercept Russian missiles over Ukraine; NATO chief says there is no consensus |
-| iran-nuclear | WATCH | stable | judged | No IAEA access since June 2025 | IAEA still barred from Iran's nuclear sites; its chief says a deal without checks would be unenforceable |
-| korea | WATCH | worsening | judged | Launches 9-10 Dec; nuclear steps due | North Korea plans new nuclear steps at a party meeting this month; it fired ballistic missiles on 9 and 10 Dec |
+| us-china | WATCH | stable | judged | Truce to 10 Jan; no extension confirmed | China says Trump offered more chip exports at the 15 Dec dinner; truce extension still unconfirmed |
+| russia-nato | WATCH | stable | judged | Romania scrambles jets; no Article 4 | Romania scrambled jets over two objects on 15 Dec that pilots said looked like weather balloons |
+| iran-nuclear | WATCH | worsening | judged | Strike threat; no IAEA access since June 2025 | President Trump renewed a threat to strike Iran's Pickaxe Mountain site; IAEA inspectors remain barred |
+| korea | WATCH | worsening | judged | Third launch day in a week, 16 Dec | North Korea fired short-range ballistic missiles off its west coast on 16 Dec, a third launch day in a week |
 | trade-war | WATCH | stable | judged | 14 economies face proposed tariffs | US proposes tariffs on 14 economies from January; no China truce extension announced after 15 Dec dinner |
 | sanctions | WATCH | stable | judged | EU 22nd package: formal adoption pending | EU ministers backed the 22nd Russia sanctions package and three-year renewals on 14 Dec; formal adoption is pending |
 | hybrid-threats | WATCH | stable | judged | UK warns of more Russian hybrid attacks | UK intelligence expects Russia to expand sabotage and other hybrid attacks in Europe; no new closure found |
 | drc-east | WATCH | worsening | judged | FRN near Uvira; city not taken | FRN rebels press towards Uvira and clashes in Ituri disrupt the Ebola response; no major city captured |
 | sahel | WATCH | stable | judged | Mali operations 9-11 Dec; no capital blockade | Insurgency steady across Mali, Burkina Faso and Niger; Mali's army reports operations against fighters on 9-11 Dec |
 | myanmar | WATCH | stable | judged | Air strikes continue; no mass-casualty event | Civil war continues with air raids; an 11 Dec report says two died in Paletwa; no new mass-casualty strike found |
-| india-pakistan | WATCH | stable | judged | Reko Diq blame dispute; no strikes | Balochistan's assembly condemned the Reko Diq attack on 15 Dec; Pakistan blames India, which rejects it |
+| india-pakistan | WATCH | stable | judged | Pasni attack blamed on India-backed group | Pakistan blamed an attack that killed at least 10 civilians on groups it says India backs; India denies it |
 | nuclear-risk | WATCH | worsening | judged | Explicit threats; no test | North Korea plans new nuclear measures this month; Medvedev threatened three European states on 2 Dec |
 | other-conflicts | WATCH | worsening | judged | Haiti: 297 killed 2-10 Dec; Baidoa contested | UN counts 297 killed in a Haiti security operation on 2-10 Dec; rival forces hold most of Somalia's Baidoa |
 | heat | WATCH | stable | judged | NSW highs to 45C on 13 Dec; change arriving | New South Wales reached up to 45C on 13 Dec; a cool change is easing the coast while the west stays near 40C |
@@ -69,8 +69,8 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | civil-unrest | WATCH | worsening | judged | Bangladesh: 20+ deaths linked to Hasina return | Crisis Group warns of a dangerous wave of unrest in Bangladesh, with at least 20 deaths by early December |
 | aid-funding | WATCH | stable | judged | 2026 UN appeal 46.4% funded (15 Dec) | UN's 2026 humanitarian appeals are 46.4% funded, with $16.3bn received against $35.1bn needed |
 | uk-rates | WATCH | worsening | published | CPI 3.6% (Oct); Bank Rate 4%, decision 17 Dec | UK CPI inflation 3.6% in October; Bank Rate 4%; November CPI due 16 Dec and the rate decision on 17 Dec |
-| gilts | WATCH | improving | judged | 10y 5.01%; 30y 5.54% (14 Dec) | UK 10-year gilt yield about 5% and 30-year 5.54% on 14 Dec; yields fell on 15 Dec after weak jobs data |
-| ftse | NORMAL | worsening | measured | 10,605, -3.4% from high | FTSE 100 closed at 10,605 on 15 Dec, 3.4% below its 52-week high and 3.2% lower on the week |
+| gilts | WATCH | improving | judged | 10y 4.96%, 1m -43bp | UK 10-year gilt yield fell to about 4.96% on 16 Dec, down 43bp in a month, after inflation held at 3.6% |
+| ftse | NORMAL | worsening | measured | 10,540, -4.0% from high | FTSE 100 closed at 10,605 on 15 Dec, 3.4% below its 52-week high and 3.2% lower on the week |
 | bond-volatility | NORMAL | stable | measured | MOVE 93, 10y 4.84% | Treasury volatility index MOVE at 93 on 15 Dec, below the 100 line; 10-year yield 4.84%, 28bp lower on the month |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.85% | US high-yield spreads 3.85% on 14 Dec, a one-year high and 62bp wider on the month, near the 4% Watch line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.45, CISS 0.02 | Stress gauges below Watch lines: St Louis Fed index -0.45 in week to 4 Dec, ECB indicator 0.017 on 11 Dec |

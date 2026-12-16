@@ -1,9 +1,9 @@
 # Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-16T05:56Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-16T19:56Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-16T11:55Z · text written 2026-12-16T05:56Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-17T01:55Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
 Value: Max M5.9, 0× M6+ (7d)
-Rated on: Largest quake M5.9 < M7; highest PAGER alert yellow, below orange = Normal
+Rated on: max magnitude 5.9 below the 7 Watch line
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 5.90). Anyone can reproduce it from the public metrics file.
 
 No M6+ quake in seven days, but a shallow M5.4 in Gansu, China, on 13 Dec killed at least 62 people

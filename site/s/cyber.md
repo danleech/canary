@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-16T05:56Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-16T19:56Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-16T11:55Z · text written 2026-12-16T05:56Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-17T01:55Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: 24+ US states hit, report says
