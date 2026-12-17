@@ -1,17 +1,17 @@
-# Gilt market — WATCH (stable)
-id gilts · UK Watch · horizon acute · checked 2026-12-17T11:44Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-18T01:44Z
+# Gilt market — NORMAL (improving)
+id gilts · UK Watch · horizon acute · checked 2026-12-17T17:55Z · at this level since 2026-12-17T17:54Z · stale after 2026-12-18T07:55Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
-Value: 10y 5.00%, 1m about -30bp
-Rated on: 10y moved about 30bp in a month, below the 40bp line (41bp on 16 Dec); Watch held pending the 17 Dec BoE decision
-Basis: judged — The AI assessor's reading of 2 sources from 1 outlet against the rubric. Check the sources before relying on it.
+Value: 10y 5.06%, 1m about -25bp
+Rated on: 10y moved ~25bp in a month, below the 40bp Watch line = Normal
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-UK 10-year gilt yield near 5.00% on the morning of 17 Dec, before the Bank of England's midday decision
+UK 10-year gilt yield 5.06% on 17 Dec, about 25bp lower over a month and under the 40bp Watch line
 
-Why it's at this level: The 10-year gilt yield was about 5.00% on the morning of 17 Dec, up 4bp on the day from four-month lows, and the 30-year was 5.56% (Trading Economics). Markets put the chance of a Bank of England rate rise at midday at about 75%; this check was made before the announcement. The 10-year is now about 30bp lower over a month, back under the 40bp Watch line after a 41bp reading on 16 Dec. Watch is kept for now because one reading taken just before a rate decision is not a clear crossing; a move that stays under 40bp would return this to Normal.
+Why it's at this level: The 10-year gilt yield was about 5.06% on 17 Dec, up 8bp on the day after the Bank of England held rates and the ECB raised them, but about 25bp lower over a month. The 30-year was 5.59%, down about 15bp on the month (Trading Economics). The monthly move has now stayed under the 40bp Watch line after the Bank's decision as well as before it, so the signal returns to Normal. No weak auction or Bank of England intervention was found.
 
-What this means for you: Gilt yields influence fixed mortgage rates and government borrowing costs. MoneyHelper has free, impartial guidance.
+What this means for you: Gilt yields influence fixed mortgage rates and government borrowing costs, which remain high by recent standards.
 
 Why it matters: Gilt yields set UK mortgage rates and the government's borrowing costs; the 2022 LDI crisis showed how fast it can break.
 What moves it: Fiscal credibility, BoE policy, inflation, global bond moves, pension-fund flows.
@@ -20,4 +20,4 @@ Rubric — Alert: BoE intervention, or 10y moved > 75bp in a month. | Watch: 30y
 
 Sources:
 - Trading Economics — UK 10-year bond yield (2026-12-17) https://tradingeconomics.com/united-kingdom/government-bond-yield
-- Trading Economics — UK 30-year bond yield (2026-12-17) https://tradingeconomics.com/united-kingdom/30-year-bond-yield
+- Eastern Herald — Bank of England holds rates at 4% (2026-12-17) https://easternherald.com/2026/12/17/bank-of-england-holds-rates-4-percent-5-4-vote/

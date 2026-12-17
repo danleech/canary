@@ -1,16 +1,16 @@
-# Private credit stress — WATCH (stable)
-id private-credit · Markets · horizon acute · checked 2026-12-16T17:57Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-18T05:57Z
+# Private credit stress — WATCH (improving)
+id private-credit · Markets · horizon acute · checked 2026-12-17T17:55Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-19T05:55Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/private-credit
 
-Value: BCRED ~9% requests, capped at 5%
-Rated on: Watch: large funds limiting redemptions (BCRED 5% cap vs ~9% requests)
+Value: HLEND requests 9.4%, capped at 5%
+Rated on: Large funds limit redemptions (HLEND 9.4% requested, 5% met) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Blackstone's BCRED keeps its 5% cap on withdrawals for a third quarter; several other fund offers are still open
+BlackRock's HLEND caps withdrawals at 5%; requests at three large funds eased but still exceed their limits
 
-Why it's at this level: Blackstone's BCRED will meet 5% of shares against fourth-quarter requests of about 9%, its third straight quarter with a cap (Bloomberg, 4 Dec). Cliffwater also capped its roughly $30bn fund at 5% against requests of about 15%. Other managers' tender offers are still open or awaiting results. Large funds limiting withdrawals meets Watch. No wave of simultaneous new gates and no losses spreading to banks or insurers were found as of 16 Dec.
+Why it's at this level: BlackRock's $22bn HPS Corporate Lending Fund will repurchase 5% of its shares against fourth-quarter requests of about 9.4%, down from 11.4% a quarter earlier (Reuters, 16 Dec). Blackstone's BCRED had requests of about 9% and Morgan Stanley's North Haven fund about 9.1%, both lower than before. Nearly two-thirds of the BlackRock fund's requests were repeats of earlier unmet ones. Large funds limiting withdrawals meets Watch. No spread of losses to banks or insurers was found as of 17 Dec.
 
-What this means for you: Investors in semi-liquid credit funds may receive only part of a withdrawal request in a given quarter. Banks and insurers with private credit exposure are the main route for any wider effect.
+What this means for you: People with money in non-traded private credit funds may get only part of a withdrawal request each quarter. Most households have no direct exposure, though some pension funds do.
 
 Why it matters: Private credit has grown fast outside bank regulation; its losses surface late and can spill into banks, insurers and pension funds.
 What moves it: Defaults among leveraged mid-sized borrowers, payment-in-kind interest, fund redemption requests, bank lending to funds.
@@ -18,5 +18,5 @@ What moves it: Defaults among leveraged mid-sized borrowers, payment-in-kind int
 Rubric — Alert: Several large funds gate at once, forced asset sales, or losses spreading to banks or insurers. | Watch: A large fund limits redemptions, listed BDCs trade at wide discounts to NAV, or a cluster of borrower defaults with heavy losses. | Normal: No notable fund gates, defaults or markdowns beyond the routine.
 
 Sources:
-- Bloomberg — Blackstone Private Credit Fund caps withdrawals for third straight quarter (2026-12-04) https://www.bloomberg.com/news/articles/2026-12-04/blackstone-private-credit-fund-restricts-exits-for-a-third-time
-- Gulf Times/Reuters — Blackstone's $75bn private credit fund sees redemption requests dip (2026-12-05) https://www.gulf-times.com/article/739551/business/blackstones-75bn-private-credit-fund-sees-redemption-requests-dip-new-sales-lag
+- Reuters via WKZO — BlackRock private credit fund sees fewer withdrawal requests (2026-12-16) https://wkzo.com/2026/12/16/blackrock-private-credit-fund-sees-fewer-withdrawal-requests
+- Investing.com — BlackRock private credit fund withdrawal requests (2026-12-16) https://www.investing.com/news/stock-market-news/blackrock-private-credit-fund-sees-fewer-withdrawal-requests-5090274

@@ -1,16 +1,16 @@
 # DR Congo (east) — WATCH (worsening)
-id drc-east · Armed Conflict · horizon acute · checked 2026-12-16T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-18T05:57Z
+id drc-east · Armed Conflict · horizon acute · checked 2026-12-17T17:55Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-19T05:55Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drc-east
 
-Value: FRN near Uvira; 156,000 fled territory
-Rated on: Watch: active fighting; no major city captured and no direct interstate fighting found
+Value: FRN within a few km of Uvira
+Rated on: Active fighting near Uvira = Watch; no capture of a major city found
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-FRN fighters press towards Uvira, where at least 156,000 people have fled the territory since 20 Nov
+FRN fighters are within a few kilometres of Uvira, disrupting supplies to the city in South Kivu
 
-Why it's at this level: At least 156,000 people fled Uvira territory in South Kivu from 20 Nov, and insecurity is blocking aid, OCHA figures show (UN News, 11 Dec). FRN fighters, a coalition that includes M23, are advancing towards the city (Daily Trust). In Ituri, fighting near the Plaine Savo displacement camp wounded 18 civilians, and at least 10 health centres have closed or moved. No capture of Uvira and no direct interstate fighting were found as of 16 Dec, so Watch holds, trending up.
+Why it's at this level: FRN fighters, a coalition that includes M23, have advanced to within a few kilometres of Uvira in South Kivu, disrupting supplies of essential goods (Afreeque, citing France 24, 17 Dec). The group reportedly took Luvungi, about 65km to the north, around the start of December. M23 held Uvira from December 2025 to January 2026. No report that the city has fallen was found as of 17 Dec, and its capture would meet the Alert line, so Watch holds, trending up.
 
-What this means for you: FCDO advises against travel to much of eastern DR Congo. Fighting there also slows the Ebola response.
+What this means for you: The FCDO publishes travel advice for eastern DR Congo. Fighting also makes the Ebola response harder in South Kivu.
 
 Why it matters: A long war over mineral-rich territory, drawing in Rwanda and threatening a wider Great Lakes conflict.
 What moves it: M23/AFC advances, Rwanda involvement, peace deals, mineral trade.
@@ -18,5 +18,5 @@ What moves it: M23/AFC advances, Rwanda involvement, peace deals, mineral trade.
 Rubric — Alert: Capture of a major city, or direct interstate fighting. | Watch: Active fighting or a fragile ceasefire. | Normal: Peace agreements holding; no major offensives.
 
 Sources:
-- UN News — DR Congo: Ebola cases top 13,000 as fighting hampers response (2026-12-11) https://news.un.org/en/story/2026/12/1168991
-- Daily Trust — Anti-government fighters advance, threatening strategic city () https://dailytrust.com/dr-congo-anti-government-fighters-advance-threatening-strategic-city/
+- Afreeque — FRN advance brings fresh challenges closer to Uvira (2026-12-17) https://afreeque.com/en/news/frn-disrupts-supplies-as-it-approaches-uvira
+- Al Jazeera — Fears of another rebel takeover as fighting nears Uvira (2026-12-06) https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira
