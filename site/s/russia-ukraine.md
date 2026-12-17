@@ -1,15 +1,15 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T19:51Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-17T11:44Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-18T01:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: Kharkiv, Kyiv strikes; 1,000+ freed each side
-Rated on: Alert: mass-casualty strikes on Kyiv (7 killed, 15 Dec), Kharkiv and Kropyvnytskyi (16 Dec)
-Basis: judged — The AI assessor's reading of 3 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: 8 killed in 24h in Zaporizhzhia and Kharkiv
+Rated on: Alert: mass-casualty strikes on cities, with 8 killed and 70+ wounded in the 24h to 17 Dec
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Strikes killed at least three in Kharkiv on 16 Dec, after seven died in Kyiv the day before
+Russian strikes killed at least eight in Zaporizhzhia and Kharkiv in the 24 hours to 17 Dec
 
-Why it's at this level: Russian missile and drone strikes killed at least three people and injured more than 20 in Kharkiv on 16 Dec (Kyiv Independent). Seven were killed in a missile attack on Kyiv on 15 Dec and three in Kropyvnytskyi overnight (Ukrinform). Ukraine hit a gunpowder plant in Russia's Perm region. Each side freed about 1,000 prisoners on 15 and 16 Dec, the largest swap of the war, with more phases expected. Repeated deadly strikes on cities keep the Alert.
+Why it's at this level: Russian attacks killed at least eight people and wounded more than 70 in the 24 hours to 17 Dec, local authorities said: four in Zaporizhzhia, including a child, and four in Kharkiv (Reuters). Ukraine's air force said Russia launched 152 drones overnight and 105 were neutralised. Russia said it intercepted 408 Ukrainian drones; five people were injured in Ryazan, where an industrial site caught fire (Euronews). The Kremlin rejected President Zelenskyy's proposal for online three-way talks. Repeated deadly strikes on cities, including one that killed seven in Kyiv on 15 Dec, keep the Alert.
 
 What this means for you: FCDO advises against travel to much of Ukraine; check its latest advice. Effects elsewhere come mainly through energy, food and security costs.
 
@@ -19,6 +19,6 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Kyiv Independent — Attacks on Kharkiv kill at least 3 (2026-12-16) https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/
-- Ukrinform — War news, 16 Dec (2026-12-16) https://www.ukrinform.net/rubric-ato
-- Kyiv Independent — 1,002 POWs returned over two days (2026-12-16) https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/
+- Kathmandu Post (Reuters) — Eight killed in strikes on Zaporizhzhia, Kharkiv (2026-12-17) https://kathmandupost.com/world/2026/12/17/eight-killed-dozens-wounded-in-russian-strikes-on-ukraine-s-zaporizhzhia-kharkiv
+- Euronews — Russia hits Zaporizhzhia and Kharkiv, Ukraine targets Ryazan (2026-12-17) https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks
+- Ukrinform — Four killed, 36 injured in Kharkiv region (2026-12-17) https://www.ukrinform.net/rubric-ato/4196161-four-killed-36-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html

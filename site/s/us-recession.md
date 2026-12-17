@@ -1,5 +1,5 @@
 # US recession risk — WATCH (worsening)
-id us-recession · Economy · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-17T19:51Z
+id us-recession · Economy · horizon acute · checked 2026-12-17T11:44Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-18T01:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-recession
 
 Value: Nov payrolls -6,000; Sahm -0.03
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against 
 
 November payrolls fell 6,000, meeting Watch; a December survey shows growth at a nine-month low
 
-Why it's at this level: US payrolls fell by 6,000 in November, in data released on 4 Dec, and one negative release meets the Watch line. S&P Global's flash survey, published on 16 Dec, showed private-sector growth at a nine-month low, with the composite index falling to 51.3 from 53.7 and factory output contracting; the firm says this points to annualised growth of about 1.9% for the fourth quarter. The Sahm indicator is -0.03, far below its 0.30 line.
+Why it's at this level: US payrolls fell by 6,000 in November, in data released on 4 Dec, and September and October gains were revised down by 78,000 in total; unemployment was 4.0% (HousingWire, citing the BLS). One negative release meets the Watch line. S&P Global's flash survey on 16 Dec put the composite index at 51.3, a nine-month low, with factory output contracting for the first time since May 2025; the firm says this implies annualised growth of about 1.9% for the fourth quarter. The Sahm indicator is -0.03, far below its 0.30 line.
 
 What this means for you: A slowing US jobs market tends to affect exporters and firms with US customers first.
 
@@ -18,6 +18,6 @@ What moves it: Labour market, consumer spending, credit conditions, rates and fi
 Rubric — Alert: Sahm ≥ 0.50, or two consecutive negative GDP quarters, or NBER declares recession. | Watch: Sahm 0.30–0.49, or one negative GDP quarter, or payrolls negative in a release. | Normal: Sahm rule indicator < 0.30 and no negative GDP quarter in the latest two releases.
 
 Sources:
-- The Company Chronicle — US growth slows to a nine-month low, S&P Global finds (2026-12-16) https://thecompanychronicle.com/story/us-flash-pmi-nine-month-low-51-3-december-2026
-- Stateline — Jobs shed nationwide last month (2026-12-04) https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/
+- HousingWire — November payrolls fall 6,000 (2026-12-04) https://www.housingwire.com/articles/november-payrolls-fall-6000/
+- ActionForex — US PMI growth hits nine-month low (2026-12-16) https://www.actionforex.com/live-comments/664378-us-pmi-growth-hits-nine-month-low-as-manufacturing-output-contracts-and-costs-rise/
 - FRED — Sahm rule real-time indicator (2026-12-04) https://fred.stlouisfed.org/series/SAHMREALTIME
