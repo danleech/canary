@@ -1,16 +1,16 @@
-# Major floods — NORMAL (worsening)
-id floods · Weather & Hazards · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T05:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T13:48Z
+# Major floods — NORMAL (stable)
+id floods · Weather & Hazards · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/floods
 
 Value: GDACS: no orange/red
 Rated on: GDACS flood: 0 red / 0 orange
 Basis: measured — Set by a fixed rule applied to open data (GDACS flood: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
-No GDACS orange or red flood alerts on 16 Dec; Ecuador declared a 90-day emergency over El Niño rains
+No GDACS orange or red flood alerts on 17 Dec; storms have flooded displacement camps in Gaza
 
-Why it's at this level: GDACS listed no flood events at any level at 05:40 UTC on 16 Dec. Ecuador declared a 90-day national emergency on 13 Dec after El Niño rains linked to at least 63 deaths since August; one report puts those affected or displaced above 200,000 without separating the two (Nature World News). Those figures cover months of rain, not a single flood, and no confirmed displacement above 50,000 was found, so Normal holds.
+Why it's at this level: GDACS listed two flood events at 05:40 UTC on 17 Dec, both at green level. In Gaza, heavy rain and wind had flooded or damaged over 120,000 tents, affecting more than 220,000 already displaced people, in reports dated 10 Dec (Asharq Al-Awsat, citing Reuters). That counts shelters damaged over time rather than new displacement from one flood, so Normal holds.
 
-What this means for you: Travellers to Ecuador can check FCDO travel advice. In the UK, the Environment Agency issues flood warnings by postcode.
+What this means for you: In the UK, the Environment Agency issues flood warnings by postcode. FCDO travel advice covers flooding abroad.
 
 Why it matters: Floods affect more people than any other hazard, displacing millions each year.
 What moves it: Extreme rainfall, monsoons, cyclones, snowmelt, dam failures.
@@ -18,5 +18,5 @@ What moves it: Extreme rainfall, monsoons, cyclones, snowmelt, dam failures.
 Rubric — Alert: GDACS red flood alert, or > 100 deaths in a single event. | Watch: GDACS orange flood alert, or a flood displacing > 50,000. | Normal: No GDACS orange/red flood alerts.
 
 Sources:
-- GDACS — Global Disaster Alert and Coordination System (2026-12-16) https://www.gdacs.org/
-- Nature World News — Ecuador declares 90-day national emergency (2026-12-15) https://www.natureworldnews.com/articles/74489/20261215/ecuador-declares-90-day-national-emergency-el-nino-rains-turn-deadly.htm
+- GDACS — Global Disaster Alert and Coordination System (2026-12-17) https://www.gdacs.org/
+- Asharq Al-Awsat — Rainstorm kills three in Gaza (2026-12-10) https://english.aawsat.com/arab-world/5351198-rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced

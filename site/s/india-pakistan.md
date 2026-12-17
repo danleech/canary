@@ -1,14 +1,14 @@
 # India–Pakistan — WATCH (stable)
-id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T11:55Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T13:48Z
+id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/india-pakistan
 
-Value: Pasni attack blamed on India-backed group
+Value: Gwadar attack blamed on India-backed group
 Rated on: Major attack with blame assigned = Watch; no cross-border strikes or mobilisation
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Pakistan blamed an attack that killed at least 10 civilians on groups it says India backs; India denies it
+Pakistan blames India-backed militants for an attack that killed 10 civilians; India denies backing
 
-Why it's at this level: Gunmen killed at least 10 civilians on a coastal highway near Pasni in Balochistan, in an attack reported on 16 Dec and claimed in part by the Balochistan Liberation Front. Pakistan's interior minister blamed groups it says India backs; India denies supporting them (Al Jazeera). It follows the early-December attack on the Reko Diq mining project, over which Balochistan's assembly urged action against India at the UN on 15 Dec (Express Tribune). Major attacks with blame assigned meet Watch. No cross-border strike or mobilisation was found.
+Why it's at this level: Pakistan's military says 10 civilians and a soldier were killed in clashes with separatist militants in Gwadar district, Balochistan, reported on 16 Dec; the Balochistan Liberation Front claimed attacks around Pasni. The military blamed "Indian-sponsored" militants, and India has repeatedly denied such accusations (AFP). It follows the early-December attack on the Reko Diq mining project. Major attacks with blame assigned meet Watch. No cross-border strike or mobilisation was found as of 17 Dec.
 
 What this means for you: FCDO travel advice covers Pakistan, including Balochistan, and the India-Pakistan border.
 
@@ -18,5 +18,5 @@ What moves it: Kashmir attacks, Line of Control firing, water disputes (Indus), 
 Rubric — Alert: Cross-border military strikes or mobilisation. | Watch: Ceasefire violations, a major terrorist attack with blame assigned, or treaty suspensions. | Normal: Ceasefire holding along the Line of Control; no major attacks.
 
 Sources:
-- Al Jazeera — Separatists attack highway in Balochistan (2026-12-16) https://aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians
-- Express Tribune — Balochistan PA calls for UN action against India (2026-12-16) https://tribune.com.pk/story/2645815/balochistan-pa-calls-for-un-action-against-india
+- Taipei Times (AFP) — At least 11 dead in attacks in southern Pakistan (2026-12-17) https://www.taipeitimes.com/News/world/archives/2026/12/17/2003869635
+- The Defense Post — 11 killed in Balochistan coastal attack (2026-12-16) https://thedefensepost.com/2026/12/16/pakistan-balochistan-coastal-attack/

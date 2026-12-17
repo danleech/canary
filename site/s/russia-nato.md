@@ -1,15 +1,15 @@
 # Russia–NATO — WATCH (stable)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T11:55Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T13:48Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Romania scrambles jets; no Article 4
-Rated on: Recent airspace violations against a member = Watch; no Article 4 consultations or clash
+Value: Romania downs balloon; no Article 4
+Rated on: Repeated airspace violations against members = Watch; no Article 4 consultations or clash
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Romania scrambled jets over two objects on 15 Dec that pilots said looked like weather balloons
+Romania shot down a weather balloon on 15 Dec; 39 drone incursions recorded there in 2026
 
-Why it's at this level: Romania scrambled fighter jets on 15 Dec after two objects entered its airspace, the first from near the Ukrainian border; F-16 pilots said they looked like weather balloons, and the defence ministry did not say where they came from (Reuters). They are not attributed to Russia. Watch holds after three Russian cruise missiles came down in south-east Poland on 20 Nov and a drone entered Polish airspace on 23 Nov; Poland activated air defences on 1 Dec but reported no violation (Grosswald). No Article 4 request was found.
+Why it's at this level: A Romanian F-16 shot down an object near the Bulgarian border on 15 Dec and a second vanished from radar on 16 Dec; the defence minister said both were weather balloons. They are not attributed to Russia. Romania's defence ministry had counted 39 unauthorised drone incursions this year by 2 Dec, against nine in 2025 (AeroTime). European officials see more Russian hybrid attacks but no preparation for a conventional attack on NATO (Bloomberg, 16 Dec). No Article 4 request was found, so Watch holds.
 
 What this means for you: Anyone travelling near NATO's eastern border can check FCDO travel advice for airspace or border changes.
 
@@ -19,5 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Reuters via Yahoo News — Romania scrambles fighter jets (2026-12-15) https://www.yahoo.com/news/world/articles/romania-scrambles-fighter-jets-two-225929032.html
-- Grosswald — Russian incursions into NATO territory (2026-12-10) https://www.grosswald.org/russian-drone-and-missile-incursions-nato-territory/
+- AeroTime — Romanian F-16 shoots down weather balloon (2026-12-16) https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon
+- Bloomberg via Insurance Journal — Spies see Russia wanting chaos without wider war (2026-12-16) https://www.insurancejournal.com/news/international/2026/12/16/896070.htm

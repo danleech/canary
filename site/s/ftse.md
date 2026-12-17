@@ -1,14 +1,14 @@
 # FTSE 100 — NORMAL (worsening)
-id ftse · Markets · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T05:56Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-17T13:48Z
+id ftse · Markets · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-17T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ftse
 
 Value: 10,497, -4.4% from high
 Rated on: FTSE drawdown 4.39% below the 5% Watch line
 Basis: measured — Set by a fixed rule applied to open data (FTSE drawdown % = 4.39). Anyone can reproduce it from the public metrics file.
 
-FTSE 100 closed at 10,605 on 15 Dec, 3.4% below its 52-week high and 3.2% lower on the week
+FTSE 100 closed at 10,497 on 16 Dec, 4.4% below its 52-week high and near the 5% Watch line
 
-Why it's at this level: The FTSE 100 closed at 10,605 on 15 Dec, 1.4% lower on the day, 3.2% lower on the week and 3.4% below its 52-week high of 10,978 (Yahoo Finance). That fall was its largest in the past five sessions and is inside the 2.5% single-day line. The drawdown has widened from 2.0% on 14 Dec but remains short of the 5% Watch line, so Normal holds.
+Why it's at this level: The FTSE 100 closed at 10,497 on 16 Dec, 3.5% lower on the week and 4.4% below its 52-week high of 10,978 (Yahoo Finance). Its largest one-day fall in the past five sessions was 1.4%, inside the 2.5% line. The drawdown widened from 3.4% on 15 Dec and is now close to the 5% Watch line, but Normal holds. The Bank of England announces its rate decision on 17 Dec.
 
 What this means for you: UK pensions and trackers holding FTSE 100 shares have seen modest falls; levels remain near the top of the past year's range.
 
@@ -18,4 +18,4 @@ What moves it: Commodity prices, sterling, global risk appetite, UK policy and b
 Rubric — Alert: Drawdown > 12%, or a single-day fall > 4%. | Watch: Drawdown 5–12%, or a single-day fall > 2.5% this week. | Normal: Drawdown from 52-week high < 5% and no single-day fall > 2.5% this week.
 
 Sources:
-- Yahoo Finance — FTSE 100 (2026-12-15) https://finance.yahoo.com/quote/%5EFTSE
+- Yahoo Finance — FTSE 100 (2026-12-16) https://finance.yahoo.com/quote/%5EFTSE

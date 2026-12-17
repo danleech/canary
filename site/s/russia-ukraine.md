@@ -1,15 +1,15 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T17:57Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T13:48Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: At least 11 killed; prisoner swap completed
-Rated on: Alert: mass-casualty strikes (at least 11 killed, reported 16 Dec)
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Kharkiv, Kyiv strikes; 1,000+ freed each side
+Rated on: Alert: mass-casualty strikes on Kyiv (7 killed, 15 Dec), Kharkiv and Kropyvnytskyi (16 Dec)
+Basis: judged — The AI assessor's reading of 3 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Strikes killed at least 11 in Ukraine by 16 Dec as a two-day swap freed over 1,000 prisoners from each side
+Strikes killed at least three in Kharkiv on 16 Dec, after seven died in Kyiv the day before
 
-Why it's at this level: At least 11 people were killed and 20 injured in Russian strikes reported on 16 Dec, seven of them in missile strikes on Kyiv (Al Jazeera). Each side released 502 prisoners in Belarus that day after 500 on 15 Dec, in a deal overseen by US envoys; Russia's ambassador said up to 700 more from each side could follow by year end (Euronews). Both sides confirmed ceasefires over Christmas and New Year on 14 Dec, which have not begun. Continuing mass-casualty strikes keep the Alert.
+Why it's at this level: Russian missile and drone strikes killed at least three people and injured more than 20 in Kharkiv on 16 Dec (Kyiv Independent). Seven were killed in a missile attack on Kyiv on 15 Dec and three in Kropyvnytskyi overnight (Ukrinform). Ukraine hit a gunpowder plant in Russia's Perm region. Each side freed about 1,000 prisoners on 15 and 16 Dec, the largest swap of the war, with more phases expected. Repeated deadly strikes on cities keep the Alert.
 
 What this means for you: FCDO advises against travel to much of Ukraine; check its latest advice. Effects elsewhere come mainly through energy, food and security costs.
 
@@ -19,5 +19,6 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way (2026-12-16) https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way
-- Euronews — Ukraine-Russia prisoner exchange ends in Belarus (2026-12-16) https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys
+- Kyiv Independent — Attacks on Kharkiv kill at least 3 (2026-12-16) https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/
+- Ukrinform — War news, 16 Dec (2026-12-16) https://www.ukrinform.net/rubric-ato
+- Kyiv Independent — 1,002 POWs returned over two days (2026-12-16) https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/

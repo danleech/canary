@@ -2,241 +2,256 @@
  "signals": {
   "equity-stress": {
    "status": "amber",
-   "trend": "up",
-   "summary": "S&P 500 fell 1.3% to 6,893 on 15 Dec, 11.8% below its high; VIX 25.4, inside the 20-30 Watch band",
-   "state": "The S&P 500 closed at 6,893 on 15 Dec, down 1.3% on the day, 5.0% on the week and 8.8% on the month, leaving it 11.8% below its 52-week high (Yahoo Finance). Reports linked the fall to worries over AI profits, inflation and interest rates. The VIX closed at 25.4, 23% higher on the week. Both measures sit in the Watch band; the Alert lines are a 15% drawdown or a VIX above 30. No circuit breaker was reported.",
+   "trend": "flat",
+   "summary": "S&P 500 rebounded 1.2% to 6,974 on 16 Dec but is 10.8% below its high; VIX 23.8",
+   "state": "The S&P 500 closed at 6,974 on 16 Dec, up 1.2% as chip shares rallied, recovering most of the 1.3% fall on 15 Dec. It is 1.0% lower on the week, 5.0% on the month and 10.8% below its 52-week high (Yahoo Finance). The VIX eased to 23.8 from 25.4. Both measures stay in the Watch band; the Alert lines are a 15% drawdown or a VIX above 30. No circuit breaker was reported.",
    "for_you": "Pensions and funds that hold US shares tend to show larger swings in value in periods like this.",
    "sources": [
     {
      "title": "Yahoo Finance — S&P 500",
      "url": "https://finance.yahoo.com/quote/%5EGSPC",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     },
     {
      "title": "Yahoo Finance — VIX",
      "url": "https://finance.yahoo.com/quote/%5EVIX",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     },
     {
-     "title": "Yahoo Finance — How major US stock indexes fared, 15 Dec",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-     "date": "2026-12-15"
+     "title": "The Company Chronicle — Stocks close higher as chips jump 6%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
+     "date": "2026-12-16"
     }
    ],
    "value": "VIX 23.8, S&P -10.8%",
    "value_num": 23.77,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "VIX 23.8 ≥ 20 Watch line; S&P drawdown 10.8% ≥ 5% Watch line",
    "basis": "measured",
    "basis_detail": "VIX=23.77; S&P drawdown %=10.81",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "ftse": {
    "status": "green",
    "trend": "up",
-   "summary": "FTSE 100 closed at 10,605 on 15 Dec, 3.4% below its 52-week high and 3.2% lower on the week",
-   "state": "The FTSE 100 closed at 10,605 on 15 Dec, 1.4% lower on the day, 3.2% lower on the week and 3.4% below its 52-week high of 10,978 (Yahoo Finance). That fall was its largest in the past five sessions and is inside the 2.5% single-day line. The drawdown has widened from 2.0% on 14 Dec but remains short of the 5% Watch line, so Normal holds.",
+   "summary": "FTSE 100 closed at 10,497 on 16 Dec, 4.4% below its 52-week high and near the 5% Watch line",
+   "state": "The FTSE 100 closed at 10,497 on 16 Dec, 3.5% lower on the week and 4.4% below its 52-week high of 10,978 (Yahoo Finance). Its largest one-day fall in the past five sessions was 1.4%, inside the 2.5% line. The drawdown widened from 3.4% on 15 Dec and is now close to the 5% Watch line, but Normal holds. The Bank of England announces its rate decision on 17 Dec.",
    "for_you": "UK pensions and trackers holding FTSE 100 shares have seen modest falls; levels remain near the top of the past year's range.",
    "sources": [
     {
      "title": "Yahoo Finance — FTSE 100",
      "url": "https://finance.yahoo.com/quote/%5EFTSE",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     }
    ],
    "value": "10,497, -4.4% from high",
    "value_num": 10496.61,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 4.39% below the 5% Watch line",
    "basis": "measured",
    "basis_detail": "FTSE drawdown %=4.39",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "bond-volatility": {
    "status": "green",
    "trend": "flat",
-   "summary": "Treasury volatility index MOVE at 93 on 15 Dec, below the 100 line; 10-year yield 4.84%, 28bp lower on the month",
-   "state": "The MOVE index of Treasury volatility was 92.6 on 15 Dec, 1% lower on the week and 6% lower on the month, below the 100 Watch line (Yahoo Finance). The US 10-year yield closed at 4.84%, about 28bp lower than a month earlier and inside the 40bp line. No emergency Fed action was found as of 16 Dec.",
+   "summary": "Treasury volatility index MOVE at 87 on 16 Dec, below the 100 line; 10-year yield rose to 4.90%",
+   "state": "The MOVE index of Treasury volatility fell to 86.6 on 16 Dec, 15% lower on the month and below the 100 Watch line (Yahoo Finance). The US 10-year yield rose about 6bp to 4.90% on the day as share prices recovered, but is 21bp lower than a month earlier and inside the 40bp line. No emergency Fed action was found as of 17 Dec.",
    "for_you": "Government bond yields feed into fixed mortgage and business loan pricing; moves are currently within a normal range.",
    "sources": [
     {
      "title": "Yahoo Finance — MOVE index",
      "url": "https://finance.yahoo.com/quote/%5EMOVE",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     },
     {
      "title": "Yahoo Finance — US 10-year yield",
      "url": "https://finance.yahoo.com/quote/%5ETNX",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     }
    ],
    "value": "MOVE 87, 10y 4.89%",
    "value_num": 86.562,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-02T23:42:22Z",
    "rubric_hit": "MOVE 86.6 below the 100 Watch line; US10y 1m move 20.8bp below the 40bp Watch line",
    "basis": "measured",
    "basis_detail": "MOVE=86.56; US10y 1m move bp=20.80",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "credit-spreads": {
    "status": "green",
    "trend": "up",
-   "summary": "US high-yield spreads 3.85% on 14 Dec, a one-year high and 62bp wider on the month, near the 4% Watch line",
-   "state": "The US high-yield option-adjusted spread rose to 3.85% on 14 Dec, its one-year high, 62bp wider than a month earlier and 43% wider than three months ago (FRED). The level is 15bp short of the 4% Watch line and the monthly widening is under 100bp, so Normal holds, but spreads have widened steadily.",
+   "summary": "US high-yield spreads reached 3.91% on 15 Dec, a one-year high, just under the 4% Watch line",
+   "state": "The US high-yield option-adjusted spread rose to 3.91% on 15 Dec, a one-year high and 57bp wider on the month (FRED). That is 9bp short of the 4% Watch line, so Normal holds. Strain is sharper among the weakest borrowers: the gap between CCC-rated and BB-rated bond spreads recently reached 1,150bp, the widest in three years of data (Reuters, 16 Dec).",
    "for_you": "Wider spreads mean higher borrowing costs for more indebted companies, which can feed through to investment and jobs.",
    "sources": [
     {
-     "title": "FRED — ICE BofA US High Yield OAS",
+     "title": "FRED — US high-yield option-adjusted spread",
      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-     "date": "2026-12-14"
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Reuters via Kitco — Riskiest US junk bonds signal mounting distress",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/riskiest-us-junk-bonds-signal-mounting-distress-fuel-broader-credit",
+     "date": "2026-12-16"
     }
    ],
    "value": "HY OAS 3.91%",
    "value_num": 3.91,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.91% below the 4% Watch line",
    "basis": "measured",
    "basis_detail": "HY OAS %=3.91",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "dollar": {
    "status": "amber",
    "trend": "up",
-   "summary": "Dollar index at 106.0 on 16 Dec, a 52-week high and 5.8% higher over three months",
-   "state": "The DXY dollar index was 106.0 early on 16 Dec, its highest in 52 weeks, 1.3% higher on the week, 2.4% on the month and 5.8% over three months (Yahoo Finance). The three-month rise is past the 5% Watch line, while the level stays inside the 90-108 range. Markets increasingly expect another US rate rise in January (The Nation, 16 Dec). No material drawing on Fed swap lines was found as of 16 Dec.",
+   "summary": "Dollar index near 106.5 on 17 Dec, close to its 52-week high and 6.0% higher over three months",
+   "state": "The DXY dollar index was 106.5 early on 17 Dec, just under its 52-week high of 106.6, and 0.9% higher on the week, 2.5% on the month and 6.0% over three months (Yahoo Finance). It reached a 21-month high on 16 Dec as markets priced in more US rate rises (Babypips). The three-month rise is past the 5% Watch line, while the level stays inside the 90-108 range.",
    "for_you": "A stronger dollar raises the cost of goods and commodities priced in dollars, and weighs on countries with dollar debts.",
    "sources": [
     {
      "title": "Yahoo Finance — US Dollar Index",
      "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "The Nation — Brent and US crude fall 1.9% to four-month lows",
-     "url": "https://www.nationthailand.com/news/world/40074689",
+     "title": "Babypips — Market recap, 16 Dec 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16",
      "date": "2026-12-16"
     }
    ],
-   "value": "DXY 106.6, 3m +6.3%",
+   "value": "DXY 106.5, 3m +6.0%",
    "value_num": 106.586,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m move 6.35% ≥ 5% Watch line",
+   "rubric_hit": "DXY 3m move 6.03% ≥ 5% Watch line",
    "basis": "measured",
-   "basis_detail": "DXY 3m move %=6.35",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "basis_detail": "DXY 3m move %=6.03",
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "banking-stress": {
    "status": "green",
    "trend": "flat",
-   "summary": "Stress gauges below Watch lines: St Louis Fed index -0.45 in week to 4 Dec, ECB indicator 0.017 on 11 Dec",
-   "state": "The St Louis Fed Financial Stress Index was -0.45 in the week to 4 Dec, below the 0 Watch line (FRED), and the ECB's systemic stress indicator was 0.017 on 11 Dec, far below 0.25 (ECB). US regulators closed United Fidelity Bank on 27 Nov, with $5.9bn of assets the largest US failure since April 2024; First Citizens took over its deposits (Yahoo Finance). That is a small lender by US standards, and no further failure was found as of 16 Dec.",
+   "summary": "Stress gauges below Watch lines: St Louis Fed index -0.22 in week to 11 Dec, ECB indicator 0.013",
+   "state": "The St Louis Fed Financial Stress Index rose to -0.22 in the week to 11 Dec from -0.45, still below the 0 Watch line (FRED). The ECB's systemic stress indicator was 0.013 on 15 Dec, far below 0.25 (ECB). The last US failure found was United Fidelity Bank on 27 Nov, with $5.9bn of assets; First Citizens took over its deposits. That is a small lender by US standards, so Normal holds.",
    "for_you": "Bank deposits are protected up to set limits: the FSCS explains UK cover and the FDIC explains US cover.",
    "sources": [
     {
      "title": "FRED — St Louis Fed Financial Stress Index",
      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-     "date": "2026-12-04"
+     "date": "2026-12-11"
     },
     {
      "title": "ECB — Composite Indicator of Systemic Stress",
      "url": "https://data.ecb.europa.eu/data/datasets/CISS",
-     "date": "2026-12-11"
+     "date": "2026-12-15"
     },
     {
-     "title": "Yahoo Finance — United Fidelity Bank's collapse",
+     "title": "Yahoo Finance — United Fidelity Bank collapse",
      "url": "https://finance.yahoo.com/economy/policy/articles/united-fidelity-banks-5-9b-173000820.html",
      "date": "2026-11-29"
     }
    ],
    "value": "STLFSI -0.22, CISS 0.01",
    "value_num": -0.2243,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.22 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.22; ECB CISS=0.01",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "gold": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Gold near $3,708 on 16 Dec, 1.0% lower on the week and 16% lower over three months",
-   "state": "Gold futures were near $3,708 early on 16 Dec, 1.0% lower on the week, 4.0% on the month and 16.2% over three months, about 30% below the 52-week high of $5,318 (Yahoo Finance). The three-month fall of more than 8% keeps Watch; the weekly move is far inside the 7% Alert line.",
+   "summary": "Gold near $3,696 on 17 Dec, 1.3% lower on the week and 16% lower over three months",
+   "state": "Gold futures were near $3,696 early on 17 Dec, 1.3% lower on the week and 15.7% over three months, about 31% below the 52-week high of $5,318 (Yahoo Finance). Prices touched a two-week low on 16 Dec as the dollar and bond yields rose (Babypips). The three-month fall of more than 8% keeps Watch; the weekly move is far inside the 7% Alert line.",
    "for_you": "Large moves in gold often reflect shifts in interest rates and the dollar as well as fear; jewellery and bullion prices follow.",
    "sources": [
     {
      "title": "Yahoo Finance — Gold futures",
      "url": "https://finance.yahoo.com/quote/GC%3DF",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Babypips — Market recap, 16 Dec 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16",
      "date": "2026-12-16"
     }
    ],
-   "value": "$3,690, 3m -16.6%",
+   "value": "$3,696, 3m -15.7%",
    "value_num": 3690.3,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "3m fall -16.6% (Watch)",
+   "rubric_hit": "3m fall -15.7% is more than 8% = Watch",
    "basis": "measured",
-   "basis_detail": "Gold 3m gain %=-16.60; 3m fall -16.6%",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "basis_detail": "Gold 3m gain %=-15.70; 3m fall -15.7%",
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "crypto": {
    "status": "red",
    "trend": "up",
-   "summary": "Bitcoin near $44,900 on 16 Dec, 48% below its high and past the 45% Alert line",
-   "state": "Bitcoin was near $44,900 at 05:40 UTC on 16 Dec, 48.1% below its 52-week high of about $86,600, with falls of 4% on the week, 26% on the month and 45% over three months (Yahoo Finance). The drawdown is past the 45% Alert line. Crypto liquidations reached $646m around 15 Dec, nearly 90% of them bets on rising prices. No major stablecoin break or top-10 exchange failure was found as of 16 Dec.",
+   "summary": "Bitcoin near $45,000 on 17 Dec, 48% below its high and past the 45% Alert line",
+   "state": "Bitcoin was near $45,000 at 05:40 UTC on 17 Dec, 48.0% below its 52-week high of about $86,600, with falls of 5% on the week, 26% on the month and 45% over three months (Yahoo Finance). It dipped below $43,000 during 16 Dec, after about $778m left US spot Bitcoin funds over four sessions (Babypips, preliminary data). The drawdown is past the 45% Alert line. No major stablecoin break or top-10 exchange failure was found.",
    "for_you": "People and firms holding crypto are exposed to sharp swings; in the UK most cryptoassets have no FSCS protection, as the FCA explains.",
    "sources": [
     {
      "title": "Yahoo Finance — Bitcoin",
      "url": "https://finance.yahoo.com/quote/BTC-USD",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "Yahoo Finance — Why is Bitcoin below $45,000 again?",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-below-45-000-051000893.html",
-     "date": "2026-12-15"
+     "title": "Babypips — Market recap, 16 Dec 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16",
+     "date": "2026-12-16"
     }
    ],
-   "value": "BTC $43,893, -49% from high",
+   "value": "BTC $45,040, -48% from high",
    "value_num": 43893.49,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 49.3% > 45% Alert line",
+   "rubric_hit": "BTC drawdown 48.0% > 45% Alert line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=49.32",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "basis_detail": "BTC drawdown %=47.99",
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "us-recession": {
    "status": "amber",
-   "trend": "flat",
-   "summary": "November payrolls fell 6,000, meeting Watch; retail sales were flat but core spending rose 0.7%",
-   "state": "US payrolls fell by 6,000 in November, in data released on 4 Dec, and one negative release meets the Watch line. Other data are firmer. Retail sales were unchanged in November, but the core measure rose 0.7%, according to figures published on 16 Dec; fourth-quarter growth estimates range from 1.5% to 2.3% at an annual rate, after 4.3% in the third quarter (Reuters). Manufacturing output fell 0.2% in November. The Sahm indicator is -0.03, far below its 0.30 line.",
+   "trend": "up",
+   "summary": "November payrolls fell 6,000, meeting Watch; a December survey shows growth at a nine-month low",
+   "state": "US payrolls fell by 6,000 in November, in data released on 4 Dec, and one negative release meets the Watch line. S&P Global's flash survey, published on 16 Dec, showed private-sector growth at a nine-month low, with the composite index falling to 51.3 from 53.7 and factory output contracting; the firm says this points to annualised growth of about 1.9% for the fourth quarter. The Sahm indicator is -0.03, far below its 0.30 line.",
    "for_you": "A slowing US jobs market tends to affect exporters and firms with US customers first.",
    "sources": [
     {
-     "title": "Reuters via AOL — Lower gasoline prices curb US retail sales in November",
-     "url": "https://www.aol.com/articles/us-retail-sales-unchanged-november-134556000.html",
+     "title": "The Company Chronicle — US growth slows to a nine-month low, S&P Global finds",
+     "url": "https://thecompanychronicle.com/story/us-flash-pmi-nine-month-low-51-3-december-2026",
      "date": "2026-12-16"
+    },
+    {
+     "title": "Stateline — Jobs shed nationwide last month",
+     "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
+     "date": "2026-12-04"
     },
     {
      "title": "FRED — Sahm rule real-time indicator",
      "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-     "date": "2026-12-16"
+     "date": "2026-12-04"
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -0.03,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "rubric_hit": "One negative payrolls release (-6,000 in November) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-16T23:48:28Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -402,94 +417,99 @@
   },
   "oil": {
    "status": "amber",
-   "trend": "down",
-   "summary": "Brent settled at $83.17 on 15 Dec, its lowest since 6 Aug, and was near $82.4 early on 16 Dec",
-   "state": "Brent settled at $83.17 on 15 Dec, down 1.9% and its lowest close since 6 Aug, as demand worries and forecasts of a 2027 surplus outweighed shipping risks in the Gulf (The Nation). It was near $82.4 early on 16 Dec, 9% lower on the week and 12% on the month (Yahoo Finance). The price is now under the $85 Watch line but has not cleared the $76.50 exit level used to avoid flip-flopping, so Watch holds.",
-   "for_you": "Lower crude prices tend to reach petrol and diesel pumps over the following weeks.",
+   "trend": "up",
+   "summary": "Brent rose 3.6% to $86.18 on 16 Dec after tanker attacks and a fall in US crude stocks",
+   "state": "Brent settled at $86.18 on 16 Dec, up 3.6% from a four-month low, after tankers were attacked in and around the Gulf and US crude stocks fell by 2.1m barrels (Reuters). It was near $86.3 early on 17 Dec, 1.8% higher on the week but 6% lower on the month (Yahoo Finance). The IEA expects 2027 supply to exceed demand by 2.5m barrels a day. The price is back above the $85 Watch line and well short of $110.",
+   "for_you": "Crude prices tend to reach petrol and diesel pumps over the following weeks.",
    "sources": [
     {
      "title": "Yahoo Finance — Brent crude",
      "url": "https://finance.yahoo.com/quote/BZ%3DF",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "The Nation — Brent and US crude fall 1.9% to four-month lows",
-     "url": "https://www.nationthailand.com/news/world/40074689",
-     "date": "2026-12-16"
+     "title": "Reuters via WKZO — Oil prices extend gains as tanker attacks fan supply concerns",
+     "url": "https://wkzo.com/2026/12/16/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Reuters via Korea Times — Oil climbs on surprise US crude draw",
+     "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+     "date": "2026-12-17"
     }
    ],
-   "value": "$84.9, 1m -9%",
+   "value": "$86.3, 1m -6%",
    "value_num": 84.87,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $84.9 has not yet cleared the $76.5 exit line, so Watch holds",
+   "rubric_hit": "Brent $86.3 > $85 Watch line",
    "basis": "measured",
-   "basis_detail": "Brent $=84.87; Brent 1m %=-8.88",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "basis_detail": "Brent $=86.31; Brent 1m %=-6.13",
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "eu-gas": {
    "status": "red",
    "trend": "down",
-   "summary": "European gas closed at €71/MWh on 15 Dec, just above the €70 Alert line; EU storage 57.7% full",
-   "state": "Dutch TTF gas futures closed at €71.0/MWh on 15 Dec, back above the €70 Alert line after settling fractionally below it on 14 Dec; prices are 6% lower on the week and 16% on the month (Yahoo Finance). EU storage was 57.7% full on 14 Dec, about 20 points below typical seasonal levels, while near-record LNG arrivals and milder forecasts limited gains (TradingPedia). Gulf LNG supply remains at risk after a Qatari carrier was hit near Hormuz on 14 Dec.",
+   "summary": "European gas fell to about €67/MWh on 16 Dec; EU storage is 57% full, the lowest in a decade",
+   "state": "Dutch TTF gas futures were at about €67/MWh on 16 Dec, 14% lower on the week and 22% on the month (Yahoo Finance). Record LNG arrivals are weighing on prices, but EU storage was 57% full on 15 Dec, the lowest level in a decade (FinScans), and nearly 20 points below seasonal norms (Investing.com). The price is under the €70 Alert line but has not cleared the €63 exit level used to avoid flip-flopping, so Alert holds.",
    "for_you": "Wholesale gas feeds into household and business energy bills with a lag. Ofgem publishes the UK price cap and support options.",
    "sources": [
     {
      "title": "Yahoo Finance — Dutch TTF gas",
      "url": "https://finance.yahoo.com/quote/TTF%3DF",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     },
     {
-     "title": "TradingPedia — EU gas hovers near lows amid tight stocks",
-     "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/",
-     "date": "2026-12-15"
+     "title": "FinScans — European gas prices slip below €70",
+     "url": "https://finscans.com/news/2026/12/16/european-gas-prices-slip-below-70-for-first-time-since",
+     "date": "2026-12-16"
     },
     {
-     "title": "gCaptain — Qatari LNG tanker damaged",
-     "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping",
+     "title": "Investing.com — Europe gas near two-month lows, thin storage",
+     "url": "https://www.investing.com/news/commodities-news/europe-gas-stabilizes-near-2month-lows-as-thin-storage-offset-lng-flood-5086840",
      "date": "2026-12-15"
     }
    ],
    "value": "€67/MWh",
    "value_num": 66.965,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €67/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
    "basis_detail": "TTF €/MWh=66.97",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "chokepoints": {
    "status": "red",
    "trend": "up",
-   "summary": "A tanker sank off Djibouti after being hit on 16 Dec; attacks around Hormuz and in the Gulf continue",
-   "state": "The tanker Lilac sank on 16 Dec after a projectile hit it 33 nautical miles off Djibouti, near the Bab el-Mandeb strait; 19 of 23 crew were rescued and four were missing. UKMTO did not say who was responsible; a maritime intelligence firm called a Houthi attack likely (Reuters). Another tanker was hit that day about 96 nautical miles east of Ras Al Khafji, Saudi Arabia (gCaptain). Iran said four tankers caught fire in Hormuz on 16 Dec, which Reuters could not verify. The US energy secretary says Gulf oil flows other than Iran's are near pre-crisis levels. Disruption at two chokepoints keeps the Alert.",
+   "summary": "At least nine ships attacked around Hormuz in four days; a tanker sank off Djibouti",
+   "state": "At least nine vessels were attacked in and around the Strait of Hormuz from 13 to 16 Dec, the Financial Times reported (Seoul Economic Daily). The tanker Lilac sank about 33 nautical miles north-east of Djibouti, near the Bab el-Mandeb strait, after being hit by a projectile; 19 of 23 crew were rescued and four are missing. Maritime sources call a Houthi attack likely, but none has been confirmed (Seatrade Maritime). Disruption at two chokepoints keeps the Alert.",
    "for_you": "Goods, fuel and freight that pass through the Gulf and Red Sea can face delays and higher costs. Mariners can follow UKMTO advisories.",
    "sources": [
     {
-     "title": "Reuters via Arab News — Tanker sinks off Djibouti",
-     "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747",
+     "title": "Seatrade Maritime — Saudi-operated tanker sunk off Djibouti",
+     "url": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Times of Israel (AFP) — Tanker sank off Djibouti in \"likely\" Houthi attack",
+     "url": "https://www.timesofisrael.com/liveblog_entry/tanker-sank-off-djibouti-in-likely-houthi-attack",
      "date": "2026-12-16"
     },
     {
-     "title": "gCaptain — Tanker sinks after attack off Djibouti",
-     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-     "date": "2026-12-16"
-    },
-    {
-     "title": "Al Jazeera — Tanker hit, sinks off Djibouti",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
-     "date": "2026-12-16"
+     "title": "Seoul Economic Daily — Iran steps up Hormuz attacks",
+     "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in",
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Tanker sunk off Djibouti; Hormuz impeded",
+   "value": "9+ ships hit near Hormuz in 4 days",
    "rubric_hit": "Two chokepoints disrupted at once: attacks around Hormuz and near Bab el-Mandeb = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 163,
-   "assessed_at": "2026-12-16T23:48:28Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "freight": {
    "status": "red",
@@ -574,141 +594,151 @@
   "us-china": {
    "status": "amber",
    "trend": "flat",
-   "summary": "China says Trump offered more chip exports at the 15 Dec dinner; truce extension still unconfirmed",
-   "state": "China's account of the 15 Dec dinner says President Trump told President Xi the US is willing to export more chips and that its Taiwan policy is unchanged; the White House had issued no statement (ABC News Australia). The trade truce expires on 10 Jan. Trump has said it will be extended, but China has not confirmed this, and new US tariffs on Chinese goods are proposed (Yahoo News). Taiwan's defence ministry reported two Chinese military aircraft and seven naval vessels in the day to 16 Dec (Defcon Level). No blockade or clash was found.",
+   "summary": "US-China trade truce ends on 10 Jan with no extension agreed at the 15 Dec dinner",
+   "state": "Presidents Trump and Xi agreed on chip cooperation at their dinner in Florida, without giving models or volumes, but no deal to extend the trade truce emerged (Seoul Economic Daily, 17 Dec). It expires on 10 Jan; President Trump has said it will be extended and China has not confirmed this. Chinese state media say he told President Xi that US policy on Taiwan is unchanged (The Conversation). Taiwan reported two Chinese military aircraft and seven naval vessels in the day to 16 Dec. No blockade or clash was found.",
    "for_you": "Firms that rely on Chinese parts or rare earths are most exposed to the 10 Jan deadline. FCDO travel advice covers China and Taiwan.",
    "sources": [
     {
-     "title": "ABC News Australia — US willing to export more chips to China",
-     "url": "https://abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
-     "date": "2026-12-16"
+     "title": "Seoul Economic Daily — Trade truce extension falls through",
+     "url": "https://en.sedaily.com/society/2026/12/17/trump-signals-chip-exports-to-china-but-trade-truce",
+     "date": "2026-12-17"
     },
     {
-     "title": "Yahoo News — Trump and Xi's G20 dinner signals calm",
-     "url": "https://au.news.yahoo.com/trump-xi-g20-dinner-signals-053628007.html",
-     "date": "2026-12-16"
+     "title": "The Conversation via NZCity — Trump and Xi's G20 dinner signals calm",
+     "url": "https://home.nzcity.co.nz/news/article.aspx?id=460071",
+     "date": "2026-12-17"
     },
     {
-     "title": "Defcon Level — Taiwan defence ministry daily report",
+     "title": "Defcon Level — Taiwan defence ministry daily count",
      "url": "https://www.defconlevel.com/alert/2026-12-16-2-sorties-of-pla-aircraft-7-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-07T05:46:46Z",
-   "value": "Truce to 10 Jan; no extension confirmed",
-   "rubric_hit": "Major new tariffs proposed and a PLA exercise on 5 Dec = Watch; no blockade, clash or severed channels",
+   "value": "Truce to 10 Jan; no extension agreed",
+   "rubric_hit": "Major new US tariffs on China proposed and truce expiring = Watch; no blockade, clash or severed channels",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 6,
-   "assessed_at": "2026-12-16T11:55:14Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "russia-nato": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Romania scrambled jets over two objects on 15 Dec that pilots said looked like weather balloons",
-   "state": "Romania scrambled fighter jets on 15 Dec after two objects entered its airspace, the first from near the Ukrainian border; F-16 pilots said they looked like weather balloons, and the defence ministry did not say where they came from (Reuters). They are not attributed to Russia. Watch holds after three Russian cruise missiles came down in south-east Poland on 20 Nov and a drone entered Polish airspace on 23 Nov; Poland activated air defences on 1 Dec but reported no violation (Grosswald). No Article 4 request was found.",
+   "summary": "Romania shot down a weather balloon on 15 Dec; 39 drone incursions recorded there in 2026",
+   "state": "A Romanian F-16 shot down an object near the Bulgarian border on 15 Dec and a second vanished from radar on 16 Dec; the defence minister said both were weather balloons. They are not attributed to Russia. Romania's defence ministry had counted 39 unauthorised drone incursions this year by 2 Dec, against nine in 2025 (AeroTime). European officials see more Russian hybrid attacks but no preparation for a conventional attack on NATO (Bloomberg, 16 Dec). No Article 4 request was found, so Watch holds.",
    "for_you": "Anyone travelling near NATO's eastern border can check FCDO travel advice for airspace or border changes.",
    "sources": [
     {
-     "title": "Reuters via Yahoo News — Romania scrambles fighter jets",
-     "url": "https://www.yahoo.com/news/world/articles/romania-scrambles-fighter-jets-two-225929032.html",
-     "date": "2026-12-15"
+     "title": "AeroTime — Romanian F-16 shoots down weather balloon",
+     "url": "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon",
+     "date": "2026-12-16"
     },
     {
-     "title": "Grosswald — Russian incursions into NATO territory",
-     "url": "https://www.grosswald.org/russian-drone-and-missile-incursions-nato-territory/",
-     "date": "2026-12-10"
+     "title": "Bloomberg via Insurance Journal — Spies see Russia wanting chaos without wider war",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/16/896070.htm",
+     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Romania scrambles jets; no Article 4",
-   "rubric_hit": "Recent airspace violations against a member = Watch; no Article 4 consultations or clash",
+   "value": "Romania downs balloon; no Article 4",
+   "rubric_hit": "Repeated airspace violations against members = Watch; no Article 4 consultations or clash",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": null
   },
   "iran-nuclear": {
    "status": "amber",
    "trend": "up",
-   "summary": "President Trump renewed a threat to strike Iran's Pickaxe Mountain site; IAEA inspectors remain barred",
-   "state": "President Trump said at the close of the G20 on 15 Dec that the US would strike Iran's Pickaxe Mountain nuclear site \"if necessary\", and that he doubted Iran was serious about a deal (Gulf News). IAEA Director General Rafael Grossi said on 10 Dec that an agreement without agency checks would be just a piece of paper; inspectors have not been allowed into Iran's nuclear sites since June 2025 (The National). Curtailed access and a credible strike threat meet Watch. No new strike on a nuclear site, NPT withdrawal or evidence of weaponisation was found as of 16 Dec.",
+   "summary": "President Trump repeated a threat to strike Iran's Pickaxe Mountain site; inspectors remain shut out",
+   "state": "President Trump said on 15 Dec that the US would strike Iran's Pickaxe Mountain nuclear site \"if necessary\" (Dubai Standard). An Iranian official said on 16 Dec that the country's nuclear expertise had survived US strikes (Gulf News). The IAEA has carried out almost no inspections in Iran since late February and cannot track its 60%-enriched uranium (Israel National News, 14 Sept). Curtailed access and a credible strike threat meet Watch. No new strike on a nuclear site was found as of 17 Dec.",
    "for_you": "The IAEA publishes verified information on nuclear safety. FCDO travel advice covers Iran and its neighbours.",
    "sources": [
     {
-     "title": "Gulf News — US/Israel-Iran conflict, 16 Dec update",
-     "url": "https://gulfnews.com/uae/usisrael-iran-conflict-what-uae-residents-need-to-know-today-dec-16-1.500785338",
+     "title": "Dubai Standard — US-Israel-Iran conflict, 16 Dec",
+     "url": "https://www.dubaistandard.com/us-israel-iran-conflict-what-uae-residents-need-to-know-on-december-16/",
      "date": "2026-12-16"
     },
     {
-     "title": "The National — Grossi on Iran nuclear agreement",
-     "url": "https://www.thenationalnews.com/news/us/2026/12/10/grossi-iran-nuclear/",
-     "date": "2026-12-10"
+     "title": "Gulf News — Saudi Arabia intercepts missiles, tankers hit off Iraq",
+     "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Israel National News — IAEA: almost no nuclear inspections in Iran",
+     "url": "https://www.israelnationalnews.com/news/433134",
+     "date": "2026-09-14"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Strike threat; no IAEA access since June 2025",
-   "rubric_hit": "Inspector access curtailed and a credible strike threat = Watch; no strikes on nuclear sites found",
+   "value": "Strike threat; almost no IAEA inspections",
+   "rubric_hit": "Inspector access curtailed and a credible strike threat = Watch; no new strikes on nuclear sites found",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 440.9
   },
   "korea": {
    "status": "amber",
    "trend": "up",
-   "summary": "North Korea fired short-range ballistic missiles off its west coast on 16 Dec, a third launch day in a week",
-   "state": "North Korea fired several short-range ballistic missiles from the Jongju area towards the sea off its west coast at about 16:20 local time on 16 Dec, South Korea's military said (Reuters). It was the third day of launches in a week, after 9 and 10 Dec. On 15 Dec a senior official, Kim Jong Sik, said further \"decisive steps\" on nuclear activities would go to a party meeting in late December (AP). Launches keep Watch. No nuclear test, ICBM overflight of Japan or military clash was found.",
+   "summary": "North Korea fired several weapons, at least one a ballistic missile, into the Yellow Sea on 16 Dec",
+   "state": "South Korea's military detected several weapons, including at least one close-range ballistic missile, fired from north-west North Korea towards the Yellow Sea on 16 Dec. It was the third day of launches in a week, after 9 and 10 Dec. Senior official Kim Jong Sik said on 15 Dec that further nuclear steps would go to a party meeting later this month (AP). Launches keep Watch. No nuclear test, ICBM overflight of Japan or military clash was found as of 17 Dec.",
    "for_you": "People in or travelling to South Korea or Japan can follow FCDO travel advice and local alerts.",
    "sources": [
     {
-     "title": "Reuters via Yahoo News — North Korea fires missiles off west coast",
-     "url": "https://www.yahoo.com/news/articles/north-korea-fires-short-range-091802928.html",
-     "date": "2026-12-16"
+     "title": "Taipei Times (AP) — N Korea launches ballistic missile into Yellow Sea",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869607",
+     "date": "2026-12-17"
     },
     {
-     "title": "AP via WSLS — North Korea again launches ballistic missile",
-     "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+     "title": "The Defense Post — North Korea fires projectile toward Yellow Sea",
+     "url": "https://thedefensepost.com/2026/12/16/north-korea-projectile-yellow-sea/",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Third launch day in a week, 16 Dec",
    "rubric_hit": "Ballistic missile launches on 9, 10 and 16 Dec = Watch; no nuclear test, overflight or clash",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 3
   },
   "trade-war": {
    "status": "amber",
    "trend": "flat",
-   "summary": "US proposes tariffs on 14 economies from January; no China truce extension announced after 15 Dec dinner",
-   "state": "The US has proposed overcapacity tariffs on 14 economies, including up to 20% on most Chinese goods and up to 15% on EU and Japanese goods; comments close on 5 Jan, a hearing is set for 25 Jan and none would apply before January (Skadden). The US-China truce expires on 10 Jan, and no extension was announced after Presidents Trump and Xi dined on 15 Dec (GSM Global News, citing AP). Threatened tariffs between large economies keep Watch; no new broad tariffs in force or retaliation were found.",
+   "summary": "US proposes tariffs on 14 economies from January; an interim US-India deal sets a 17% rate",
+   "state": "The US has proposed overcapacity tariffs on 14 economies, including up to 20% on most Chinese goods and 15% on EU and Japanese goods; comments close on 5 Jan, hearings start on 25 Jan and no start date is set (Troutman Pepper Locke). An interim US-India deal, reported on 15 Dec, sets a 17% US tariff on eligible Indian goods and still needs signature (Dawn). The US-China truce expires on 10 Jan with no extension agreed. Threatened tariffs between large economies keep Watch.",
    "for_you": "Importers and exporters trading with the US face the most uncertainty. The UK government publishes tariff guidance for businesses.",
    "sources": [
     {
-     "title": "Skadden — USTR announces intent to impose overcapacity tariffs",
-     "url": "https://www.skadden.com/insights/publications/2026/12/ustr-announces-intent-to-impose-overcapacity-tariffs-on-fourteen-countries",
-     "date": "2026-12-01"
+     "title": "Troutman Pepper Locke — Section 301 overcapacity tariffs",
+     "url": "https://www.troutman.com/insights/section-301-overcapacity-tariffs-ustr-puts-numbers-on-proposed-duties-for-14-economies/",
+     "date": "2026-12-16"
     },
     {
-     "title": "GSM Global News — Trump dines with Xi; no truce extension announced",
-     "url": "https://gsmglobalnews.com/article/d20261215-trumpwatch-xidinner1.html",
+     "title": "Dawn — India, US finalise interim trade deal",
+     "url": "https://www.dawn.com/news/2051428",
      "date": "2026-12-15"
+    },
+    {
+     "title": "Seoul Economic Daily — Trade truce extension falls through",
+     "url": "https://en.sedaily.com/society/2026/12/17/trump-signals-chip-exports-to-china-but-trade-truce",
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "14 economies face proposed tariffs",
    "rubric_hit": "Major new tariffs threatened between large economies = Watch; not in force, no retaliation found",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 20
   },
   "sanctions": {
@@ -763,60 +793,65 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "flat",
-   "summary": "Strikes killed at least 11 in Ukraine by 16 Dec as a two-day swap freed over 1,000 prisoners from each side",
-   "state": "At least 11 people were killed and 20 injured in Russian strikes reported on 16 Dec, seven of them in missile strikes on Kyiv (Al Jazeera). Each side released 502 prisoners in Belarus that day after 500 on 15 Dec, in a deal overseen by US envoys; Russia's ambassador said up to 700 more from each side could follow by year end (Euronews). Both sides confirmed ceasefires over Christmas and New Year on 14 Dec, which have not begun. Continuing mass-casualty strikes keep the Alert.",
+   "summary": "Strikes killed at least three in Kharkiv on 16 Dec, after seven died in Kyiv the day before",
+   "state": "Russian missile and drone strikes killed at least three people and injured more than 20 in Kharkiv on 16 Dec (Kyiv Independent). Seven were killed in a missile attack on Kyiv on 15 Dec and three in Kropyvnytskyi overnight (Ukrinform). Ukraine hit a gunpowder plant in Russia's Perm region. Each side freed about 1,000 prisoners on 15 and 16 Dec, the largest swap of the war, with more phases expected. Repeated deadly strikes on cities keep the Alert.",
    "for_you": "FCDO advises against travel to much of Ukraine; check its latest advice. Effects elsewhere come mainly through energy, food and security costs.",
    "sources": [
     {
-     "title": "Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+     "title": "Kyiv Independent — Attacks on Kharkiv kill at least 3",
+     "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
      "date": "2026-12-16"
     },
     {
-     "title": "Euronews — Ukraine-Russia prisoner exchange ends in Belarus",
-     "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
+     "title": "Ukrinform — War news, 16 Dec",
+     "url": "https://www.ukrinform.net/rubric-ato",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Kyiv Independent — 1,002 POWs returned over two days",
+     "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "At least 11 killed; prisoner swap completed",
+   "value": "Kharkiv, Kyiv strikes; 1,000+ freed each side",
    "value_num": 27,
-   "rubric_hit": "Alert: mass-casualty strikes (at least 11 killed, reported 16 Dec)",
+   "rubric_hit": "Alert: mass-casualty strikes on Kyiv (7 killed, 15 Dec), Kharkiv and Kropyvnytskyi (16 Dec)",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T17:57:54Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "middle-east": {
    "status": "red",
    "trend": "up",
-   "summary": "The Saudi-led coalition says a Houthi projectile hit a power plant in Jazan on 16 Dec and vows a response",
-   "state": "The Saudi-led coalition said a Houthi projectile hit a power plant in Jazan, south-west Saudi Arabia, on 16 Dec and that such attacks would receive a response; damage and casualties were not disclosed. Earlier that day Saudi Arabia said it intercepted a cruise missile aimed at Riyadh, and the Houthis reported overnight airstrikes on areas they hold, which they blamed on Saudi Arabia (AP). Israel struck eastern Lebanon on 14 Dec, its first attack there under the new government. Cross-border strikes on several fronts keep the Alert.",
-   "for_you": "FCDO travel advice covers Saudi Arabia, Yemen, Lebanon and Israel and can change at short notice.",
+   "summary": "Four UN peacekeepers killed by Israeli fire in the Golan; Saudi-Houthi strikes continue",
+   "state": "Israeli artillery fire killed four UN peacekeepers at a post in the Golan, southern Syria, on 16 Dec; the Israeli military called it inadvertent and promised an inquiry (Arab News). A Houthi projectile hit a power plant in Jazan, Saudi Arabia, the same day, with no casualties reported, and Houthi media then reported air strikes on Sanaa and Hodeidah (The National). The Houthis said a Saudi strike in Dhaleh killed 15 people; AFP could not verify this. Cross-border strikes on several fronts keep the Alert.",
+   "for_you": "FCDO travel advice covers Saudi Arabia, Yemen, Syria, Lebanon and Israel and can change at short notice.",
    "sources": [
     {
-     "title": "Times of Israel — Coalition says Houthi projectile targeted Jazan power plant",
-     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthi-projectile-targeted-power-plant-in-jazan/",
+     "title": "Arab News — Israeli strike kills four UN peacekeepers in Syria",
+     "url": "https://www.arabnews.com/middle-east/israeli-military-strike-kills-four-un-peacekeepers-at-a-un-facility-in-syria-3016715",
      "date": "2026-12-16"
     },
     {
-     "title": "AP via KSAT — Saudi Arabia intercepts cruise missile fired by Houthis",
-     "url": "https://www.ksat.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
-     "date": "2026-12-16"
+     "title": "The National — Houthi attack disrupts power in Jazan",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+     "date": "2026-12-17"
     },
     {
-     "title": "Al Jazeera — Israel strikes Lebanon in first attack under new government",
-     "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
-     "date": "2026-12-15"
+     "title": "Gulf News — Saudi Arabia intercepts missiles, tankers hit off Iraq",
+     "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798",
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Houthi strike on Saudi power plant, 16 Dec",
-   "rubric_hit": "Multi-front escalation: Yemen-Saudi cross-border strikes and Israeli strikes on Lebanon = Alert",
+   "value": "4 UN peacekeepers killed; Saudi plant hit",
+   "rubric_hit": "Multi-front escalation: Yemen-Saudi cross-border strikes and Israeli fire in Syria = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T23:48:28Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 50
   },
   "sudan": {
@@ -920,40 +955,40 @@
   "india-pakistan": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Pakistan blamed an attack that killed at least 10 civilians on groups it says India backs; India denies it",
-   "state": "Gunmen killed at least 10 civilians on a coastal highway near Pasni in Balochistan, in an attack reported on 16 Dec and claimed in part by the Balochistan Liberation Front. Pakistan's interior minister blamed groups it says India backs; India denies supporting them (Al Jazeera). It follows the early-December attack on the Reko Diq mining project, over which Balochistan's assembly urged action against India at the UN on 15 Dec (Express Tribune). Major attacks with blame assigned meet Watch. No cross-border strike or mobilisation was found.",
+   "summary": "Pakistan blames India-backed militants for an attack that killed 10 civilians; India denies backing",
+   "state": "Pakistan's military says 10 civilians and a soldier were killed in clashes with separatist militants in Gwadar district, Balochistan, reported on 16 Dec; the Balochistan Liberation Front claimed attacks around Pasni. The military blamed \"Indian-sponsored\" militants, and India has repeatedly denied such accusations (AFP). It follows the early-December attack on the Reko Diq mining project. Major attacks with blame assigned meet Watch. No cross-border strike or mobilisation was found as of 17 Dec.",
    "for_you": "FCDO travel advice covers Pakistan, including Balochistan, and the India-Pakistan border.",
    "sources": [
     {
-     "title": "Al Jazeera — Separatists attack highway in Balochistan",
-     "url": "https://aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
-     "date": "2026-12-16"
+     "title": "Taipei Times (AFP) — At least 11 dead in attacks in southern Pakistan",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/17/2003869635",
+     "date": "2026-12-17"
     },
     {
-     "title": "Express Tribune — Balochistan PA calls for UN action against India",
-     "url": "https://tribune.com.pk/story/2645815/balochistan-pa-calls-for-un-action-against-india",
+     "title": "The Defense Post — 11 killed in Balochistan coastal attack",
+     "url": "https://thedefensepost.com/2026/12/16/pakistan-balochistan-coastal-attack/",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Pasni attack blamed on India-backed group",
+   "value": "Gwadar attack blamed on India-backed group",
    "rubric_hit": "Major attack with blame assigned = Watch; no cross-border strikes or mobilisation",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "nuclear-risk": {
    "status": "amber",
-   "trend": "up",
-   "summary": "North Korea plans new nuclear measures this month; Medvedev threatened three European states on 2 Dec",
-   "state": "North Korea says a party meeting later in December will take up further nuclear measures, after Kim Jong Un visited a nuclear weapons base on 14 Dec (The Defense Post). Dmitry Medvedev, deputy chairman of Russia's Security Council, made nuclear threats against the UK, France and Germany, reported on 2 Dec (UNN). Explicit threats keep Watch. No nuclear test or change in alert levels was found as of 16 Dec.",
+   "trend": "flat",
+   "summary": "North Korea plans new nuclear steps this month; Medvedev threatened three European states on 2 Dec",
+   "state": "Senior North Korean official Kim Jong Sik said on 15 Dec that further steps to strengthen its nuclear posture would be put to a party meeting later this month (AP). Dmitry Medvedev, deputy chairman of Russia's Security Council, made nuclear threats against the UK, France and Germany, reported on 2 Dec (UNN). Explicit threats keep Watch. No nuclear test or change in alert levels was found as of 17 Dec.",
    "for_you": "The chance of any direct effect on daily life is low. Governments publish general emergency guidance, such as GOV.UK Prepare.",
    "sources": [
     {
-     "title": "The Defense Post — Kim visited major nuclear weapons base",
-     "url": "https://thedefensepost.com/2026/12/15/north-korea-nuclear-weapons-base",
-     "date": "2026-12-15"
+     "title": "Taipei Times (AP) — N Korea launches ballistic missile into Yellow Sea",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869607",
+     "date": "2026-12-17"
     },
     {
      "title": "UNN — Medvedev threatened nuclear strikes on three European countries",
@@ -961,66 +996,66 @@
      "date": "2026-12-02"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Explicit threats; no test",
    "rubric_hit": "Explicit nuclear threats = Watch; no test or change in alert levels found",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "atlantic-cyclones": {
    "status": "green",
    "trend": "flat",
-   "summary": "Atlantic hurricane season over, with 10 named storms and one hurricane; no Atlantic storm listed on 16 Dec",
-   "state": "The 2026 Atlantic hurricane season ended with 10 named storms, the fewest since 2014, and one hurricane, Isaias (ABC News). At 05:40 UTC on 16 Dec GDACS listed two tropical cyclones worldwide, Bertrand and Yani near the Cook Islands, neither in the Atlantic (GDACS). No storm threatening land within five days was found, so Normal holds.",
+   "summary": "Atlantic hurricane season over, with 10 named storms; no Atlantic storm listed on 17 Dec",
+   "state": "The 2026 Atlantic hurricane season ended on 30 Nov with 10 named storms, the fewest since 2014, as El Niño favoured the Pacific instead (ABC News). At 05:40 UTC on 17 Dec GDACS listed two tropical cyclones worldwide, Bertrand and Yani, neither in the Atlantic (GDACS). No storm threatening land within five days was found, so Normal holds.",
    "for_you": "The next Atlantic season starts on 1 June. The US National Hurricane Center publishes preparedness advice all year.",
    "sources": [
+    {
+     "title": "GDACS — Global Disaster Alert and Coordination System",
+     "url": "https://www.gdacs.org/",
+     "date": "2026-12-17"
+    },
     {
      "title": "ABC News — Atlantic sees fewest named storms since 2014",
      "url": "https://abcnews.com/US/atlantic-sees-fewest-named-storms-2014-el-nino/story?id=138522190",
      "date": "2026-11-30"
-    },
-    {
-     "title": "GDACS — Global Disaster Alert and Coordination System",
-     "url": "https://www.gdacs.org/",
-     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days = Normal",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 0,
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "other-cyclones": {
    "status": "green",
    "trend": "down",
-   "summary": "Two tropical cyclones listed on 16 Dec, Bertrand and Yani, both green; Bertrand is weakening offshore",
-   "state": "At 05:40 UTC on 16 Dec GDACS listed two tropical cyclones, Bertrand and Yani near the Cook Islands, both at green level. Bertrand weakened to 120 km/h winds by 15 Dec and stayed offshore, though Rodrigues in Mauritius had a heavy swell warning until 16 Dec (The Watchers). Cyclone Kaani crossed the Maldives on 10 Dec, moving 5,903 people into shelters. No cyclone threatening a populated coast within 72 hours was found, so Normal holds.",
-   "for_you": "Travellers to the Maldives or Mauritius can check FCDO travel advice and local weather services.",
+   "summary": "Two tropical cyclones listed on 17 Dec, both green; Yani is dissipating near the Cook Islands",
+   "state": "At 05:40 UTC on 17 Dec GDACS listed two tropical cyclones, Bertrand and Yani, both at green level (GDACS). Yani had weakened to 40 mph winds by 18:00 UTC on 16 Dec, and the Joint Typhoon Warning Center issued its final warning, expecting it to dissipate over water (Weather Underground). No cyclone threatening a populated coast within 72 hours was found, so Normal holds.",
+   "for_you": "Travellers to the Pacific islands or Indian Ocean can check FCDO travel advice and local weather services.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "The Watchers — Cyclone Bertrand weakens after Kaani strikes the Maldives",
-     "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/",
-     "date": "2026-12-15"
+     "title": "Weather Underground — Tropical Cyclone Yani",
+     "url": "https://www.wunderground.com/hurricane/southern-hemisphere/2027/tropical-cyclone-yani",
+     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "2 cyclones, both GDACS green",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS cyclone: 0 red / 0 orange",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 0
   },
   "heat": {
@@ -1048,83 +1083,78 @@
   "wildfires": {
    "status": "green",
    "trend": "flat",
-   "summary": "No GDACS orange or red wildfire alerts on 16 Dec; 75 green-level fire events listed",
-   "state": "GDACS listed no orange or red wildfire alerts at 05:40 UTC on 16 Dec, only 75 green-level fire events worldwide (GDACS). No fire forcing mass evacuation was found, so Normal holds.",
+   "summary": "No GDACS orange or red wildfire alerts on 17 Dec; 80 green-level fire events listed",
+   "state": "GDACS listed no orange or red wildfire alerts at 05:40 UTC on 17 Dec, only 80 green-level fire events worldwide (GDACS). No fire forcing mass evacuation was found, so Normal holds.",
    "for_you": "The southern hemisphere fire season is under way; local fire services publish warnings in Australia, Chile and Argentina.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS wildfire: 0 red / 0 orange",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 0
   },
   "floods": {
    "status": "green",
-   "trend": "up",
-   "summary": "No GDACS orange or red flood alerts on 16 Dec; Ecuador declared a 90-day emergency over El Niño rains",
-   "state": "GDACS listed no flood events at any level at 05:40 UTC on 16 Dec. Ecuador declared a 90-day national emergency on 13 Dec after El Niño rains linked to at least 63 deaths since August; one report puts those affected or displaced above 200,000 without separating the two (Nature World News). Those figures cover months of rain, not a single flood, and no confirmed displacement above 50,000 was found, so Normal holds.",
-   "for_you": "Travellers to Ecuador can check FCDO travel advice. In the UK, the Environment Agency issues flood warnings by postcode.",
+   "trend": "flat",
+   "summary": "No GDACS orange or red flood alerts on 17 Dec; storms have flooded displacement camps in Gaza",
+   "state": "GDACS listed two flood events at 05:40 UTC on 17 Dec, both at green level. In Gaza, heavy rain and wind had flooded or damaged over 120,000 tents, affecting more than 220,000 already displaced people, in reports dated 10 Dec (Asharq Al-Awsat, citing Reuters). That counts shelters damaged over time rather than new displacement from one flood, so Normal holds.",
+   "for_you": "In the UK, the Environment Agency issues flood warnings by postcode. FCDO travel advice covers flooding abroad.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "Nature World News — Ecuador declares 90-day national emergency",
-     "url": "https://www.natureworldnews.com/articles/74489/20261215/ecuador-declares-90-day-national-emergency-el-nino-rains-turn-deadly.htm",
-     "date": "2026-12-15"
+     "title": "Asharq Al-Awsat — Rainstorm kills three in Gaza",
+     "url": "https://english.aawsat.com/arab-world/5351198-rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced",
+     "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS flood: 0 red / 0 orange",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 0
   },
   "earthquakes": {
    "status": "green",
    "trend": "flat",
-   "summary": "No M6+ quake in seven days, but a shallow M5.4 in Gansu, China, on 13 Dec killed at least 62 people",
-   "state": "An earthquake in Gansu, China, at 21:13 UTC on 13 Dec killed at least 62 people and injured more than 120 (AP). USGS measured it at M5.4 with a yellow PAGER alert, below the orange Watch line. The largest quake of the past seven days was an M5.9 at sea on 9 Dec, and an M5.7 struck near Japan's Bonin Islands on 16 Dec with a green alert (USGS). With no quake of M7 or above and no orange alert, the rubric keeps this signal Normal despite the local toll.",
+   "summary": "No M6+ quake in seven days; the shallow M5.4 in Gansu, China, on 13 Dec killed at least 62 people",
+   "state": "No earthquake of M6 or above was recorded in the seven days to 17 Dec; the largest were three of M5.7, the latest in the Aleutian Islands, Alaska, on 16 Dec, all with green alerts (USGS). The M5.4 quake in Gansu, China, at 21:13 UTC on 13 Dec killed at least 62 people and carries a yellow PAGER alert, below the orange Watch line (Nature World News; USGS). The rubric therefore keeps this signal Normal despite the local toll.",
    "for_you": "People in earthquake zones can follow local civil protection advice; FCDO travel advice covers affected areas.",
    "sources": [
     {
-     "title": "USGS — M5.4 near Dingxi, China",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-     "date": "2026-12-13"
-    },
-    {
      "title": "USGS — Earthquakes, past 7 days",
      "url": "https://earthquake.usgs.gov/earthquakes/map/",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "ABC30/AP — Earthquake in northwest China kills at least 62",
-     "url": "https://abc30.com/story/54-magnitude-earthquake-northwest-china-kills-least-39-people/20159573/",
-     "date": "2026-12-15"
+     "title": "Nature World News — Gansu earthquake death toll rises to 62",
+     "url": "https://www.natureworldnews.com/articles/74562/20261216/gansu-earthquake-death-toll-rises-62-survivors-face-freezing-conditions.htm",
+     "date": "2026-12-16"
     }
    ],
    "value": "Max M5.7, 0× M6+ (7d)",
    "value_num": 5.7,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-07T05:47:12Z",
    "rubric_hit": "max magnitude 5.7 below the 7 Watch line",
    "basis": "measured",
    "basis_detail": "max magnitude=5.70",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "volcanic": {
    "status": "amber",
@@ -1181,24 +1211,24 @@
   "space-weather": {
    "status": "green",
    "trend": "flat",
-   "summary": "NOAA scales at G0 S0 R0 in the 24 hours to 16 Dec; no geomagnetic storm forecast",
-   "state": "NOAA's space weather scales showed no geomagnetic storm, radiation storm or radio blackout in the 24 hours to 05:38 UTC on 16 Dec, and no geomagnetic storm is forecast (NOAA SWPC). This is inside the Normal band.",
+   "summary": "NOAA scales at G0 S0 R0 in the 24 hours to 17 Dec; no geomagnetic storm forecast",
+   "state": "NOAA's space weather scales showed no geomagnetic storm, radiation storm or radio blackout in the 24 hours to 05:38 UTC on 17 Dec, and no geomagnetic storm is forecast (NOAA SWPC). This is inside the Normal band.",
    "for_you": "No effects on power, GPS or radio are expected. The Met Office and NOAA publish space weather forecasts.",
    "sources": [
     {
-     "title": "NOAA Space Weather Prediction Center",
+     "title": "NOAA — Space Weather Prediction Center",
      "url": "https://www.swpc.noaa.gov/",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     }
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
    "basis_detail": "NOAA G0 S0 R0 (24h max)",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "global-temp": {
    "status": "red",
@@ -1317,14 +1347,14 @@
   "who-emergencies": {
    "status": "amber",
    "trend": "flat",
-   "summary": "The Bundibugyo Ebola epidemic remains a WHO emergency, renewed on 25 Nov; no new emergency found",
-   "state": "WHO's Emergency Committee met for a third time on 17 Nov, and on 25 Nov the Director-General kept the Bundibugyo Ebola epidemic in DR Congo as a public health emergency of international concern, with updated recommendations (WHO). It was first declared on 17 May, so it is not a new declaration. No other PHEIC or pandemic emergency was found as of 16 Dec, so a PHEIC in effect keeps Watch.",
+   "summary": "The Bundibugyo Ebola epidemic remains a WHO emergency; no new emergency found as of 17 Dec",
+   "state": "WHO's Emergency Committee met for a third time on 17 Nov, and on 18 Nov the Director-General confirmed that the Bundibugyo Ebola epidemic in DR Congo is still a public health emergency of international concern (WHO). UKHSA's summary for the week to 6 Dec lists it as in force. It was declared in May, so it is not a new declaration. No other PHEIC or pandemic emergency was found as of 17 Dec, so a PHEIC in effect keeps Watch.",
    "for_you": "WHO and national health agencies publish travel health advice; in the UK, TravelHealthPro covers affected countries.",
    "sources": [
     {
-     "title": "WHO — Updated Ebola response recommendations",
-     "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
-     "date": "2026-11-27"
+     "title": "WHO — Disease Outbreak News: Bundibugyo virus disease",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+     "date": "2026-11-20"
     },
     {
      "title": "UKHSA — Outbreaks under monitoring, week 49",
@@ -1332,31 +1362,31 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
-   "rubric_hit": "PHEIC in effect since 17 May = Watch; none newly declared in the past 30 days",
+   "rubric_hit": "PHEIC in effect since May = Watch; none newly declared in the past 30 days",
    "basis": "published",
    "basis_detail": "WHO (PHEIC and IHR Emergency Committee decisions)",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "ebola": {
    "status": "red",
    "trend": "up",
-   "summary": "Ebola: 13,309 confirmed cases and 6,639 deaths in the latest US CDC count, nearly all in DR Congo",
-   "state": "The US CDC's latest count, dated 13 Dec, shows 13,309 confirmed Bundibugyo Ebola cases and 6,639 deaths, with 13,278 of the cases in DR Congo. WHO had reported 12,550 cases in DR Congo to 2 Dec, with active transmission in 44 of 69 affected health zones. Nigeria was declared Ebola-free on 7 Dec and Kenya has had no new cases since 19 Oct (UKHSA). Cases far exceed the 1,000 Alert line and are still rising.",
+   "summary": "Ebola: 13,377 confirmed cases and 6,682 deaths in the US CDC count for 14 Dec, nearly all in DR Congo",
+   "state": "The US CDC count for 14 Dec shows 13,377 confirmed Bundibugyo Ebola cases and 6,682 deaths, up from 13,309 and 6,639 a day earlier, nearly all in DR Congo. WHO had reported 11,613 cases there as of 17 Nov. UKHSA said the average was 58 to 71 new cases a day in late November, with a slight fall over three weeks. Nigeria was declared Ebola-free on 7 Dec and Kenya has had no new cases since 19 Oct (UKHSA). Cases far exceed the 1,000 Alert line and are still rising.",
    "for_you": "Risk to the UK public is low, UKHSA says. Anyone travelling to DR Congo can check TravelHealthPro and FCDO advice.",
    "sources": [
     {
      "title": "US CDC — Ebola outbreak: current situation",
      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
-     "date": "2026-12-13"
+     "date": "2026-12-16"
     },
     {
-     "title": "WHO — Disease Outbreak News, Bundibugyo virus disease",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
-     "date": "2026-12-04"
+     "title": "WHO — Disease Outbreak News: Bundibugyo virus disease",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+     "date": "2026-11-20"
     },
     {
      "title": "UKHSA — Outbreaks under monitoring, week 49",
@@ -1364,20 +1394,20 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "13,309 confirmed, 6,639 deaths",
-   "value_num": 13309,
-   "rubric_hit": "13,309 confirmed cases > 1,000 Alert line",
+   "value": "13,377 confirmed, 6,682 deaths",
+   "value_num": 13377,
+   "rubric_hit": "13,377 confirmed cases > 1,000 Alert line",
    "basis": "published",
    "basis_detail": "WHO, Africa CDC and ECDC case counts",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "h5n1": {
    "status": "green",
    "trend": "flat",
-   "summary": "Five US dairy workers infected in October-November, all exposed to sick herds; no human-to-human spread found",
-   "state": "Five workers on dairy farms with infected cattle in Washington and Oregon caught H5N1 in October and November; one, who had underlying conditions, died on 1 Nov. No infections were found among close contacts, and the US CDC rates the public health risk as low (ECDC, 1 Dec). UKHSA also lists one unconfirmed probable case in an Oregon dairy worker in late November. All had farm exposure, so these are treated as separate animal-to-human cases, not a human cluster. No later human case was found as of 16 Dec.",
+   "summary": "Five US dairy workers infected in October-November, all exposed to sick herds; no human spread found",
+   "state": "Five workers on dairy farms with infected cattle in Washington and Oregon caught H5N1 in October and November; one, who had underlying conditions, died on 1 Nov. No infections were found among close contacts (ECDC, 1 Dec). UKHSA also lists a probable case in an Oregon dairy worker in late November and rates the public risk as very low. All had farm exposure, so these are treated as separate animal-to-human cases. No later human case was found as of 17 Dec.",
    "for_you": "UKHSA and Defra advise not touching sick or dead wild birds and reporting them. Risk to the general public is low.",
    "sources": [
     {
@@ -1391,13 +1421,13 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "5 US dairy workers infected; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only; no infected close contacts = Normal",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 76
   },
   "mpox": {
@@ -1479,8 +1509,8 @@
   "novel-outbreaks": {
    "status": "green",
    "trend": "flat",
-   "summary": "No unexplained cluster or novel pathogen under international investigation found as of 16 Dec",
-   "state": "UKHSA's monitoring summary for the week to 6 Dec covers known pathogens only: Bundibugyo Ebola, avian influenza A(H5) in the US and a travel-linked mpox case in Bangladesh (UKHSA). Online talk of a \"mystery illness\" in the US reflects common seasonal viruses, not a new one, doctors say (Nacionale). Searches on 16 Dec found no current unexplained cluster under international investigation, so Normal holds.",
+   "summary": "No unexplained cluster or novel pathogen under international investigation found as of 17 Dec",
+   "state": "UKHSA's monitoring summary for the week to 6 Dec covers known pathogens only: Bundibugyo Ebola, avian influenza A(H5) in the US and a travel-linked mpox case in Bangladesh (UKHSA). In Kenya's Kilifi County, five people died of anthrax linked to hippo meat, a known infection (GlobeTV, 17 Dec). Searches on 17 Dec found no current unexplained cluster under international investigation, so Normal holds.",
    "for_you": "NHS and UKHSA advice on seasonal viruses applies; no special precautions are advised for unknown illnesses.",
    "sources": [
     {
@@ -1489,67 +1519,77 @@
      "date": "2026-12-10"
     },
     {
-     "title": "Nacionale — What is the 'mystery illness' of 2026?",
-     "url": "https://www.nacionale.com/en/articles/what-is-the-mystery-illness-2026-negative-covid-flu-test-cough-common-viruses",
-     "date": "2026-12-05"
+     "title": "GlobeTV — World in 24 hours, 17 Dec",
+     "url": "https://globetv.app/news/world-news-24-hours-december-17-2026",
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation = Normal",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T05:56:24Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 0
   },
   "cyber": {
    "status": "amber",
    "trend": "up",
-   "summary": "A US Justice Department alert system was taken offline after a reported breach; Microsoft confirmed a worm",
-   "state": "A US Justice Department emergency notification system was taken offline after a reported breach, part of attacks on Microsoft web servers; the department said on 16 Dec it is still assessing the impact and has not confirmed data theft (Decrypt, citing Forbes). Microsoft confirmed on 15 Dec that a self-spreading worm is using the flaw, and Trend Micro said data was stolen from its partner portal (The Record). Neither Microsoft nor ESET named a responsible group. No national outage in power, health or finance was found, so Watch holds, close to Alert.",
-   "for_you": "People claiming benefits in affected US states may face delays; state agencies post updates. The NCSC and CISA publish security advice for organisations.",
+   "summary": "US Justice Department assesses a breach; local services in Nebraska and California disrupted",
+   "state": "The US Justice Department is investigating an attack on its emergency notification system, reported on 16 Dec, and has not confirmed data theft; it is part of a wave exploiting a Microsoft web server flaw (Security Affairs). A cyberattack disrupted services in Omaha and Douglas County, Nebraska, though 911 stayed up, and San Diego's court services were also disrupted, in reports of 15 Dec (DysruptionHub). No national outage in power, health or finance, and no state attribution, was found, so Watch holds, close to Alert.",
+   "for_you": "People using affected US public services may face delays; agencies post updates. The NCSC and CISA publish security advice for organisations.",
    "sources": [
     {
-     "title": "Decrypt via Yahoo News — US Justice Department hit by AI-powered hackers",
-     "url": "https://www.yahoo.com/news/us/articles/us-justice-department-hit-ai-181929662.html",
+     "title": "Security Affairs — Attack reportedly breached US Justice Department",
+     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
      "date": "2026-12-16"
     },
     {
-     "title": "The Record — Microsoft confirms self-spreading worm",
-     "url": "https://therecord.media/nemesiis-autohunt",
-     "date": "2026-12-16"
+     "title": "DysruptionHub — Cyber incident reports",
+     "url": "https://dysruptionhub.com/",
+     "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-16T05:51:59Z",
-   "value": "DoJ alert system offline; worm confirmed",
+   "value": "DoJ breach probe; Omaha services disrupted",
    "rubric_hit": "Attacks disrupting public services = Watch; no national power, health or finance outage or state attribution",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T23:48:28Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 17
   },
   "outages": {
    "status": "green",
-   "trend": "down",
-   "summary": "No major cloud or payments outage found in the 48 hours to 16 Dec, after Microsoft's faults of 13-14 Dec",
-   "state": "Microsoft's Azure storage outage of about 11 hours ended early on 14 Dec, and a Microsoft 365 fault of nearly five hours in Europe was also over that day. An outage tracker showed AWS, Google Cloud and Azure operating normally at about 07:00 UTC on 16 Dec, with minor degradation at Cloudflare, Akamai, Twilio and Slack. No major outage of more than two hours was found in the past 48 hours, so the signal returns to Normal.",
+   "trend": "flat",
+   "summary": "No major cloud or payments outage found in the 48 hours to 17 Dec; Microsoft explains its 13 Dec fault",
+   "state": "No major cloud, network or payments outage of more than two hours was found in the 48 hours to 17 Dec. Cloudflare reported only minor faults on 16 Dec (StatusGator), and the restaurant booking site Resy went offline that day after suspicious activity (Digital Boom). Microsoft said on 16 Dec that its own security scan had triggered the Azure storage outage of 13-14 Dec, with no sign of malicious activity (GeekWire).",
    "for_you": "Services are running normally overall. Provider status pages show any remaining faults.",
    "sources": [
     {
-     "title": "Is Internet Up — Internet and cloud outages, December 2026",
-     "url": "https://www.isinternetup.com/outages",
+     "title": "GeekWire — Microsoft says its own security scan set off outage",
+     "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
      "date": "2026-12-16"
+    },
+    {
+     "title": "StatusGator — Cloudflare status",
+     "url": "https://statusgator.com/services/cloudflare",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Digital Boom — Are the recent outages connected?",
+     "url": "https://adigitalboom.com/tech/are-the-outages-connected/",
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-16T17:57:41Z",
-   "value": "No major outage found (16 Dec)",
+   "value": "No major outage found (17 Dec)",
    "rubric_hit": "Normal: no major multi-hour outage found in the past 48h (last: Microsoft, 14 Dec)",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T17:57:54Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 0
   },
   "cables-gnss": {
@@ -1746,18 +1786,13 @@
   "gilts": {
    "status": "amber",
    "trend": "down",
-   "summary": "UK 10-year gilt yield fell to about 4.96% on 16 Dec, down 43bp in a month, after inflation held at 3.6%",
-   "state": "The 10-year gilt yield fell to about 4.96% on 16 Dec, its lowest since mid-August and 43bp down over a month (Trading Economics). UK inflation held at 3.6% in November, below the 3.7% forecast, and markets put the chance of a Bank of England rise on 17 Dec at about 74%, down from just over 80% the evening before (Euronext). The 30-year yield was 5.54% on 14 Dec (centralbank.watch). A monthly move of more than 40bp meets the Watch line, although the direction is down.",
+   "summary": "UK 10-year gilt yield near 4.98% on 16 Dec, 41bp lower in a month; Bank of England decides on 17 Dec",
+   "state": "The 10-year gilt yield was 4.98% on 16 Dec, down 41bp over a month, after touching 4.95%, its lowest since mid-August (Trading Economics). UK inflation held at 3.6% in November, below the 3.7% forecast, and markets put the chance of a Bank of England rate rise on 17 Dec at about 75%. The 30-year yield was 5.54% on 14 Dec (centralbank.watch). A monthly move just over 40bp meets the Watch line, although the direction is down.",
    "for_you": "Gilt yields influence fixed mortgage rates and government borrowing costs. MoneyHelper has free, impartial guidance.",
    "sources": [
     {
-     "title": "Trading Economics — UK 10-year gilt yield",
+     "title": "Trading Economics — UK 10-year bond yield",
      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
-     "date": "2026-12-16"
-    },
-    {
-     "title": "Euronext — UK inflation sticks at 3.6%",
-     "url": "https://live.euronext.com/en/financial-news/uk-inflation-sticks-36-ahead-expected-boe-rate-hike",
      "date": "2026-12-16"
     },
     {
@@ -1766,14 +1801,14 @@
      "date": "2026-12-14"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "10y 4.96%, 1m -43bp",
-   "value_num": 4.96,
-   "rubric_hit": "10-year gilt moved 43bp in a month, inside the 40-75bp Watch band",
+   "value": "10y 4.98%, 1m -41bp",
+   "value_num": 4.98,
+   "rubric_hit": "10-year gilt moved 41bp in a month, just inside the 40-75bp Watch band",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T11:55:14Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "uk-energy-cap": {
    "status": "red",
@@ -1803,24 +1838,24 @@
   "uk-weather": {
    "status": "green",
    "trend": "flat",
-   "summary": "No Met Office weather warnings in force at 05:40 UTC on 16 Dec",
-   "state": "At 05:40 UTC on 16 Dec the Met Office warnings feed listed no yellow, amber or red weather warnings for the UK (Met Office). This is within the Normal band.",
+   "summary": "No Met Office weather warnings in force at 05:40 UTC on 17 Dec",
+   "state": "At 05:40 UTC on 17 Dec the Met Office warnings feed listed no yellow, amber or red weather warnings for the UK (Met Office). This is within the Normal band.",
    "for_you": "No action is advised. The Met Office website and app show any new warnings.",
    "sources": [
     {
      "title": "Met Office — UK weather warnings",
      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
    "rubric_hit": "worst warning: none",
    "basis": "measured",
    "basis_detail": "worst warning: none",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "nhs-pressure": {
    "status": "red",
@@ -1903,27 +1938,27 @@
    "trend": "flat",
    "value": "SOFR–IORB +5bp, repo $0.0bn",
    "value_num": 5.0,
-   "summary": "SOFR 1bp below the Fed's IORB on 14 Dec, five-day peak 1bp above it; Fed repo use near zero",
-   "state": "SOFR was 4.14% on 14 Dec, 1bp below the Fed's 4.15% interest on reserves, and its five-day peak spread was 1bp, well under the 10bp Watch line (FRED). Fed overnight repo operations were about zero on 15 Dec and peaked at $0.005bn over five days, far below $15bn (FRED). No emergency Fed liquidity facility was found as of 16 Dec.",
+   "summary": "SOFR 5bp above the Fed's IORB on 15 Dec, inside the 10bp line; Fed repo use near zero",
+   "state": "SOFR rose to 4.20% on 15 Dec, 5bp above the Fed's 4.15% interest on reserves and the widest gap in five days, but under the 10bp Watch line (FRED). Fed overnight repo operations were about $0.001bn on 16 Dec, far below $15bn (FRED). No emergency Fed liquidity facility was found as of 17 Dec.",
    "for_you": "This is a gauge of how easily banks and funds borrow dollars overnight; it is currently calm.",
    "rubric_hit": "SOFR–IORB 5d max 5bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line",
    "sources": [
     {
-     "title": "FRED — Secured Overnight Financing Rate",
+     "title": "FRED — SOFR",
      "url": "https://fred.stlouisfed.org/series/SOFR",
-     "date": "2026-12-14"
+     "date": "2026-12-15"
     },
     {
      "title": "FRED — Fed overnight repo operations",
      "url": "https://fred.stlouisfed.org/series/RPONTSYD",
-     "date": "2026-12-15"
+     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=5.00; Fed repo ops 5d max $bn=0.00",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "private-credit": {
    "status": "amber",
@@ -1955,29 +1990,29 @@
   "yen-carry": {
    "status": "green",
    "trend": "flat",
-   "value": "¥162.2/$, 1w +0.7%",
+   "value": "¥162.1/$, 1w +0.3%",
    "value_num": 162.159,
-   "summary": "Yen near ¥162 per dollar on 16 Dec, 0.6% weaker on the week; Tokyo repeats warnings, no intervention found",
-   "state": "The dollar was near ¥162.0 early on 16 Dec, 0.6% higher on the week and 1.6% on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). Finance Minister Satsuki Katayama said Tokyo would take decisive measures when necessary, and the Bank of Japan is expected to raise its rate to 1.50% on 18 Dec (FXStreet). No intervention was found since the joint US-Japan action in late July.",
+   "summary": "Yen near ¥162 per dollar on 17 Dec, 0.3% weaker on the week; Bank of Japan decides on 18 Dec",
+   "state": "The dollar was near ¥162.1 early on 17 Dec, 0.3% higher on the week and 1.7% on the month, inside the 3% weekly and 6% monthly Watch lines (Yahoo Finance). The Bank of Japan is widely expected to raise its rate from 1.25% to 1.5% on 18 Dec (Al Jazeera). The yen is close to the level that prompted joint US-Japan intervention in July; no new intervention was found as of 17 Dec.",
    "for_you": "A sudden yen rise can spread volatility to other markets; travellers and importers see the effect in exchange rates.",
-   "rubric_hit": "USD/JPY 1w move 0.66% below the 3% Watch line; USD/JPY 1m move 1.66% below the 6% Watch line",
+   "rubric_hit": "USD/JPY 1w move 0.34% below the 3% Watch line; USD/JPY 1m move 1.71% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY",
      "url": "https://finance.yahoo.com/quote/JPY%3DX",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
-     "title": "FXStreet — Japanese yen gathers strength on BoJ hike expectations",
-     "url": "https://www.fxstreet.com/news/japanese-yen-gathers-strength-on-boj-hike-expectations-intervention-risks-202612160155",
+     "title": "Al Jazeera — Yen nears low that triggered intervention",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention",
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.66; USD/JPY 1m move %=1.66",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "basis_detail": "USD/JPY 1w move %=0.34; USD/JPY 1m move %=1.71",
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "jobless-claims": {
    "status": "green",
@@ -2083,64 +2118,59 @@
    "status": "amber",
    "trend": "flat",
    "value": "UK blames FSB for June energy cyberattack",
-   "summary": "The UK blamed Russia's FSB on 14 Dec for a June cyberattack on its energy sector; Russia denies it",
-   "state": "The UK said on 14 Dec that Russia's FSB almost certainly carried out a cyberattack on its energy sector in June, the first it has attributed to a state, and sanctioned the FSB unit it holds responsible. It said the impact was limited and supply was never at risk; Russia called the claim baseless (Euronews). UK assessments released that day warn of more assertive Russian activity short of war over the next year. Serbia has not ruled out sabotage in a plant blast that killed 14 people, but has blamed no one (CBC). No airport closures across several countries were found by 16 Dec.",
+   "summary": "UK attributes a June cyberattack on its energy sector to Russia's FSB; no wide airport closures found",
+   "state": "The UK this week blamed Russia's FSB for a June cyberattack on its energy sector, the first it has attributed to the Russian state. Declassified UK assessments warn of increasingly assertive activity short of war over the next year, and European officials report more sabotage, arson and cyberattacks (Bloomberg, 16 Dec). Sabotage has not been ruled out in a deadly plant blast in Serbia, and no one has been blamed. Larnaca airport in Cyprus paused flights briefly on 8 Dec over a suspected drone. No multi-country shutdown was found.",
    "for_you": "Report suspicious activity to the police; in the UK, the National Protective Security Authority has guidance for businesses.",
-   "rubric_hit": "Attack on UK energy sector attributed to a state (14 Dec) = Watch; no multi-country shutdowns",
+   "rubric_hit": "Attack on UK energy sector attributed to a state = Watch; no multi-country shutdowns",
    "sources": [
     {
-     "title": "Euronews — UK blames Russia's FSB for energy sector cyberattack",
-     "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector",
-     "date": "2026-12-14"
-    },
-    {
-     "title": "Insurance Journal — Spies across Europe see Russia wanting chaos without wider war",
+     "title": "Bloomberg via Insurance Journal — Spies see Russia wanting chaos without wider war",
      "url": "https://www.insurancejournal.com/news/international/2026/12/16/896070.htm",
      "date": "2026-12-16"
     },
     {
-     "title": "CBC — Sabotage not ruled out in Serbian explosives factory blast",
-     "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939",
-     "date": "2026-12-14"
+     "title": "Cyprus Mail — Larnaca airport flights briefly suspended",
+     "url": "https://cyprus-mail.com/2026/12/08/larnaca-airport-flights-briefly-suspended-over-suspected-drone-sighting",
+     "date": "2026-12-08"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T23:48:28Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": null
   },
   "gulf-iran": {
    "status": "red",
    "trend": "up",
-   "value": "Iran claims 4 tankers ablaze in Hormuz 16 Dec",
-   "summary": "Iran said four tankers caught fire in Hormuz on 16 Dec; drones hit two tankers near Basra",
-   "state": "Iran's Revolutionary Guards said on 16 Dec that four tankers were on fire in the Strait of Hormuz, two after hitting mines, and declared a new phase of control over the waterway; Reuters could not verify this. Drones hit two tankers loading near Basra, Iraq, setting one ablaze, and a third carrying Iraqi crude was attacked further out (Reuters). An Iranian general had warned of pre-emptive strikes on US vessels if the naval blockade of Iran's ports continues; no such strike was reported by late on 16 Dec. Attacks on Gulf shipping keep the Alert.",
-   "for_you": "FCDO travel advice covers Iran, Kuwait and the Gulf states and can change at short notice.",
-   "rubric_hit": "Attacks on Gulf shipping, including tankers hit near Basra in mid-December = Alert",
+   "value": "3 tankers hit off Iraq and Saudi, 16 Dec",
+   "summary": "Tankers hit off Iraq and Saudi Arabia on 16 Dec; Iran threatens to break the US naval blockade",
+   "state": "Drones hit two tankers near Basra, Iraq, on 16 Dec, setting one on fire, and a third was struck about 96 nautical miles off Ras Al Khafji, Saudi Arabia, an attack a US official attributed to Iran (TWZ). Iran's Revolutionary Guards said four tankers caught fire in Hormuz, which Reuters could not verify. An Iranian official said pre-emptive action against US ships enforcing the blockade was possible; the US military called such threats hollow. Attacks on Gulf shipping keep the Alert.",
+   "for_you": "FCDO travel advice covers Iran, Iraq, Kuwait and the Gulf states and can change at short notice.",
+   "rubric_hit": "Attacks on Gulf shipping, including three tankers hit on 16 Dec = Alert",
    "sources": [
     {
-     "title": "Reuters via AsiaOne — Oil settles 3% higher on tanker attacks",
-     "url": "https://www.asiaone.com/money/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks",
+     "title": "TWZ — Oil tankers face new threat in northern Persian Gulf",
+     "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
      "date": "2026-12-16"
     },
     {
-     "title": "AAP — Iran says oil tankers on fire in Strait of Hormuz",
-     "url": "https://aapnews.aap.com.au/news/iran-says-oil-tankers-on-fire-in-strait-of-hormuz",
-     "date": "2026-12-16"
+     "title": "The National — Tanker attacks spread across the Gulf",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
+     "date": "2026-12-17"
     },
     {
-     "title": "Al Jazeera — Tehran moves to break the blockade",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
-     "date": "2026-12-16"
+     "title": "Gulf News — Saudi Arabia intercepts missiles, tankers hit off Iraq",
+     "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798",
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-16T23:48:28Z",
+   "assessed_at": "2026-12-17T05:51:56Z",
    "value_num": 163
   },
   "other-conflicts": {
@@ -2246,35 +2276,35 @@
   },
   "exploited-vulns": {
    "status": "red",
-   "trend": "up",
-   "value": "NemesIIS worm; 29 KEV adds (7d)",
+   "trend": "flat",
+   "value": "NemesIIS attacks; 25 KEV adds (7d)",
    "value_num": 7,
-   "summary": "NemesIIS is still under mass attack; CISA added 22 more exploited flaws on 16 Dec, most due by 19 Dec",
-   "state": "CISA added 22 exploited flaws to its catalogue on 16 Dec, taking the seven-day total to 29, and gave federal agencies until 19 Dec to fix 18 of them, including one in Cisco firewalls. Mass attacks on NemesIIS, a Microsoft web server flaw patched on 8 Dec, continue: Microsoft confirmed a self-spreading worm on 15 Dec, and Sophos investigated activity on more than 1,600 servers at over 1,200 customers from 8 to 13 Dec (The Record). CISA's earlier three-day deadline for NemesIIS, to 12 Dec, is treated here as equivalent to an emergency directive, which keeps the Alert.",
+   "summary": "NemesIIS attacks have compromised thousands of servers; CISA added 22 more exploited flaws on 16 Dec",
+   "state": "Attackers are using NemesIIS, a Microsoft web server flaw patched on 8 Dec, to deploy ransomware and a self-spreading worm. Huntress counted at least 3,395 compromised servers at about 3,066 organisations by 12 Dec, though new compromises were down about 98% from the peak (Help Net Security). CISA's three-day deadline for the flaw, to 12 Dec, is treated here as equivalent to an emergency directive, which keeps the Alert. CISA added 22 more exploited flaws on 16 Dec, 18 of them due for fixing by 19 Dec; the seven-day total is 25.",
    "for_you": "Organisations running Microsoft IIS servers can follow CISA and NCSC guidance on patching and checking for earlier intrusion.",
-   "rubric_hit": "CISA three-day order for mass exploitation of Microsoft IIS, with widespread compromise = Alert; 29 KEV adds in 7 days",
+   "rubric_hit": "CISA three-day order for mass exploitation of Microsoft IIS, with widespread compromise = Alert; 25 KEV adds in 7 days",
    "sources": [
+    {
+     "title": "Help Net Security — NemesIIS attacks escalate to ransomware",
+     "url": "https://www.helpnetsecurity.com/?p=394122",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Sophos — NemesIIS leads to multiple strains of ransomware",
+     "url": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+     "date": "2026-12-13"
+    },
     {
      "title": "CISA — Adds 22 known exploited vulnerabilities to catalogue",
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
      "date": "2026-12-16"
-    },
-    {
-     "title": "The Record — Microsoft confirms self-spreading worm",
-     "url": "https://therecord.media/nemesiis-autohunt",
-     "date": "2026-12-16"
-    },
-    {
-     "title": "Precursor Security — NemesIIS live updates",
-     "url": "https://www.precursorsecurity.com/blog/nemesiis-critical-iis-rce-vulnerability",
-     "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-12-15T05:59:45Z",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-16T23:48:28Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   },
   "aid-funding": {
    "status": "amber",
@@ -2333,26 +2363,26 @@
    "trend": "flat",
    "value": "No flood warnings",
    "value_num": 0,
-   "summary": "No Environment Agency flood warnings in England at 05:40 UTC on 16 Dec; one lower-level flood alert",
-   "state": "The Environment Agency had no severe flood warnings or flood warnings in force in England at 05:40 UTC on 16 Dec, and one lower-level flood alert (Environment Agency). This is within the Normal band of fewer than 10 warnings.",
+   "summary": "No Environment Agency flood warnings in England at 05:40 UTC on 17 Dec; three lower-level flood alerts",
+   "state": "The Environment Agency had no severe flood warnings or flood warnings in force in England at 05:40 UTC on 17 Dec, and three lower-level flood alerts (Environment Agency). This is within the Normal band of fewer than 10 warnings.",
    "for_you": "The government's flood service lets people check risk by postcode and sign up for warnings.",
    "rubric_hit": "EA: 0 severe, 0 warnings",
    "sources": [
     {
-     "title": "Environment Agency — Check for flooding",
+     "title": "Environment Agency — Flood warnings",
      "url": "https://check-for-flooding.service.gov.uk/",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-16T23:48:28Z",
+   "checked_at": "2026-12-17T05:51:56Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
-   "assessed_at": "2026-12-16T05:56:24Z"
+   "assessed_at": "2026-12-17T05:51:56Z"
   }
  },
- "headline": "A tanker sank off Djibouti and a Saudi power plant was hit on 16 Dec as attacks on shipping spread beyond Hormuz. Strikes on Ukraine continue despite prisoner swaps. CISA flagged 22 more exploited flaws. The ECB and Bank of England decide on 17 Dec.",
- "generated_at": "2026-12-16T23:48:28Z",
+ "headline": "Tankers were attacked off Iraq, Saudi Arabia and Djibouti and four UN peacekeepers were killed in the Golan on 16 Dec. Brent rose to $86, deadly strikes hit Ukrainian cities, and the ECB and Bank of England set rates on 17 Dec.",
+ "generated_at": "2026-12-17T05:51:56Z",
  "world": {
   "score": 43,
   "band": "Strained",
@@ -2383,7 +2413,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "up",
-   "summary": "Tanker sunk off Djibouti, tankers hit off Iraq and Saudi Arabia and a Saudi power plant struck on 16 Dec; Iran warns of strikes on US ships",
+   "summary": "At least nine ships attacked around Hormuz on 13-16 Dec; tanker sunk off Djibouti; Saudi power plant hit; Iran threatens to break the US blockade",
    "signals": [
     "gulf-iran",
     "middle-east",
@@ -2403,7 +2433,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "flat",
-   "summary": "Strikes killed at least 11 in Ukraine by 16 Dec; a two-day swap freed over 1,000 prisoners from each side; Christmas ceasefire agreed, not begun",
+   "summary": "Strikes killed seven in Kyiv on 15 Dec and at least three in Kharkiv on 16 Dec; about 1,000 prisoners freed by each side over two days",
    "signals": [
     "russia-ukraine",
     "russia-nato",
@@ -2429,7 +2459,7 @@
    "name": "Ebola outbreak, DR Congo",
    "status": "red",
    "trend": "up",
-   "summary": "US CDC: 13,309 confirmed cases and 6,639 deaths (13 Dec), nearly all in DR Congo; active transmission in 44 health zones as of 2 Dec",
+   "summary": "US CDC: 13,377 confirmed cases and 6,682 deaths (14 Dec), nearly all in DR Congo; WHO emergency still in force",
    "signals": [
     "ebola",
     "who-emergencies"

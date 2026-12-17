@@ -1,5 +1,5 @@
 # European gas (TTF) — ALERT (improving)
-id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-16T23:48Z · text written 2026-12-16T05:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T13:48Z
+id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-17T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/eu-gas
 
 Value: €67/MWh
@@ -7,9 +7,9 @@ Rated on: TTF €67/MWh has not yet cleared the €63/MWh exit line, so Alert ho
 Basis: measured — Set by a fixed rule applied to open data (TTF €/MWh = 66.97). Anyone can reproduce it from the public metrics file.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-European gas closed at €71/MWh on 15 Dec, just above the €70 Alert line; EU storage 57.7% full
+European gas fell to about €67/MWh on 16 Dec; EU storage is 57% full, the lowest in a decade
 
-Why it's at this level: Dutch TTF gas futures closed at €71.0/MWh on 15 Dec, back above the €70 Alert line after settling fractionally below it on 14 Dec; prices are 6% lower on the week and 16% on the month (Yahoo Finance). EU storage was 57.7% full on 14 Dec, about 20 points below typical seasonal levels, while near-record LNG arrivals and milder forecasts limited gains (TradingPedia). Gulf LNG supply remains at risk after a Qatari carrier was hit near Hormuz on 14 Dec.
+Why it's at this level: Dutch TTF gas futures were at about €67/MWh on 16 Dec, 14% lower on the week and 22% on the month (Yahoo Finance). Record LNG arrivals are weighing on prices, but EU storage was 57% full on 15 Dec, the lowest level in a decade (FinScans), and nearly 20 points below seasonal norms (Investing.com). The price is under the €70 Alert line but has not cleared the €63 exit level used to avoid flip-flopping, so Alert holds.
 
 What this means for you: Wholesale gas feeds into household and business energy bills with a lag. Ofgem publishes the UK price cap and support options.
 
@@ -19,6 +19,6 @@ What moves it: LNG supply, storage levels, weather, Norwegian outages, Middle Ea
 Rubric — Alert: TTF > €70/MWh, or a major supply cut-off (e.g. Qatar LNG or Norway outage > 1 week). | Watch: TTF €40–70/MWh, or storage > 10 points below seasonal norm. | Normal: TTF < €40/MWh and EU storage at or above seasonal norm.
 
 Sources:
-- Yahoo Finance — Dutch TTF gas (2026-12-15) https://finance.yahoo.com/quote/TTF%3DF
-- TradingPedia — EU gas hovers near lows amid tight stocks (2026-12-15) https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/
-- gCaptain — Qatari LNG tanker damaged (2026-12-15) https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping
+- Yahoo Finance — Dutch TTF gas (2026-12-16) https://finance.yahoo.com/quote/TTF%3DF
+- FinScans — European gas prices slip below €70 (2026-12-16) https://finscans.com/news/2026/12/16/european-gas-prices-slip-below-70-for-first-time-since
+- Investing.com — Europe gas near two-month lows, thin storage (2026-12-15) https://www.investing.com/news/commodities-news/europe-gas-stabilizes-near-2month-lows-as-thin-storage-offset-lng-flood-5086840
