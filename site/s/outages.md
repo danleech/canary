@@ -1,5 +1,5 @@
 # Internet & cloud outages — NORMAL (stable)
-id outages · Technology & Cyber · horizon acute · checked 2026-12-17T17:55Z · at this level since 2026-12-16T17:57Z · stale after 2026-12-18T07:55Z
+id outages · Technology & Cyber · horizon acute · checked 2026-12-17T23:43Z · text written 2026-12-17T17:55Z · at this level since 2026-12-16T17:57Z · stale after 2026-12-18T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
 Value: Microsoft 365 sign-in faults easing, 17 Dec

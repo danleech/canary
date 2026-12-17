@@ -1,5 +1,5 @@
 # Gilt market — NORMAL (improving)
-id gilts · UK Watch · horizon acute · checked 2026-12-17T17:55Z · at this level since 2026-12-17T17:54Z · stale after 2026-12-18T07:55Z
+id gilts · UK Watch · horizon acute · checked 2026-12-17T23:43Z · text written 2026-12-17T17:55Z · at this level since 2026-12-17T17:54Z · stale after 2026-12-18T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
 Value: 10y 5.06%, 1m about -25bp
