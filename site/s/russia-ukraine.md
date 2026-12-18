@@ -1,5 +1,5 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-18T17:52Z · text written 2026-12-18T11:42Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-19T07:52Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-18T23:44Z · text written 2026-12-18T11:42Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-19T13:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
 Value: 192 drones overnight to 18 Dec

@@ -1,27 +1,32 @@
 {
- "fetched_at": "2026-12-18T21:05:38Z",
- "ok": 32,
- "failed": [],
+ "fetched_at": "2026-12-18T23:42:05Z",
+ "ok": 28,
+ "failed": [
+  "sahm",
+  "us_cpi",
+  "sofr_iorb",
+  "repo_ops"
+ ],
  "metrics": {
   "vix": {
-   "value": 17.58,
-   "as_of": "2026-12-18T20:50:31Z",
+   "value": 17.39,
+   "as_of": "2026-12-18T21:15:01Z",
    "high_52w": 35.89,
-   "pct_1y": 50,
-   "drawdown_pct": -51.02,
-   "chg_1w_pct": -28.57,
-   "chg_1m_pct": -51.02,
-   "chg_3m_pct": 15.81,
-   "chg_1m_abs": -18.31,
-   "worst_day_5d_pct": -14.26,
+   "pct_1y": 48,
+   "drawdown_pct": -51.55,
+   "chg_1w_pct": -29.34,
+   "chg_1m_pct": -51.55,
+   "chg_3m_pct": 14.56,
+   "chg_1m_abs": -18.5,
+   "worst_day_5d_pct": -14.67,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "spx": {
    "value": 7301.33,
-   "as_of": "2026-12-18T21:05:37Z",
+   "as_of": "2026-12-18T21:40:32Z",
    "high_52w": 7818.9302,
    "pct_1y": 44,
    "drawdown_pct": -6.62,
@@ -33,7 +38,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EGSPC",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "ftse": {
    "value": 10684.84,
@@ -49,23 +54,23 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EFTSE",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "move": {
-   "value": 87.039,
-   "as_of": "2026-12-18T20:47:30Z",
+   "value": 87.04,
+   "as_of": "2026-12-18T21:17:30Z",
    "high_52w": 115.02,
    "pct_1y": 73,
    "drawdown_pct": -24.33,
    "chg_1w_pct": -5.76,
    "chg_1m_pct": -9.37,
    "chg_3m_pct": 7.94,
-   "chg_1m_abs": -9.001,
+   "chg_1m_abs": -9.0,
    "worst_day_5d_pct": -6.52,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EMOVE",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "us10y": {
    "value": 4.979,
@@ -81,71 +86,71 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5ETNX",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "dxy": {
-   "value": 106.43,
-   "as_of": "2026-12-18T20:55:37Z",
+   "value": 106.441,
+   "as_of": "2026-12-18T21:59:58Z",
    "high_52w": 106.62,
    "pct_1y": 99,
-   "drawdown_pct": -0.18,
-   "chg_1w_pct": 0.48,
-   "chg_1m_pct": 2.44,
-   "chg_3m_pct": 5.8,
-   "chg_1m_abs": 2.53,
+   "drawdown_pct": -0.17,
+   "chg_1w_pct": 0.49,
+   "chg_1m_pct": 2.45,
+   "chg_3m_pct": 5.81,
+   "chg_1m_abs": 2.541,
    "worst_day_5d_pct": -0.53,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "gold": {
-   "value": 3667.4,
-   "as_of": "2026-12-18T20:55:35Z",
+   "value": 3675.1,
+   "as_of": "2026-12-18T21:59:56Z",
    "high_52w": 5318.3999,
-   "pct_1y": 4,
-   "drawdown_pct": -31.04,
-   "chg_1w_pct": -0.6,
-   "chg_1m_pct": -0.49,
-   "chg_3m_pct": -16.2,
-   "chg_1m_abs": -18.1,
+   "pct_1y": 3,
+   "drawdown_pct": -30.9,
+   "chg_1w_pct": -0.39,
+   "chg_1m_pct": -0.28,
+   "chg_3m_pct": -16.02,
+   "chg_1m_abs": -10.4,
    "worst_day_5d_pct": -2.66,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/GC%3DF",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "btc": {
-   "value": 45547.46,
-   "as_of": "2026-12-18T21:05:37Z",
+   "value": 45827.74,
+   "as_of": "2026-12-18T23:42:01Z",
    "high_52w": 86602.9141,
-   "pct_1y": 2,
-   "drawdown_pct": -47.41,
-   "chg_1w_pct": -0.33,
-   "chg_1m_pct": -23.22,
-   "chg_3m_pct": -44.03,
-   "chg_1m_abs": -13773.9619,
+   "pct_1y": 3,
+   "drawdown_pct": -47.08,
+   "chg_1w_pct": 0.29,
+   "chg_1m_pct": -22.75,
+   "chg_3m_pct": -43.69,
+   "chg_1m_abs": -13493.6819,
    "worst_day_5d_pct": -3.2,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BTC-USD",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "brent": {
-   "value": 88.11,
-   "as_of": "2026-12-18T20:55:35Z",
+   "value": 88.23,
+   "as_of": "2026-12-18T21:59:30Z",
    "high_52w": 118.35,
    "pct_1y": 36,
-   "drawdown_pct": -25.55,
-   "chg_1w_pct": 3.93,
-   "chg_1m_pct": -4.21,
-   "chg_3m_pct": -11.22,
-   "chg_1m_abs": -3.87,
+   "drawdown_pct": -25.45,
+   "chg_1w_pct": 4.07,
+   "chg_1m_pct": -4.08,
+   "chg_3m_pct": -11.1,
+   "chg_1m_abs": -3.75,
    "worst_day_5d_pct": -1.9,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BZ%3DF",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "ttf": {
    "value": 70.455,
@@ -161,7 +166,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/TTF%3DF",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "stlfsi": {
    "value": -0.2243,
@@ -223,7 +228,7 @@
    ],
    "source": "FRED STLFSI4 (St Louis Fed Financial Stress Index)",
    "url": "https://fred.stlouisfed.org/series/STLFSI4",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "sahm": {
    "value": -0.03,
@@ -269,14 +274,14 @@
    ],
    "source": "FRED SAHMREALTIME (Sahm rule real-time)",
    "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T21:05:38Z",
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME: HTTP Error 403: Forbidden"
   },
   "t10y2y": {
-   "value": 0.18,
-   "as_of": "2026-12-17",
-   "prev": 0.19,
+   "value": 0.17,
+   "as_of": "2026-12-18",
+   "prev": 0.18,
    "series": [
-    0.47,
     0.48,
     0.48,
     0.48,
@@ -365,11 +370,12 @@
     0.14,
     0.17,
     0.19,
-    0.18
+    0.18,
+    0.17
    ],
    "source": "FRED T10Y2Y (10y–2y spread)",
    "url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "us_cpi": {
    "value": 3.73,
@@ -416,12 +422,13 @@
    "rising_3m": false,
    "source": "FRED CPIAUCSL (BLS CPI-U, y/y %)",
    "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T21:05:38Z",
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL: HTTP Error 403: Forbidden"
   },
   "quakes": {
    "value": 7.1,
-   "as_of": "2026-12-18T21:05:38Z",
-   "count_m45": 113,
+   "as_of": "2026-12-18T23:42:05Z",
+   "count_m45": 116,
    "count_m6": 1,
    "count_m7": 1,
    "max_pager": "yellow",
@@ -470,11 +477,11 @@
    ],
    "source": "USGS (M4.5+ past 7 days)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "gdacs": {
    "value": "green",
-   "as_of": "2026-12-18T21:05:38Z",
+   "as_of": "2026-12-18T23:42:05Z",
    "by_type": {
     "cyclone": {
      "red": 0,
@@ -491,13 +498,13 @@
     "wildfire": {
      "red": 0,
      "orange": 0,
-     "green": 79,
+     "green": 75,
      "events": []
     },
     "earthquake": {
      "red": 0,
      "orange": 0,
-     "green": 15,
+     "green": 19,
      "events": []
     },
     "volcano": {
@@ -515,11 +522,11 @@
    },
    "source": "GDACS (UN/EC Global Disaster Alert and Coordination System)",
    "url": "https://www.gdacs.org/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "swpc": {
    "value": "G0 S0 R0",
-   "as_of": "2026-12-18T21:03:00Z",
+   "as_of": "2026-12-18T23:41:00Z",
    "G": 0,
    "S": 0,
    "R": 0,
@@ -529,7 +536,7 @@
    "G_forecast_max": 1,
    "source": "NOAA Space Weather Prediction Center",
    "url": "https://www.swpc.noaa.gov/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "co2": {
    "value": 430.05,
@@ -643,7 +650,7 @@
    ],
    "source": "NOAA GML Mauna Loa (weekly)",
    "url": "https://gml.noaa.gov/ccgg/trends/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "oni": {
    "value": 2.73,
@@ -689,7 +696,7 @@
    ],
    "source": "NOAA CPC Oceanic Niño Index",
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "sea_ice": {
    "value": -1.562,
@@ -894,7 +901,7 @@
    },
    "source": "NSIDC Sea Ice Index v4 (anomaly vs 1981–2010, million km²)",
    "url": "https://nsidc.org/arcticseaicenews/sea-ice-tools/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "global_temp": {
    "value": 1.79,
@@ -996,11 +1003,11 @@
    ],
    "source": "Climate Reanalyzer (ERA5) — °C above pre-industrial ≈ 1991–2020 anomaly + 0.88",
    "url": "https://climatereanalyzer.org/clim/t2_daily/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "metoffice": {
    "value": "none",
-   "as_of": "2026-12-18T21:05:38Z",
+   "as_of": "2026-12-18T23:42:05Z",
    "counts": {
     "yellow": 0,
     "amber": 0,
@@ -1009,7 +1016,7 @@
    "items": [],
    "source": "Met Office National Severe Weather Warnings",
    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "hy_oas": {
    "value": 3.71,
@@ -1025,7 +1032,7 @@
    "source": "FRED BAMLH0A0HYM2 (US HY OAS %)",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "sofr_iorb": {
    "value": 2.0,
@@ -1127,7 +1134,8 @@
    ],
    "source": "FRED SOFR minus IORB (New York Fed / Federal Reserve)",
    "url": "https://fred.stlouisfed.org/series/SOFR",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T21:05:38Z",
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR: HTTP Error 403: Forbidden"
   },
   "repo_ops": {
    "value": 0.001,
@@ -1227,7 +1235,8 @@
    ],
    "source": "FRED RPONTSYD (Fed overnight repo operations, $bn)",
    "url": "https://fred.stlouisfed.org/series/RPONTSYD",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T21:05:38Z",
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD: HTTP Error 403: Forbidden"
   },
   "icsa": {
    "value": 181000.0,
@@ -1291,23 +1300,23 @@
    ],
    "source": "FRED ICSA (US Department of Labor initial claims)",
    "url": "https://fred.stlouisfed.org/series/ICSA",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "usdjpy": {
-   "value": 161.814,
-   "as_of": "2026-12-18T21:05:45Z",
+   "value": 161.779,
+   "as_of": "2026-12-18T21:59:45Z",
    "high_52w": 163.864,
-   "pct_1y": 91,
-   "drawdown_pct": -1.25,
-   "chg_1w_pct": 0.25,
-   "chg_1m_pct": 1.32,
-   "chg_3m_pct": 2.76,
-   "chg_1m_abs": 2.107,
-   "worst_day_5d_pct": -0.2,
+   "pct_1y": 90,
+   "drawdown_pct": -1.27,
+   "chg_1w_pct": 0.23,
+   "chg_1m_pct": 1.3,
+   "chg_3m_pct": 2.74,
+   "chg_1m_abs": 2.072,
+   "worst_day_5d_pct": -0.23,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/JPY%3DX",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "kev": {
    "value": 37,
@@ -1355,11 +1364,11 @@
    ],
    "source": "CISA Known Exploited Vulnerabilities catalogue",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "ea_floods": {
    "value": 0,
-   "as_of": "2026-12-18T21:05:38Z",
+   "as_of": "2026-12-18T23:42:05Z",
    "counts": {
     "severe": 0,
     "warning": 0,
@@ -1368,7 +1377,7 @@
    "worst": [],
    "source": "Environment Agency flood warnings (England)",
    "url": "https://check-for-flooding.service.gov.uk/",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "ciss": {
    "value": 0.0153,
@@ -1468,7 +1477,7 @@
    ],
    "source": "ECB CISS (Composite Indicator of Systemic Stress, euro area)",
    "url": "https://data.ecb.europa.eu/data/datasets/CISS",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "epu": {
    "value": 480.3,
@@ -1478,7 +1487,7 @@
    "licence": "derived values only; raw series not republished (licence)",
    "source": "Economic Policy Uncertainty index, daily US, 7-day average (Baker, Bloom & Davis)",
    "url": "https://www.policyuncertainty.com/us_daily.html",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   },
   "gpr": {
    "value": 120.0,
@@ -1488,7 +1497,7 @@
    "licence": "derived values only; raw series not republished (licence)",
    "source": "Geopolitical Risk index, daily, 7-day average (Caldara & Iacoviello)",
    "url": "https://www.matteoiacoviello.com/gpr.htm",
-   "fetched_at": "2026-12-18T21:05:38Z"
+   "fetched_at": "2026-12-18T23:42:05Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 # FTSE 100 — NORMAL (stable)
-id ftse · Markets · horizon acute · checked 2026-12-18T17:52Z · text written 2026-12-18T05:46Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-19T07:52Z
+id ftse · Markets · horizon acute · checked 2026-12-18T23:44Z · text written 2026-12-18T05:46Z · at this level since 2026-11-23T17:52Z · stale after 2026-12-19T13:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ftse
 
 Value: 10,685, -2.7% from high

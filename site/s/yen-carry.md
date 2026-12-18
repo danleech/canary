@@ -1,10 +1,10 @@
 # Yen & carry trade — NORMAL (stable)
-id yen-carry · Markets · horizon acute · checked 2026-12-18T17:52Z · text written 2026-12-18T05:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-19T07:52Z
+id yen-carry · Markets · horizon acute · checked 2026-12-18T23:44Z · text written 2026-12-18T05:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-19T13:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/yen-carry
 
-Value: ¥161.7/$, 1w +0.2%
-Rated on: USD/JPY 1w move 0.16% below the 3% Watch line; USD/JPY 1m move 1.23% below the 6% Watch line
-Basis: measured — Set by a fixed rule applied to open data (USD/JPY 1w move % = 0.16 · USD/JPY 1m move % = 1.23). Anyone can reproduce it from the public metrics file.
+Value: ¥161.8/$, 1w +0.2%
+Rated on: USD/JPY 1w move 0.23% below the 3% Watch line; USD/JPY 1m move 1.3% below the 6% Watch line
+Basis: measured — Set by a fixed rule applied to open data (USD/JPY 1w move % = 0.23 · USD/JPY 1m move % = 1.30). Anyone can reproduce it from the public metrics file.
 
 Bank of Japan raised its rate to 1.5% on 18 Dec; yen near ¥161 per dollar, little changed on the week
 

@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-18T17:52Z · next run ~23:40 UK · stale after 2026-12-19T07:52Z (36h for daily-tier signals)
+as_of 2026-12-18T23:44Z · next run ~05:40 UK · stale after 2026-12-19T13:44Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 11 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $45,660, -47% from high | Bitcoin near $44,800 on 18 Dec, 48% below its 52-week high and past the 45% Alert line |
+| crypto | ALERT | worsening | measured | BTC $45,829, -47% from high | Bitcoin near $44,800 on 18 Dec, 48% below its 52-week high and past the 45% Alert line |
 | eu-gas | ALERT | improving | measured | €70/MWh | European gas near €69/MWh on 17 Dec, just under the €70 Alert line, as LNG arrivals weigh on prices |
 | chokepoints | ALERT | worsening | judged | 8 tankers hit in 24h; Hormuz, Aden | At least eight tankers hit in 24 hours to 17 Dec from Basra to Fujairah; a tanker burned in the Gulf of Aden |
 | freight | ALERT | worsening | judged | WCI $4,358/FEU (10 Dec), above $4,000 | Drewry container index above the $4,000 Alert line in December, with Asia-Europe rates still climbing |
@@ -21,20 +21,20 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, above the 1.5C line |
 | ebola | ALERT | worsening | published | 13,377 confirmed, 6,682 deaths | Ebola: 12,550 confirmed cases in DR Congo by 2 Dec (WHO); 13,377 cases and 6,682 deaths by 14 Dec (US CDC) |
 | cholera-dengue | ALERT | improving | judged | DR Congo: 60,000+ cases, 1,800 deaths in 2026 | DR Congo's worst cholera epidemic in decades: over 60,000 cases and 1,800 deaths in 2026, mostly in the east |
-| exploited-vulns | ALERT | stable | judged | NemesIIS mass-exploited; 27 KEV adds (7d) | Microsoft IIS flaw NemesIIS has hit over 3,000 organisations, with ransomware and a worm; 27 KEV adds in 7 days |
+| exploited-vulns | ALERT | stable | judged | NemesIIS mass-exploited; 37 KEV adds (7d) | Microsoft IIS flaw NemesIIS has compromised thousands of servers, with a worm spreading it; 37 KEV adds in 7 days |
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
 | nhs-pressure | ALERT | improving | published | Flu admissions 13.9/100k, down 11.5% | Flu admissions in England fell to 13.9 per 100,000 in the week to 13 Dec, but activity remains high |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
-| equity-stress | WATCH | improving | measured | VIX 17.9, S&P -6.6% | S&P 500 jumped 3.2% to 7,197 on 17 Dec on a chip rally; it is 8.0% below its high and VIX eased to 20.4 |
-| dollar | WATCH | stable | measured | DXY 106.3, 3m +5.7% | Dollar index at 105.9 on 18 Dec, near its 52-week high and 5.3% higher over three months |
-| gold | WATCH | stable | measured | $3,665, 3m -16.3% | Gold near $3,692 on 18 Dec, flat on the week and 16% lower over three months |
+| equity-stress | WATCH | improving | measured | VIX 17.4, S&P -6.6% | S&P 500 jumped 3.2% to 7,197 on 17 Dec on a chip rally; it is 8.0% below its high and VIX eased to 20.4 |
+| dollar | WATCH | stable | measured | DXY 106.4, 3m +5.8% | Dollar index at 105.9 on 18 Dec, near its 52-week high and 5.3% higher over three months |
+| gold | WATCH | stable | measured | $3,675, 3m -16.0% | Gold near $3,692 on 18 Dec, flat on the week and 16% lower over three months |
 | private-credit | WATCH | stable | judged | HLEND requests 9.4%, capped at 5% | Large private credit funds keep limiting withdrawals to 5% a quarter; requests eased but still exceed the caps |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Sahm indicator -0.03 |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | stable | judged | Retail sales +0.5%, output +4.6% (Nov) | China's consumer spending is weak and investment is falling; officials see 2026 growth near 4.6%, inside target |
 | central-banks | WATCH | stable | judged | BoJ 1.5% (7-2); yen ~161/$; ECB 2.75% | Bank of Japan raised its rate to 1.5% on 18 Dec, a 31-year high, after ECB and Fed rises; yen still near 161 per dollar |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~135bp; Italy-Bund ~102bp | France's 10-year yield is about 135bp above Germany's, inside the Watch band; Italy's gap is about 102bp |
-| oil | WATCH | worsening | measured | $88.0, 1m -4% | Brent near $87.3 on 18 Dec, 3% higher on the week after a record day of tanker attacks in the Gulf |
+| oil | WATCH | worsening | measured | $88.2, 1m -4% | Brent near $87.3 on 18 Dec, 3% higher on the week after a record day of tanker attacks in the Gulf |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down 1.3% on the month but 5.4% up on a year |
 | critical-minerals | WATCH | improving | judged | Truce extension expected; licensing stays | US says it will extend the China trade truce that pauses Beijing's expanded rare-earth controls; licensing remains |
 | fertiliser | WATCH | improving | judged | Urea $393.50/t (17 Dec), -6.9% m/m | Urea at $393.50 a tonne on 17 Dec, down 6.9% on the month; limited Chinese phosphate exports keep Watch |
@@ -53,7 +53,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nuclear-risk | WATCH | stable | judged | Explicit threats; Sarmat claim unverified | Putin says the Sarmat nuclear missile is on combat duty, unverified; North Korea sets nuclear goals. No test |
 | other-conflicts | WATCH | worsening | judged | Haiti: 30,000+ displaced, 297 killed | Displacement around Haiti's capital has passed 30,000 since 30 Nov after an anti-gang offensive the UN says killed 297 |
 | heat | WATCH | stable | judged | Extreme heatwave warning: south coast of WA | Western Australia's South Coastal district is under an extreme heatwave warning to 20 Dec; Perth reached 37.8C |
-| earthquakes | WATCH | worsening | measured | M7.1 east of Hokkaido, 18 Dec; PAGER yellow | An M7.1 quake struck east of Hokkaido on 18 Dec; a brief US tsunami warning was lifted and no damage was reported |
+| earthquakes | WATCH | worsening | measured | Max M7.1, 1× M6+ (7d) | An M7.1 quake struck east of Hokkaido on 18 Dec; a brief US tsunami warning was lifted and no damage was reported |
 | volcanic | WATCH | stable | published | Great Sitkin and Lokon at orange | Alaska's Great Sitkin and Indonesia's Lokon are at aviation code orange; no major airspace closure found |
 | drought | WATCH | worsening | judged | El Nino drought: East Africa, southern Africa | El Nino drought has cut harvests across East Africa and delayed planting in southern Africa; no famine is confirmed |
 | who-emergencies | WATCH | stable | published | Ebola PHEIC in force | The Bundibugyo Ebola epidemic remains a WHO emergency; no new emergency found as of 18 Dec |
@@ -71,11 +71,11 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-rates | WATCH | stable | published | CPI 3.6% (Nov); Bank Rate held at 4% | CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec after raising it in November |
 | uk-disruption | WATCH | worsening | judged | PCS civil service strike, 17 Dec | About 100,000 civil servants in the PCS union were set to strike on 17 Dec; London Tube strikes were called off |
 | ftse | NORMAL | stable | measured | 10,685, -2.7% from high | FTSE 100 closed at 10,596 on 17 Dec, 3.5% below its 52-week high and inside the 5% Watch line |
-| bond-volatility | NORMAL | stable | measured | MOVE 88, 10y 4.99% | Treasury volatility index MOVE at 88 on 17 Dec, below the 100 line; 10-year yield 4.97% |
+| bond-volatility | NORMAL | stable | measured | MOVE 87, 10y 4.98% | Treasury volatility index MOVE at 88 on 17 Dec, below the 100 line; 10-year yield 4.97% |
 | credit-spreads | NORMAL | worsening | measured | HY OAS 3.71% | US high-yield spreads at 3.89% on 16 Dec, near a one-year high and just under the 4% Watch line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.22, CISS 0.02 | Stress gauges below Watch lines: St Louis Fed index -0.22 in week to 11 Dec, ECB indicator 0.010 |
 | funding-stress | NORMAL | stable | measured | SOFR–IORB +2bp, repo $0.0bn | SOFR 3bp above the Fed's IORB on 16 Dec, inside the 10bp line; Fed repo use near zero |
-| yen-carry | NORMAL | stable | measured | ¥161.7/$, 1w +0.2% | Bank of Japan raised its rate to 1.5% on 18 Dec; yen near ¥161 per dollar, little changed on the week |
+| yen-carry | NORMAL | stable | measured | ¥161.8/$, 1w +0.2% | Bank of Japan raised its rate to 1.5% on 18 Dec; yen near ¥161 per dollar, little changed on the week |
 | euro-growth | NORMAL | improving | judged | Composite PMI 51.3 (Dec flash); Q3 GDP +0.4% | Euro-area growth is slowing but positive: Q3 GDP +0.4% and December flash PMI 51.3; ECB sees 1.1% growth in 2026 |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI was 52.4 in November, above the 51 Watch line; December flash readings were weaker |
 | jobless-claims | NORMAL | improving | measured | 181k; 4wk avg 187,000, at 52w low | US initial jobless claims were 181,000 in the week to 12 Dec; the four-week average is at a 52-week low |
