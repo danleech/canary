@@ -1,17 +1,17 @@
 # Russia–NATO — WATCH (stable)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-17T23:43Z · text written 2026-12-17T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-18T13:43Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-18T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-18T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Romania downs balloon; no Article 4
-Rated on: Repeated airspace violations against members = Watch; no Article 4 consultations or clash
+Value: Romania foils sabotage; no Article 4
+Rated on: Sabotage attempts attributed to Russia = Watch; no Article 4 or clash
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Romania shot down a weather balloon on 15 Dec; 39 drone incursions recorded there in 2026
+Romania says it foiled Russian-coordinated sabotage plots, including at a NATO air base; no Article 4 request
 
-Why it's at this level: A Romanian F-16 shot down an object near the Bulgarian border on 15 Dec and a second vanished from radar on 16 Dec; the defence minister said both were weather balloons. They are not attributed to Russia. Romania's defence ministry had counted 39 unauthorised drone incursions this year by 2 Dec, against nine in 2025 (AeroTime). European officials see more Russian hybrid attacks but no preparation for a conventional attack on NATO (Bloomberg, 16 Dec). No Article 4 request was found, so Watch holds.
+Why it's at this level: Romania's defence ministry said on 17 Dec that it had prevented several Russian-coordinated sabotage attempts since late November, targeting the Mihail Kogalniceanu NATO air base, drone and explosives makers and energy sites; Russia denies hybrid warfare (Reuters, via WKZO). European spy agencies see Russia seeking disruption without a wider war (Insurance Journal, via Bloomberg, 16 Dec). Attributed sabotage meets Watch; no Article 4 request or clash was found.
 
-What this means for you: Anyone travelling near NATO's eastern border can check FCDO travel advice for airspace or border changes.
+What this means for you: Follow national government and police guidance; these incidents mainly affect military and infrastructure sites.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- AeroTime — Romanian F-16 shoots down weather balloon (2026-12-16) https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon
-- Bloomberg via Insurance Journal — Spies see Russia wanting chaos without wider war (2026-12-16) https://www.insurancejournal.com/news/international/2026/12/16/896070.htm
+- WKZO (Reuters) — Romania prevented multiple Russian-linked sabotage attacks (2026-12-17) https://wkzo.com/2026/12/17/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says/
+- Insurance Journal — Spies across Europe see Russia wanting chaos without wider war (2026-12-16) https://www.insurancejournal.com/news/international/2026/12/16/896070.htm

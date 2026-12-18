@@ -1,16 +1,16 @@
-# US equity stress — WATCH (stable)
-id equity-stress · Markets · horizon acute · checked 2026-12-17T23:43Z · text written 2026-12-17T05:51Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-18T13:43Z
+# US equity stress — WATCH (improving)
+id equity-stress · Markets · horizon acute · checked 2026-12-18T05:46Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-18T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/equity-stress
 
 Value: VIX 20.4, S&P -8.0%
-Rated on: VIX 20.4 ≥ 20 Watch line; S&P drawdown 7.96% ≥ 5% Watch line
+Rated on: S&P drawdown 8.0% within 5–15% Watch band; VIX 20.4 in 20–30
 Basis: measured — Set by a fixed rule applied to open data (VIX = 20.38 · S&P drawdown % = 7.96). Anyone can reproduce it from the public metrics file.
 
-S&P 500 rebounded 1.2% to 6,974 on 16 Dec but is 10.8% below its high; VIX 23.8
+S&P 500 jumped 3.2% to 7,197 on 17 Dec on a chip rally; it is 8.0% below its high and VIX eased to 20.4
 
-Why it's at this level: The S&P 500 closed at 6,974 on 16 Dec, up 1.2% as chip shares rallied, recovering most of the 1.3% fall on 15 Dec. It is 1.0% lower on the week, 5.0% on the month and 10.8% below its 52-week high (Yahoo Finance). The VIX eased to 23.8 from 25.4. Both measures stay in the Watch band; the Alert lines are a 15% drawdown or a VIX above 30. No circuit breaker was reported.
+Why it's at this level: The S&P 500 rose 3.19% to 7,196.6 on 17 Dec, its second-largest daily gain of 2026, as chipmakers rallied after Commerce Secretary Lutnick's Senate testimony on Nvidia (TipRanks). It is 8.0% below its 52-week high of 7,819, and the VIX fell to 20.4 (Yahoo Finance). Both measures stay in the Watch band, easing; the Alert lines are a 15% drawdown or a VIX above 30. No circuit breaker was reported.
 
-What this means for you: Pensions and funds that hold US shares tend to show larger swings in value in periods like this.
+What this means for you: Share-based pensions and savings are exposed to larger day-to-day swings while markets sit in this range.
 
 Why it matters: The S&P 500 is the world's risk barometer; sharp falls and spiking volatility transmit to pensions, credit and confidence globally.
 What moves it: Earnings, interest-rate expectations, liquidity, geopolitical shocks, positioning and leverage.
@@ -18,6 +18,6 @@ What moves it: Earnings, interest-rate expectations, liquidity, geopolitical sho
 Rubric — Alert: VIX > 30, or drawdown > 15%, or a market-wide circuit breaker trips. | Watch: VIX 20–30, or drawdown 5–15%. | Normal: VIX < 20 and S&P 500 drawdown from 52-week high < 5%.
 
 Sources:
-- Yahoo Finance — S&P 500 (2026-12-16) https://finance.yahoo.com/quote/%5EGSPC
-- Yahoo Finance — VIX (2026-12-16) https://finance.yahoo.com/quote/%5EVIX
-- The Company Chronicle — Stocks close higher as chips jump 6% (2026-12-16) https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026
+- Yahoo Finance — S&P 500 (^GSPC) (2026-12-18) https://finance.yahoo.com/quote/%5EGSPC
+- Yahoo Finance — VIX (2026-12-18) https://finance.yahoo.com/quote/%5EVIX
+- TipRanks — U.S. stocks surge into the close (2026-12-17) https://www.tipranks.com/news/u-s-stocks-surge-into-the-close-as-nasdaq-rises-nearly-1000-points
