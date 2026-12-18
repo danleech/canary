@@ -1,16 +1,16 @@
-# UK strikes & disruption — NORMAL (improving)
-id uk-disruption · UK Watch · horizon acute · checked 2026-12-17T17:55Z · at this level since 2026-11-13T17:58Z · stale after 2026-12-19T05:55Z
+# UK strikes & disruption — WATCH (worsening)
+id uk-disruption · UK Watch · horizon acute · checked 2026-12-18T17:52Z · at this level since 2026-12-18T17:52Z · stale after 2026-12-20T05:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-disruption
 
-Value: Tube strikes of 17 and 19 Dec suspended
-Rated on: No national-scale strike or infrastructure failure this week = Normal
+Value: PCS civil service strike, 17 Dec
+Rated on: National strike in one sector (PCS civil service, 17 Dec) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-London Tube strikes planned for 17 and 19 Dec are off after talks; no national strike found
+About 100,000 civil servants in the PCS union were set to strike on 17 Dec; London Tube strikes were called off
 
-Why it's at this level: The RMT union suspended the London Underground strikes due on 17 and 19 Dec, and those planned into January, after talks at the conciliation service ACAS (Inside Croydon, 16 Dec). It keeps its mandate and still has strike dates in February. No national strike in a single sector or nationwide infrastructure failure was found as of 17 Dec, so Normal holds, with risk easing.
+Why it's at this level: The PCS union called a one-day strike on 17 Dec by about 100,000 civil servants in a pay and conditions dispute, affecting Jobcentres and benefit processing (Benefits and Work, 14 Dec). It follows a national ballot that closed on 1 Dec (IBTimes UK). No report of the strike being called off was found. A national strike in one sector meets Watch. London Underground strikes planned for 17 and 19 Dec were suspended after talks.
 
-What this means for you: Tube services are not affected by strikes before Christmas. TfL and National Rail list planned works and changes.
+What this means for you: Some public services, including Jobcentres and benefit processing, may be slower around strike days. Check GOV.UK and the relevant department for service updates.
 
 Why it matters: Strikes and infrastructure failures in rail, health, ports and power disrupt daily life and the economy.
 What moves it: Pay disputes, infrastructure failures, cyber incidents, weather.
@@ -18,5 +18,5 @@ What moves it: Pay disputes, infrastructure failures, cyber incidents, weather.
 Rubric — Alert: Multiple simultaneous national strikes, or nationwide infrastructure failure. | Watch: National strike in one sector or major infrastructure disruption. | Normal: No national-scale strikes or disruption this week.
 
 Sources:
-- Inside Croydon — RMT suspends its pre-Christmas Tube strikes (2026-12-16) https://insidecroydon.com/2026/12/16/rmt-suspends-its-proposed-pre-christmas-tube-strike-action/
-- RMT — Tube strikes suspended () https://www.rmt.org.uk/news/tube-strikes-suspended/
+- Benefits and Work — DWP staff to strike on Thursday (2026-12-14) https://benefitsandwork.co.uk/news/dwp-staff-to-strike-on-thursday
+- IBTimes UK — PCS union ballot in civil service dispute (2026-10-13) https://www.ibtimes.co.uk/pcs-union-ballot-four-day-week-civil-service-dispute-1825364

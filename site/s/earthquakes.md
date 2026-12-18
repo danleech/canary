@@ -1,16 +1,16 @@
-# Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-18T11:42Z · text written 2026-12-18T05:46Z · at this level since 2026-12-07T05:47Z · stale after 2026-12-19T01:42Z
+# Earthquakes & tsunami — WATCH (worsening)
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-18T17:52Z · at this level since 2026-12-18T17:52Z · stale after 2026-12-19T07:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
-Value: Max M5.9, 0× M6+ (7d)
-Rated on: max magnitude 5.9 below the 7 Watch line
-Basis: measured — Set by a fixed rule applied to open data (max magnitude = 5.90). Anyone can reproduce it from the public metrics file.
+Value: M7.1 east of Hokkaido, 18 Dec; PAGER yellow
+Rated on: M7.1 east of Hokkaido on 18 Dec = M7+ in past 7 days (Watch line); PAGER yellow, tsunami threat passed, below Alert
+Basis: measured — Set by a fixed rule applied to open data (max magnitude = 7.10 · 1× M7+ this week). Anyone can reproduce it from the public metrics file.
 
-No M6+ quake in seven days to 18 Dec; the M5.4 Gansu quake of 13 Dec carries a yellow PAGER alert
+An M7.1 quake struck east of Hokkaido on 18 Dec; a brief US tsunami warning was lifted and no damage was reported
 
-Why it's at this level: No earthquake of M6 or above was recorded in the seven days to 18 Dec; the largest were three of M5.7, in the Aleutian Islands, the Bonin Islands and Kamchatka, all green alerts (USGS). The M5.4 quake in Gansu, China, on 13 Dec carries a yellow PAGER alert, below the orange Watch line. No M7+ quake or damaging tsunami was found, so Normal holds.
+Why it's at this level: USGS recorded an M7.1 earthquake east of Hokkaido, Japan, at 12:54 UTC on 18 Dec, about 80 km deep, with a yellow PAGER alert. The US Tsunami Warning System issued a warning and then said the threat had passed; the Japan Meteorological Agency put it at M7.2 and issued no tsunami warning (Reuters via Cyprus Mail, 18 Dec). No damage or injuries were reported as of 18 Dec, and Japan's nuclear regulator found no abnormality at a plant in Aomori. An M7+ quake in the past seven days meets the Watch line; PAGER is below red and no damaging tsunami occurred, so it is not Alert.
 
-What this means for you: No action needed; follow local civil protection guidance in seismic zones.
+What this means for you: No damage was reported from the 18 Dec quake. Anyone in or travelling to northern Japan should follow Japan Meteorological Agency notices and FCDO travel advice, as aftershocks are common in the days after a large quake.
 
 Why it matters: Large earthquakes can kill thousands in seconds and disrupt global supply chains (chips, cars).
 What moves it: Tectonics — unpredictable; impact depends on depth, location and building standards.
@@ -18,5 +18,6 @@ What moves it: Tectonics — unpredictable; impact depends on depth, location an
 Rubric — Alert: PAGER red, or a tsunami causing damage. | Watch: M7+ in the past 7 days, or PAGER orange, or a tsunami warning issued. | Normal: No USGS PAGER orange/red alert and no M7+ in the past 7 days.
 
 Sources:
-- USGS — Earthquake map (2026-12-18) https://earthquake.usgs.gov/earthquakes/map/
-- USGS — M5.4 74 km ENE of Dingxi, China (2026-12-13) https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t
+- USGS — M 7.1, East of Hokkaido, Japan (2026-12-18) https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727
+- Cyprus Mail (Reuters) — Tsunami threat lifted after magnitude 7.1 quake strikes near Hokkaido, Japan (2026-12-18) https://cyprus-mail.com/2026/12/18/tsunami-threat-lifted-after-magnitude-7-1-quake-strikes-near-hokkaido-japan
+- The Weather Channel — Large earthquake rocks Japan coast (2026-12-18) https://weather.com/2026/12/18/news/large-earthquake-hits-japan-coast
