@@ -1,16 +1,16 @@
 # Atlantic hurricanes — NORMAL (stable)
-id atlantic-cyclones · Weather & Hazards · horizon acute · checked 2026-12-18T23:44Z · text written 2026-12-18T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-19T13:44Z
+id atlantic-cyclones · Weather & Hazards · horizon acute · checked 2026-12-19T05:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-19T19:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/atlantic-cyclones
 
 Value: Season over; no Atlantic storms
-Rated on: No hurricane active = Normal
+Rated on: No hurricane active or threatening land within 5 days
 Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-Atlantic hurricane season ended 30 Nov; GDACS listed no tropical cyclone anywhere at 05:40 UTC on 18 Dec
+Atlantic hurricane season ended 30 Nov; GDACS listed no tropical cyclone anywhere at 05:42 UTC on 19 Dec
 
-Why it's at this level: The Atlantic hurricane season ended on 30 Nov. At 05:40 UTC on 18 Dec GDACS listed no active tropical cyclone anywhere in the world (GDACS). No storm threatening land within five days was found, so Normal holds.
+Why it's at this level: The Atlantic hurricane season ended on 30 Nov. At 05:42 UTC on 19 Dec GDACS listed no active tropical cyclone anywhere in the world (GDACS). No storm threatening land within five days was found, so Normal holds.
 
-What this means for you: No action needed; follow the Met Office and NOAA for any out-of-season storms.
+What this means for you: No Atlantic storm threat. The US National Hurricane Center and the Met Office are the official sources if one forms.
 
 Why it matters: Atlantic hurricanes hit the US Gulf coast, Caribbean and Central America — and refinery and insurance markets with them.
 What moves it: Sea-surface temperatures, ENSO, wind shear, season timing (Jun–Nov peak Aug–Oct).
@@ -18,4 +18,4 @@ What moves it: Sea-surface temperatures, ENSO, wind shear, season timing (Jun–
 Rubric — Alert: Category 3+ landfall expected within 72 hours or occurring. | Watch: Tropical storm or hurricane threatening land within 5 days. | Normal: No hurricane active, or none threatening land within 5 days.
 
 Sources:
-- GDACS — Global Disaster Alert and Coordination System (2026-12-18) https://www.gdacs.org/
+- GDACS — Global disaster alerts (2026-12-19) https://www.gdacs.org/

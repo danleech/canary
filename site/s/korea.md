@@ -1,16 +1,16 @@
 # Korean peninsula — WATCH (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-18T23:44Z · text written 2026-12-18T05:46Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-19T13:44Z
+id korea · Geopolitics · horizon acute · checked 2026-12-19T05:50Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-19T19:50Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
-Value: Ballistic launch 16 Dec; third this month
-Rated on: Ballistic missile launches on 9, 10 and 16 Dec = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Ballistic launch 16 Dec; plenary held
+Rated on: Ballistic missile launches (16 Dec) = Watch
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-North Korea fired close-range ballistic missiles towards the Yellow Sea on 16 Dec, its third launch this month
+North Korea fired ballistic missiles towards the Yellow Sea on 16 Dec; Kim chaired a party plenary on 18 Dec
 
-Why it's at this level: South Korea's Joint Chiefs of Staff said North Korea fired several projectiles, including close-range ballistic missiles, from the Jongju area towards the Yellow Sea on 16 Dec, after launches on 9 and 10 Dec (The Defense Post; Korea Herald). Kim Jong Un is preparing for a ruling party meeting later in December. Launches keep Watch. No nuclear test, ICBM overflight of Japan or military clash was found as of 18 Dec.
+Why it's at this level: South Korea's military said North Korea fired projectiles including close-range ballistic missiles towards the Yellow Sea on 16 Dec (The Defense Post), after launches on 9 and 10 Dec (SCMP). State media said Kim Jong Un presided over a party plenary on 18 Dec to set policy for 2027 (Korea Times). Launches keep Watch. No nuclear test, ICBM overflight of Japan or clash was found as of 19 Dec.
 
-What this means for you: Follow FCDO travel advice for South Korea and Japan; launches have not disrupted travel.
+What this means for you: No change to official travel advice for South Korea or Japan. Check FCDO travel advice before travelling.
 
 Why it matters: North Korea is a nuclear state with ICBMs; tension here involves the US, China, Japan and Russia simultaneously.
 What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exercises, border incidents.
@@ -18,5 +18,6 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- The Defense Post — Seoul says Yellow Sea salvo included ballistic missiles (2026-12-17) https://thedefensepost.com/2026/12/17/north-korea-yellow-sea-salvo/
-- Korea Herald — N. Korea fires close-range ballistic missiles toward Yellow Sea (2026-12-16) https://www.koreaherald.com/article/10971836
+- The Defense Post — North Korea fires projectiles towards Yellow Sea (2026-12-16) https://thedefensepost.com/2026/12/16/north-korea-projectile-yellow-sea/
+- Korea Times — Kim presides over key party meeting to set 2027 policy direction (2026-12-19) https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media
+- SCMP — North Korea fires ballistic missiles for second straight day (2026-12-10) https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul
