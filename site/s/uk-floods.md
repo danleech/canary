@@ -1,9 +1,9 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-19T05:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-19T19:50Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-19T11:45Z · text written 2026-12-19T05:50Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-20T01:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: 1 flood warning (Devon)
-Rated on: EA: 0 severe, 1 warning < 10
+Value: 0 severe, 1 flood warnings
+Rated on: EA: 0 severe, 1 warnings
 Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 1 warnings). Anyone can reproduce it from the public metrics file.
 
 One Environment Agency flood warning in England at 05:42 UTC on 19 Dec, on the River Yarty; no severe warnings

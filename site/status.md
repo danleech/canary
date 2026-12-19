@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-19T05:50Z · next run ~11:40 UK · stale after 2026-12-19T19:50Z (36h for daily-tier signals)
+as_of 2026-12-19T11:45Z · next run ~17:40 UK · stale after 2026-12-20T01:45Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 11 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,11 +7,11 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $46,924, -46% from high | Bitcoin near $46,900 on 19 Dec, 46% below its 52-week high and just past the 45% Alert line |
+| crypto | ALERT | stable | measured | BTC $47,217, -45% from high | Bitcoin near $46,900 on 19 Dec, 46% below its 52-week high and just past the 45% Alert line |
 | eu-gas | ALERT | improving | measured | €72/MWh | European gas at €71.7/MWh on 18 Dec, just above the €70 Alert line but 15% lower on the month |
 | chokepoints | ALERT | worsening | judged | 12 ships attacked in a week; Hormuz, Aden | At least 12 ships attacked near Hormuz in the week to 18 Dec; tanker attacked off Djibouti in the Gulf of Aden |
 | freight | ALERT | worsening | judged | WCI $4,358/FEU (10 Dec), above $4,000 | Drewry container index above the $4,000 Alert line in December, with Asia-Europe rates still climbing |
-| russia-ukraine | ALERT | stable | judged | 192 drones overnight to 18 Dec | Russia launched 192 drones at Ukraine overnight to 18 Dec; Ukraine struck the Crimean Bridge the same day |
+| russia-ukraine | ALERT | stable | judged | 155 drones, 3 missiles overnight to 19 Dec | Russia launched 155 drones and 3 ballistic missiles overnight to 19 Dec; attacks killed 8 over the past day |
 | middle-east | ALERT | worsening | judged | Houthi–Saudi strikes; Taiz fighting | Houthis claim new gains near Taiz on 18 Dec as Saudi strikes and Houthi attacks on Saudi sites continue |
 | sudan | ALERT | stable | judged | Drones hit Gedaref; Blue Nile 100,000 displaced | Army says drones from Ethiopia targeted Gedaref on 16 Dec; fighting has displaced 100,000 in Blue Nile |
 | gulf-iran | ALERT | worsening | judged | 12 ship attacks in a week; IRGC threat | At least 12 ships attacked near Hormuz in the week to 18 Dec; IRGC vows to target any vessel within range |
@@ -19,9 +19,9 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | sea-ice | ALERT (c) | stable | measured | Arctic -1.56M km2, record low for date | Arctic sea ice was at a record low for the date on 17 Dec, 1.56M km2 below average |
 | co2 | ALERT (c) | stable | measured | 430.05 ppm, +2.78/yr (6 Dec) | CO2 430.05 ppm in the week of 6 Dec, up 2.78 ppm on a year; not yet below the exit line |
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, above the 1.5C line |
-| ebola | ALERT | worsening | published | 13,346 confirmed, 6,678 deaths | Ebola: 13,346 confirmed cases and 6,678 deaths in DR Congo by 14 Dec; WHO chief urges truces |
+| ebola | ALERT | worsening | published | 13,392 confirmed, 6,710 deaths (15 Dec) | Ebola: 13,392 confirmed cases and 6,710 deaths in DR Congo by 15 Dec; cases also in Uganda and Kenya |
 | cholera-dengue | ALERT | improving | judged | DR Congo: 60,000+ cases, 1,800 deaths in 2026 | DR Congo's worst cholera epidemic in decades: over 60,000 cases and 1,800 deaths in 2026, mostly in the east |
-| exploited-vulns | ALERT | stable | judged | NemesIIS mass-exploited; 37 KEV adds (7d) | Microsoft IIS flaw NemesIIS is mass-exploited, with a worm hunting servers; 37 KEV adds in 7 days |
+| exploited-vulns | ALERT | stable | judged | NemesIIS mass-exploited; 37 KEV adds (7d) | Microsoft IIS flaw NemesIIS compromised servers at dozens of US government bodies; 37 KEV adds in 7 days |
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
 | nhs-pressure | ALERT | improving | published | Flu admissions 13.9/100k, down 11.5% | Flu admissions in England fell to 13.9 per 100,000 in the week to 13 Dec, but activity remains high |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
@@ -29,7 +29,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | dollar | WATCH | stable | measured | DXY 106.4, 3m +5.8% | Dollar index at 106.4 on 18 Dec, at its 52-week high and 5.8% higher over three months |
 | gold | WATCH | stable | measured | $3,678, 3m -16.0% | Gold at $3,678 on 18 Dec, flat on the month and 16% lower over three months |
 | private-credit | WATCH | stable | judged | HLEND requests 9.4%, capped at 5% | Large private credit funds keep limiting withdrawals to 5% a quarter; requests eased but still exceed the caps |
-| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Q3 GDP grew 4.3% |
+| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Sahm indicator -0.03 |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | stable | judged | Retail sales +0.5%, output +4.6% (Nov) | China's consumer spending is weak and investment is falling; officials see 2026 growth near 4.6%, inside target |
 | central-banks | WATCH | stable | judged | BoJ 1.5% (7-2); yen ~161/$; ECB 2.75% | Bank of Japan raised its rate to 1.5% on 18 Dec, a 31-year high, after ECB and Fed rises; yen still near 161 per dollar |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | gilts | NORMAL | stable | judged | 10y about 5.0%, 30y 5.54% | UK 10-year gilt yield about 5.0% on 18 Dec, 30bp lower on the month; BoE held at 4% on a 5-4 vote |
 | uk-weather | NORMAL | stable | measured | No warnings | No Met Office weather warnings in force at 05:42 UTC on 19 Dec |
 | uk-supply-margins | NORMAL | stable | published | No margin notice found in force | No electricity or gas margin notice found in force; NESO's 12 Dec status report showed a 13.3GW de-rated margin |
-| uk-floods | NORMAL | stable | measured | 1 flood warning (Devon) | One Environment Agency flood warning in England at 05:42 UTC on 19 Dec, on the River Yarty; no severe warnings |
+| uk-floods | NORMAL | stable | measured | 0 severe, 1 flood warnings | One Environment Agency flood warning in England at 05:42 UTC on 19 Dec, on the River Yarty; no severe warnings |

@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-19T05:50Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-19T19:50Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-19T11:45Z · text written 2026-12-19T05:50Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-20T01:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: Orlen ransomware; fuel sales hit 17 Dec

@@ -1,5 +1,5 @@
 # Shipping chokepoints — ALERT (worsening)
-id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-19T05:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-19T19:50Z
+id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-19T11:45Z · text written 2026-12-19T05:50Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-20T01:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
 Value: 12 ships attacked in a week; Hormuz, Aden

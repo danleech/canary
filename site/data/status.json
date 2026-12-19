@@ -20,9 +20,9 @@
    ],
    "value": "VIX 17.4, S&P -6.6%",
    "value_num": 17.39,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "S&P drawdown 6.6% in 5-15% Watch band; VIX 17.4 < 20",
+   "rubric_hit": "S&P drawdown 6.62% ≥ 5% Watch line",
    "basis": "measured",
    "basis_detail": "VIX=17.39; S&P drawdown %=6.62",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -42,9 +42,9 @@
    ],
    "value": "10,685, -2.7% from high",
    "value_num": 10684.84,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-23T17:52:18Z",
-   "rubric_hit": "FTSE drawdown 2.7% < 5%; worst day -1.4% > -2.5%",
+   "rubric_hit": "FTSE drawdown 2.67% below the 5% Watch line",
    "basis": "measured",
    "basis_detail": "FTSE drawdown %=2.67",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -69,9 +69,9 @@
    ],
    "value": "MOVE 87, 10y 4.98%",
    "value_num": 87.04,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-02T23:42:22Z",
-   "rubric_hit": "MOVE 87 < 100; 10y 1m move 7bp < 40bp",
+   "rubric_hit": "MOVE 87 below the 100 Watch line; US10y 1m move 7.3bp below the 40bp Watch line",
    "basis": "measured",
    "basis_detail": "MOVE=87.04; US10y 1m move bp=7.30",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -91,9 +91,9 @@
    ],
    "value": "HY OAS 3.71%",
    "value_num": 3.71,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "HY OAS 3.71% < 4.0%; 1m widening 24bp < 100bp",
+   "rubric_hit": "HY OAS 3.71% below the 4% Watch line",
    "basis": "measured",
    "basis_detail": "HY OAS %=3.71",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -112,10 +112,10 @@
     }
    ],
    "value": "DXY 106.4, 3m +5.8%",
-   "value_num": 106.44,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "value_num": 106.441,
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m +5.8% in 5-8% Watch band",
+   "rubric_hit": "DXY 3m move 5.81% ≥ 5% Watch line",
    "basis": "measured",
    "basis_detail": "DXY 3m move %=5.81",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -139,10 +139,10 @@
     }
    ],
    "value": "STLFSI -0.22, CISS 0.02",
-   "value_num": -0.22,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "value_num": -0.2243,
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "STLFSI -0.22 < 0; CISS 0.015 < 0.25; no bank failures",
+   "rubric_hit": "STLFSI -0.22 below the 0 Watch line; ECB CISS 0.02 below the 0.25 Watch line",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.22; ECB CISS=0.02",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -162,9 +162,9 @@
    ],
    "value": "$3,678, 3m -16.0%",
    "value_num": 3677.9,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "Gold 3m -16.0%: fall > 8% = Watch",
+   "rubric_hit": "3m fall -16.0% (Watch)",
    "basis": "measured",
    "basis_detail": "Gold 3m gain %=-15.96; 3m fall -16.0%",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -187,26 +187,26 @@
      "date": "2026-12-18"
     }
    ],
-   "value": "BTC $46,924, -46% from high",
-   "value_num": 46923.86,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "value": "BTC $47,217, -45% from high",
+   "value_num": 47216.68,
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 45.8% > 45% Alert line",
+   "rubric_hit": "BTC drawdown 45.5% > 45% Alert line",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=45.82",
+   "basis_detail": "BTC drawdown %=45.51",
    "assessed_at": "2026-12-19T05:50:08Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
-   "summary": "November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Q3 GDP grew 4.3%",
-   "state": "The November jobs report on 4 Dec showed payrolls down 6,000; it remains the latest release, with December due on 8 Jan. One negative payrolls release meets the Watch line. Against that, the Sahm indicator is -0.03, far below 0.30 (FRED), and the BEA's second estimate on 25 Nov put Q3 growth at a 4.3% annual rate. The third estimate is due on 23 Dec. Watch holds as of 19 Dec.",
-   "for_you": "Hiring has stalled, so job seekers may find openings slower to come by. Output is still growing, and layoffs remain low.",
+   "summary": "November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Sahm indicator -0.03",
+   "state": "The BLS November jobs report on 4 Dec showed payrolls down 6,000, with unemployment at 4.0%; it remains the latest release, with December's due on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03, far below 0.30, and the 10y-2y spread was +0.17 on 18 Dec (FRED). Q3 GDP's third estimate is due on 23 Dec. Watch holds as of 19 Dec.",
+   "for_you": "A falling payroll count tends to precede slower hiring and wage growth; US-linked jobs, exporters and earnings-sensitive sectors are most exposed if weakness continues.",
    "sources": [
     {
-     "title": "BEA — GDP, third quarter 2026 (second estimate)",
-     "url": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf",
-     "date": "2026-11-25"
+     "title": "Fox Business — US economy unexpectedly shed 6,000 jobs in November",
+     "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+     "date": "2026-12-04"
     },
     {
      "title": "FRED — Sahm rule real-time indicator",
@@ -215,13 +215,13 @@
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
-   "value_num": -0.03,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "value_num": -6000,
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "rubric_hit": "Payrolls negative in a release (Nov -6,000) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-19T05:50:08Z"
+   "assessed_at": "2026-12-19T11:45:13Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -395,9 +395,9 @@
    ],
    "value": "$87.8, 1m -5%",
    "value_num": 87.8,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $87.8-90 in $85-110 Watch band",
+   "rubric_hit": "Brent $87.8 ≥ $85 Watch line",
    "basis": "measured",
    "basis_detail": "Brent $=87.80; Brent 1m %=-4.54",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -416,10 +416,10 @@
     }
    ],
    "value": "€72/MWh",
-   "value_num": 71.69,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "value_num": 71.694,
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €71.7 > €70 Alert line",
+   "rubric_hit": "TTF €71.7/MWh > €70/MWh Alert line",
    "basis": "measured",
    "basis_detail": "TTF €/MWh=71.69",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -447,7 +447,7 @@
      "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "12 ships attacked in a week; Hormuz, Aden",
    "rubric_hit": "Hormuz materially impeded and Bab el-Mandeb/Aden disrupted = Alert",
@@ -560,7 +560,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "Truce extension in talks; ends 10 Jan",
    "rubric_hit": "Major tariff and export controls in dispute = Watch; no blockade or clash",
@@ -587,7 +587,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Romania foils sabotage; no Article 4",
    "rubric_hit": "Sabotage attributed to Russia = Watch; no Article 4 or clash",
@@ -614,7 +614,7 @@
      "date": "2026-12-12"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Strike threat; no IAEA inspections",
    "rubric_hit": "Inspector access curtailed = Watch; no new strike or NPT exit",
@@ -646,7 +646,7 @@
      "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Ballistic launch 16 Dec; plenary held",
    "rubric_hit": "Ballistic missile launches (16 Dec) = Watch",
@@ -673,7 +673,7 @@
      "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US–China truce ends 10 Jan; talks on",
    "rubric_hit": "Major tariffs threatened between large economies = Watch",
@@ -739,34 +739,29 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "flat",
-   "summary": "Russia launched 192 drones at Ukraine overnight to 18 Dec; Ukraine struck the Crimean Bridge the same day",
-   "state": "Russia launched 192 drones overnight into 18 Dec, of which 153 were downed (Ukrinform); attacks over 17-18 Dec killed 5 and injured at least 46, and outages hit seven regions (Kyiv Independent). On 18 Dec Russian-installed officials said Ukraine struck the Crimean Bridge, halting traffic; the Kremlin said three 48-hour holiday ceasefires announced by President Trump for 24 Dec to 8 Jan would cover the Black Sea (Moscow Times). Repeated deadly strikes keep the Alert.",
-   "for_you": "FCDO advises against all travel to Ukraine. Proposed holiday ceasefires have not yet taken effect.",
+   "summary": "Russia launched 155 drones and 3 ballistic missiles overnight to 19 Dec; attacks killed 8 over the past day",
+   "state": "Ukraine's Air Force said Russia launched 155 attack drones and three ballistic missiles from the evening of 18 Dec, downing 126, with hits at 14 locations (Ukrinform). Russian attacks killed 8 people and injured at least 39 over the past day, according to regional officials, including 4 killed in Donetsk Oblast (Kyiv Independent, 19 Dec). This follows 192 drones the night before. Repeated deadly mass strikes keep the Alert.",
+   "for_you": "For travel to Ukraine or nearby regions, follow FCDO travel advice. Energy and grain markets remain sensitive to strikes on infrastructure and Black Sea ports.",
    "sources": [
     {
-     "title": "Ukrinform — Air defenses down 153 of 192 Russian drones launched overnight",
-     "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html",
-     "date": "2026-12-18"
+     "title": "Ukrinform — Air defences shoot down 126 Russian drones launched since evening",
+     "url": "https://www.ukrinform.net/rubric-ato/4196934-air-defences-shoot-down-126-russian-drones-launched-against-ukraine-since-evening.html",
+     "date": "2026-12-19"
     },
     {
-     "title": "Kyiv Independent — Russian attacks kill 5, injure at least 46 across Ukraine over past day",
-     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "The Moscow Times — Ukraine attacks Crimean Bridge, halting traffic",
-     "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561",
-     "date": "2026-12-18"
+     "title": "Kyiv Independent — Russian attacks kill 8, injure at least 39 across Ukraine over past day",
+     "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians",
+     "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "192 drones overnight to 18 Dec",
-   "value_num": 192,
-   "rubric_hit": "Mass drone and missile strikes on cities and energy = significant escalation",
+   "value": "155 drones, 3 missiles overnight to 19 Dec",
+   "value_num": 155,
+   "rubric_hit": "Mass strikes: 155 drones + 3 ballistic missiles overnight to 19 Dec, 8 killed = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-19T05:50:08Z"
+   "assessed_at": "2026-12-19T11:45:13Z"
   },
   "middle-east": {
    "status": "red",
@@ -791,7 +786,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Houthi–Saudi strikes; Taiz fighting",
    "rubric_hit": "Major cross-border strikes (Houthis–Saudi coalition) on several fronts = Alert",
@@ -930,7 +925,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Gwadar attack blamed on India-backed group",
    "rubric_hit": "Major terrorist attack with blame assigned = Watch; no cross-border strike",
@@ -956,7 +951,7 @@
      "date": "2026-12-13"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Explicit threats; Sarmat claim unverified",
    "rubric_hit": "Explicit threats and arms-control lapse without replacement = Watch",
@@ -977,7 +972,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days",
@@ -999,7 +994,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "No active cyclones (GDACS)",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1048,7 +1043,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1070,7 +1065,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1094,9 +1089,9 @@
    ],
    "value": "Max M7.1, 1× M6+ (7d)",
    "value_num": 7.1,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-18T17:52:49Z",
-   "rubric_hit": "M7.1 in past 7 days = Watch; PAGER yellow < red",
+   "rubric_hit": "max magnitude 7.1 ≥ 7 Watch line; 1× M7+ this week (Watch)",
    "basis": "measured",
    "basis_detail": "max magnitude=7.10; 1× M7+ this week",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -1170,9 +1165,9 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "NOAA G0 S0 R0 (24h max) within G0–G2/S0–S1/R0–R2",
+   "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
    "basis_detail": "NOAA G0 S0 R0 (24h max)",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -1315,7 +1310,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1327,34 +1322,29 @@
   "ebola": {
    "status": "red",
    "trend": "up",
-   "summary": "Ebola: 13,346 confirmed cases and 6,678 deaths in DR Congo by 14 Dec; WHO chief urges truces",
-   "state": "WHO reported 12,550 confirmed Bundibugyo Ebola cases and 6,209 deaths in DR Congo as of 2 Dec, across eight provinces, with imported cases in Kenya and Nigeria (WHO, 4 Dec). Congolese authorities reported 13,346 confirmed cases and 6,678 deaths by 14 Dec, and the UN says fighting is hampering the response (3News; UN News). Cases far exceed the 1,000 Alert line and are still rising.",
-   "for_you": "Follow WHO and UKHSA guidance. Check FCDO travel advice before travelling to DR Congo or neighbouring countries.",
+   "summary": "Ebola: 13,392 confirmed cases and 6,710 deaths in DR Congo by 15 Dec; cases also in Uganda and Kenya",
+   "state": "ECDC reported on 17 Dec that DR Congo had 13,392 confirmed Bundibugyo Ebola cases and 6,710 deaths by 15 Dec, across eight provinces, up from 13,346 cases a day earlier. Uganda has reported 20 cases and Kenya nine, with onward spread from imported cases; Nigeria was declared Ebola-free on 7 Dec (ECDC). Insecurity is hampering the response (Al Jazeera, 11 Dec). Cases far exceed the 1,000 Alert line.",
+   "for_you": "For travel to DR Congo, Uganda or neighbouring countries, follow FCDO travel advice and UKHSA guidance; the risk to the UK public remains very low.",
    "sources": [
     {
-     "title": "WHO — Disease Outbreak News: Ebola disease caused by Bundibugyo virus, DR Congo",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
-     "date": "2026-12-04"
+     "title": "ECDC — Ebola disease multi-country outbreak, update 17 Dec 2026",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "date": "2026-12-17"
     },
     {
-     "title": "UN News — DR Congo: Ebola cases top 13,000 as fighting hampers response",
-     "url": "https://news.un.org/en/story/2026/12/1168991",
+     "title": "Al Jazeera — DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+     "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
      "date": "2026-12-11"
-    },
-    {
-     "title": "3News — WHO chief Tedros returns to DR Congo and asks for a truce to fight Ebola",
-     "url": "https://3news.com/news/world/tedros-returns-dr-congo-ebola-truce",
-     "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "13,346 confirmed, 6,678 deaths",
-   "value_num": 13346,
-   "rubric_hit": "12,550+ confirmed cases (WHO, 2 Dec) > 1,000 Alert line",
+   "value": "13,392 confirmed, 6,710 deaths (15 Dec)",
+   "value_num": 13392,
+   "rubric_hit": "13,392 confirmed cases > 1,000 Alert line (ECDC, 15 Dec)",
    "basis": "published",
    "basis_detail": "WHO, Africa CDC and ECDC case counts",
-   "assessed_at": "2026-12-19T05:50:08Z"
+   "assessed_at": "2026-12-19T11:45:13Z"
   },
   "h5n1": {
    "status": "green",
@@ -1374,7 +1364,7 @@
      "date": "2026-12-03"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US dairy-worker cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1477,7 +1467,7 @@
      "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No unexplained clusters",
    "rubric_hit": "No unexplained clusters under international investigation",
@@ -1509,7 +1499,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "Orlen ransomware; fuel sales hit 17 Dec",
    "rubric_hit": "Attack disrupting a large company (Orlen) = Watch; no national-scale outage",
@@ -1536,7 +1526,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-16T17:57:41Z",
    "value": "Cloudflare slowdown 17-18 Dec",
    "rubric_hit": "No major multi-hour outage in past 48h; Cloudflare slowdown partial",
@@ -1757,7 +1747,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y about 5.0%, 30y 5.54%",
    "value_num": 5.01,
@@ -1807,10 +1797,10 @@
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
-   "rubric_hit": "No Met Office warnings in force",
+   "rubric_hit": "worst warning: none",
    "basis": "measured",
    "basis_detail": "worst warning: none",
    "assessed_at": "2026-12-19T05:50:08Z"
@@ -1899,7 +1889,7 @@
    "summary": "SOFR 2bp above the Fed's IORB on 17 Dec, inside the 10bp line; Fed repo use near zero",
    "state": "SOFR was 4.17% on 17 Dec, 2bp above the Fed's 4.15% interest on reserves; the widest gap in the past five days was 5bp, under the 10bp Watch line (FRED). Fed overnight repo operations were near zero on 18 Dec, far below $15bn (FRED). No emergency Fed liquidity facility was found as of 19 Dec.",
    "for_you": "Short-term dollar funding markets are operating normally, with no sign of the cash squeeze that can spill into wider markets.",
-   "rubric_hit": "SOFR–IORB 5d max 5bp < 10bp; repo $0bn < $15bn",
+   "rubric_hit": "SOFR–IORB 5d max 5bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line",
    "sources": [
     {
      "title": "FRED — Secured Overnight Financing Rate (SOFR)",
@@ -1912,7 +1902,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=5.00; Fed repo ops 5d max $bn=0.00",
@@ -1949,11 +1939,11 @@
    "status": "green",
    "trend": "flat",
    "value": "¥161.8/$, 1w +0.2%",
-   "value_num": 161.78,
+   "value_num": 161.779,
    "summary": "Yen near ¥161.8 per dollar on 18 Dec after the Bank of Japan's rise to 1.5%; little changed on the week",
    "state": "The dollar closed near ¥161.8 on 18 Dec, after the Bank of Japan raised its policy rate to 1.5% that day; that is 0.2% higher on the week and 1.3% on the month, inside the 3% and 6% Watch lines (Yahoo Finance). No Japanese currency intervention was found as of 19 Dec, so Normal holds.",
    "for_you": "The yen is weak but stable. Travellers to Japan get more yen per pound or dollar; Japanese importers face higher costs.",
-   "rubric_hit": "USD/JPY 1w +0.2% < 3%; 1m +1.3% < 6%",
+   "rubric_hit": "USD/JPY 1w move 0.23% below the 3% Watch line; USD/JPY 1m move 1.3% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY (JPY=X)",
@@ -1961,7 +1951,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.23; USD/JPY 1m move %=1.30",
@@ -2080,7 +2070,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2112,7 +2102,7 @@
      "date": "2026-12-17"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2232,32 +2222,32 @@
    "trend": "flat",
    "value": "NemesIIS mass-exploited; 37 KEV adds (7d)",
    "value_num": 37,
-   "summary": "Microsoft IIS flaw NemesIIS is mass-exploited, with a worm hunting servers; 37 KEV adds in 7 days",
-   "state": "NemesIIS, a critical Microsoft IIS and ASP.NET flaw patched on 8 Dec, drew a CISA alert on 10 Dec urging immediate patching, treated here as equivalent to an emergency directive (CISA). Field Effect reports mass exploitation, and a self-spreading worm scans for unpatched IIS servers, with ransomware seen in at least one case (Infosecurity Magazine). CISA added 37 flaws in the seven days to 18 Dec. Confirmed widespread compromise keeps the Alert.",
-   "for_you": "Organisations running Microsoft IIS should follow CISA and NCSC guidance and Microsoft's advisory for CVE-2026-142748.",
-   "rubric_hit": "Emergency-level CISA alert plus confirmed mass compromise of IIS = Alert",
+   "summary": "Microsoft IIS flaw NemesIIS compromised servers at dozens of US government bodies; 37 KEV adds in 7 days",
+   "state": "CISA added NemesIIS, a critical Microsoft IIS flaw, to its exploited catalogue on 9 Dec with a 12 Dec federal patch deadline, treated here as equivalent to an emergency directive. Dark Reading reported on 14 Dec that attackers planted web shells on more than 90 US government servers across about 78 organisations between 9 and 11 Dec, and BleepingComputer reports the flaw is widely exploited. CISA added 37 flaws in the seven days to 18 Dec. Confirmed widespread compromise keeps the Alert.",
+   "for_you": "Organisations running Microsoft IIS should follow NCSC and CISA guidance on NemesIIS; patched servers may still hold web shells planted before patching.",
+   "rubric_hit": "Emergency-equivalent CISA action on NemesIIS with confirmed compromise at ~78 US government bodies = Alert",
    "sources": [
     {
-     "title": "CISA — Critical vulnerabilities impacting ASP.NET and .NET Framework require immediate patching",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-     "date": "2026-12-10"
+     "title": "Dark Reading — US government agencies hit by AI-driven NemesIIS attacks",
+     "url": "https://darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+     "date": "2026-12-14"
     },
     {
-     "title": "Field Effect — Mass exploitation of NemesIIS (CVE-2026-142748) against IIS servers",
-     "url": "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748",
-     "date": "2026-12-15"
+     "title": "BleepingComputer — Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+     "url": "https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks",
+     "date": "2026-12-12"
     },
     {
-     "title": "Infosecurity Magazine — NemesIIS attacks escalate as worm hunts vulnerable IIS servers",
-     "url": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
-     "date": "2026-12-15"
+     "title": "CISA — Known Exploited Vulnerabilities catalogue",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-12-15T05:59:45Z",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-19T05:50:08Z"
+   "assessed_at": "2026-12-19T11:45:13Z"
   },
   "aid-funding": {
    "status": "amber",
@@ -2321,12 +2311,12 @@
   "uk-floods": {
    "status": "green",
    "trend": "flat",
-   "value": "1 flood warning (Devon)",
+   "value": "0 severe, 1 flood warnings",
    "value_num": 1,
    "summary": "One Environment Agency flood warning in England at 05:42 UTC on 19 Dec, on the River Yarty; no severe warnings",
    "state": "The Environment Agency had one flood warning in force in England at 05:42 UTC on 19 Dec, on the River Yarty from Yarcombe to Axminster, plus 29 lower-level flood alerts and no severe warnings (Environment Agency). This is within the Normal band of fewer than 10 warnings.",
    "for_you": "People near the River Yarty should follow Environment Agency flood advice. Check for flooding before travelling.",
-   "rubric_hit": "EA: 0 severe, 1 warning < 10",
+   "rubric_hit": "EA: 0 severe, 1 warnings",
    "sources": [
     {
      "title": "Environment Agency — Check for flooding",
@@ -2334,15 +2324,15 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-19T05:50:08Z",
+   "checked_at": "2026-12-19T11:45:13Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 1 warnings",
    "assessed_at": "2026-12-19T05:50:08Z"
   }
  },
- "headline": "Iran's attacks on Gulf shipping, at least 12 ships in the week to 18 Dec, and Russia's strikes on Ukraine keep Alerts. Ebola tops 13,300 cases. US stocks rallied and the VIX fell to 17.4.",
- "generated_at": "2026-12-19T05:50:08Z",
+ "headline": "Russia fired 155 drones and three ballistic missiles at Ukraine overnight to 19 Dec, killing 8 over the day; attacks on Gulf shipping keep Hormuz on Alert, and DR Congo's Ebola count reached 13,392 cases.",
+ "generated_at": "2026-12-19T11:45:13Z",
  "world": {
   "score": 44,
   "band": "Strained",
@@ -2393,7 +2383,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "flat",
-   "summary": "Russia launched 192 drones overnight to 18 Dec; Ukraine struck the Crimean Bridge on 18 Dec; Romania foiled Russian-linked sabotage",
+   "summary": "Russia launched 155 drones and 3 ballistic missiles overnight to 19 Dec, after 192 drones the night before; Romania foiled Russian-linked sabotage",
    "signals": [
     "russia-ukraine",
     "russia-nato",
@@ -2419,7 +2409,7 @@
    "name": "Ebola outbreak, DR Congo",
    "status": "red",
    "trend": "up",
-   "summary": "13,346 confirmed cases and 6,678 deaths in DR Congo by 14 Dec; WHO emergency in force; WHO chief back in DR Congo on 18 Dec",
+   "summary": "13,392 confirmed cases and 6,710 deaths in DR Congo by 15 Dec (ECDC); cases in Uganda and Kenya; WHO emergency in force",
    "signals": [
     "ebola",
     "who-emergencies"
