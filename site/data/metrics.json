@@ -1,8 +1,7 @@
 {
- "fetched_at": "2026-12-19T20:13:27Z",
- "ok": 24,
+ "fetched_at": "2026-12-20T01:51:02Z",
+ "ok": 25,
  "failed": [
-  "hy_oas",
   "stlfsi",
   "sahm",
   "t10y2y",
@@ -26,7 +25,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "spx": {
    "value": 7301.33,
@@ -42,7 +41,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EGSPC",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "ftse": {
    "value": 10684.84,
@@ -58,7 +57,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EFTSE",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "move": {
    "value": 87.04,
@@ -74,7 +73,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5EMOVE",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "us10y": {
    "value": 4.979,
@@ -90,7 +89,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/%5ETNX",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "dxy": {
    "value": 106.441,
@@ -106,7 +105,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "gold": {
    "value": 3677.9,
@@ -122,23 +121,23 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/GC%3DF",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "btc": {
-   "value": 46875.43,
-   "as_of": "2026-12-19T20:13:24Z",
+   "value": 46946.54,
+   "as_of": "2026-12-20T01:50:57Z",
    "high_52w": 86602.9141,
    "pct_1y": 4,
-   "drawdown_pct": -45.87,
-   "chg_1w_pct": 5.97,
-   "chg_1m_pct": -21.82,
-   "chg_3m_pct": -42.85,
-   "chg_1m_abs": -13084.0544,
+   "drawdown_pct": -45.79,
+   "chg_1w_pct": 6.13,
+   "chg_1m_pct": -21.7,
+   "chg_3m_pct": -42.76,
+   "chg_1m_abs": -13012.9444,
    "worst_day_5d_pct": -0.56,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BTC-USD",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "brent": {
    "value": 87.8,
@@ -154,7 +153,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BZ%3DF",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "ttf": {
    "value": 71.694,
@@ -170,7 +169,7 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/TTF%3DF",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "stlfsi": {
    "value": -0.2243,
@@ -433,8 +432,8 @@
   },
   "quakes": {
    "value": 7.1,
-   "as_of": "2026-12-19T20:13:27Z",
-   "count_m45": 112,
+   "as_of": "2026-12-20T01:51:02Z",
+   "count_m45": 113,
    "count_m6": 1,
    "count_m7": 1,
    "max_pager": "yellow",
@@ -447,6 +446,14 @@
      "alert": "yellow",
      "tsunami": true,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+    },
+    {
+     "mag": 5.8,
+     "place": "34 km ESE of Erciş, Turkey",
+     "time": "2026-12-19T21:36:22Z",
+     "alert": "yellow",
+     "tsunami": false,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
     },
     {
      "mag": 5.4,
@@ -465,29 +472,21 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
     },
     {
-     "mag": 5.7,
-     "place": "252 km SE of Masohi, Indonesia",
-     "time": "2026-12-19T06:03:01Z",
+     "mag": 5.8,
+     "place": "South Sandwich Islands region",
+     "time": "2026-12-20T01:00:18Z",
      "alert": "green",
      "tsunami": false,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
-    },
-    {
-     "mag": 5.7,
-     "place": "Rat Islands, Aleutian Islands, Alaska",
-     "time": "2026-12-16T21:13:02Z",
-     "alert": "green",
-     "tsunami": true,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci"
     }
    ],
    "source": "USGS (M4.5+ past 7 days)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "gdacs": {
-   "value": "green",
-   "as_of": "2026-12-19T20:13:27Z",
+   "value": "orange",
+   "as_of": "2026-12-20T01:51:02Z",
    "by_type": {
     "cyclone": {
      "red": 0,
@@ -504,14 +503,23 @@
     "wildfire": {
      "red": 0,
      "orange": 0,
-     "green": 89,
+     "green": 83,
      "events": []
     },
     "earthquake": {
      "red": 0,
-     "orange": 0,
-     "green": 10,
-     "events": []
+     "orange": 1,
+     "green": 15,
+     "events": [
+      {
+       "name": "Earthquake in Turkey",
+       "alert": "orange",
+       "country": "Turkey",
+       "from": "2026-12-19T21:36:22",
+       "to": "2026-12-19T21:36:22",
+       "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
+      }
+     ]
     },
     "volcano": {
      "red": 0,
@@ -528,11 +536,11 @@
    },
    "source": "GDACS (UN/EC Global Disaster Alert and Coordination System)",
    "url": "https://www.gdacs.org/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "swpc": {
    "value": "G0 S0 R0",
-   "as_of": "2026-12-19T20:13:00Z",
+   "as_of": "2026-12-20T01:50:00Z",
    "G": 0,
    "S": 0,
    "R": 0,
@@ -542,7 +550,7 @@
    "G_forecast_max": 1,
    "source": "NOAA Space Weather Prediction Center",
    "url": "https://www.swpc.noaa.gov/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "co2": {
    "value": 430.64,
@@ -656,7 +664,7 @@
    ],
    "source": "NOAA GML Mauna Loa (weekly)",
    "url": "https://gml.noaa.gov/ccgg/trends/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "oni": {
    "value": 2.73,
@@ -702,7 +710,7 @@
    ],
    "source": "NOAA CPC Oceanic Niño Index",
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "sea_ice": {
    "value": -1.616,
@@ -907,7 +915,7 @@
    },
    "source": "NSIDC Sea Ice Index v4 (anomaly vs 1981–2010, million km²)",
    "url": "https://nsidc.org/arcticseaicenews/sea-ice-tools/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "global_temp": {
    "value": 1.69,
@@ -1009,11 +1017,11 @@
    ],
    "source": "Climate Reanalyzer (ERA5) — °C above pre-industrial ≈ 1991–2020 anomaly + 0.88",
    "url": "https://climatereanalyzer.org/clim/t2_daily/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "metoffice": {
    "value": "none",
-   "as_of": "2026-12-19T20:13:27Z",
+   "as_of": "2026-12-20T01:51:02Z",
    "counts": {
     "yellow": 0,
     "amber": 0,
@@ -1022,7 +1030,7 @@
    "items": [],
    "source": "Met Office National Severe Weather Warnings",
    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "hy_oas": {
    "value": 3.71,
@@ -1038,8 +1046,7 @@
    "source": "FRED BAMLH0A0HYM2 (US HY OAS %)",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T11:42:16Z",
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2: HTTP Error 403: Forbidden"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "sofr_iorb": {
    "value": 2.0,
@@ -1324,13 +1331,13 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/JPY%3DX",
    "licence": "derived values only; raw series not republished (licence)",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "kev": {
    "value": 37,
    "as_of": "2026-12-18",
    "count_7d": 37,
-   "count_30d": 75,
+   "count_30d": 71,
    "ransomware_30d": 1,
    "latest": [
     {
@@ -1372,20 +1379,20 @@
    ],
    "source": "CISA Known Exploited Vulnerabilities catalogue",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "ea_floods": {
    "value": 0,
-   "as_of": "2026-12-19T20:13:27Z",
+   "as_of": "2026-12-20T01:51:02Z",
    "counts": {
     "severe": 0,
     "warning": 0,
-    "alert": 28
+    "alert": 31
    },
    "worst": [],
    "source": "Environment Agency flood warnings (England)",
    "url": "https://check-for-flooding.service.gov.uk/",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "ciss": {
    "value": 0.0153,
@@ -1485,17 +1492,17 @@
    ],
    "source": "ECB CISS (Composite Indicator of Systemic Stress, euro area)",
    "url": "https://data.ecb.europa.eu/data/datasets/CISS",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "epu": {
-   "value": 456.5,
-   "as_of": "2026-12-18",
-   "latest_day": 305.77,
-   "vs_1y_median": 1.47,
+   "value": 507.0,
+   "as_of": "2026-12-19",
+   "latest_day": 856.72,
+   "vs_1y_median": 1.61,
    "licence": "derived values only; raw series not republished (licence)",
    "source": "Economic Policy Uncertainty index, daily US, 7-day average (Baker, Bloom & Davis)",
    "url": "https://www.policyuncertainty.com/us_daily.html",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   },
   "gpr": {
    "value": 120.0,
@@ -1505,7 +1512,7 @@
    "licence": "derived values only; raw series not republished (licence)",
    "source": "Geopolitical Risk index, daily, 7-day average (Caldara & Iacoviello)",
    "url": "https://www.matteoiacoviello.com/gpr.htm",
-   "fetched_at": "2026-12-19T20:13:27Z"
+   "fetched_at": "2026-12-20T01:51:02Z"
   }
  }
 }
