@@ -1,9 +1,9 @@
 # Earthquakes & tsunami — WATCH (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-12-18T17:52Z · stale after 2026-12-23T07:54Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-22T23:42Z · text written 2026-12-22T17:54Z · at this level since 2026-12-18T17:52Z · stale after 2026-12-23T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
-Value: Max M7.1, 1x M6+ (7d)
-Rated on: M7.1 in past 7 days = Watch; PAGER yellow, below red
+Value: Max M7.1, 1× M6+ (7d)
+Rated on: max magnitude 7.1 ≥ 7 Watch line; 1× M7+ this week (Watch)
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 7.10 · 1× M7+ this week). Anyone can reproduce it from the public metrics file.
 
 The M7.1 quake east of Hokkaido on 18 Dec remains the week's largest; PAGER yellow, no damaging tsunami

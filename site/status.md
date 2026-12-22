@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-22T17:54Z · next run ~23:40 UK · stale after 2026-12-23T07:54Z (36h for daily-tier signals)
+as_of 2026-12-22T23:42Z · next run ~05:40 UK · stale after 2026-12-23T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 13 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,8 +7,8 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | worsening | measured | BTC $44,993, -48% from high | Bitcoin near $45,000 on 22 Dec, 48% below its 52-week high and past the 45% Alert line |
-| eu-gas | ALERT | improving | measured | €69.8/MWh, 1m -22% | European gas at €69.8/MWh on 22 Dec, 22% lower on the month but above the €63 level needed to leave Alert |
+| crypto | ALERT | worsening | measured | BTC $47,933, -45% from high | Bitcoin near $45,000 on 22 Dec, 48% below its 52-week high and past the 45% Alert line |
+| eu-gas | ALERT | improving | measured | €70/MWh | European gas at €69.8/MWh on 22 Dec, 22% lower on the month but above the €63 level needed to leave Alert |
 | chokepoints | ALERT | stable | judged | Hormuz ~33 escorted transits/day vs 138 | Two ships set ablaze in Hormuz on 20 Dec; traffic far below normal, with Bab el-Mandeb transits also down |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index up 6% to $4,609 on 17 Dec, its third weekly rise, as Asia-Europe rates jump 15% |
 | russia-ukraine | ALERT | stable | judged | 154 drones overnight to 22 Dec | Russia launched 154 drones overnight to 22 Dec after attacks killed 6 on 21 Dec, mostly in Zaporizhzhia |
@@ -20,20 +20,20 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, above the 1.5C line |
 | ebola | ALERT | worsening | published | 13,392 confirmed, 6,710 deaths (15 Dec) | Ebola in DR Congo: 13,392 confirmed cases and 6,710 deaths by 15 Dec across eight provinces |
 | cholera-dengue | ALERT | improving | judged | DR Congo: 60,000+ cases, 1,800 deaths in 2026 | DR Congo's worst cholera epidemic in decades: over 60,000 cases and 1,800 deaths in 2026, mostly in the east |
-| exploited-vulns | ALERT | stable | judged | NemesIIS mass-exploited; 35 KEV adds (7d) | Microsoft IIS flaw NemesIIS compromised over 3,000 servers worldwide; CISA added 35 exploited flaws in 7 days |
+| exploited-vulns | ALERT | stable | judged | NemesIIS mass-exploited; 37 KEV adds (7d) | Microsoft IIS flaw NemesIIS still being exploited, with ransomware and a worm; CISA added 37 exploited flaws in 7 days |
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
 | nhs-pressure | ALERT | improving | published | Flu admissions 13.9/100k, still high | Flu admissions in England fell to 13.9 per 100,000 in the week to 13 Dec but remain in UKHSA's high band |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
-| equity-stress | WATCH | improving | measured | VIX 18.1, S&P -6.8% | S&P 500 near 7,285 on 22 Dec, 6.8% below its high; VIX at 18.1, under the 20 line |
-| dollar | WATCH | improving | measured | DXY 106.2, 3m +4.8% | Dollar index at 106.2 on 22 Dec, near its 52-week high; three-month rise of 4.8% is just under the 5% line |
-| gold | WATCH | stable | measured | $3,605, 3m -16.1% | Gold at $3,605 on 22 Dec, 1% lower on the month and 16% lower over three months |
+| equity-stress | WATCH | improving | measured | VIX 17.4, S&P -6.4% | S&P 500 near 7,285 on 22 Dec, 6.8% below its high; VIX at 18.1, under the 20 line |
+| dollar | WATCH | improving | measured | DXY 106.1, 3m +4.8% | Dollar index at 106.2 on 22 Dec, near its 52-week high; three-month rise of 4.8% is just under the 5% line |
+| gold | WATCH | stable | measured | $3,620, 3m -15.8% | Gold at $3,605 on 22 Dec, 1% lower on the month and 16% lower over three months |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Large private credit funds keep limiting withdrawals to 5% a quarter; Apollo's fund capped again as requests eased |
-| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Q3 GDP grew 4.3% |
+| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Sahm indicator far below 0.30 |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1% in October, inside the 3.0-4.5% Watch band |
 | china-economy | WATCH | stable | judged | Retail sales +0.5%, output +4.6% (Nov) | China's consumer spending is weak and property investment is slumping; growth still near the 4.5-5% target |
 | central-banks | WATCH | stable | judged | Fed 4-4.25%; BoJ 1.5%; yen ~161.7/$ | Fed, ECB and Bank of Japan all raised rates in December into slowing growth; yen still near 161.7 per dollar |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~134bp; BTP-Bund ~101bp | France's 10-year yield is about 134bp above Germany's, inside the Watch band; Italy's gap is about 101bp |
-| oil | WATCH | worsening | measured | $91.1, 1w +5.8%, 1m +2% | Brent at $91.1 on 22 Dec, up 5.8% on the week as attacks on Gulf shipping continue |
+| oil | WATCH | worsening | measured | $91.3, 1m +2% | Brent at $91.1 on 22 Dec, up 5.8% on the week as attacks on Gulf shipping continue |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down 1.3% on the month but 5.4% up on a year; next figure 8 Jan |
 | critical-minerals | WATCH | stable | judged | Rare-earth pause to 10 Jan; extension talks | China's pause on expanded rare-earth curbs runs to 10 Jan as Beijing and Washington work on extending their truce |
 | fertiliser | WATCH | improving | judged | US retail urea $637/t, -3% m/m | Urea prices keep easing into December; limited Chinese phosphate exports and shipping risks keep Watch |
@@ -52,7 +52,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | nuclear-risk | WATCH | stable | judged | Explicit threats; no test or alert change | North Korea plans further nuclear buildup at a party plenary this month; no test or alert-level change found |
 | other-conflicts | WATCH | worsening | judged | Haiti: 30,000+ displaced, ~300 killed | UN agencies say an anti-gang offensive near Haiti's capital has killed nearly 300 and displaced 30,000+; UN urges access |
 | heat | WATCH | worsening | judged | Severe-extreme heatwave: SE Australia | Heatwave warnings across SA, Victoria, Tasmania and NSW to 23 Dec; Adelaide forecast 40C, Melbourne 41C |
-| earthquakes | WATCH | stable | measured | Max M7.1, 1x M6+ (7d) | The M7.1 quake east of Hokkaido on 18 Dec remains the week's largest; PAGER yellow, no damaging tsunami |
+| earthquakes | WATCH | stable | measured | Max M7.1, 1× M6+ (7d) | The M7.1 quake east of Hokkaido on 18 Dec remains the week's largest; PAGER yellow, no damaging tsunami |
 | volcanic | WATCH | stable | published | Sheveluch, Great Sitkin at code orange | Kamchatka's Sheveluch and Alaska's Great Sitkin at aviation code orange; ash to FL300 on 11 Dec, no major closures |
 | drought | WATCH | worsening | judged | El Nino drought: East Africa, southern Africa | El Nino rainfall deficits persist in East and southern Africa; famine risk flagged in Sudan, none declared |
 | sea-ice | WATCH (c) | stable | measured | Antarctic -1.89M km2, Arctic -1.52M km2 | Both poles second lowest for the date on 21 Dec; Arctic no longer at a record low, so Watch |
@@ -75,7 +75,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.57% | US high-yield spreads narrowed to 3.57% on 21 Dec, down from a one-year high of 3.91% and under the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.22, CISS 0.01 | Stress gauges below Watch lines: St Louis Fed index -0.22 in week to 11 Dec, ECB indicator 0.015 on 18 Dec |
 | funding-stress | NORMAL | stable | measured | SOFR–IORB +2bp, repo $0.0bn | SOFR 2bp above the Fed's IORB on 21 Dec, inside the 10bp line; Fed repo use near zero |
-| yen-carry | NORMAL | stable | measured | ¥161.7/$, 1w -0.1% | Yen near ¥161.7 per dollar on 22 Dec, little changed on the week after the Bank of Japan's rise to 1.5% |
+| yen-carry | NORMAL | stable | measured | ¥161.6/$, 1w -0.1% | Yen near ¥161.7 per dollar on 22 Dec, little changed on the week after the Bank of Japan's rise to 1.5% |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash); Q3 GDP +0.4% | Euro-area growth is slowing but positive: December flash PMI 51.3, a six-month low, and Q3 GDP +0.4% |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI was 52.4 in November, above the 51 Watch line; December flash readings were weaker |
 | jobless-claims | NORMAL | stable | measured | 181k; 4wk avg 187,000, at 52w low | US initial jobless claims were 181,000 in the week to 12 Dec; the four-week average is at a 52-week low |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | gilts | NORMAL | stable | judged | 10y about 5.03%, 30y 5.57% | UK 10-year gilt yield about 5.03% on 22 Dec, about 17bp lower on the month; no weak auction found |
 | uk-weather | NORMAL | stable | measured | No warnings | No Met Office weather warnings in force at 17:40 UTC on 22 Dec |
 | uk-supply-margins | NORMAL | stable | published | No margin notice found in force | No electricity or gas margin notice found in force; NESO's 15 Dec status report showed a 19.9GW de-rated margin |
-| uk-floods | NORMAL | stable | measured | 0 severe, 0 flood warnings | No Environment Agency flood warnings in England at 17:40 UTC on 22 Dec, two lower-level alerts; no severe warnings |
+| uk-floods | NORMAL | stable | measured | No flood warnings | No Environment Agency flood warnings in England at 17:40 UTC on 22 Dec, two lower-level alerts; no severe warnings |
