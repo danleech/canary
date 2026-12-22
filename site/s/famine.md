@@ -1,16 +1,16 @@
 # Famine — WATCH (worsening)
-id famine · Humanitarian · horizon acute · checked 2026-12-18T17:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-20T05:52Z
+id famine · Humanitarian · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/famine
 
-Value: Famine risk: 8 South Sudan areas
-Rated on: IPC 'risk of famine' for 8 South Sudan areas (Apr–Jul 2027) = Watch; no confirmed Phase 5 Famine
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Famine projected: 3 Jonglei areas, Dec-Mar
+Rated on: Watch: IPC Phase 5 projected (FRC, 21 Dec) for 3 areas; not yet confirmed as current
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Eight South Sudan areas face famine risk in April-July 2027; Famine Review Committee findings on Nyirol due by 22 Dec
+IPC Famine Review Committee projects famine in Nyirol, Uror and Akobo West in South Sudan from December to March
 
-Why it's at this level: An IPC analysis released on 10 Dec says eight areas in five South Sudan counties (Akobo, Uror, Nyirol, Nasir and Ulang) face a risk of famine between April and July 2027, with a record 8.7 million people in severe food insecurity and about 111,000 projected in the worst phase (UNICEF). The IPC Famine Review Committee is independently reviewing the Nyirol findings, with conclusions expected by 22 Dec. No confirmed Famine classification was found as of 18 Dec, so Watch holds, trending up.
+Why it's at this level: The IPC Famine Review Committee on 21 Dec projected famine in three Jonglei areas of South Sudan (Nyirol, Uror and Akobo West) between December and March, with 7.3 million people in severe hunger nationally (Al Jazeera, 22 Dec). Sources told Reuters the government had endorsed the findings (20 Dec), and the NRC said famine may already be present. This is a projection, not a confirmed current classification, so Watch holds, trending up; a confirmed Famine classification would meet the Alert line.
 
-What this means for you: No direct effect on UK readers. Aid agencies say early funding is needed to prevent famine; food prices in affected regions are rising.
+What this means for you: Conditions in South Sudan are deteriorating fast. WFP, UNICEF and OCHA publish updates on needs and access; aid flows are limited by fighting and funding cuts.
 
 Why it matters: Famine is the most extreme humanitarian failure, almost always man-made by conflict.
 What moves it: War, sieges, aid access, harvest failure, funding cuts.
@@ -18,5 +18,6 @@ What moves it: War, sieges, aid access, harvest failure, funding cuts.
 Rubric — Alert: Famine (IPC Phase 5) confirmed in at least one area. | Watch: IPC Phase 5 projected or 'risk of famine' alerts. | Normal: No IPC Phase 5 (Famine) classifications or projections.
 
 Sources:
-- UNICEF — Record 8.7 million people in South Sudan face severe food insecurity (2026-12-10) https://www.unicef.org/southsudan/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child
-- TimesLIVE (Reuters) — Eight areas in South Sudan face famine in April to July 2027 (2026-12-10) https://www.timeslive.co.za/news/africa/2026-12-10-eight-areas-in-south-sudan-face-famine-in-april-to-july-2027-hunger-monitor/
+- Al Jazeera — Famine to hit several areas of South Sudan imminently, experts warn (2026-12-22) https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn
+- bdnews24 (Reuters) — Parts of South Sudan could face famine as early as this month, sources say (2026-12-20) https://bdnews24.com/world/bhnw5g7h8h
+- Africa Newsroom (NRC) — South Sudan: famine projected as access restrictions hold back aid (2026-12-22) https://africa-newsroom.com/press/south-sudan-famine-projected-as-access-restrictions-hold-back-aid?lang=en

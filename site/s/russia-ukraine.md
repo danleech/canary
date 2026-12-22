@@ -1,17 +1,17 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-19T11:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-20T01:45Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-23T07:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: 155 drones, 3 missiles overnight to 19 Dec
-Rated on: Mass strikes: 155 drones + 3 ballistic missiles overnight to 19 Dec, 8 killed = Alert
+Value: 154 drones overnight to 22 Dec
+Rated on: Alert: repeated mass drone strikes (154 drones overnight to 22 Dec) with civilian deaths
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Russia launched 155 drones and 3 ballistic missiles overnight to 19 Dec; attacks killed 8 over the past day
+Russia launched 154 drones overnight to 22 Dec after attacks killed 6 on 21 Dec, mostly in Zaporizhzhia
 
-Why it's at this level: Ukraine's Air Force said Russia launched 155 attack drones and three ballistic missiles from the evening of 18 Dec, downing 126, with hits at 14 locations (Ukrinform). Russian attacks killed 8 people and injured at least 39 over the past day, according to regional officials, including 4 killed in Donetsk Oblast (Kyiv Independent, 19 Dec). This follows 192 drones the night before. Repeated deadly mass strikes keep the Alert.
+Why it's at this level: Ukraine's Air Force said Russia launched 154 attack drones from the evening of 21 Dec, downing 114, with hits at 19 locations; one person was killed in Dnipropetrovsk and a teenager in Zhytomyr Oblast (h.ua). Russian attacks killed 6 and injured 26 over the day to 21 Dec, all 6 deaths in Zaporizhzhia Oblast, where 142 people injured in attacks are in hospital, and Russia struck the energy sector 180 times in a week (Kyiv Independent). Sustained deadly mass strikes keep the Alert.
 
-What this means for you: For travel to Ukraine or nearby regions, follow FCDO travel advice. Energy and grain markets remain sensitive to strikes on infrastructure and Black Sea ports.
+What this means for you: Power cuts and strikes on cities continue across Ukraine. Anyone in or travelling to Ukraine should follow FCDO travel advice, which advises against all travel. Energy and grain markets remain sensitive to strikes on infrastructure.
 
 Why it matters: Europe's largest war since 1945 shapes European security, energy, food exports and defence budgets.
 What moves it: Front-line offensives, strike campaigns on energy, Western aid, negotiations, nuclear plant safety.
@@ -19,5 +19,5 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Ukrinform — Air defences shoot down 126 Russian drones launched since evening (2026-12-19) https://www.ukrinform.net/rubric-ato/4196934-air-defences-shoot-down-126-russian-drones-launched-against-ukraine-since-evening.html
-- Kyiv Independent — Russian attacks kill 8, injure at least 39 across Ukraine over past day (2026-12-19) https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians
+- Kyiv Independent — Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia (2026-12-21) https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/
+- h.ua — Russia attacks Ukraine with 154 drones as casualties are reported (2026-12-22) https://en.h.ua/index.php/2026/12/22/russia-launches-154-drones-at-ukraine

@@ -1,16 +1,16 @@
 # Other armed conflicts — WATCH (worsening)
-id other-conflicts · Armed Conflict · horizon acute · checked 2026-12-18T17:52Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-20T05:52Z
+id other-conflicts · Armed Conflict · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-24T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-conflicts
 
-Value: Haiti: 30,000+ displaced, 297 killed
-Rated on: Significant deterioration in a conflict not tracked elsewhere (Haiti, 30,000+ displaced since 30 Nov) = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Haiti: 30,000+ displaced, ~300 killed
+Rated on: Watch: significant deterioration in Haiti (≈300 killed, 30,000+ displaced since early Dec)
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 
-Displacement around Haiti's capital has passed 30,000 since 30 Nov after an anti-gang offensive the UN says killed 297
+UN agencies say an anti-gang offensive near Haiti's capital has killed nearly 300 and displaced 30,000+; UN urges access
 
-Why it's at this level: More than 30,000 people have fled violence in and around Port-au-Prince since 30 Nov, nearly double the figure of 13 Dec, according to preliminary UN figures published on 16 Dec. The UN office in Haiti (BINUH) counted 297 killed and 150 injured in an anti-gang operation in Carrefour by police and Salvadoran soldiers between 2 and 10 Dec, and says the true toll is likely higher. This is a significant deterioration but not a new interstate war, so Watch holds, trending up.
+Why it's at this level: UN agencies estimate nearly 300 people have been killed and more than 30,000 displaced since police and about 2,500 Salvadoran soldiers began an offensive against gangs in Carrefour, near Port-au-Prince, in early December; UN humanitarian chief Tom Fletcher called for unimpeded humanitarian access on 18 Dec (AFP via CP24). This is a significant deterioration but not a new interstate war, so Watch holds, trending up.
 
-What this means for you: The FCDO advises against all travel to Haiti. People with family there can follow updates from the UN and the Red Cross.
+What this means for you: FCDO advises against all travel to Haiti. Fighting around the capital is displacing families and restricting aid deliveries.
 
 Why it matters: Wars and flashpoints outside Canary's named list — such as Yemen, Haiti, Ethiopia–Eritrea, Afghanistan–Pakistan, Libya and Somalia — can escalate with little warning.
 What moves it: Coups, border clashes, insurgencies, state collapse, outside intervention.
@@ -18,5 +18,4 @@ What moves it: Coups, border clashes, insurgencies, state collapse, outside inte
 Rubric — Alert: A new interstate war, a capital under attack, or mass-atrocity warnings in a conflict not tracked elsewhere. | Watch: Crisis Group's CrisisWatch or credible reporting shows a significant deterioration in a conflict not tracked elsewhere. | Normal: No conflict outside the named list is escalating sharply.
 
 Sources:
-- Rio Times — Haiti displacement tops 30,000 amid Carrefour sea evacuations (2026-12-16) https://www.riotimesonline.com/haiti-displacement-tops-30000-carrefour-sea-evacuations/
-- IRC — Sudan tops IRC Emergency Watchlist for 4th year (Haiti in top 10) (2026-12-15) https://www.rescue.org/eu/press-release/sudan-tops-irc-emergency-watchlist-4th-year-eu-leaders-weigh-20-cut-global-crisis
+- CP24 (AFP) — UN calls for humanitarian access to Haiti amid violence spike (2026-12-19) https://cp24.com/news/world/2026/12/19/un-calls-for-humanitarian-access-to-haiti-amid-violence-spike

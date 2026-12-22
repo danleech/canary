@@ -1,16 +1,16 @@
 # Volcanic & aviation ash — WATCH (stable)
-id volcanic · Weather & Hazards · horizon acute · checked 2026-12-18T17:52Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-20T05:52Z
+id volcanic · Weather & Hazards · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-24T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/volcanic
 
-Value: Great Sitkin and Lokon at orange
-Rated on: Aviation colour code orange at Great Sitkin and Lokon, near air routes = Watch; no VEI 4+ or major ash closures
+Value: Sheveluch, Great Sitkin at code orange
+Rated on: Aviation code orange at volcanoes near major air routes = Watch
 Basis: published — Follows Volcano observatories' aviation colour codes, VAACs and Smithsonian GVP, read from the cited source by the AI assessor and checked against the rubric.
 
-Alaska's Great Sitkin and Indonesia's Lokon are at aviation code orange; no major airspace closure found
+Kamchatka's Sheveluch and Alaska's Great Sitkin at aviation code orange; ash to FL300 on 11 Dec, no major closures
 
-Why it's at this level: USGS lists Great Sitkin in the Aleutian Islands at aviation colour code orange, with a slow lava eruption in its summit crater and no explosions since 2021. Indonesia's Lokon Volcano Observatory raised Lokon in North Sulawesi from yellow to orange on 16 Dec, with no ash cloud observed (Avi-Go, 17 Dec). Elevated codes near major air routes keep Watch. No VEI 4+ eruption or major airspace closure from ash was found as of 18 Dec.
+Why it's at this level: The Smithsonian weekly report for 3-9 Dec lists Great Sitkin and Kilauea at aviation code orange, and Sheveluch at orange after a brief red on 4 Dec when ash reached about 11 km. Tokyo VAAC reported Sheveluch ash up to FL300 on 11 Dec. Elevated codes near North Pacific air routes keep Watch. No VEI 4+ eruption or major airspace closure from ash was found as of 22 Dec.
 
-What this means for you: Flights near the Aleutians and North Sulawesi could see occasional reroutes. Air travellers should check with their airline; disruption from these volcanoes has so far been limited.
+What this means for you: Flights over the North Pacific may be rerouted around ash at short notice. Airlines and aviation authorities publish any disruption.
 
 Why it matters: Major eruptions ground flights (Iceland 2010) and can cool the climate for years.
 What moves it: Volcanic unrest; impact depends on ash plume height and jet-stream direction.
@@ -18,5 +18,5 @@ What moves it: Volcanic unrest; impact depends on ash plume height and jet-strea
 Rubric — Alert: Major airspace closures from ash, or a VEI 4+ eruption. | Watch: Aviation colour code orange/red at a volcano near major air routes, or a large eruption. | Normal: No aviation colour code red; no large eruptions.
 
 Sources:
-- USGS Volcano Hazards — Newest notice including Great Sitkin (2026-12-18) https://volcanoes.usgs.gov/hans-public/volcano/ak111
-- Avi-Go — Indonesia's Lokon volcano aviation colour code raised from Yellow to Orange; no ash cloud observed (2026-12-17) https://avi-go.com/news/articles/5a34dd0accc91ef11244c93d0341dfca
+- Smithsonian GVP — Weekly Volcanic Activity Report (2026-12-09) https://volcano.si.edu/reports_weekly.cfm/volcano.cfm?vn=357070
+- Tokyo VAAC (JMA) — Volcanic ash advisory, Sheveluch (2026-12-11) https://www.data.jma.go.jp/vaac/data/TextData/2026/20261211_30027000_0307_AN_Text.html

@@ -1,17 +1,17 @@
 # Sanctions & coercion — WATCH (stable)
-id sanctions · Geopolitics · horizon acute · checked 2026-12-18T17:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-20T05:52Z
+id sanctions · Geopolitics · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sanctions
 
-Value: EU 22nd Russia package agreed
-Rated on: Major new sanctions package (EU 22nd, endorsed 14 Dec) = Watch; no major economy cut off from payment systems
+Value: EU 22nd Russia package adopted 17 Dec
+Rated on: Major new sanctions package (EU 22nd, 17 Dec) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-EU ministers endorsed a 22nd Russia sanctions package on 14 Dec; Russia measures move to three-year renewals
+EU adopted its 22nd Russia sanctions package on 17 Dec, with bans on 63 banks and sanctions extended to 2029
 
-Why it's at this level: EU ministers endorsed the 22nd sanctions package against Russia on 14 Dec. It covers banks, crypto evasion routes, visas for former combatants and Russian sport, and once in force the measures will be renewed every three years rather than every six months (Kyiv Independent). OFAC issued Russia-related general licences on 14 Dec. A major new package meets Watch; no payment-system cut-off of a major economy or large-scale seizure of sovereign assets was found as of 18 Dec.
+Why it's at this level: The EU adopted its 22nd sanctions package against Russia on 17 Dec, with transaction bans on 63 Russian banks from 18 Dec, 74 more vessels banned from EU ports and, from 19 Mar 2027, restrictions on tankers insured by Russian firms (Mayer Brown). Sectoral sanctions were renewed for 36 months to December 2029 (European Pravda). A major new package meets Watch; no payment-system cut-off of a major economy or large-scale seizure of sovereign assets was found as of 22 Dec.
 
-What this means for you: Firms trading with Russia or handling shipping, crypto or payments linked to it face a longer list of restricted parties. Official guidance on UK sanctions compliance is published by OFSI on GOV.UK.
+What this means for you: Businesses trading with Russia, Belarus or via third countries should check the UK OFSI and EU sanctions guidance for new restrictions.
 
 Why it matters: Sanctions are now a frontline weapon; secondary sanctions and asset seizures fragment global finance and trade.
 What moves it: Russia/Iran sanctions packages, secondary sanctions, frozen-asset decisions, export controls.
@@ -19,5 +19,5 @@ What moves it: Russia/Iran sanctions packages, secondary sanctions, frozen-asset
 Rubric — Alert: Major economy cut off from payment systems, or large-scale seizure of sovereign assets. | Watch: Major new packages, secondary-sanction threats on large economies, or asset-seizure moves. | Normal: No major new sanctions packages this week.
 
 Sources:
-- Kyiv Independent — EU ministers endorse 22nd package of Russia sanctions (2026-12-14) https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/
-- OFAC — Recent actions, 14 December 2026 (2026-12-14) https://ofac.treasury.gov/recent-actions/20261214
+- Mayer Brown — EU adopts 22nd package against Russia and parallel sanctions on Belarus (2026-12-18) https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus
+- European Pravda — EU approves 22nd Russia sanctions package and extends restrictions until December 2029 (2026-12-17) https://www.eurointegration.com.ua/eng/news/2026/12/17/7252352/
