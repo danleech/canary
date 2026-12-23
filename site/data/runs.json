@@ -1,5 +1,62 @@
 [
  {
+  "t": "2026-12-23T05:47:34Z",
+  "applied": 41,
+  "changed": [
+   "novel-outbreaks"
+  ],
+  "warnings": [
+   "sources: aljazeera.com supplies 5 of 41 news citations (12%); diversify next run (errors above 20%)"
+  ],
+  "note": "",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 19,
+   "published": 2,
+   "judged": 20
+  },
+  "held": 0,
+  "sources": {
+   "citations": 75,
+   "news_citations": 41,
+   "outlets": 43,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     5
+    ],
+    [
+     "euronews.com",
+     3
+    ],
+    [
+     "arabnews.pk",
+     2
+    ],
+    [
+     "fieldeffect.com",
+     2
+    ],
+    [
+     "lorientlejour.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 20,
+   "predicted_active": 0,
+   "quiet_but_status_changed": [
+    "novel-outbreaks"
+   ],
+   "quiet_but_trend_changed": [
+    "hybrid-threats",
+    "novel-outbreaks"
+   ]
+  }
+ },
+ {
   "t": "2026-12-22T23:42:05Z",
   "applied": 41,
   "changed": [],
@@ -9535,54 +9592,6 @@
    "method": "persistence-v0",
    "predicted_quiet": 18,
    "predicted_active": 2,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
-  }
- },
- {
-  "t": "2026-11-13T17:58:06Z",
-  "applied": 89,
-  "changed": [],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 27,
-   "published": 12,
-   "judged": 50
-  },
-  "held": 31,
-  "sources": {
-   "citations": 103,
-   "news_citations": 83,
-   "outlets": 80,
-   "top_news_outlets": [
-    [
-     "aljazeera.com",
-     5
-    ],
-    [
-     "actualite.cd",
-     2
-    ],
-    [
-     "euronews.com",
-     2
-    ],
-    [
-     "justsecurity.org",
-     2
-    ],
-    [
-     "marketscreener.com",
-     2
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 59,
-   "predicted_active": 3,
    "quiet_but_status_changed": [],
    "quiet_but_trend_changed": []
   }

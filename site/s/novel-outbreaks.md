@@ -1,16 +1,16 @@
-# Novel / unexplained outbreaks — NORMAL (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-22T23:42Z · text written 2026-12-22T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-23T13:42Z
+# Novel / unexplained outbreaks — WATCH (worsening)
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-23T05:47Z · at this level since 2026-12-23T05:47Z · stale after 2026-12-23T19:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
-Value: No unexplained clusters
-Rated on: No unexplained clusters under international investigation = Normal
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Value: MERS cluster in Urumqi, source unknown
+Rated on: Unexplained cluster under investigation (MERS, Urumqi) = Watch
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-No unexplained cluster or novel pathogen under international investigation found as of 22 Dec
+WHO investigating three MERS cases of unknown source in Urumqi, China, one fatal; no secondary cases among 367 contacts
 
-Why it's at this level: UKHSA's outbreak monitoring for the week to 13 Dec lists only known pathogens: Bundibugyo Ebola in DR Congo, Crimean-Congo haemorrhagic fever in Senegal and a Nipah cluster in Telangana, India, with seven confirmed cases and five deaths traced to a shared source. Nipah is a known virus and no spread across borders was reported. No unexplained cluster or novel pathogen under international investigation was found as of 22 Dec, so Normal holds.
+Why it's at this level: China notified WHO on 18 Dec of three MERS cases in Urumqi, Xinjiang, one fatal on 2 Dec; none had travelled or had contact with camels, and the source remains undetermined (WHO, 20 Dec). No secondary cases had been found among 367 contacts by 21 Dec, and sequencing showed close similarity to camel virus from Kazakhstan (Reuters via Daily Maverick). An unexplained cluster under international investigation crosses the Watch line.
 
-What this means for you: No action is needed. For travel to areas with known outbreaks, follow FCDO travel advice and NHS Fit for Travel guidance.
+What this means for you: No action is needed for the public; travellers can check NHS Fit for Travel and UKHSA advice for China.
 
 Why it matters: The next pandemic will start as an unexplained cluster; early signals matter.
 What moves it: Surveillance reports, unknown illnesses, new pathogens.
@@ -18,4 +18,6 @@ What moves it: Surveillance reports, unknown illnesses, new pathogens.
 Rubric — Alert: A novel pathogen with evidence of human-to-human spread across borders. | Watch: An unexplained cluster or novel pathogen under investigation. | Normal: No unexplained clusters under international investigation.
 
 Sources:
-- UKHSA — Outbreaks under monitoring: week 50 (ending 13 December 2026) (2026-12-17) https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-50-week-ending-13-december-2026
+- WHO — Disease Outbreak News: MERS, China (2026-12-20) https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638
+- Daily Maverick (Reuters) — China reports three unusual MERS cases (2026-12-22) https://www.dailymaverick.co.za/article/2026-12-22-china-reports-three-unusual-mers-cases-but-experts-play-down-spread-risk/
+- Taipei Times — CDC monitoring China MERS outbreak (2026-12-23) https://taipeitimes.com/News/taiwan/archives/2026/12/23/2003869959
