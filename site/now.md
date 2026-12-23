@@ -1,13 +1,13 @@
 # Canary — world risk status
-as_of 2026-12-23T05:47Z · next run ~11:40 UK · stale after 2026-12-23T19:47Z (36h for daily-tier signals)
+as_of 2026-12-23T11:41Z · next run ~17:40 UK · stale after 2026-12-24T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 13 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 45/100 (Strained) · 17 Alert · 47 Watch · 25 Normal
-Headline: Iran's IRGC claims a strike on a US air-defence site in Kuwait as Gulf shipping attacks continue; Russia struck Kyiv and Zaporizhzhia on 22 Dec ahead of holiday truces; WHO probes a MERS cluster in China.
+Headline: The US–Iran war keeps Hormuz traffic about 80% below normal after an LNG carrier was hit on 22 Dec. Russia struck Zaporizhzhia and Kyiv ahead of holiday truces from 24 Dec, and DR Congo's Ebola epidemic passes 13,000 confirmed cases.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: IRGC claims strike on US Patriot site in Kuwait on 22 Dec; LNG carrier set alight off Khor Fakkan; Hormuz transits ~80% below normal; Brent $90.5 → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
+- US–Iran war and Gulf energy shock [ALERT, worsening]: IRGC claims strike on US Patriot site in Kuwait on 22 Dec; LNG carrier set alight off Khor Fakkan; Hormuz transits ~80% below normal; Brent $88.3 → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
 - Russia–Ukraine war and NATO's flank [ALERT, stable]: Strikes killed six in Zaporizhzhia and hit Kyiv on 22 Dec; three 48-hour holiday truces due from 24 Dec; Romania foiled sabotage plots → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73 for Sep-Nov; global temperature a record 1.67C above baseline for 16 Dec; CO2 430.6 ppm, up 3.4 ppm on a year → alert: enso, global-temp, co2; watch: drought, sea-ice
 - Ebola outbreak, DR Congo [ALERT, worsening]: 13,392 confirmed cases and 6,710 deaths in DR Congo by 15 Dec (ECDC); WHO emergency in force; Uganda 20 and Kenya 9 cases → alert: ebola; watch: who-emergencies
@@ -18,7 +18,7 @@ Headline: Iran's IRGC claims a strike on a US air-defence site in Kuwait as Gulf
 ## Other Alerts
 - Crypto stress [crypto] stable: Bitcoin near $47,000 on 23 Dec, 45.7% below its 52-week high and just past the 45% Alert line
 - Cholera & mosquito-borne [cholera-dengue] improving, AI-judged: DR Congo's worst cholera epidemic in decades: over 60,000 cases and 1,800 deaths in 2026, mostly in the east
-- Exploited vulnerabilities [exploited-vulns] improving, AI-judged: Microsoft IIS flaw NemesIIS still exploited by ransomware and a worm; CISA added 15 exploited flaws in 7 days
+- Exploited vulnerabilities [exploited-vulns] improving, AI-judged: Microsoft IIS flaw NemesIIS still exploited by ransomware and a worm as attack traffic eases; 15 KEV adds in 7d
 - UK terrorism threat level [uk-threat-level] stable: UK terrorism threat level is Severe, meaning an attack is highly likely
 
 ## Changed in last 24h
