@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-23T17:47Z · next run ~23:40 UK · stale after 2026-12-24T07:47Z (36h for daily-tier signals)
+as_of 2026-12-23T23:42Z · next run ~05:40 UK · stale after 2026-12-24T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 45/100 (Strained) · 17 Alert · 47 Watch · 25 Normal
-Headline: Iran says four tankers hit mines in Hormuz on 23 Dec as US-Iran hostilities continue; a mass Russian strike killed at least 15 in Ukraine before a holiday truce due on 24 Dec.
+Headline: US–Iran hostilities around Hormuz and Russia's mass strike on Ukraine before the 24 Dec holiday truce keep conflict signals at Alert; Ebola in DR Congo exceeds 13,000 confirmed cases. US Q3 GDP held at 4.3% in the 23 Dec estimate.
 
 ## Situations (7 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Iran says four tankers hit mines in Hormuz on 23 Dec, two under US escort; IRGC claims strike on US Patriot site in Kuwait on 22 Dec; Brent $88.7 → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser, semiconductors
@@ -18,19 +18,18 @@ Headline: Iran says four tankers hit mines in Hormuz on 23 Dec as US-Iran hostil
 ## Other Alerts
 - Crypto stress [crypto] stable: Bitcoin near $47,000 on 23 Dec, 45.7% below its 52-week high and just past the 45% Alert line
 - Cholera & mosquito-borne [cholera-dengue] improving, AI-judged: DR Congo cholera: 58,319 cases and 1,718 deaths in 2026 to 25 Oct, fatality near 3%, mostly in the conflict-hit east
-- Exploited vulnerabilities [exploited-vulns] improving, AI-judged: Microsoft IIS flaw NemesIIS still exploited by ransomware and a worm as attack traffic eases; 15 KEV adds in 7d
+- Exploited vulnerabilities [exploited-vulns] improving, AI-judged: Microsoft IIS flaw NemesIIS still exploited by ransomware and a worm as probe traffic eases; 19 KEV adds in 7d
 - UK terrorism threat level [uk-threat-level] stable, AI-judged: UK terrorism threat level is Severe, meaning an attack is highly likely
 
 ## Changed in last 24h
 - Novel / unexplained outbreaks [novel-outbreaks]: NORMAL→WATCH — WHO investigating three MERS cases of unknown source in Urumqi, China, one fatal; no secondary cases among 367 contacts (2026-12-23T05:47Z)
-- Polar sea ice [sea-ice]: ALERT→WATCH — Both poles second lowest for the date on 21 Dec; Arctic no longer at a record low, so Watch (2026-12-22T17:54Z)
 
 ## Watch (ids; detail at /s/{id}.md)
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, other-conflicts, heat, earthquakes, volcanic, drought, sea-ice, who-emergencies, mpox, measles, novel-outbreaks, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, famine, civil-unrest, aid-funding, uk-rates, uk-disruption
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-12-22; number = % of past weeks less negative): brighter: conflict (19), energy (1), trade (3), climate (0), disasters (4), health (1); typical: economy, tech, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-12-23; number = % of past weeks less negative): gloomier: tech (78); brighter: conflict (22), energy (3), trade (3), climate (0), disasters (11), health (2); typical: economy, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.6× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 71% of the past year
+Uncertainty: US policy uncertainty 1.6× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 80% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.
