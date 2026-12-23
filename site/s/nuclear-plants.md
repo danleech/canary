@@ -1,17 +1,17 @@
 # Nuclear plant safety — WATCH (stable)
-id nuclear-plants · Energy & Commodities · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-24T05:54Z
+id nuclear-plants · Energy & Commodities · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-25T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-plants
 
 Value: ZNPP 29 off-site power losses; fuel truck hit
-Rated on: Repeated loss of all off-site power (29th, 9 Dec) and strikes near ZNPP = Watch
-Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
+Rated on: Watch: strikes near ZNPP (truck 15 Dec, training centre 16 Dec) and 29th off-site power loss on 9 Dec
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-IAEA says Zaporizhzhia's power supply remains extremely vulnerable; a diesel truck bound for it was hit on 15 Dec
+Zaporizhzhia lost all off-site power for the 29th time on 9 Dec; a diesel truck bound for it was hit on 15 Dec
 
-Why it's at this level: The IAEA said on 18 Dec that a diesel tanker truck bound for Zaporizhzhia was attacked on 15 Dec and a drone damaged the roof of the plant's training centre (Kyiv Post). The plant lost all external power for the 29th time on 9 Dec, for nearly two hours, and Grossi said its electricity supply remains extremely vulnerable, though diesel reserves have risen. Strikes near the plant and repeated power losses keep Watch; no damage to safety-critical systems or radiological release was reported as of 22 Dec.
+Why it's at this level: The IAEA reported on 18 Dec that a diesel tanker truck heading to Zaporizhzhia was attacked about 2 km from the plant on 15 Dec and a drone holed the roof of its training centre on 16 Dec (UA.News). Rosatom said the truck carried fuel for the backup diesel generators and blamed Ukrainian forces (TASS). The plant lost all external power for the 29th time on 9 Dec. Strikes near the plant keep Watch; no damage to safety-critical systems or radiological release was reported as of 23 Dec.
 
-What this means for you: There is no radiological risk to the public reported. The IAEA publishes regular updates on Ukraine's nuclear plants.
+What this means for you: There is no radiological risk to the public at present. People in Ukraine should follow national civil protection guidance; UK travellers should check FCDO travel advice for Ukraine.
 
 Why it matters: Fighting near nuclear power plants risks a radiological release; the IAEA reports on Zaporizhzhia and other plants in or near war zones.
 What moves it: Off-site power losses, strikes near plants, staffing, cooling water, military occupation.
@@ -19,4 +19,5 @@ What moves it: Off-site power losses, strikes near plants, staffing, cooling wat
 Rubric — Alert: Damage to safety-critical systems, an INES level 2 or higher event, or a radiological release. | Watch: A plant loses all off-site power, strikes land near a plant, or the IAEA reports a deteriorating safety situation. | Normal: No new IAEA safety concerns at plants in or near conflict zones.
 
 Sources:
-- Kyiv Post — Diesel tanker heading to Zaporizhzhia nuclear plant attacked, drone hits training center, IAEA says (2026-12-19) https://www.kyivpost.com/post/93431
+- UA.News — Drone damages roof of ZNPP training centre, IAEA says (2026-12-18) https://ua.news/en/war-vs-rf/na-zaes-dron-poshkodiv-dakh-navchalnogo-tsentru-magate
+- TASS — Driver of fuel truck bound for Zaporizhzhia plant survives attack (2026-12-15) https://tass.com/world/2235661

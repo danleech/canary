@@ -1,17 +1,17 @@
-# Shipping chokepoints — ALERT (stable)
-id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-23T11:41Z · text written 2026-12-23T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T01:41Z
+# Shipping chokepoints — ALERT (worsening)
+id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T07:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
-Value: Hormuz ~25 transits/day, ~80% below normal
-Rated on: Hormuz materially impeded (~80% below normal) and Bab el-Mandeb disrupted = Alert
+Value: Iran says 4 tankers hit mines in Hormuz
+Rated on: Alert: Hormuz traffic materially impeded, with tankers reported hit on 23 Dec, and the Red Sea also disrupted
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-LNG carrier set ablaze off Khor Fakkan on 22 Dec; Hormuz transits about 80% below pre-war, Red Sea also disrupted
+Iran says four tankers hit mines in Hormuz on 23 Dec; a bulk carrier was set alight on 20-21 Dec; Red Sea also disrupted
 
-Why it's at this level: UKMTO reported an LNG tanker struck and set alight about 7 nm off Khor Fakkan on 22 Dec, and a tanker hit off Iraq's Al-Faw on 21 Dec (Reuters via Arab News). UKMTO corroborated 174 Hormuz transits in the seven days to 16 Dec, about 80% below pre-conflict levels, and Orbital counted 15 ships struck from 12 to 18 Dec (gCaptain). In the Red Sea, the Houthis urged evacuation of Saudi Red Sea ports on 19 Dec after claiming strikes in Jazan (Al Jazeera). Hormuz is materially impeded and a second chokepoint is disrupted.
+Why it's at this level: Iran said four oil tankers hit sea mines and caught fire while crossing the Strait of Hormuz on 23 Dec, two of them under US air escort; the claims are not independently confirmed (Al Jazeera; CBS News). UKMTO reported a bulk carrier struck by a projectile and set on fire in the strait on 20-21 Dec (Gulf News). Houthi attacks on Saudi Red Sea ports continue. Hormuz is materially impeded and a second chokepoint is disrupted.
 
-What this means for you: Shipping disruption raises freight costs and delivery times for goods passing through the Gulf and Red Sea. Mariners should follow UKMTO and JMIC advisories.
+What this means for you: Shipping, energy and freight costs are most exposed while Hormuz and the Red Sea stay disrupted. Seafarers and operators should follow UKMTO advisories; travellers to the Gulf should follow FCDO travel advice.
 
 Why it matters: Around 30% of seaborne oil and much container trade passes Hormuz, Bab el-Mandeb/Suez, Panama and Malacca; disruption raises prices worldwide.
 What moves it: Houthi/Iran attacks, war-risk insurance, drought (Panama), naval incidents, piracy.
@@ -19,6 +19,6 @@ What moves it: Houthi/Iran attacks, war-risk insurance, drought (Panama), naval 
 Rubric — Alert: Hormuz traffic materially impeded, or any chokepoint closed, or two or more disrupted at once. | Watch: One chokepoint disrupted (attacks, large-scale diversions, draught restrictions). | Normal: All major chokepoints operating normally.
 
 Sources:
-- Arab News (Reuters) — LNG tanker struck off Khor Fakkan, UKMTO says (2026-12-22) https://www.arabnews.pk/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3010726
-- gCaptain — Gulf shipping attacks reach wartime high (2026-12-18) https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/
-- Al Jazeera — Houthis claim strikes on Saudi power stations, urge port evacuations (2026-12-19) https://aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations
+- Al Jazeera — Iran war live: Tehran says 4 tankers on fire in Hormuz, US drone downed (2026-12-23) https://aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response
+- CBS News — Iran claims more tankers hitting sea mines in Strait of Hormuz (2026-12-23) https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/
+- Gulf News — UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out (2026-12-21) https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865

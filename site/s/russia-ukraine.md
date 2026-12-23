@@ -1,17 +1,17 @@
 # Russia–Ukraine — ALERT (stable)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-23T11:41Z · text written 2026-12-23T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T01:41Z
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T07:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: Strikes kill 6 in Zaporizhzhia; truce 24 Dec
-Rated on: Mass-casualty strikes continuing = Alert
+Value: Mass strike kills 15 hours before truce
+Rated on: Alert: mass-casualty strikes, with at least 15 killed across Ukraine on 22-23 Dec in an attack of about 170 missiles and drones
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Russian strikes killed six in Zaporizhzhia and hit Kyiv on 22 Dec, ahead of three 48-hour holiday truces from 24 Dec
+Russia fired about 30 ballistic missiles and 140+ drones on 22-23 Dec, killing at least 15, before a Christmas truce
 
-Why it's at this level: Russian strikes on Zaporizhzhia on 22 Dec killed six and injured nine, per Ukraine's emergency service, and a missile attack on Kyiv that night damaged homes and cut power (Euronews; Kyiv Independent). Three 48-hour holiday pauses are due from 24 Dec, 31 Dec and around 6 Jan; Ukraine's military said on 22 Dec it saw no sign Russia was preparing to observe them (Kyiv Post). Sustained deadly mass strikes keep the Alert.
+Why it's at this level: Russia launched nearly 30 ballistic missiles and more than 140 drones in waves from the evening of 22 Dec into 23 Dec, President Zelensky said; local authorities reported at least 15 killed and 66 injured across Ukraine, including 2 killed in Kyiv and 7 in Zaporizhzhia region (Kyiv Independent). The attack came hours before the first of three 48-hour holiday truces, due from 24 Dec. Repeated mass-casualty strikes keep the Alert.
 
-What this means for you: FCDO advises against all travel to Ukraine. Follow official air-raid alerts if in the country.
+What this means for you: FCDO travel advice advises against all travel to Ukraine; anyone there should follow it and local air-raid alerts. Strikes on energy sites cause power cuts across Ukraine, and the holiday truces from 24 Dec are untested.
 
 Why it matters: Europe's largest war since 1945 shapes European security, energy, food exports and defence budgets.
 What moves it: Front-line offensives, strike campaigns on energy, Western aid, negotiations, nuclear plant safety.
@@ -19,6 +19,6 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- Euronews — Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces (2026-12-22) https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces
-- Kyiv Independent — Russian attack on Kyiv triggers blackouts ahead of Christmas truce (2026-12-22) https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/
-- Kyiv Post — Ukraine says Russia isn't preparing for holiday ceasefires (2026-12-22) https://www.kyivpost.com/post/93648
+- Kyiv Independent — Russian attacks kill at least 15, injure 66 across Ukraine as mass attack continues ahead of Christmas ceasefire (2026-12-23) https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/
+- Kyiv Post — Russia pounds Kyiv with ballistic, cruise missiles ahead of Christmas truce (2026-12-23) https://kyivpost.com/post/93713
+- Defence24 — A massive attack on Kyiv just before the Christmas truce (2026-12-23) https://defence24.com/geopolitics/a-massive-attack-on-kyiv-just-before-the-christmas-truce-the-death-toll-is-rising

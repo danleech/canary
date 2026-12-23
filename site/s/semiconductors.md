@@ -1,17 +1,17 @@
 # Chip supply — WATCH (stable)
-id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T05:54Z
+id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/semiconductors
 
-Value: Nvidia pauses some China chip shipments
-Rated on: New export controls (US licence rule, 15 Dec) and supply curbs = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: US curbs pause some TSMC China shipments
+Rated on: Watch: new US export controls pausing some TSMC shipments to Chinese customers; no major TSMC/Samsung output disruption
+Basis: judged — The AI assessor's reading of 1 source from 1 outlet against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Nvidia pauses some export-compliant chip sales to China; new US licence rule on chip technology took effect 15 Dec
+US chip rules have led TSMC to pause some Chinese shipments pending licences; wafer starts at risk from early 2027
 
-Why it's at this level: Nvidia told Chinese customers it is suspending shipments of the L20, RTX Pro 5000 and RTX Pro 6000D, although US rules allow their sale, and cancelled December deliveries of the RTX Pro 5500 (Asia Times, citing Reuters, 17 Dec). A US Commerce rule effective 15 Dec requires licences for backside power delivery technology for advanced chips and some quantum items. Export controls keep Watch; no major disruption to TSMC or Samsung output was found as of 22 Dec.
+Why it's at this level: Since November's US export controls, TSMC has reportedly paused shipments to some Chinese customers pending licences and may freeze wafer starts for affected orders from early 2027; Samsung has also warned some customers (TrendForce, 8 Dec). The rules cover logic chips at 16/14nm or more advanced. Export controls keep Watch; no major disruption to TSMC or Samsung output, and no new control, was found as of 23 Dec.
 
-What this means for you: Consumers are unlikely to see direct effects soon. Firms relying on advanced chips or China sales may face longer lead times and licensing checks.
+What this means for you: Chinese chip designers, carmakers and consumer electronics firms are most exposed. Device buyers may see tighter supply and higher prices for some products in 2027.
 
 Why it matters: Advanced chips underpin everything from phones to AI to weapons; supply is concentrated in Taiwan and Korea.
 What moves it: Export controls, Taiwan risk, fab outages, AI demand, materials.
@@ -19,5 +19,4 @@ What moves it: Export controls, Taiwan risk, fab outages, AI demand, materials.
 Rubric — Alert: Major disruption to TSMC/Samsung output, or controls halting a major supply chain. | Watch: New export controls, shortages reported in key segments, or a fab outage. | Normal: Supply normal; no new major controls.
 
 Sources:
-- Asia Times — US curbs on Nvidia sales belie Trump's China chip promise (2026-12-17) https://asiatimes.com/2026/12/us-curbs-on-nvidia-sales-belie-trumps-china-chip-promise/
-- TechRepublic — Nvidia reportedly pauses AI chip shipments to China (2026-12-15) https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/
+- TrendForce — New U.S. curbs hit Taiwan's ASIC design houses as TSMC reportedly pauses Chinese shipments (2026-12-08) https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/

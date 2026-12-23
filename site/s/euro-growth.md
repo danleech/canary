@@ -1,16 +1,16 @@
 # Euro-area economy — NORMAL (improving)
-id euro-growth · Economy · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T05:54Z
+id euro-growth · Economy · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/euro-growth
 
 Value: Composite PMI 51.3 (Dec flash); Q3 GDP +0.4%
-Rated on: Composite PMI 51.3 > 50 and positive GDP growth = Normal
+Rated on: Normal: GDP positive (Q3 +0.4%) and composite PMI 51.3 > 50
 Basis: published — Follows Eurostat GDP and HCOB PMI, read from the cited source by the AI assessor and checked against the rubric.
 
-Euro-area growth is slowing but positive: December flash PMI 51.3, a six-month low, and Q3 GDP +0.4%
+Euro-area growth is slowing but positive: December flash PMI 51.3, a six-month low, with France's PMI at 46.0
 
-Why it's at this level: The HCOB flash euro-area composite PMI fell to 51.3 in December from 51.9, a six-month low, as higher interest rates weigh on activity (S&P Global, 16 Dec). Output grew 0.4% in Q3, and Eurosystem staff projections published with the ECB's 17 Dec rate rise see 1.1% growth in 2026. With output growing and the PMI above 50, Normal holds as of 22 Dec, trending down.
+Why it's at this level: The HCOB flash euro-area composite PMI fell to 51.3 in December from 51.9, a six-month low, as higher interest rates weigh on activity (S&P Global, 16 Dec). France's index fell to 46.0 while Germany's stayed in expansion at 53.1 (ING). Output grew 0.4% in Q3. With output growing and the euro-area PMI above 50, Normal holds as of 23 Dec, trending down.
 
-What this means for you: The euro-area economy is still growing, slowly. UK exporters and holidaymakers are exposed to any further slowdown in the UK's largest trading partner.
+What this means for you: Businesses selling into France and households facing higher borrowing costs after three ECB rate rises this year are most exposed to the slowdown. The January PMI flash and fourth-quarter GDP will show whether growth stalls.
 
 Why it matters: The euro area is the UK's largest trading partner; stagnation there hits UK exports and European markets.
 What moves it: Energy prices, German industry, ECB policy, fiscal rules, China demand.

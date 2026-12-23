@@ -1,17 +1,17 @@
 # Respiratory variants & flu — WATCH (stable)
-id respiratory · Global Health · horizon acute · checked 2026-12-22T17:54Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-24T05:54Z
+id respiratory · Global Health · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-25T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/respiratory
 
 Value: England flu high but falling; RSV high
-Rated on: Unusually early, severe flu season (England admissions in high band) = Watch
+Rated on: Watch: early, severe flu season (England admissions 13.9 per 100,000, high band, week to 13 Dec); no variant of concern
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Early, severe UK flu season [uk-flu-season]
 
-England's flu wave is easing from high levels; RSV admissions are also at high levels
+England's flu wave is easing from high levels; RSV admissions remain high; early US flu surge
 
-Why it's at this level: Flu hospital admissions in England fell to 13.9 per 100,000 in the week to 13 Dec from 15.7, still within UKHSA's high band, with lab positivity down to 22.9% from 26.2%; RSV admissions were stable at a high 4.0 per 100,000 (UKHSA, 17 Dec). In the US, an early seasonal flu surge was reported on 16 Dec (Healio). An early, severe season keeps Watch. No WHO variant of concern or strain across several health systems was confirmed.
+Why it's at this level: Flu hospital admissions in England fell to 13.9 per 100,000 in the week to 13 Dec from 15.7, still within UKHSA's high band, with positivity down to 22.9%; RSV admissions held at a high 4.0 per 100,000 (UKHSA, 17 Dec). An early seasonal flu surge was reported in the US on 16 Dec (Healio). An early, severe season keeps Watch; no WHO variant of concern or strain across several health systems was confirmed as of 23 Dec.
 
-What this means for you: UKHSA and the NHS advise eligible people to get flu and COVID-19 vaccines, and to stay at home when unwell where possible.
+What this means for you: Older people, young children, pregnant women and people with long-term conditions are most exposed. The NHS advises eligible people to get flu and RSV vaccines and to stay home when unwell.
 
 Why it matters: Known viruses change; a new COVID-19 variant or a severe flu strain can strain health systems without being 'novel'.
 What moves it: Viral evolution, waning immunity, seasonal patterns, vaccine match.
