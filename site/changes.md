@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-24T17:53Z · next run ~23:40 UK · stale after 2026-12-25T07:53Z (36h for daily-tier signals)
+as_of 2026-12-24T23:42Z · next run ~05:40 UK · stale after 2026-12-25T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -10,4 +10,3 @@ Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judge
 - 2026-12-22T17:54Z Polar sea ice [sea-ice]: ALERT→WATCH — Both poles second lowest for the date on 21 Dec; Arctic no longer at a record low, so Watch
 - 2026-12-18T17:52Z UK strikes & disruption [uk-disruption]: NORMAL→WATCH — About 100,000 civil servants in the PCS union were set to strike on 17 Dec; London Tube strikes were called off
 - 2026-12-18T17:52Z Earthquakes & tsunami [earthquakes]: NORMAL→WATCH — An M7.1 quake struck east of Hokkaido on 18 Dec; a brief US tsunami warning was lifted and no damage was reported
-- 2026-12-17T17:54Z Gilt market [gilts]: WATCH→NORMAL — UK 10-year gilt yield 5.06% on 17 Dec, about 25bp lower over a month and under the 40bp Watch line

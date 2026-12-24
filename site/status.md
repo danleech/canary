@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-24T17:53Z · next run ~23:40 UK · stale after 2026-12-25T07:53Z (36h for daily-tier signals)
+as_of 2026-12-24T23:42Z · next run ~05:40 UK · stale after 2026-12-25T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 10 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,11 +7,11 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $49,811, -42% from high | Bitcoin near $47,300 on 24 Dec, 45.3% below its 52-week high and just past the 45% Alert line |
+| crypto | ALERT | stable | measured | BTC $49,289, -43% from high | Bitcoin near $47,300 on 24 Dec, 45.3% below its 52-week high and just past the 45% Alert line |
 | eu-gas | ALERT | improving | measured | €64/MWh | European gas at €67.2/MWh on 23 Dec, 27% lower on the month but above the €63 level needed to leave Alert |
 | chokepoints | ALERT | worsening | judged | Hormuz transits -41% w/w; Oman attack 24 Dec | Hormuz crossings fell 41% to 126 last week; a projectile hit a tanker off Oman on 24 Dec with casualties reported |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index at $4,609 on 17 Dec after a third weekly rise; no newer reading found as of 24 Dec |
-| russia-ukraine | ALERT | improving | judged | Christmas truce holding since 23 Dec | US-brokered 48-hour truce largely held on 24 Dec after Russian strikes killed 17-20 on 23 Dec; Russia alleges breaches |
+| russia-ukraine | ALERT | improving | judged | Christmas truce; both sides allege breaches | US-brokered 48-hour truce from 23 Dec mostly holding with no missile strikes; both sides allege frontline breaches |
 | middle-east | ALERT | stable | judged | Houthis claim strikes on Saudi refineries | Houthis claimed strikes on Riyadh and Yanbu energy sites on 24 Dec; Israeli strikes continue in Gaza |
 | sudan | ALERT | stable | judged | Nyala drone strikes kill 43, MSF says | Drone strikes on a Nyala camp market and football pitch killed at least 43 on 19 Dec, MSF says; strikes spread east |
 | gulf-iran | ALERT | worsening | judged | Shipping attacks; Iraq drone strike 21 Dec | Attacks on Gulf shipping rose 22-24 Dec, with casualties off Oman; Trump says 'we'll just finish it off' if needed |
@@ -23,16 +23,16 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
 | nhs-pressure | ALERT | improving | published | Flu admissions 12.6/100k, still high | Flu admissions in England fell to 12.6 per 100,000 in the week to 20 Dec; 5,324 flu patients a day in hospital |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
-| equity-stress | WATCH | improving | measured | VIX 14.9, S&P -5.0% | S&P 500 at 7,378 on 23 Dec, 5.6% below its high and near the 5% line; VIX 15.7, under 20 |
+| equity-stress | WATCH | improving | measured | VIX 14.8, S&P -5.0% | S&P 500 at 7,378 on 23 Dec, 5.6% below its high and near the 5% line; VIX 15.7, under 20 |
 | dollar | WATCH | stable | measured | DXY 106.1, 3m +4.8% | Dollar index at 106.2 on 24 Dec, near its 52-week high; three-month rise of 5.2% is past the 5% line |
-| gold | WATCH | stable | measured | $3,646, 3m -12.5% | Gold at $3,661 on 24 Dec, 2% lower on the week and 15% lower over three months |
+| gold | WATCH | stable | measured | $3,647, 3m -12.5% | Gold at $3,661 on 24 Dec, 2% lower on the week and 15% lower over three months |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Large private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs trade below 70% of NAV |
-| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Q3 GDP revised to 4.3% growth |
+| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; jobless claims near 57-year lows |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1%; core PCE rose to 3.4%, its highest in over three years |
 | china-economy | WATCH | stable | judged | Retail sales +0.5% (Nov); FAI -8.9% YTD | China's retail sales grew just 0.5% in November and investment fell 8.9% in January-November; growth near target |
 | central-banks | WATCH | worsening | judged | Yen near 162/$; Fed Jan rise 85% priced | Yen near 162 per dollar on 24 Dec, close to July's intervention level; markets price an 85% chance of a January Fed rise |
 | sovereign-debt | WATCH | worsening | judged | OAT-Bund ~144bp; French 10y 4.70% | France's 10-year yield rose to 4.70% on 23 Dec, a three-week high, about 144bp over Germany and near the 150bp line |
-| oil | WATCH | stable | measured | $88.3, 1m -7% | Brent at $87.8 on 24 Dec, 4% lower on the month as Iran reports further tanker mine strikes in Hormuz |
+| oil | WATCH | stable | measured | $88.2, 1m -7% | Brent at $87.8 on 24 Dec, 4% lower on the month as Iran reports further tanker mine strikes in Hormuz |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure 8 Jan |
 | critical-minerals | WATCH | worsening | judged | China weighs rare-earth ban; pause to 10 Jan | China weighs broader rare-earth curbs, possibly a ban, over the US chip export bill; current pause ends 10 Jan |
 | fertiliser | WATCH | improving | judged | US retail urea $636/t, -3% m/m | US retail urea $636 a ton in mid-December, down 3% on the month; limited Chinese exports and Gulf risks keep Watch |
@@ -65,7 +65,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cables-gnss | WATCH | stable | judged | Baltic GNSS jamming constant; no cable cut | GNSS jamming across the Baltic and northern Europe persists, affecting flights and ships; no new cable cut found |
 | semiconductors | WATCH | worsening | judged | Chip export bill passed; awaits Trump | Congress passed a chip export controls bill on 21 Dec, awaiting Trump's signature; China threatens rare-earth curbs |
 | ai-governance | WATCH | stable | judged | AI-powered attack on CSG; US AI memo | CSG says an AI-powered cyberattack forced its payment systems offline; White House AI memo adds no new rules |
-| exploited-vulns | WATCH | improving | measured | 16 KEV adds (7d); NemesIIS past peak | CISA added 16 exploited flaws in the 7 days to 23 Dec; NemesIIS attacks continue but have eased since mid-December |
+| exploited-vulns | WATCH | improving | measured | 16 KEV adds (7d), 72 (30d) | CISA added 16 exploited flaws in the 7 days to 23 Dec; NemesIIS attacks continue but have eased since mid-December |
 | famine | WATCH | worsening | published | Famine projected: 3 Jonglei areas by March | IPC Famine Review Committee projects famine in Nyirol, Uror and Akobo West, South Sudan, by end of March 2027 |
 | civil-unrest | WATCH | worsening | judged | Bangladesh: 9 killed 19 Dec; Hasina return | Bangladesh clashes killed at least 9 on 19 Dec; Awami League says Hasina will return around 27 Dec |
 | aid-funding | WATCH | stable | judged | 2027 UN appeal $37bn; WFP cuts in Gaza | UN agencies say South Sudan famine response is badly underfunded; WFP reports funding gaps in Malawi and Gaza |
@@ -76,7 +76,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.55% | US high-yield spreads at 3.58% on 22 Dec, down from a one-year high of 3.91% and under the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.24, CISS 0.01 | Stress gauges below Watch lines: St Louis Fed index -0.24 in week to 18 Dec, ECB indicator 0.015 on 18 Dec |
 | funding-stress | NORMAL | stable | measured | SOFR–IORB +4bp, repo $0.0bn | SOFR 2bp above the Fed's IORB on 22 Dec, inside the 10bp line; Fed repo use near zero on 23 Dec |
-| yen-carry | NORMAL | stable | measured | ¥161.9/$, 1w +0.2% | Yen near ¥161.9 per dollar on 24 Dec, little changed on the week and inside the 3% line |
+| yen-carry | NORMAL | stable | measured | ¥161.9/$, 1w +0.3% | Yen near ¥161.9 per dollar on 24 Dec, little changed on the week and inside the 3% line |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash); Q3 GDP +0.4% | Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low, as rate rises bite |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI 52.4 in November, above the 51 line; December flash readings weaker in Europe |
 | jobless-claims | NORMAL | stable | measured | 181k; 4wk avg 184,500, lowest since 1969 | US jobless claims held at 181,000 in the week to 19 Dec; the four-week average of 184,500 is the lowest since 1969 |
