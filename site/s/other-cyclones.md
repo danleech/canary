@@ -1,16 +1,16 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-23T23:42Z · text written 2026-12-23T05:47Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-24T13:42Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-24T05:52Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-24T19:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
 Value: 1 green cyclone (French Polynesia)
-Rated on: GDACS cyclone: 0 red / 0 orange
+Rated on: GDACS cyclone: 0 red / 0 orange = Normal
 Basis: measured — Set by a fixed rule applied to open data (GDACS cyclone: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
-GDACS lists one green-level tropical cyclone, ZITA-26 near French Polynesia; no orange or red alerts on 23 Dec
+GDACS lists one green-level tropical cyclone, ZITA-26 near French Polynesia; no orange or red alerts on 24 Dec
 
-Why it's at this level: At 05:40 UTC on 23 Dec GDACS listed one tropical cyclone, ZITA-26 near French Polynesia, at green alert level, and no orange or red cyclone alerts anywhere (GDACS). No typhoon or severe cyclone threatening a populated coast within 72 hours was found, so Normal holds.
+Why it's at this level: At 05:40 UTC on 24 Dec GDACS listed one tropical cyclone, ZITA-26 near French Polynesia, at green alert level, and no orange or red cyclone alerts anywhere (GDACS). No typhoon or severe cyclone threatening a populated coast within 72 hours was found, so Normal holds.
 
-What this means for you: Travellers to the South Pacific can follow local meteorological services and FCDO travel advice.
+What this means for you: No action needed. Travellers to the Pacific should follow local meteorological warnings.
 
 Why it matters: Typhoons and cyclones are the deadliest weather events, threatening densely populated coasts in Asia and the Indian Ocean.
 What moves it: Ocean heat, ENSO phase, season (W Pacific peaks Jul–Oct; N Indian Apr–Jun & Oct–Dec).
@@ -18,4 +18,4 @@ What moves it: Ocean heat, ENSO phase, season (W Pacific peaks Jul–Oct; N Indi
 Rubric — Alert: GDACS red cyclone alert, or a super-typhoon/severe cyclone landfall on a populated coast. | Watch: GDACS orange cyclone alert, or a typhoon/cyclone threatening land within 72h. | Normal: No GDACS orange/red tropical cyclone alerts.
 
 Sources:
-- GDACS — Tropical Cyclone ZITA-26 (2026-12-22) https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=2&eventtype=TC
+- GDACS — current disaster alerts (2026-12-24) https://www.gdacs.org/

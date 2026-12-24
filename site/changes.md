@@ -1,7 +1,7 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-23T23:42Z · next run ~05:40 UK · stale after 2026-12-24T13:42Z (36h for daily-tier signals)
+as_of 2026-12-24T05:52Z · next run ~11:40 UK · stale after 2026-12-24T19:52Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 25 measured from open data, 11 follow a published figure, 53 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 - 2026-12-23T05:47Z Novel / unexplained outbreaks [novel-outbreaks]: NORMAL→WATCH — WHO investigating three MERS cases of unknown source in Urumqi, China, one fatal; no secondary cases among 367 contacts
 - 2026-12-22T17:54Z Polar sea ice [sea-ice]: ALERT→WATCH — Both poles second lowest for the date on 21 Dec; Arctic no longer at a record low, so Watch

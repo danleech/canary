@@ -1,5 +1,60 @@
 [
  {
+  "t": "2026-12-24T05:52:16Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [
+   "sources: aljazeera.com supplies 6 of 44 news citations (14%); diversify next run (errors above 20%)",
+   "sources: khaleejtimes.com supplies 5 of 44 news citations (11%); diversify next run (errors above 20%)"
+  ],
+  "note": "Full sweep. russia-nato kept at Watch (rising) despite Romania attributing 18 Dec drone strikes on ships in its territorial waters to Russia: the strikes targeted shipping and no Article 4 was requested. who-emergencies left judged as no who.int page with current figures was found this run.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 19,
+   "published": 1,
+   "judged": 21
+  },
+  "held": 0,
+  "sources": {
+   "citations": 74,
+   "news_citations": 44,
+   "outlets": 34,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     6
+    ],
+    [
+     "khaleejtimes.com",
+     5
+    ],
+    [
+     "shafaq.com",
+     4
+    ],
+    [
+     "aa.com.tr",
+     3
+    ],
+    [
+     "thenationalnews.com",
+     3
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "gulf-iran",
+    "russia-nato",
+    "russia-ukraine"
+   ]
+  }
+ },
+ {
   "t": "2026-12-23T23:42:51Z",
   "applied": 41,
   "changed": [],
@@ -9578,56 +9633,6 @@
    "predicted_active": 1,
    "quiet_but_status_changed": [],
    "quiet_but_trend_changed": []
-  }
- },
- {
-  "t": "2026-11-15T05:55:32Z",
-  "applied": 41,
-  "changed": [],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 21,
-   "published": 3,
-   "judged": 17
-  },
-  "held": 0,
-  "sources": {
-   "citations": 70,
-   "news_citations": 37,
-   "outlets": 39,
-   "top_news_outlets": [
-    [
-     "aljazeera.com",
-     3
-    ],
-    [
-     "ksat.com",
-     3
-    ],
-    [
-     "dawn.com",
-     2
-    ],
-    [
-     "gulfnews.com",
-     2
-    ],
-    [
-     "kyivindependent.com",
-     2
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 19,
-   "predicted_active": 1,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": [
-    "gilts"
-   ]
   }
  }
 ]

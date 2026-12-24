@@ -1,17 +1,17 @@
-# Russia–NATO — WATCH (stable)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-23T23:42Z · text written 2026-12-23T05:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T13:42Z
+# Russia–NATO — WATCH (worsening)
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-24T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T19:52Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Romania foils sabotage; no Article 4
-Rated on: Sabotage attributed to Russia = Watch; no Article 4 or clash
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Drones hit ships in Romanian waters
+Rated on: Drone violations and attributed attacks = Watch; no Article 4 or direct clash
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Romania says it foiled Russian-coordinated sabotage plots, including at a NATO air base; no Article 4 request
+Romania says Russian drones hit three ships in its waters on 18 Dec and shot down a drone on 19 Dec; no Article 4
 
-Why it's at this level: Romania said on 18 Dec it had prevented several Russian-coordinated sabotage attempts since late November, targeting the Mihail Kogalniceanu NATO air base, defence makers and energy sites; Russia denies involvement (The Defense Post, 19 Dec). European defence firms were reported on 21 Dec to be tightening security over the threat (Star-Advertiser). Attributed sabotage meets Watch; no Article 4 request, clash or attack on NATO territory was found as of 23 Dec.
+Why it's at this level: Drones struck three merchant ships off Sulina on 18 Dec, two catching fire; President Nicusor Dan said their path showed they were Russian and launched from Crimea (The Defense Post). Romanian F-16s shot down a drone in Romanian airspace on 19 Dec (Romania Insider). Romania also says it foiled Russian-coordinated sabotage plots against a NATO air base. Neither Romania nor Bulgaria has invoked Article 4 (CNN via KRDO, 22 Dec); the strikes targeted shipping, so Watch holds, rising.
 
-What this means for you: Travellers to eastern NATO states can check FCDO travel advice for current guidance.
+What this means for you: No direct public action is needed in the UK. Follow FCDO travel advice for Romania and the Black Sea region.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,6 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- The Defense Post — Romania says it foiled Russian sabotage plots against NATO air base (2026-12-19) https://thedefensepost.com/2026/12/19/romania-says-it-foiled-russian-sabotage-plots-against-nato-air-base/
-- Star-Advertiser — European defense firms tighten security over Russia threat (2026-12-21) https://www.staradvertiser.com/2026/12/21/breaking-news/european-defense-firms-tighten-security-over-russia-threat/
+- The Defense Post — Romania says Russian drones hit three merchant ships in its territorial waters (2026-12-19) https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/
+- Romania Insider — Romanian F-16s shoot down drone over Black Sea (2026-12-21) https://www.romania-insider.com/romanian-f-16s-shoot-down-drone-black-sea-three
+- KRDO (CNN) — Romania faces full spectrum of Russian hybrid warfare (2026-12-22) https://krdo.com/news/national-world/cnn-world/2026/12/22/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/
