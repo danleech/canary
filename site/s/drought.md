@@ -1,17 +1,17 @@
 # Drought — WATCH (stable)
-id drought · Weather & Hazards · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T05:47Z
+id drought · Weather & Hazards · horizon acute · checked 2026-12-24T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drought
 
-Value: El Nino drought: East Africa, southern Africa
-Rated on: Watch: severe drought in major crop regions (southern Africa, Ethiopia) under El Nino; no famine or exporter harvest failure
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: El Nino drought: East and southern Africa
+Rated on: Severe drought in major crop regions (East and southern Africa) = Watch
+Basis: judged — The AI assessor's reading of 2 sources from 1 outlet against the rubric. Check the sources before relying on it.
 Situation: Super El Niño [super-el-nino]
 
-El Nino rainfall deficits persist in Ethiopia and southern Africa; high food insecurity concern, no famine declared
+El Nino rainfall deficits persist across East and southern Africa and Central America; famine risk driven by conflict
 
-Why it's at this level: FEWS NET's weather hazards report for 17-23 Dec flags below-average rain in Ethiopia, Zimbabwe, southern Malawi, southern Zambia and south-central Mozambique, and in Central America's Dry Corridor, and rates East and southern Africa at high concern for food insecurity. FAO and WFP have warned that El Nino is adding new hunger hotspots, with famine risk driven by conflict. Severe drought in major crop regions keeps Watch; no famine or major exporter harvest failure was confirmed as of 23 Dec.
+Why it's at this level: FEWS NET's December weather hazards outlook says El Nino continues to strengthen, with dry conditions across East and Southern Africa, Central America, Hispaniola and northern South America. Its 2 Dec report says East Africa's June-September season was among the driest on record and harvests in parts of Darfur and Kordofan range from failure to 20% of average, with conflict driving famine threats in Sudan and South Sudan. Severe drought keeps Watch; no major exporter's harvest failure was found.
 
-What this means for you: Farming households in East and southern Africa and Central America are most exposed, along with people relying on food aid. Poor harvests in early 2027 tend to push up local food prices.
+What this means for you: Food insecurity is rising in affected regions; aid agencies report high needs in East and southern Africa.
 
 Why it matters: Drought slowly destroys harvests, hydropower and river shipping, and drives famine and migration.
 What moves it: Rainfall deficits, heat, ENSO, groundwater depletion.
@@ -19,5 +19,5 @@ What moves it: Rainfall deficits, heat, ENSO, groundwater depletion.
 Rubric — Alert: Drought driving famine conditions, a major exporter's harvest failure, or monsoon failure across a major breadbasket. | Watch: Severe drought in a major crop region, a major river at record low, or a monsoon running more than 20% below normal. | Normal: No major breadbasket in severe drought.
 
 Sources:
-- FEWS NET — El Nino 2026-2027 (Global Weather Hazards, 17-23 Dec) (2026-12-17) https://fews.net/topics/el-nino-2026-2027
-- WFP — El Nino adds new hunger hotspots, conflict continues to drive risk of famine, warn FAO and WFP (2026-11-27) https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp
+- FEWS NET — Global weather hazards, December 2026 (2026-12-24) https://fews.net/global/global-weather-hazards/december-2026
+- FEWS NET — The convergence of the 2026-27 El Nino and conflict on acute food insecurity (2026-12-02) https://fews.net/global/special-report/december-2026

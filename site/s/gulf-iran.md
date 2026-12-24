@@ -1,17 +1,17 @@
-# Gulf / US–Iran war — ALERT (stable)
-id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-24T11:42Z · text written 2026-12-24T05:52Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-25T01:42Z
+# Gulf / US–Iran war — ALERT (worsening)
+id gulf-iran · Armed Conflict · horizon acute · checked 2026-12-24T17:53Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-25T07:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
-Value: Mine strikes, Kuwait and Iraq attacks
-Rated on: Active strikes between states and attacks on shipping = Alert
+Value: Shipping attacks; Iraq drone strike 21 Dec
+Rated on: Attacks on Gulf shipping and strikes between states = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Iran says four tankers hit mines in Hormuz on 23 Dec; US says it disabled a blockade-runner; Trump says no strike plan
+Attacks on Gulf shipping rose 22-24 Dec, with casualties off Oman; Trump says 'we'll just finish it off' if needed
 
-Why it's at this level: Iran's IRGC Navy said four tankers caught fire after hitting mines in Hormuz on 23 Dec, unconfirmed independently (Shafaq News). US Central Command said it disabled the tanker Ken G in the Gulf of Oman on 22 Dec for breaching the blockade, and Donald Trump said on 23 Dec there was 'no immediate plan' to strike Iran (Khaleej Times). The IRGC said it struck US forces in Kuwait on 22 Dec after Iranians were killed in a drone attack in Iraq (Al Jazeera). Strikes between states and attacks on shipping keep the Alert.
+Why it's at this level: At least four vessels were hit on 22 Dec, including two LNG carriers, three tankers off Basra on 23 Dec, and a projectile struck a vessel off Oman on 24 Dec with casualties reported (The National; Gulf News). The IRGC says three tankers hit mines; that is unverified. Iran blamed the US for a 21 Dec drone strike in Iraq that killed three Iranians, which the US has not claimed (AP). On 23 Dec Trump said there was 'no rush' to strike but 'we'll just finish it off' otherwise. Attacks on shipping keep the Alert.
 
-What this means for you: Follow FCDO travel advice for Iran, Iraq, Kuwait and other Gulf states, which can change at short notice.
+What this means for you: Follow FCDO travel advice for Iran, Iraq and the Gulf states. Energy prices can react quickly to attacks on shipping.
 
 Why it matters: Direct hostilities between Iran and the US or Israel threaten Gulf energy infrastructure, the Strait of Hormuz and the wider region.
 What moves it: Strikes and retaliation, attacks on shipping and Gulf states, mediation and ceasefire talks, US force posture.
@@ -19,6 +19,6 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- Shafaq News — IRGC: Four tankers hit mines in Hormuz (2026-12-23) https://shafaq.com/en/Middle-East/IRGC-Four-tankers-hit-mines-in-Hormuz
-- Khaleej Times — US, Israel, Iran, Saudi Arabia, Yemen war live updates, 23 Dec (2026-12-23) https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-23-2026
-- Al Jazeera — Iran war live: IRGC claims Kuwait attack, Iranians killed in Iraq strike (2026-12-22) https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike
+- The National — Iran steps up attacks on shipping in and around Gulf as year draws to close (2026-12-24) https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/
+- Gulf News — Middle East war: Oman tanker attack causes multiple casualties (2026-12-24) https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599
+- AP via ClickOrlando — Attacks hit Gaza and Saudi Arabia as Christmas celebrations start (2026-12-24) https://www.clickorlando.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/

@@ -1,16 +1,16 @@
 # China economy — WATCH (stable)
-id china-economy · Economy · horizon acute · checked 2026-12-23T17:47Z · at this level since 2026-11-22T17:52Z · stale after 2026-12-25T05:47Z
+id china-economy · Economy · horizon acute · checked 2026-12-24T17:53Z · at this level since 2026-11-22T17:52Z · stale after 2026-12-26T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/china-economy
 
-Value: Retail sales +0.5% (Nov); LPR held 19 months
-Rated on: Watch: weak demand and property-sector stress; growth near target, so not the < 3% Alert line
+Value: Retail sales +0.5% (Nov); FAI -8.9% YTD
+Rated on: Property slump and weak demand (retail +0.5%, investment -8.9%) = Watch; growth ~4.6% not < 3%
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-China's consumer demand is weak and lending rates unchanged for a 19th month; growth still near the official target
+China's retail sales grew just 0.5% in November and investment fell 8.9% in January-November; growth near target
 
-Why it's at this level: China kept its one-year loan prime rate at 3.0% and the five-year rate at 3.5% on 21 Dec, unchanged for a 19th month (Xinhua). November data showed continued weakness in domestic demand and investment, and some banks expect a rate or reserve-requirement cut in early 2027 (Business Today). Weak demand and property stress keep Watch; no growth below 3%, financial contagion or tighter capital controls were found as of 23 Dec.
+Why it's at this level: November data showed retail sales up 0.5% on a year and industrial output up 4.6%, both missing forecasts, while fixed-asset investment fell 8.9% in January-November (Free Malaysia Today, citing Bloomberg, 15 Dec). An official expects growth of about 4.6% this year, within the 4.5-5.0% target. The World Bank's December update stresses weak domestic demand. Weak demand and a deep property slump keep Watch; no growth below 3%, contagion or tighter capital controls were found as of 24 Dec.
 
-What this means for you: Exporters to China, commodity producers and firms with Chinese property exposure are most affected by weak domestic demand. Cheaper Chinese exports can also weigh on prices and manufacturers elsewhere.
+What this means for you: Weak Chinese demand tends to weigh on commodity exporters and on firms that rely on Chinese consumers.
 
 Why it matters: China is the world's factory and the biggest marginal buyer of commodities; a hard landing would ripple through every supply chain.
 What moves it: Property sector, local-government debt, exports and tariffs, deflation, stimulus.
@@ -18,5 +18,5 @@ What moves it: Property sector, local-government debt, exports and tariffs, defl
 Rubric — Alert: Hard landing (growth < 3%), financial contagion, or capital controls tightened sharply. | Watch: Deflation, renewed property-developer defaults, or growth clearly below target. | Normal: Growth near official target, stable property sales, no financial contagion.
 
 Sources:
-- People's Daily (Xinhua) — China's loan prime rates unchanged (2026-12-21) https://en.people.cn/n3/2026/1221/c90000-20531277.html
-- Business Today — China keeps lending rates unchanged for 19th straight month (2026-12-21) https://www.businesstoday.com.my/2026/12/21/china-keeps-lending-rates-unchanged-for-19th-straight-month/
+- Free Malaysia Today — China retail, industrial figures miss forecasts in November (2026-12-15) https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november
+- World Bank — China Economic Update, December 2026 (2026-12-01) https://thedocs.worldbank.org/en/doc/6e7eeab953424bb554f67350d048e50f-0070012026/original/CEU-December-2026-EN.pdf
