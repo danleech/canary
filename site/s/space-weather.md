@@ -1,10 +1,10 @@
 # Space weather — NORMAL (stable)
-id space-weather · Weather & Hazards · horizon acute · checked 2026-12-24T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-24T19:52Z
+id space-weather · Weather & Hazards · horizon acute · checked 2026-12-24T11:42Z · text written 2026-12-24T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/space-weather
 
-Value: G1 S0 R0
-Rated on: NOAA G1 S0 R0 within G0-G2 Normal band
-Basis: measured — Set by a fixed rule applied to open data (NOAA G1 S0 R0 (24h max)). Anyone can reproduce it from the public metrics file.
+Value: G2 S0 R0
+Rated on: NOAA G2 S0 R0 (24h max)
+Basis: measured — Set by a fixed rule applied to open data (NOAA G2 S0 R0 (24h max)). Anyone can reproduce it from the public metrics file.
 
 NOAA scales peaked at a minor G1 geomagnetic storm in the 24 hours to 24 Dec; no radiation storm or blackout
 
