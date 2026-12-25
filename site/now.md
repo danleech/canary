@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-25T05:46Z · next run ~11:40 UK · stale after 2026-12-25T19:46Z (36h for daily-tier signals)
+as_of 2026-12-25T11:41Z · next run ~17:40 UK · stale after 2026-12-26T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 43/100 (Strained) · 16 Alert · 47 Watch · 26 Normal
-Headline: Gulf shipping attacks continue: a tanker was attacked off Oman on 24 Dec and Iran claims more mine strikes, which the US disputes. Ukraine's Christmas truce largely holds before expiring on 25 Dec; Ebola cases in DR Congo reach 13,759.
+Headline: Christmas Day is quiet on most fronts: Russia and Ukraine's 48-hour truce runs until late on 25 Dec, while attacks on tankers near Hormuz and Ebola's spread in DR Congo keep Alerts in place.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker attacked off Khasab on 24 Dec; Iran claims 14 mine incidents in two days, which the US calls false; Brent $88 → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser

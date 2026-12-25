@@ -1,9 +1,9 @@
 # Credit spreads — NORMAL (improving)
-id credit-spreads · Markets · horizon acute · checked 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T19:46Z
+id credit-spreads · Markets · horizon acute · checked 2026-12-25T11:41Z · text written 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/credit-spreads
 
 Value: HY OAS 3.55%
-Rated on: HY OAS 3.55% < 4.0% Watch line
+Rated on: HY OAS 3.55% below the 4% Watch line
 Basis: measured — Set by a fixed rule applied to open data (HY OAS % = 3.55). Anyone can reproduce it from the public metrics file.
 
 US high-yield spreads at 3.55% on 23 Dec, down from a one-year high of 3.91% and under the 4% line

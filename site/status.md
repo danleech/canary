@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-25T05:46Z · next run ~11:40 UK · stale after 2026-12-25T19:46Z (36h for daily-tier signals)
+as_of 2026-12-25T11:41Z · next run ~17:40 UK · stale after 2026-12-26T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | improving | measured | BTC $49,704, -43% from high | Bitcoin near $49,700 on 25 Dec, 42.6% below its 52-week high; under the 45% line but above the exit line |
+| crypto | ALERT | improving | measured | BTC $50,208, -42% from high | Bitcoin near $49,700 on 25 Dec, 42.6% below its 52-week high; under the 45% line but above the exit line |
 | eu-gas | ALERT | improving | measured | €64/MWh | European gas at €63.9/MWh on 24 Dec, 30% lower on the month and just above the €63 exit line |
 | chokepoints | ALERT | worsening | judged | Tanker attacks off Oman 24-25 Dec | UKMTO reported a tanker attack off Khasab on 24 Dec; Iran's army claims more mine strikes east of Hormuz |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index at $4,609 on 17 Dec after a third weekly rise; no newer reading found as of 24 Dec |
@@ -27,7 +27,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | dollar | WATCH | stable | measured | DXY 106.1, 3m +4.8% | Dollar index at 106.1 on 24 Dec, near its 52-week high; three-month rise of 4.8% just under the 5% line |
 | gold | WATCH | stable | measured | $3,647, 3m -12.5% | Gold at $3,647 on 24 Dec, 1% lower on the week and 12.5% lower over three months |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Large private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs trade below 70% of NAV |
-| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Q3 GDP +4.3% | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Q3 GDP confirmed at 4.3% on 23 Dec |
+| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Q3 GDP +4.3% | November payrolls fell 6,000, still the latest jobs report and a Watch trigger; Q3 GDP confirmed at 4.3% |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation eased to 3.7% in November from 4.1%; core PCE rose to 3.4%, its highest in over three years |
 | china-economy | WATCH | stable | judged | Retail sales +0.5% (Nov); FAI -8.9% YTD | China's retail sales grew just 0.5% in November and investment fell 8.9% in January-November; growth near target |
 | central-banks | WATCH | worsening | judged | Yen near 162/$; Fed Jan rise 85% priced | Yen near 162 per dollar on 24 Dec, close to July's intervention level; markets price an 85% chance of a January Fed rise |
@@ -75,7 +75,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.55% | US high-yield spreads at 3.55% on 23 Dec, down from a one-year high of 3.91% and under the 4% line |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.24, CISS 0.01 | Stress gauges below Watch lines: St Louis Fed index -0.24 in week to 18 Dec, ECB indicator 0.015 on 18 Dec |
 | funding-stress | NORMAL | stable | measured | SOFR–IORB +4bp, repo $0.0bn | SOFR 4bp above the Fed's IORB on 23 Dec, inside the 10bp line; Fed repo use near zero on 24 Dec |
-| yen-carry | NORMAL | stable | measured | ¥161.9/$, 1w +0.1% | Yen near ¥161.9 per dollar on 25 Dec, little changed on the week and inside the 3% line |
+| yen-carry | NORMAL | stable | measured | ¥161.8/$, 1w +0.1% | Yen near ¥161.9 per dollar on 25 Dec, little changed on the week and inside the 3% line |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash); Q3 GDP +0.4% | Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low, as rate rises bite |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov), from 53.1 | J.P.Morgan Global Composite PMI 52.4 in November, above the 51 line; December flash readings weaker in Europe |
 | jobless-claims | NORMAL | stable | measured | 181k; 4wk avg 184,500, lowest since 1969 | US jobless claims held at 181,000 in the week to 19 Dec; the four-week average of 184,500 is the lowest since 1969 |
@@ -93,6 +93,6 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | exploited-vulns | NORMAL | improving | measured | 6 KEV adds (7d), 62 (30d) | CISA added 6 exploited flaws in the 7 days to 23 Dec, under the 11 line; NemesIIS exploitation has eased |
 | displacement | NORMAL | worsening | judged | Haiti 30,000+; Uvira displacement rising | Displacement is rising in Haiti and around Uvira, but no new event has displaced more than 500,000 in a month |
 | gilts | NORMAL | stable | judged | 10y gilt about 5.03% | UK 10-year gilt yield about 5.03% on 21 Dec, below its October high near 5.5%; no weak auction found |
-| uk-weather | NORMAL | stable | measured | No warnings | No Met Office weather warnings in force at 05:40 UTC on 25 Dec |
+| uk-weather | NORMAL | stable | measured | 3 warning(s), worst yellow | No Met Office weather warnings in force at 05:40 UTC on 25 Dec |
 | uk-supply-margins | NORMAL | stable | judged | No margin notice in force | No electricity or gas margin notice in force on 23-24 Dec; NESO's last notices, on 7-8 Dec, were cancelled |
 | uk-floods | NORMAL | stable | measured | 0 severe, 1 flood warnings | One Environment Agency flood warning, on the Hayling Island seafront, and nine alerts at 05:40 UTC on 25 Dec |
