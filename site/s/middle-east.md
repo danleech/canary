@@ -1,5 +1,5 @@
 # Israel, Gaza & region — ALERT (stable)
-id middle-east · Armed Conflict · horizon acute · checked 2026-12-25T11:41Z · text written 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T01:41Z
+id middle-east · Armed Conflict · horizon acute · checked 2026-12-25T17:53Z · text written 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T07:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/middle-east
 
 Value: Houthi strikes on Saudi; Gaza strikes

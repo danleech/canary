@@ -1,16 +1,16 @@
 # Global activity (PMI) — NORMAL (improving)
-id global-pmi · Economy · horizon acute · checked 2026-12-24T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T05:53Z
+id global-pmi · Economy · horizon acute · checked 2026-12-25T17:53Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T05:53Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/global-pmi
 
 Value: Global composite 52.4 (Nov), from 53.1
-Rated on: Global composite 52.4 > 51 = Normal
+Rated on: Global composite PMI 52.4 > 51 = Normal
 Basis: published — Follows S&P Global / J.P.Morgan Global PMI, read from the cited source by the AI assessor and checked against the rubric.
 
 J.P.Morgan Global Composite PMI 52.4 in November, above the 51 line; December flash readings weaker in Europe
 
-Why it's at this level: The J.P.Morgan Global Composite PMI fell to 52.4 in November from 53.1, a five-month low (S&P Global, 4 Dec). December flash data were weaker, with the euro-area composite down to 51.3, a six-month low (S&P Global, 16 Dec). The global figure remains above the 51 Watch line, so Normal holds as of 24 Dec, trending down; the December global reading is due in early January.
+Why it's at this level: The J.P.Morgan Global Composite PMI fell to 52.4 in November from 53.1, a five-month low (S&P Global, 4 Dec). December flash data were weaker, with the euro-area composite down to 51.3, a six-month low (S&P Global, 16 Dec). The global figure remains above the 51 Watch line, so Normal holds as of 25 Dec, trending down; the December global reading is due in early January.
 
-What this means for you: Global activity is still expanding, though more slowly; exporters and shipping demand tend to track these readings.
+What this means for you: Global business activity is still growing but more slowly, which tends to mean softer demand for exports and commodities in the months ahead.
 
 Why it matters: Purchasing-manager surveys are the fastest read on whether the world economy is expanding or contracting.
 What moves it: Orders, inventories, trade policy, energy costs, credit conditions.
