@@ -1,5 +1,5 @@
 # Bond market volatility — NORMAL (stable)
-id bond-volatility · Markets · horizon acute · checked 2026-12-25T17:53Z · text written 2026-12-25T05:46Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-26T07:53Z
+id bond-volatility · Markets · horizon acute · checked 2026-12-25T23:43Z · text written 2026-12-25T05:46Z · at this level since 2026-12-02T23:42Z · stale after 2026-12-26T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 83, 10y 5.03%

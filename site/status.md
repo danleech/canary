@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-25T17:53Z · next run ~23:40 UK · stale after 2026-12-26T07:53Z (36h for daily-tier signals)
+as_of 2026-12-25T23:43Z · next run ~05:40 UK · stale after 2026-12-26T13:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,11 +7,11 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | improving | measured | BTC $49,331, -43% from high | Bitcoin near $49,700 on 25 Dec, 42.6% below its 52-week high; under the 45% line but above the exit line |
+| crypto | ALERT | improving | measured | BTC $49,877, -42% from high | Bitcoin near $49,700 on 25 Dec, 42.6% below its 52-week high; under the 45% line but above the exit line |
 | eu-gas | ALERT | improving | measured | €64/MWh | European gas at €63.9/MWh on 24 Dec, 30% lower on the month and just above the €63 exit line |
 | chokepoints | ALERT | worsening | judged | Tanker attacks off Oman 24-25 Dec | UKMTO reported a tanker attack off Khasab on 24 Dec; Iran's army claims more mine strikes east of Hormuz |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no 24 Dec reading found as of 25 Dec |
-| russia-ukraine | ALERT | improving | judged | Christmas truce largely holding | Christmas truce largely holding with no missile strikes before it expires late on 25 Dec; both sides allege breaches |
+| russia-ukraine | ALERT | improving | judged | Christmas truce ended 25 Dec; no extension | 48-hour Christmas truce ended late on 25 Dec without extension; New Year and Orthodox Christmas pauses are planned |
 | middle-east | ALERT | stable | judged | Houthi strikes on Saudi; Gaza strikes | Houthis claimed strikes on Riyadh and Yanbu energy sites on 24 Dec; Israeli strikes in Gaza continue |
 | sudan | ALERT | stable | judged | Darfur drone strikes: 43 dead Nyala, 16 N Darfur | Drone strikes keep killing civilians in Darfur: at least 43 in Nyala on 19 Dec, 16 in North Darfur on 23 Dec |
 | gulf-iran | ALERT | worsening | judged | Tanker attacks; mine claims 25 Dec | Tanker attacked off Khasab on 24 Dec; Iran's army claims 14 mine incidents in two days, which the US calls false |
@@ -85,7 +85,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | wildfires | NORMAL | stable | measured | GDACS: no orange/red | No GDACS orange or red wildfire alerts on 25 Dec; 62 green-level fire events listed |
 | floods | NORMAL | stable | measured | GDACS: no orange/red | No GDACS orange or red flood alerts on 25 Dec; three green-level flood events listed |
 | earthquakes | NORMAL | improving | measured | Max M5.8, 0× M6+ (7d) | No M6+ earthquake worldwide in the 7 days to 25 Dec after the Hokkaido M7.1 left the window; largest M5.8 |
-| space-weather | NORMAL | stable | measured | G2 S0 R0 | NOAA scales peaked at a moderate G2 geomagnetic storm in the 24 hours to 25 Dec; no radiation storm or blackout |
+| space-weather | NORMAL | stable | measured | G0 S0 R0 | NOAA scales peaked at a moderate G2 geomagnetic storm in the 24 hours to 25 Dec; no radiation storm or blackout |
 | coral-bleaching | NORMAL (c) | worsening | judged | Mass bleaching forecast, not declared | Forecasts warn of mass bleaching on most tropical reefs to May 2027; no global event declared as of 25 Dec |
 | h5n1 | NORMAL | stable | judged | Farm-exposed cases; no human spread | H5N1 human cases remain sporadic and animal-linked; no human-to-human spread found as of 25 Dec |
 | outages | NORMAL | stable | judged | No major cloud outage in 48h | No multi-hour cloud, CDN or payments outage found in the 48 hours to 25 Dec; only minor provider-specific issues |

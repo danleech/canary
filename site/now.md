@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-25T17:53Z · next run ~23:40 UK · stale after 2026-12-26T07:53Z (36h for daily-tier signals)
+as_of 2026-12-25T23:43Z · next run ~05:40 UK · stale after 2026-12-26T13:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 45 Watch · 28 Normal
-Headline: Quiet Christmas Day: the Gulf shipping war, DR Congo's Ebola epidemic and a record-warm El Nino year stay at Alert; Ukraine's Christmas truce was largely holding ahead of its 21:01 GMT expiry on 25 Dec.
+Headline: Russia–Ukraine Christmas truce ended late on 25 Dec without extension. Gulf shipping attacks and contested Iranian mine claims keep Hormuz impeded; DR Congo's Ebola epidemic and Middle East strikes stay at Alert.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker attacked off Khasab on 24 Dec; Iran claims 14 mine incidents in two days, which the US calls false; Brent $88 → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
@@ -30,7 +30,7 @@ Headline: Quiet Christmas Day: the Gulf shipping war, DR Congo's Ebola epidemic 
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, other-conflicts, volcanic, drought, cold-storms, sea-ice, who-emergencies, mpox, measles, novel-outbreaks, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, famine, civil-unrest, aid-funding, uk-rates
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-12-24; number = % of past weeks less negative): gloomier: tech (77); brighter: energy (3), trade (7), climate (0), disasters (16), health (10); typical: economy, conflict, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-12-25; number = % of past weeks less negative): gloomier: tech (77); brighter: energy (13), climate (0), disasters (19), health (7); typical: economy, conflict, trade, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
 Uncertainty: US policy uncertainty 1.6× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 94% of the past year
 
