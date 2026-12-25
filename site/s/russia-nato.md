@@ -1,17 +1,17 @@
-# Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-24T23:42Z · text written 2026-12-24T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T13:42Z
+# Russia–NATO — WATCH (stable)
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Drones hit ships in Romanian waters
-Rated on: Drone violations and attributed attacks = Watch; no Article 4 or direct clash
+Value: Black Sea ship attacks; NATO counter-drone aid
+Rated on: Drone violations and attacks on shipping in NATO waters = Watch; no Article 4 or attack on NATO territory
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Romania says Russian drones hit three ships in its waters on 18 Dec and shot down a drone on 19 Dec; no Article 4
+NATO allies send counter-drone gear to Romania after drones hit ships in its waters on 18 Dec; no Article 4
 
-Why it's at this level: Drones struck three merchant ships off Sulina on 18 Dec, two catching fire; President Nicusor Dan said their path showed they were Russian and launched from Crimea (The Defense Post). Romanian F-16s shot down a drone in Romanian airspace on 19 Dec (Romania Insider). Romania also says it foiled Russian-coordinated sabotage plots against a NATO air base. Neither Romania nor Bulgaria has invoked Article 4 (CNN via KRDO, 22 Dec); the strikes targeted shipping, so Watch holds, rising.
+Why it's at this level: Allies have sent Romania drone-interception and jamming equipment, expected to be operational in January, a Reuters source said on 22 Dec (Meduza). Drones attacked three commercial ships in Romanian waters on 18 Dec; President Nicusor Dan said Russia was behind them, and about 18 ships have been attacked off Romania and Bulgaria since October. Romania shot down a drone in its airspace on 19 Dec (CBS News). No Article 4 request was found as of 25 Dec, so Watch holds.
 
-What this means for you: No direct public action is needed in the UK. Follow FCDO travel advice for Romania and the Black Sea region.
+What this means for you: Follow FCDO travel advice for Romania and the Black Sea region. Commercial shipping near the Danube delta faces continuing drone risk.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,6 +19,6 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- The Defense Post — Romania says Russian drones hit three merchant ships in its territorial waters (2026-12-19) https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/
-- Romania Insider — Romanian F-16s shoot down drone over Black Sea (2026-12-21) https://www.romania-insider.com/romanian-f-16s-shoot-down-drone-black-sea-three
-- KRDO (CNN) — Romania faces full spectrum of Russian hybrid warfare (2026-12-22) https://krdo.com/news/national-world/cnn-world/2026/12/22/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/
+- Meduza — NATO sends drone-interception equipment to Romania as Black Sea attacks mount (2026-12-22) https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount
+- CBS News — Romania accuses Russia of attacks on ships, as F-16 shoots down drone (2026-12-19) https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/
+- Washington Times — NATO deploys anti-drone systems to Romania (2026-12-21) https://www.washingtontimes.com/news/2026/dec/21/nato-deploys-anti-drone-systems-romania-russias-air-incursions/

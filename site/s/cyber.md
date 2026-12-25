@@ -1,16 +1,16 @@
 # Major cyber incidents — WATCH (stable)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-24T23:42Z · text written 2026-12-24T17:53Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-25T13:42Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-25T05:46Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-25T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
-Value: CSG payments attack; Paycenter outage
-Rated on: Attack disrupting a large company's payment services (CSG) = Watch
+Value: Omaha ransomware; CSG recovery
+Rated on: Ransomware disrupting a large public service (Omaha/Douglas County) = Watch; no national-scale attack
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Cyberattack on billing firm CSG disrupted payments for Comcast, DISH and Spectrum from 16 Dec; staged recovery
+Ransomware hit Omaha and Douglas County systems, confirmed on 22 Dec; CSG billing services restored in stages
 
-Why it's at this level: Billing and payments firm CSG took systems offline after what it called an AI-powered cyberattack confirmed on 17 Dec, disrupting bill payments for Comcast, DISH and Spectrum; staged restoration began on 20 Dec with no firm end date (Cord Cutters News, 21 Dec). German payments firm Paycenter restored card services on 23 Dec after an attack. Ransomware still spreads via the NemesIIS flaw. Disruption to large firms meets Watch; no national outage in power, health or finance was found as of 24 Dec.
+Why it's at this level: Officials confirmed on 22 Dec that the cyberattack that shut about 70 Omaha and Douglas County offices from mid-December was ransomware; the sheriff's services were back online on 22 Dec (WOWT; The Record). Billing firm CSG has been restoring payment services for Comcast, DISH and Spectrum in stages since 20 Dec. Disruption to large public services meets Watch; no national outage in power, health or finance was found as of 25 Dec.
 
-What this means for you: Customers of affected providers may see delayed bill payments; follow official NCSC or CISA guidance on phishing linked to breaches.
+What this means for you: Follow NCSC guidance on backups and updates. Be wary of phishing that uses news of these attacks to ask for payments or details.
 
 Why it matters: Ransomware and state hacking now shut down hospitals, retailers, carmakers and airports for weeks.
 What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromises.
@@ -18,5 +18,5 @@ What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromis
 Rubric — Alert: National-scale attack on critical infrastructure (power, health, finance), or a destructive state-attributed attack. | Watch: Ransomware or attack disrupting a large company or critical service, or a mass-exploited zero-day. | Normal: No major incidents disrupting critical services this week.
 
 Sources:
-- Cord Cutters News — Cyberattack that hit Comcast, DISH, Spectrum still causing issues (2026-12-21) https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/
-- Help Net Security — NemesIIS attacks escalate to ransomware (2026-12-14) https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/
+- WOWT — Cyberattack on Omaha, Douglas County was ransomware attack, officials say (2026-12-22) https://wowt.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/
+- The Record — Omaha cyberattack ransomware (2026-12-25) https://therecord.media/omaha-cyberattack-ransomware-nebraska

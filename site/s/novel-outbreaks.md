@@ -1,16 +1,16 @@
 # Novel / unexplained outbreaks — WATCH (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-24T23:42Z · text written 2026-12-24T05:52Z · at this level since 2026-12-23T05:47Z · stale after 2026-12-25T13:42Z
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-25T05:46Z · at this level since 2026-12-23T05:47Z · stale after 2026-12-25T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
 Value: MERS cluster in Urumqi, source unknown
-Rated on: Unexplained cluster under investigation = Watch; no cross-border spread
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Rated on: Unexplained cluster (MERS, Urumqi) under international investigation = Watch
+Basis: judged — The AI assessor's reading of 2 sources from 1 outlet against the rubric. Check the sources before relying on it.
 
-WHO investigating three MERS cases of unknown source in Urumqi, China, one fatal; no new cases reported
+Source of three MERS cases in Urumqi, China, still unknown; virus close to a camel strain from Kazakhstan
 
-Why it's at this level: China confirmed three MERS cases in Urumqi, Xinjiang, one fatal, its first since 2015; none had travelled or had contact with camels, and the source is undetermined (Al Jazeera, 21-22 Dec; Anadolu). Chinese authorities said no new cases had been detected. An unexplained cluster under international investigation keeps Watch.
+Why it's at this level: WHO reported three laboratory-confirmed MERS cases in Urumqi, Xinjiang, one fatal, notified on 18 Dec; none had travelled, had direct camel contact or were linked to each other (WHO). On 24 Dec WHO's virus evolution advisers said one genome is 99.87% identical to a camel-derived strain from Kazakhstan, but the source remains under investigation (WHO). An unexplained cluster under international investigation keeps Watch.
 
-What this means for you: No public action is needed outside the area. Follow WHO and UKHSA travel health advice for China and the Middle East.
+What this means for you: Follow WHO and UKHSA guidance. No travel restrictions to China have been advised; travellers with fever after visiting the region should seek medical advice via NHS 111.
 
 Why it matters: The next pandemic will start as an unexplained cluster; early signals matter.
 What moves it: Surveillance reports, unknown illnesses, new pathogens.
@@ -18,5 +18,5 @@ What moves it: Surveillance reports, unknown illnesses, new pathogens.
 Rubric — Alert: A novel pathogen with evidence of human-to-human spread across borders. | Watch: An unexplained cluster or novel pathogen under investigation. | Normal: No unexplained clusters under international investigation.
 
 Sources:
-- Al Jazeera — MERS cases confirmed in China: what you need to know (2026-12-22) https://aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know
-- Anadolu — China reports 3 MERS coronavirus cases including 1 death: WHO (2026-12-21) https://aa.com.tr/en/asia-pacific/china-reports-3-mers-coronavirus-cases-including-1-death-who/4165786
+- WHO — Disease Outbreak News: MERS, China (2026-12-25) https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638
+- WHO — Statement of the TAG-VE on MERS-Coronavirus (2026-12-24) https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus

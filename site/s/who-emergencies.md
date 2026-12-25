@@ -1,17 +1,17 @@
 # WHO emergencies — WATCH (stable)
-id who-emergencies · Global Health · horizon acute · checked 2026-12-24T23:42Z · text written 2026-12-24T05:52Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T13:42Z
+id who-emergencies · Global Health · horizon acute · checked 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-25T19:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/who-emergencies
 
 Value: Ebola PHEIC in force
-Rated on: A PHEIC in effect (Ebola) = Watch; no new PHEIC in 30 days
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Rated on: A PHEIC in effect (Ebola, DR Congo) = Watch; no new PHEIC in 30 days
+Basis: published — Follows WHO (PHEIC and IHR Emergency Committee decisions), read from the cited source by the AI assessor and checked against the rubric.
 Situation: Ebola outbreak, DR Congo [ebola-drc]
 
-The Bundibugyo Ebola epidemic in DR Congo remains a WHO emergency; no new PHEIC declared
+Ebola epidemic in DR Congo remains a WHO emergency; WHO advisers reviewed China's MERS cases on 23 Dec
 
-Why it's at this level: The Bundibugyo Ebola epidemic in DR Congo, a public health emergency of international concern since May, remains in force alongside polio (ECDC, 17 Dec). WHO is investigating three MERS cases of unknown source in Urumqi, China, confirmed on 21 Dec, but has convened no emergency committee for them (Al Jazeera). No new PHEIC or pandemic emergency was found as of 24 Dec, so Watch holds.
+Why it's at this level: The Bundibugyo Ebola epidemic in DR Congo remains a public health emergency of international concern, alongside polio (WHO). WHO's virus evolution advisory group met on 23 Dec on the three MERS cases in Urumqi, China, and said the source is still under investigation; no emergency committee has been convened for them (WHO, 24 Dec). No new PHEIC or pandemic emergency was found as of 25 Dec, so Watch holds.
 
-What this means for you: Check UKHSA and NHS travel health advice before travel to affected areas of Central and East Africa.
+What this means for you: Follow WHO, UKHSA and NHS guidance. Travellers to DR Congo should check FCDO travel advice and NaTHNaC health guidance.
 
 Why it matters: A WHO Public Health Emergency of International Concern (PHEIC) or 'pandemic emergency' is the top official global health alarm.
 What moves it: Outbreak spread, IHR Emergency Committee decisions.
@@ -19,5 +19,5 @@ What moves it: Outbreak spread, IHR Emergency Committee decisions.
 Rubric — Alert: A new PHEIC declared in the past 30 days, or a pandemic emergency declared. | Watch: A PHEIC in effect, or an IHR Emergency Committee convened. | Normal: No PHEIC in effect other than long-running polio.
 
 Sources:
-- ECDC — Ebola disease (Bundibugyo virus), multi-country, update 17 Dec 2026 (2026-12-17) https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17
-- Al Jazeera — China confirms three MERS cases to WHO (2026-12-21) https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who
+- WHO — Disease Outbreak News: Ebola disease caused by Bundibugyo virus, DR Congo (2026-12-25) https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632
+- WHO — Statement of the TAG-VE on MERS-Coronavirus (2026-12-24) https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus
