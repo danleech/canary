@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (stable)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-27T01:41Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-26T17:49Z · text written 2026-12-26T05:51Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-27T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: Omaha ransomware; recovery ongoing

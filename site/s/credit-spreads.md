@@ -1,5 +1,5 @@
 # Credit spreads — NORMAL (improving)
-id credit-spreads · Markets · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T01:41Z
+id credit-spreads · Markets · horizon acute · checked 2026-12-26T17:49Z · text written 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/credit-spreads
 
 Value: HY OAS 3.55%

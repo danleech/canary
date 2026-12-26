@@ -1,5 +1,5 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-27T01:41Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-26T17:49Z · text written 2026-12-26T05:51Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-27T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
 Value: 1 green cyclone (French Polynesia)

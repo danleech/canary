@@ -1,17 +1,17 @@
-# NHS & respiratory — ALERT (improving)
-id nhs-pressure · UK Watch · horizon acute · checked 2026-12-25T17:53Z · at this level since 2026-12-11T17:50Z · stale after 2026-12-27T05:53Z
+# NHS & respiratory — WATCH (improving)
+id nhs-pressure · UK Watch · horizon acute · checked 2026-12-26T17:49Z · at this level since 2026-12-26T17:49Z · stale after 2026-12-28T05:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nhs-pressure
 
-Value: Flu admissions high, falling
-Rated on: UKHSA flu hospital admissions at High level nationally = Alert
+Value: Flu moderate, falling; RSV high, rising
+Rated on: Flu moderate (not high); RSV above baseline and rising = Watch
 Basis: published — Follows UKHSA surveillance and NHS England situation reports, read from the cited source by the AI assessor and checked against the rubric.
 Situation: Early, severe UK flu season [uk-flu-season]
 
-UKHSA says flu is circulating at high levels in England but falling; admissions 13.92 per 100,000 in week 50
+UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels
 
-Why it's at this level: UKHSA's 17 Dec report said flu was circulating at high levels and falling on most indicators, with hospital admissions at 13.92 per 100,000 in week 50, down from 15.72, and critical-care admissions stable at a medium level. Health officials urged caution ahead of Christmas gatherings (ITV, 17 Dec). High national flu activity meets the Alert line, so the Alert holds as of 25 Dec, with pressure easing.
+Why it's at this level: UKHSA's 24 Dec report says flu activity decreased to moderate levels, with hospital admissions down to 12.60 per 100,000 in the week to 20 Dec from 14.37, and critical-care admissions at 0.47. RSV activity rose to high levels, with admissions up to 5.22 per 100,000 from 4.13. Flu is no longer at high national levels, so the Alert eases to Watch on rising RSV; the next report is due on 7 Jan.
 
-What this means for you: Follow NHS and UKHSA advice: stay home if unwell with flu symptoms, use NHS 111 for urgent advice, and check NHS guidance on flu vaccination if eligible.
+What this means for you: Follow NHS advice: use NHS 111 for non-emergencies, stay home if unwell and get flu and RSV vaccines if eligible.
 
 Why it matters: Winter respiratory waves and NHS capacity directly affect access to care for everyone in the UK.
 What moves it: Flu, COVID, RSV, norovirus, staffing, strikes.
@@ -19,5 +19,4 @@ What moves it: Flu, COVID, RSV, norovirus, staffing, strikes.
 Rubric — Alert: High or very high flu activity nationally, or widespread critical incidents. | Watch: Respiratory activity above baseline and rising, or several trusts in critical incidents. | Normal: Respiratory activity at baseline and no widespread critical incidents.
 
 Sources:
-- UKHSA — National flu and COVID-19 surveillance report: 17 December 2026 (week 51) (2026-12-17) https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-17-december-2026-week-51
-- ITV News — Flu warning ahead of Christmas gatherings as virus continues to circulate (2026-12-17) https://www.itv.com/news/2026-12-17/flu-warning-ahead-of-christmas-gatherings-as-virus-continues-to-circulate
+- UKHSA — National flu and COVID-19 surveillance report: 24 December 2026 (week 52) (2026-12-24) https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-24-december-2026-week-52

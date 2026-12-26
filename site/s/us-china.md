@@ -1,16 +1,17 @@
-# US–China / Taiwan — WATCH (stable)
-id us-china · Geopolitics · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-27T01:41Z
+# US–China / Taiwan — WATCH (worsening)
+id us-china · Geopolitics · horizon acute · checked 2026-12-26T17:49Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-27T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
-Value: Truce extended to Jul 2027; chip bill pending
-Rated on: Major new export controls pending and PLA-linked operations near Taiwan = Watch; no blockade or clash
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Trump to sign chip bill; truce to Jul 2027
+Rated on: Major new controls and PLA enforcement operation near Taiwan = Watch; no blockade
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Situation: US-China chip and rare-earth standoff [us-china-tech]
 
-US and China extend their trade truce to 10 July 2027; chip export bill awaits Trump's decision by 1 Jan
+Trump says he will sign the chip export bill despite China's threat of countermeasures; trade truce runs to July 2027
 
-Why it's at this level: China's Commerce Ministry confirmed on 24 Dec that the US-China trade truce will run to 10 July 2027 instead of 10 January (Euronews). The Export Controls Modernization Act, passed by Congress on 21 Dec, awaits Trump's signature by 1 Jan, and China has weighed broader rare-earth curbs in response (Tech Times). China began a second maritime enforcement operation east of Taiwan on 23 Dec. No blockade or clash was found, so Watch holds.
+Why it's at this level: Trump told NBC on 24 Dec he would sign the chip export controls bill passed by Congress on 21 Dec and would not veto it; China said the curbs run counter to the Trump-Xi understanding and threatened countermeasures (GamesBeat; Korea Times). China confirmed on 24 Dec that the trade truce runs to 10 July 2027 (Reuters). China began a second maritime enforcement operation east of Taiwan on 23 Dec. No blockade or clash was found, so Watch holds, rising.
 
-What this means for you: Tension over chips and rare earths can disrupt electronics and car supply chains. Firms sourcing from China or Taiwan stay exposed to export-control changes.
+What this means for you: Firms in chip, electronics and rare-earth supply chains face a higher risk of new controls and retaliation in early 2027.
 
 Why it matters: The world's two largest economies; a Taiwan crisis would halt most advanced chip supply and risk great-power war.
 What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan politics, South China Sea incidents.
@@ -18,5 +19,6 @@ What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan polit
 Rubric — Alert: Blockade or 'quarantine' of Taiwan, military clash, or severed diplomatic channels. | Watch: Large-scale PLA exercises around Taiwan, major new sanctions/controls, or a naval/air incident. | Normal: Managed relations; dialogue channels open; routine PLA activity.
 
 Sources:
-- Euronews — US and China extend trade truce until July 2027 (2026-12-24) https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions
-- Tech Times — China weighs rare earth curbs reaching foreign-made chip tools (2026-12-24) https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm
+- GamesBeat — Trump says he will sign tighter export controls for AI chips despite concerns (2026-12-24) https://gamesbeat.com/trump-says-he-will-sign-tighter-export-controls-for-ai-chips-despite-concerns/
+- Korea Times — Trump says he will sign law restricting China's access to US AI chips (2026-12-25) https://koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports
+- Devdiscourse (Reuters) — World news summary: China launches maritime enforcement east of Taiwan (2026-12-24) https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary

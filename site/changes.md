@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-26T11:41Z · next run ~17:40 UK · stale after 2026-12-27T01:41Z (36h for daily-tier signals)
+as_of 2026-12-26T17:49Z · next run ~23:40 UK · stale after 2026-12-27T07:49Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-26T17:49Z NHS & respiratory [nhs-pressure]: ALERT→WATCH — UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels
 - 2026-12-25T17:53Z Earthquakes & tsunami [earthquakes]: WATCH→NORMAL — No M6+ earthquake worldwide in the 7 days to 25 Dec after the Hokkaido M7.1 left the window; largest M5.8
 - 2026-12-25T17:53Z UK strikes & disruption [uk-disruption]: WATCH→NORMAL — No national strike found for this week; RMT conductors at TransPennine Express strike on 24, 27 and 31 Dec
 - 2026-12-25T05:46Z Exploited vulnerabilities [exploited-vulns]: WATCH→NORMAL — CISA added 6 exploited flaws in the 7 days to 23 Dec, under the 11 line; NemesIIS exploitation has eased

@@ -1,10 +1,10 @@
 # UK weather warnings — NORMAL (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-27T01:41Z
+id uk-weather · UK Watch · horizon acute · checked 2026-12-26T17:49Z · text written 2026-12-26T05:51Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-27T07:49Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
-Value: 3 warning(s), worst yellow
-Rated on: worst warning: yellow
-Basis: measured — Set by a fixed rule applied to open data (worst warning: yellow). Anyone can reproduce it from the public metrics file.
+Value: No warnings
+Rated on: worst warning: none
+Basis: measured — Set by a fixed rule applied to open data (worst warning: none). Anyone can reproduce it from the public metrics file.
 
 Three Met Office yellow rain warnings for southern and central Scotland on 26 Dec; no amber or red
 
