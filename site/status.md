@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-26T05:51Z · next run ~11:40 UK · stale after 2026-12-26T19:51Z (36h for daily-tier signals)
+as_of 2026-12-26T11:41Z · next run ~17:40 UK · stale after 2026-12-27T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,7 +7,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | improving | measured | BTC $48,968, -43% from high | Bitcoin near $49,000 on 26 Dec, 43.5% below its 52-week high; under the 45% line but above the exit line |
+| crypto | ALERT | improving | measured | BTC $49,216, -43% from high | Bitcoin near $49,000 on 26 Dec, 43.5% below its 52-week high; under the 45% line but above the exit line |
 | eu-gas | ALERT | improving | measured | €64/MWh | European gas at €63.9/MWh on 24 Dec, 30% lower on the month and just above the €63 exit line |
 | chokepoints | ALERT | worsening | judged | Hormuz crossings -41%; tanker hit 25 Dec | Tanker hit off Saudi Arabia's Jubail on 25 Dec; Hormuz crossings fell 41% in the week to 21 Dec |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no 24 Dec reading found as of 25 Dec |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-weather | NORMAL | stable | measured | 3 warning(s), worst yellow | Three Met Office yellow rain warnings for southern and central Scotland on 26 Dec; no amber or red |
 | uk-disruption | NORMAL | improving | judged | TPE conductor strikes 24, 27, 31 Dec | No national strike found for this week; RMT conductors at TransPennine Express strike on 24, 27 and 31 Dec |
 | uk-supply-margins | NORMAL | stable | judged | No margin notice found | No electricity or gas margin notice found as of 25 Dec; NESO expects a 5.9 GW winter margin |
-| uk-floods | NORMAL | stable | measured | 0 severe, 1 flood warnings | One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec |
+| uk-floods | NORMAL | stable | measured | 0 severe, 4 flood warnings | One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec |

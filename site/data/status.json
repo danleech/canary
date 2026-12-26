@@ -19,10 +19,10 @@
     }
    ],
    "value": "VIX 14.8, S&P -5.0%",
-   "value_num": 4.96,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": 14.82,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "S&P drawdown 4.96%, inside 5% Watch line but above 4.5% exit line; VIX 14.8 < 20",
+   "rubric_hit": "S&P drawdown 4.96% has not yet cleared the 4.5% exit line, so Watch holds",
    "basis": "measured",
    "basis_detail": "VIX=14.82; S&P drawdown %=4.96",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -41,10 +41,10 @@
     }
    ],
    "value": "10,938, -0.4% from high",
-   "value_num": 10938,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": 10938.0,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-23T17:52:18Z",
-   "rubric_hit": "FTSE drawdown 0.4% < 5%; no daily fall > 2.5% this week",
+   "rubric_hit": "FTSE drawdown 0.37% below the 5% Watch line",
    "basis": "measured",
    "basis_detail": "FTSE drawdown %=0.37",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -68,10 +68,10 @@
     }
    ],
    "value": "MOVE 83, 10y 5.03%",
-   "value_num": 82.7,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": 82.7331,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-02T23:42:22Z",
-   "rubric_hit": "MOVE 82.7 < 100; 10y moved 18bp in a month < 40bp",
+   "rubric_hit": "MOVE 82.7 below the 100 Watch line; US10y 1m move 18bp below the 40bp Watch line",
    "basis": "measured",
    "basis_detail": "MOVE=82.73; US10y 1m move bp=18.00",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -91,9 +91,9 @@
    ],
    "value": "HY OAS 3.55%",
    "value_num": 3.55,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "HY OAS 3.55% < 4.0% Watch line; narrowed 17bp in a month",
+   "rubric_hit": "HY OAS 3.55% below the 4% Watch line",
    "basis": "measured",
    "basis_detail": "HY OAS %=3.55",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -112,10 +112,10 @@
     }
    ],
    "value": "DXY 106.1, 3m +4.8%",
-   "value_num": 106.1,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": 106.064,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m +4.8%: under 5% line but above 4.5% exit line; level 106.1 within 90-108",
+   "rubric_hit": "DXY 3m move 4.81% has not yet cleared the 4.5% exit line, so Watch holds",
    "basis": "measured",
    "basis_detail": "DXY 3m move %=4.81",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -139,10 +139,10 @@
     }
    ],
    "value": "STLFSI -0.24, CISS 0.01",
-   "value_num": -0.24,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": -0.2358,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "STLFSI -0.24 < 0; ECB CISS 0.015 < 0.25; no notable bank failure",
+   "rubric_hit": "STLFSI -0.24 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.24; ECB CISS=0.01",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -161,10 +161,10 @@
     }
    ],
    "value": "$3,647, 3m -12.5%",
-   "value_num": 3647,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": 3646.7,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "Gold 3m change -12.5%: fall > 8% = Watch; weekly move < 7%",
+   "rubric_hit": "3m fall -12.5% (Watch)",
    "basis": "measured",
    "basis_detail": "Gold 3m gain %=-12.52; 3m fall -12.5%",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -187,26 +187,31 @@
      "date": "2026-12-24"
     }
    ],
-   "value": "BTC $48,968, -43% from high",
-   "value_num": 48968,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value": "BTC $49,216, -43% from high",
+   "value_num": 49216.26,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 43.5%: under 45% Alert line but above 40.5% exit line, so Alert holds",
+   "rubric_hit": "BTC drawdown 43.2% has not yet cleared the 40.5% exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=43.46",
+   "basis_detail": "BTC drawdown %=43.17",
    "assessed_at": "2026-12-26T05:51:48Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
    "summary": "November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; December data due 8 Jan",
-   "state": "The November jobs report showed US payrolls down 6,000 against forecasts of gains, with unemployment falling to 4.0% (ITV News, 3 Dec), and it remains the latest release as of 26 Dec; the December report is due on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03 (FRED), far below the 0.30 line, so Watch rests on the payrolls trigger alone.",
-   "for_you": "Hiring in the US has stalled, though unemployment is low. Job seekers in cyclical sectors are most exposed if the slowdown continues.",
+   "state": "US employers cut 6,000 jobs in November against forecasts of gains, while unemployment fell to 4.0% (HCAMag; Korea Times, 5 Dec). That remains the latest release as of 26 Dec, with the December report due on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03 (FRED), far below the 0.30 line, so Watch rests on the payrolls trigger alone.",
+   "for_you": "A single negative jobs month often precedes slower hiring and weaker pay growth; people in cyclical sectors such as retail, construction and manufacturing tend to be most exposed if weakness persists.",
    "sources": [
     {
-     "title": "ITV News — US reports a surprise job loss for November",
-     "url": "https://www.itv.com/news/2026-12-03/us-reports-a-surprise-job-loss-for-november-and-weak-wage-growth",
-     "date": "2026-12-03"
+     "title": "HCAMag — November jobs report shows surprise loss of 6,000 U.S. jobs",
+     "url": "https://www.hcamag.com/us/specialization/recruitment/november-jobs-report-shows-surprise-loss-of-6000-us-jobs/599984",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Korea Times — US suffers surprise job losses in November",
+     "url": "https://www.koreatimes.co.kr/world/20261205/us-suffers-surprise-job-losses-in-november-but-labor-market-not-unraveling",
+     "date": "2026-12-05"
     },
     {
      "title": "FRED — Sahm rule real-time indicator",
@@ -215,13 +220,13 @@
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
-   "value_num": -6000,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": -0.03,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-05T05:51:46Z",
-   "rubric_hit": "Payrolls negative in latest release (Nov -6,000) = Watch; Sahm -0.03 < 0.30",
+   "rubric_hit": "Payrolls negative in a release (Nov -6,000) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-26T05:51:48Z"
+   "assessed_at": "2026-12-26T11:41:24Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -395,9 +400,9 @@
    ],
    "value": "$88.2, 1m -7%",
    "value_num": 88.22,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $88.2 in $85–110 Watch band; 1m change -6.8%",
+   "rubric_hit": "Brent $88.2 ≥ $85 Watch line",
    "basis": "measured",
    "basis_detail": "Brent $=88.22; Brent 1m %=-6.75",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -421,10 +426,10 @@
     }
    ],
    "value": "€64/MWh",
-   "value_num": 63.87,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "value_num": 63.871,
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €63.9: below €70 Alert line but above €63 exit line, so Alert holds",
+   "rubric_hit": "TTF €63.9/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
    "basis_detail": "TTF €/MWh=63.87",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -447,7 +452,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz crossings -41%; tanker hit 25 Dec",
    "rubric_hit": "Hormuz traffic materially impeded: crossings -41% in a week, repeated tanker attacks = Alert",
@@ -555,7 +560,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "Truce extended to Jul 2027; chip bill pending",
    "rubric_hit": "Major new export controls pending and PLA-linked operations near Taiwan = Watch; no blockade or clash",
@@ -582,7 +587,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Black Sea ship attacks; NATO counter-drone aid",
    "rubric_hit": "Airspace violation and drone attacks attributed to Russia = Watch; no Article 4 or attack on NATO forces",
@@ -609,7 +614,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access; UNSC referral",
    "rubric_hit": "Enrichment at 60%, inspector access curtailed and credible strike threats = Watch",
@@ -636,7 +641,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Missile launch 16 Dec; nuclear buildup vowed",
    "rubric_hit": "Ballistic missile launches in December = Watch; no nuclear test, ICBM overflight or clash",
@@ -663,7 +668,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US–China truce extended; 301 tariffs proposed",
    "rubric_hit": "New major tariffs threatened between large economies (proposed 301 tariffs) = Watch",
@@ -749,7 +754,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Kyiv struck as truce ends 26 Dec",
    "value_num": 17,
@@ -781,7 +786,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Houthi strikes on Saudi; Gaza strikes",
    "rubric_hit": "Major cross-border strikes (Houthi–Saudi) and continued strikes in Gaza = Alert",
@@ -905,7 +910,7 @@
      "date": "2026-12-21"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Border firing; diplomats summoned 20 Dec",
    "rubric_hit": "Border firing and diplomatic summons = Watch; no cross-border military strikes",
@@ -931,7 +936,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "NK buildup vowed; no test",
    "rubric_hit": "Explicit nuclear expansion pledges and arms-control lapse without replacement = Watch",
@@ -952,7 +957,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days",
@@ -974,7 +979,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "1 green cyclone (French Polynesia)",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1023,7 +1028,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1045,7 +1050,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1069,9 +1074,9 @@
    ],
    "value": "Max M5.8, 0× M6+ (7d)",
    "value_num": 5.8,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-25T17:53:22Z",
-   "rubric_hit": "No M7+ in 7 days; max PAGER yellow; no tsunami warning",
+   "rubric_hit": "max magnitude 5.8 below the 7 Watch line",
    "basis": "measured",
    "basis_detail": "max magnitude=5.80",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -1140,9 +1145,9 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "NOAA G0 S0 R0 (24h max), within G0–G2/S0–S1/R0–R2",
+   "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
    "basis_detail": "NOAA G0 S0 R0 (24h max)",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -1275,7 +1280,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1302,7 +1307,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "13,759 confirmed, 6,917 deaths (21 Dec)",
    "value_num": 13759,
@@ -1329,7 +1334,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Animal-linked cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1437,7 +1442,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-23T05:47:34Z",
    "value": "MERS cluster in Urumqi, source unknown",
    "rubric_hit": "Unexplained cluster under international investigation (MERS, Urumqi) = Watch",
@@ -1464,7 +1469,7 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "Omaha ransomware; recovery ongoing",
    "rubric_hit": "Ransomware disrupting large public services = Watch; no national-scale infrastructure attack",
@@ -1486,7 +1491,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-16T17:57:41Z",
    "value": "No major cloud outage in 48h",
    "rubric_hit": "No major cloud/CDN/payments outage > 2h in the past 48h",
@@ -1702,7 +1707,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y gilt about 5%",
    "value_num": 5.0,
@@ -1747,10 +1752,10 @@
     }
    ],
    "value": "3 warning(s), worst yellow",
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 3,
-   "rubric_hit": "Only localised yellow warnings (3, Scotland); no amber or red",
+   "rubric_hit": "worst warning: yellow",
    "basis": "measured",
    "basis_detail": "worst warning: yellow",
    "assessed_at": "2026-12-26T05:51:48Z"
@@ -1840,11 +1845,11 @@
    "status": "green",
    "trend": "flat",
    "value": "SOFR–IORB +4bp, repo $0.0bn",
-   "value_num": 4,
+   "value_num": 4.0,
    "summary": "SOFR 4bp above the Fed's IORB on 23 Dec, inside the 10bp line; Fed repo use near zero on 24 Dec",
    "state": "SOFR was 4.19% on 23 Dec, 4bp above the Fed's 4.15% interest on reserves; the widest gap in the past five days was 4bp, under the 10bp Watch line (FRED). Fed overnight repo operations were near zero on 24 Dec, far below $15bn (FRED). No emergency Fed liquidity facility was found as of 26 Dec, ahead of the usual year-end pressure on funding markets.",
    "for_you": "Short-term dollar funding markets are working normally. Year-end often brings brief rate spikes; nothing so far points to strain for banks or money market funds.",
-   "rubric_hit": "SOFR–IORB 5d max 4bp < 10bp; Fed repo ops $0.0bn < $15bn",
+   "rubric_hit": "SOFR–IORB 5d max 4bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line",
    "sources": [
     {
      "title": "FRED — Secured Overnight Financing Rate (SOFR)",
@@ -1857,7 +1862,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=4.00; Fed repo ops 5d max $bn=0.00",
@@ -1903,7 +1908,7 @@
    "summary": "Yen near ¥161.8 per dollar on 25 Dec, little changed on the week and inside the 3% line",
    "state": "The dollar was near ¥161.8 on 25 Dec, 0.2% higher on the week and 1.6% on the month, inside the 3% and 6% Watch lines (Yahoo Finance). The yen is close to its 52-week low of about ¥163.9, near levels that drew intervention earlier in the year, but no new intervention was found as of 26 Dec, so Normal holds.",
    "for_you": "A weak yen makes Japan cheaper for visitors and raises import costs in Japan. Sharp yen moves can unsettle global markets; none has occurred this week.",
-   "rubric_hit": "USD/JPY 1w +0.2% < 3%; 1m +1.6% < 6%; no intervention",
+   "rubric_hit": "USD/JPY 1w move 0.19% below the 3% Watch line; USD/JPY 1m move 1.62% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY (JPY=X)",
@@ -1911,7 +1916,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.19; USD/JPY 1m move %=1.62",
@@ -2035,7 +2040,7 @@
      "date": "2026-12-21"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2062,7 +2067,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2175,7 +2180,7 @@
    "summary": "CISA added 6 exploited flaws in the 7 days to 23 Dec, under the 11 line; no emergency directive",
    "state": "CISA added 6 vulnerabilities to its Known Exploited Vulnerabilities catalogue in the 7 days to 23 Dec, including flaws in ServiceNow, Movable Type and Quantum CatDV, below the 11 Watch line; 62 were added in 30 days (CISA). No addition was made over Christmas and no emergency directive was found as of 26 Dec, so Normal holds.",
    "for_you": "Keep devices and software updated; the NCSC and CISA publish patch guidance for actively exploited flaws.",
-   "rubric_hit": "KEV additions 7d = 6 < 11",
+   "rubric_hit": "KEV additions 7d 6 below the 11 Watch line",
    "sources": [
     {
      "title": "CISA — Known Exploited Vulnerabilities Catalog",
@@ -2183,7 +2188,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-12-25T05:46:27Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=6.00",
@@ -2246,12 +2251,12 @@
   "uk-floods": {
    "status": "green",
    "trend": "flat",
-   "value": "0 severe, 1 flood warnings",
-   "value_num": 1,
+   "value": "0 severe, 4 flood warnings",
+   "value_num": 4,
    "summary": "One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec",
    "state": "At 05:40 UTC on 26 Dec the Environment Agency had one flood warning in force in England, for South Hayling and South Eastoke seafront, 13 lower-level flood alerts and no severe flood warnings (Environment Agency). This is within the Normal band of fewer than 10 warnings.",
    "for_you": "Check the Environment Agency flood service if you live near the coast or rivers; sign up for free flood warnings for your area.",
-   "rubric_hit": "0 severe warnings; 1 flood warning < 10",
+   "rubric_hit": "EA: 0 severe, 4 warnings",
    "sources": [
     {
      "title": "Environment Agency — Check for flooding",
@@ -2259,15 +2264,15 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T05:51:48Z",
+   "checked_at": "2026-12-26T11:41:24Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "EA: 0 severe, 1 warnings",
+   "basis_detail": "EA: 0 severe, 4 warnings",
    "assessed_at": "2026-12-26T05:51:48Z"
   }
  },
- "headline": "Russia fired missiles at Kyiv minutes after the Christmas truce ended on 26 Dec; a tanker was hit off Saudi Arabia on 25 Dec as Gulf shipping attacks continue. The US and China extended their trade truce to July 2027.",
- "generated_at": "2026-12-26T05:51:48Z",
+ "headline": "The US–Iran war keeps Gulf shipping under attack, with a tanker hit off Jubail on 25 Dec; Russia struck Kyiv as the Christmas truce ended on 26 Dec; Ebola in DR Congo passes 13,700 confirmed cases.",
+ "generated_at": "2026-12-26T11:41:24Z",
  "world": {
   "score": 42,
   "band": "Strained",

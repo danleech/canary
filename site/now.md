@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-26T05:51Z · next run ~11:40 UK · stale after 2026-12-26T19:51Z (36h for daily-tier signals)
+as_of 2026-12-26T11:41Z · next run ~17:40 UK · stale after 2026-12-27T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 45 Watch · 28 Normal
-Headline: Russia fired missiles at Kyiv minutes after the Christmas truce ended on 26 Dec; a tanker was hit off Saudi Arabia on 25 Dec as Gulf shipping attacks continue. The US and China extended their trade truce to July 2027.
+Headline: The US–Iran war keeps Gulf shipping under attack, with a tanker hit off Jubail on 25 Dec; Russia struck Kyiv as the Christmas truce ended on 26 Dec; Ebola in DR Congo passes 13,700 confirmed cases.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker hit off Jubail on 25 Dec; Hormuz crossings down 41% in the week to 21 Dec; IRGC warns of years-long halt if US strikes resume → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser

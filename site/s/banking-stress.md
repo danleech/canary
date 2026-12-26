@@ -1,9 +1,9 @@
 # Banking system stress — NORMAL (stable)
-id banking-stress · Markets · horizon acute · checked 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T19:51Z
+id banking-stress · Markets · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/banking-stress
 
 Value: STLFSI -0.24, CISS 0.01
-Rated on: STLFSI -0.24 < 0; ECB CISS 0.015 < 0.25; no notable bank failure
+Rated on: STLFSI -0.24 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line
 Basis: measured — Set by a fixed rule applied to open data (STLFSI = -0.24 · ECB CISS = 0.01). Anyone can reproduce it from the public metrics file.
 
 Stress gauges below Watch lines: St Louis Fed index -0.24 in week to 18 Dec, ECB indicator 0.015 on 18 Dec

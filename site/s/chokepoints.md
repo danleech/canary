@@ -1,5 +1,5 @@
 # Shipping chokepoints — ALERT (worsening)
-id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T19:51Z
+id chokepoints · Energy & Commodities · horizon acute · checked 2026-12-26T11:41Z · text written 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
 Value: Hormuz crossings -41%; tanker hit 25 Dec
