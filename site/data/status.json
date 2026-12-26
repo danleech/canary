@@ -20,7 +20,7 @@
    ],
    "value": "VIX 14.8, S&P -5.0%",
    "value_num": 14.82,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "S&P drawdown 4.96% has not yet cleared the 4.5% exit line, so Watch holds",
    "basis": "measured",
@@ -42,7 +42,7 @@
    ],
    "value": "10,938, -0.4% from high",
    "value_num": 10938.0,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 0.37% below the 5% Watch line",
    "basis": "measured",
@@ -69,7 +69,7 @@
    ],
    "value": "MOVE 83, 10y 5.03%",
    "value_num": 82.7331,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-02T23:42:22Z",
    "rubric_hit": "MOVE 82.7 below the 100 Watch line; US10y 1m move 18bp below the 40bp Watch line",
    "basis": "measured",
@@ -91,7 +91,7 @@
    ],
    "value": "HY OAS 3.55%",
    "value_num": 3.55,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.55% below the 4% Watch line",
    "basis": "measured",
@@ -111,13 +111,13 @@
      "date": "2026-12-26"
     }
    ],
-   "value": "DXY 106.1, 3m +4.8%",
-   "value_num": 106.064,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "value": "DXY 106.1, 3m +4.9%",
+   "value_num": 106.124,
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m move 4.81% has not yet cleared the 4.5% exit line, so Watch holds",
+   "rubric_hit": "DXY 3m move 4.87% has not yet cleared the 4.5% exit line, so Watch holds",
    "basis": "measured",
-   "basis_detail": "DXY 3m move %=4.81",
+   "basis_detail": "DXY 3m move %=4.87",
    "assessed_at": "2026-12-26T05:51:48Z"
   },
   "banking-stress": {
@@ -140,7 +140,7 @@
    ],
    "value": "STLFSI -0.24, CISS 0.01",
    "value_num": -0.2358,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.24 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
@@ -162,7 +162,7 @@
    ],
    "value": "$3,647, 3m -12.5%",
    "value_num": 3646.7,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-23T05:53:09Z",
    "rubric_hit": "3m fall -12.5% (Watch)",
    "basis": "measured",
@@ -187,46 +187,41 @@
      "date": "2026-12-24"
     }
    ],
-   "value": "BTC $49,367, -43% from high",
-   "value_num": 49366.56,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "value": "BTC $49,285, -43% from high",
+   "value_num": 49285.33,
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 43% has not yet cleared the 40.5% exit line, so Alert holds",
+   "rubric_hit": "BTC drawdown 43.1% has not yet cleared the 40.5% exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=43.00",
+   "basis_detail": "BTC drawdown %=43.09",
    "assessed_at": "2026-12-26T05:51:48Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
    "summary": "November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; December data due 8 Jan",
-   "state": "US employers cut 6,000 jobs in November against forecasts of about 92,000 gains, while unemployment fell to 4.0% (HCAMag; Korea Times, 5 Dec). That remains the latest release as of 26 Dec, with the December report due on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03 (FRED), far below the 0.30 line, so Watch rests on the payrolls trigger alone.",
-   "for_you": "Workers in transport and retail, where November cuts were concentrated, are most exposed if hiring stays weak. A second negative report would add to recession concerns.",
+   "state": "US employers cut 6,000 jobs in November while unemployment fell to 4.0% (Korea Times, 5 Dec). That remains the latest release as of 26 Dec, with the December report due on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03 (FRED), far below the 0.30 line, and the 10y–2y spread is +0.19, so Watch rests on the payrolls trigger alone.",
+   "for_you": "Job-market softness tends to show first in hiring freezes and fewer vacancies; workers in cyclical sectors are most exposed if the December report is also weak.",
    "sources": [
     {
-     "title": "HCAMag — November jobs report shows surprise loss of 6,000 U.S. jobs",
-     "url": "https://www.hcamag.com/us/specialization/recruitment/november-jobs-report-shows-surprise-loss-of-6000-us-jobs/599984",
-     "date": "2026-12-05"
-    },
-    {
-     "title": "Korea Times — US suffers surprise job losses in November, but labor market not unraveling",
+     "title": "Korea Times — US suffers surprise job losses in November",
      "url": "https://www.koreatimes.co.kr/world/20261205/us-suffers-surprise-job-losses-in-november-but-labor-market-not-unraveling",
      "date": "2026-12-05"
     },
     {
-     "title": "FRED — Sahm rule real-time indicator",
+     "title": "FRED — Real-time Sahm Rule Recession Indicator",
      "url": "https://fred.stlouisfed.org/series/SAHMREALTIME",
      "date": "2026-12-26"
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
-   "value_num": -0.03,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "value_num": -6000,
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-05T05:51:46Z",
-   "rubric_hit": "Payrolls negative in latest release (Nov -6,000) = Watch; Sahm -0.03 < 0.30",
+   "rubric_hit": "Payrolls negative in Nov release (-6,000) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-26T17:49:38Z"
+   "assessed_at": "2026-12-26T23:42:28Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -408,13 +403,13 @@
      "date": "2026-12-25"
     }
    ],
-   "value": "$88.2, 1m -7%",
-   "value_num": 88.22,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "value": "$87.9, 1m -7%",
+   "value_num": 87.94,
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $88.2 ≥ $85 Watch line",
+   "rubric_hit": "Brent $87.9 ≥ $85 Watch line",
    "basis": "measured",
-   "basis_detail": "Brent $=88.22; Brent 1m %=-6.75",
+   "basis_detail": "Brent $=87.94; Brent 1m %=-7.05",
    "assessed_at": "2026-12-26T05:51:48Z"
   },
   "eu-gas": {
@@ -436,12 +431,12 @@
     }
    ],
    "value": "€64/MWh",
-   "value_num": 63.871,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "value_num": 63.82,
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €63.9/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
+   "rubric_hit": "TTF €63.8/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "TTF €/MWh=63.87",
+   "basis_detail": "TTF €/MWh=63.82",
    "assessed_at": "2026-12-26T05:51:48Z"
   },
   "chokepoints": {
@@ -462,7 +457,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz crossings -41%; tanker hit 25 Dec",
    "rubric_hit": "Hormuz traffic materially impeded: crossings -41% in a week, repeated tanker attacks = Alert",
@@ -580,7 +575,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "Trump to sign chip bill; truce to Jul 2027",
    "rubric_hit": "Major new controls and PLA enforcement operation near Taiwan = Watch; no blockade",
@@ -607,7 +602,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Black Sea ship attacks; NATO counter-drone aid",
    "rubric_hit": "Airspace violation and drone attacks attributed to Russia = Watch; no Article 4 or attack on NATO forces",
@@ -634,7 +629,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access; UNSC referral",
    "rubric_hit": "Enrichment at 60%, inspector access curtailed and credible strike threats = Watch",
@@ -661,7 +656,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Missile launch 16 Dec; nuclear buildup vowed",
    "rubric_hit": "Ballistic missile launches in December = Watch; no nuclear test, ICBM overflight or clash",
@@ -688,7 +683,7 @@
      "date": "2026-11-25"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "US–China truce extended; 301 tariffs proposed",
    "rubric_hit": "New major tariffs threatened between large economies (proposed 301 tariffs) = Watch",
@@ -759,29 +754,29 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "up",
-   "summary": "Russia fired ballistic missiles at Kyiv minutes after the Christmas truce ended on 26 Dec, injuring 11 and cutting water",
-   "state": "About an hour after the 48-hour Christmas truce expired at 23:01 on 25 Dec, Russia launched ballistic missiles at Kyiv, injuring at least 11, damaging a residential block and cutting water and power across the left bank (Kyiv Independent). Zelenskyy and European leaders had called for the truce to be extended (Euronews, 25 Dec). Two more 48-hour pauses are planned for New Year and Orthodox Christmas. Renewed strikes on the capital keep the Alert.",
-   "for_you": "Travel to Ukraine carries severe risk; follow FCDO travel advice. Air-raid alerts and outages in Kyiv can change at short notice.",
+   "summary": "Russian strikes on Kyiv after the Christmas truce ended on 25 Dec killed one and injured 13; attacks hit 10 regions",
+   "state": "Russian missile strikes on Kyiv after the 48-hour Christmas truce expired late on 25 Dec killed at least one person and injured 13, cut water and power on the left bank and left about 3,000 buildings without heat (IBTimes UK, 26 Dec). Foreign Minister Sybiha said 10 regions were hit. Both sides accused each other of violating the truce (ABC). Pauses for New Year and Orthodox Christmas are planned. Renewed strikes on the capital keep the Alert.",
+   "for_you": "Follow FCDO travel advice, which advises against all travel to Ukraine. People with family there may face disrupted power, heating and communications during winter strikes.",
    "sources": [
     {
-     "title": "Kyiv Independent — Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "title": "IBTimes UK — Russian strikes kill one and injure 13 in Kyiv after Christmas ceasefire ends",
+     "url": "https://www.ibtimes.co.uk/russian-strikes-kill-injure-kyiv-after-christmas-ceasefire-1841053",
      "date": "2026-12-26"
     },
     {
-     "title": "Euronews — Russia and Ukraine accuse each other of breaching Christmas ceasefire",
-     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
-     "date": "2026-12-25"
+     "title": "ABC News — Moscow and Kyiv trade accusations of Christmas truce violations",
+     "url": "https://abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+     "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Kyiv struck as truce ends 26 Dec",
-   "value_num": 17,
-   "rubric_hit": "Missile strikes on Kyiv after truce ended, following 23 Dec strikes killing 20+ = Alert",
+   "value": "Kyiv struck after truce; 1 killed, 13 hurt",
+   "value_num": 13,
+   "rubric_hit": "Mass strikes on Kyiv after truce = significant escalation (Alert)",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-26T05:51:48Z"
+   "assessed_at": "2026-12-26T23:42:28Z"
   },
   "middle-east": {
    "status": "red",
@@ -806,7 +801,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Houthi strikes on Saudi; Gaza strikes",
    "rubric_hit": "Major cross-border strikes (Houthi–Saudi) and continued strikes in Gaza = Alert",
@@ -950,7 +945,7 @@
      "date": "2026-12-21"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Border firing; diplomats summoned 20 Dec",
    "rubric_hit": "Border firing and diplomatic summons = Watch; no cross-border military strikes",
@@ -976,7 +971,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "NK buildup vowed; no test",
    "rubric_hit": "Explicit nuclear expansion pledges and arms-control lapse without replacement = Watch",
@@ -997,7 +992,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days",
@@ -1019,7 +1014,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "1 green cyclone (French Polynesia)",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1068,7 +1063,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1090,7 +1085,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1114,7 +1109,7 @@
    ],
    "value": "Max M5.8, 0× M6+ (7d)",
    "value_num": 5.8,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-25T17:53:22Z",
    "rubric_hit": "max magnitude 5.8 below the 7 Watch line",
    "basis": "measured",
@@ -1185,7 +1180,7 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
@@ -1320,7 +1315,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1347,7 +1342,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "13,759 confirmed, 6,917 deaths (21 Dec)",
    "value_num": 13759,
@@ -1374,7 +1369,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Animal-linked cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1487,7 +1482,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-23T05:47:34Z",
    "value": "MERS cluster in Urumqi, source unknown",
    "rubric_hit": "Unexplained cluster under international investigation (MERS, Urumqi) = Watch",
@@ -1514,7 +1509,7 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "Omaha ransomware; recovery ongoing",
    "rubric_hit": "Ransomware disrupting large public services = Watch; no national-scale infrastructure attack",
@@ -1536,7 +1531,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-16T17:57:41Z",
    "value": "No major cloud outage in 48h",
    "rubric_hit": "No major cloud/CDN/payments outage > 2h in the past 48h",
@@ -1752,7 +1747,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y gilt about 5%",
    "value_num": 5.0,
@@ -1802,7 +1797,7 @@
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 3,
    "rubric_hit": "worst warning: none",
@@ -1912,7 +1907,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=4.00; Fed repo ops 5d max $bn=0.00",
@@ -1961,7 +1956,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "USD/JPY 1w move %=0.19; USD/JPY 1m move %=1.62",
@@ -2085,7 +2080,7 @@
      "date": "2026-12-21"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2112,7 +2107,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2238,7 +2233,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-12-25T05:46:27Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=6.00",
@@ -2306,12 +2301,12 @@
   "uk-floods": {
    "status": "green",
    "trend": "flat",
-   "value": "0 severe, 4 flood warnings",
-   "value_num": 4,
+   "value": "0 severe, 3 flood warnings",
+   "value_num": 3,
    "summary": "One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec",
    "state": "At 05:40 UTC on 26 Dec the Environment Agency had one flood warning in force in England, for South Hayling and South Eastoke seafront, 13 lower-level flood alerts and no severe flood warnings (Environment Agency). This is within the Normal band of fewer than 10 warnings.",
    "for_you": "Check the Environment Agency flood service if you live near the coast or rivers; sign up for free flood warnings for your area.",
-   "rubric_hit": "EA: 0 severe, 4 warnings",
+   "rubric_hit": "EA: 0 severe, 3 warnings",
    "sources": [
     {
      "title": "Environment Agency — Check for flooding",
@@ -2319,15 +2314,15 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-26T17:49:38Z",
+   "checked_at": "2026-12-26T23:42:28Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "EA: 0 severe, 4 warnings",
+   "basis_detail": "EA: 0 severe, 3 warnings",
    "assessed_at": "2026-12-26T05:51:48Z"
   }
  },
- "headline": "Gulf shipping attacks keep Hormuz impeded and Russia resumed strikes on Kyiv after the Christmas truce. Trump says he will sign the US chip export bill as China weighs rare-earth curbs. England's flu eased to moderate levels.",
- "generated_at": "2026-12-26T17:49:38Z",
+ "headline": "Russia resumed strikes on Kyiv after the Christmas truce ended on 25 Dec, and attacks on Gulf shipping continue after a tanker was hit off Jubail; Ebola in DR Congo passed 13,700 confirmed cases.",
+ "generated_at": "2026-12-26T23:42:28Z",
  "world": {
   "score": 42,
   "band": "Strained",
@@ -2377,7 +2372,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "up",
-   "summary": "Russia fired ballistic missiles at Kyiv an hour after the Christmas truce ended on 26 Dec, injuring 11; New Year pause planned",
+   "summary": "Russian strikes on Kyiv after the Christmas truce ended late on 25 Dec killed one and injured 13; pauses planned for New Year",
    "signals": [
     "russia-ukraine",
     "russia-nato",

@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-26T17:49Z · next run ~23:40 UK · stale after 2026-12-27T07:49Z (36h for daily-tier signals)
+as_of 2026-12-26T23:42Z · next run ~05:40 UK · stale after 2026-12-27T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,11 +7,11 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | improving | measured | BTC $49,367, -43% from high | Bitcoin near $49,000 on 26 Dec, 43.5% below its 52-week high; under the 45% line but above the exit line |
+| crypto | ALERT | improving | measured | BTC $49,285, -43% from high | Bitcoin near $49,000 on 26 Dec, 43.5% below its 52-week high; under the 45% line but above the exit line |
 | eu-gas | ALERT | improving | measured | €64/MWh | European gas at €63.9/MWh on 24 Dec, 30% lower on the month and just above the €63 exit line |
 | chokepoints | ALERT | worsening | judged | Hormuz crossings -41%; tanker hit 25 Dec | Tanker hit off Saudi Arabia's Jubail on 25 Dec; Hormuz crossings fell 41% in the week to 21 Dec |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no 24 Dec reading found as of 26 Dec |
-| russia-ukraine | ALERT | worsening | judged | Kyiv struck as truce ends 26 Dec | Russia fired ballistic missiles at Kyiv minutes after the Christmas truce ended on 26 Dec, injuring 11 and cutting water |
+| russia-ukraine | ALERT | worsening | judged | Kyiv struck after truce; 1 killed, 13 hurt | Russian strikes on Kyiv after the Christmas truce ended on 25 Dec killed one and injured 13; attacks hit 10 regions |
 | middle-east | ALERT | stable | judged | Houthi strikes on Saudi; Gaza strikes | Saudi forces downed a Houthi drone on 25 Dec after Houthi claims of hits on energy sites; Israeli strikes in Gaza go on |
 | sudan | ALERT | stable | judged | Darfur drone strikes: 16 dead Um Kaddada 23 Dec | Drone strikes keep killing civilians in Darfur: at least 43 in Nyala on 19 Dec, 16 in North Darfur on 23 Dec |
 | gulf-iran | ALERT | worsening | judged | Tanker attacks; mine claims 25 Dec | Tanker hit off Jubail on 25 Dec; IRGC says renewed US strikes could halt Gulf oil and gas output for years |
@@ -23,7 +23,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
 | equity-stress | WATCH | improving | measured | VIX 14.8, S&P -5.0% | S&P 500 at 7,431 on 24 Dec, 4.96% below its high and just inside the 5% line; VIX 14.8 as US markets shut 25 Dec |
-| dollar | WATCH | stable | measured | DXY 106.1, 3m +4.8% | Dollar index at 106.1 on 24 Dec, near its 52-week high; three-month rise of 4.8% just under the 5% line |
+| dollar | WATCH | stable | measured | DXY 106.1, 3m +4.9% | Dollar index at 106.1 on 24 Dec, near its 52-week high; three-month rise of 4.8% just under the 5% line |
 | gold | WATCH | stable | measured | $3,647, 3m -12.5% | Gold at $3,647 on 24 Dec, 1% lower on the week and 12.5% lower over three months |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Big private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs trade below 70% of NAV |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; December data due 8 Jan |
@@ -31,7 +31,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | china-economy | WATCH | stable | judged | Retail sales +0.5% (Nov); FAI -8.9% YTD | China's November data missed forecasts: retail sales +0.5%, output +4.6%, and property investment down 22% this year |
 | central-banks | WATCH | stable | judged | Yen near 162/$; Fed, BoJ raised in Dec | Yen near 162 per dollar, close to July's intervention level, as the Fed, BoJ and ECB raise rates into slowing growth |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~141bp; French 10y 4.65% | France's 10-year yield 4.65% on 23 Dec, about 141bp over Germany, inside the 80-150bp Watch band |
-| oil | WATCH | stable | measured | $88.2, 1m -7% | Brent at $88.2 on 24 Dec, 7% lower on the month; Iran warns Hormuz oil transit could stop if US strikes resume |
+| oil | WATCH | stable | measured | $87.9, 1m -7% | Brent at $88.2 on 24 Dec, 7% lower on the month; Iran warns Hormuz oil transit could stop if US strikes resume |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure 8 Jan |
 | critical-minerals | WATCH | worsening | judged | Trump to sign chip bill; China weighs REE ban | Trump says he will sign the chip export bill; China, weighing broader rare-earth curbs, threatens countermeasures |
 | fertiliser | WATCH | improving | judged | US retail urea $636/t, -3% m/m | US retail urea $636 a ton in mid-December, down 3% on the month; Gulf shipping attacks keep export-route risk |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-weather | NORMAL | stable | measured | No warnings | Three Met Office yellow rain warnings for southern and central Scotland on 26 Dec; no amber or red |
 | uk-disruption | NORMAL | stable | judged | TPE conductor strikes 27 and 31 Dec | No national strike this week; RMT conductors at TransPennine Express strike on 27 and 31 Dec |
 | uk-supply-margins | NORMAL | stable | published | No margin notice found | No electricity or gas margin notice found as of 26 Dec; NESO expects its strongest winter margins in six years |
-| uk-floods | NORMAL | stable | measured | 0 severe, 4 flood warnings | One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec |
+| uk-floods | NORMAL | stable | measured | 0 severe, 3 flood warnings | One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec |

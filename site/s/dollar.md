@@ -1,10 +1,10 @@
 # US dollar — WATCH (stable)
-id dollar · Markets · horizon acute · checked 2026-12-26T17:49Z · text written 2026-12-26T05:51Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-27T07:49Z
+id dollar · Markets · horizon acute · checked 2026-12-26T23:42Z · text written 2026-12-26T05:51Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-27T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/dollar
 
-Value: DXY 106.1, 3m +4.8%
-Rated on: DXY 3m move 4.81% has not yet cleared the 4.5% exit line, so Watch holds
-Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 4.81). Anyone can reproduce it from the public metrics file.
+Value: DXY 106.1, 3m +4.9%
+Rated on: DXY 3m move 4.87% has not yet cleared the 4.5% exit line, so Watch holds
+Basis: measured — Set by a fixed rule applied to open data (DXY 3m move % = 4.87). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
 Dollar index at 106.1 on 24 Dec, near its 52-week high; three-month rise of 4.8% just under the 5% line

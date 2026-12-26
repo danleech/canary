@@ -1,10 +1,10 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-26T17:49Z · text written 2026-12-26T05:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-27T07:49Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-26T23:42Z · text written 2026-12-26T05:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-27T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: 0 severe, 4 flood warnings
-Rated on: EA: 0 severe, 4 warnings
-Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 4 warnings). Anyone can reproduce it from the public metrics file.
+Value: 0 severe, 3 flood warnings
+Rated on: EA: 0 severe, 3 warnings
+Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 3 warnings). Anyone can reproduce it from the public metrics file.
 
 One Environment Agency flood warning, on the Hayling Island seafront, and 13 alerts at 05:40 UTC on 26 Dec
 
