@@ -1,16 +1,16 @@
-# Trade war & tariffs — WATCH (stable)
-id trade-war · Geopolitics · horizon acute · checked 2026-12-25T23:43Z · text written 2026-12-25T05:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T13:43Z
+# Trade war & tariffs — WATCH (improving)
+id trade-war · Geopolitics · horizon acute · checked 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/trade-war
 
-Value: US 301 tariffs on 14 partners proposed
-Rated on: Major new tariffs threatened between large economies (US 301 proposals) = Watch; none yet in force
+Value: US–China truce extended; 301 tariffs proposed
+Rated on: New major tariffs threatened between large economies (proposed 301 tariffs) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Proposed US tariffs of 15-35% on 14 partners including China and the EU await comments due 5 Jan; no new measures since
+US–China tariff truce extended to 10 July 2027; proposed US tariffs on 14 partners still await comments due 5 Jan
 
-Why it's at this level: USTR proposed Section 301 tariffs on 14 trading partners on 25 Nov, from 15% for the EU, Japan and Korea to 20% for China and 35% for Vietnam, with comments due 5 Jan and hearings from 25 Jan (Covington). US industries and trade groups are split over the plan (Reuters via Yahoo Finance). No new major tariff measures were found between 10 and 25 Dec. Threatened tariffs between large economies keep Watch; no broad new tariffs in force with retaliation were found.
+Why it's at this level: The US and China extended their trade truce by six months to 10 July 2027, keeping current tariffs in place, China's Commerce Ministry confirmed on 24 Dec (Korea Times; Euronews). US Section 301 tariffs proposed on 25 Nov for 14 partners, from 15% for the EU to 35% for Vietnam, still await comments due 5 Jan (Al Jazeera). Threatened tariffs keep Watch, easing; no broad new tariffs in force with retaliation were found.
 
-What this means for you: Importers and exporters trading with the US face uncertainty over costs from late January. Prices of some imported goods may rise if the tariffs take effect.
+What this means for you: Tariff threats can raise prices of imported goods and unsettle exporters. UK firms selling into the US remain exposed to the outcome of the proposed tariffs.
 
 Why it matters: Tariffs raise prices, reroute supply chains and slow growth; escalation cycles hurt export-heavy economies like the UK's partners.
 What moves it: US tariff policy, retaliation, court rulings, trade deals, WTO disputes.
@@ -18,5 +18,5 @@ What moves it: US tariff policy, retaliation, court rulings, trade deals, WTO di
 Rubric — Alert: Broad new tariffs in force with retaliation under way, or US average effective tariff rising sharply. | Watch: New major tariffs announced or threatened between large economies. | Normal: Tariff regime stable; no new major measures in the past two weeks.
 
 Sources:
-- Covington — USTR announces findings and calls for comments on new Section 301 tariffs (2026-12-02) https://www.cov.com/news-and-insights/insights/2026/12/ustr-announces-findings-and-calls-for-comments-on-new-tariffs-in-section-301-investigation-on-excess-capacity
-- Yahoo Finance (Reuters) — US industries, trade groups split over tariff probe on excess factory capacity (2026-12-25) https://finance.yahoo.com/news/us-industries-trade-groups-split-171621373.html
+- Korea Times — US and China agree to extend their trade truce for 6 months (2026-12-25) https://www.koreatimes.co.kr/world/20261225/us-and-china-agree-to-extend-their-trade-truce-for-6-months
+- Al Jazeera — World reacts to Trump's new tariffs (2026-11-25) https://www.aljazeera.com/news/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble

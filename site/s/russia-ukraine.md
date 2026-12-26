@@ -1,17 +1,17 @@
-# Russia–Ukraine — ALERT (improving)
-id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-25T23:43Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T13:43Z
+# Russia–Ukraine — ALERT (worsening)
+id russia-ukraine · Armed Conflict · horizon acute · checked 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-26T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-ukraine
 
-Value: Christmas truce ended 25 Dec; no extension
-Rated on: Mass-casualty strikes on 23 Dec (at least 20 killed) = Alert; truce lowered intensity
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: Kyiv struck as truce ends 26 Dec
+Rated on: Missile strikes on Kyiv after truce ended, following 23 Dec strikes killing 20+ = Alert
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-48-hour Christmas truce ended late on 25 Dec without extension; New Year and Orthodox Christmas pauses are planned
+Russia fired ballistic missiles at Kyiv minutes after the Christmas truce ended on 26 Dec, injuring 11 and cutting water
 
-Why it's at this level: The US-brokered 48-hour truce that began late on 23 Dec ended on the evening of 25 Dec; Russia rebuffed Zelenskyy's call to extend it, and Putin said Moscow had no proposal beyond three two-day pauses (SBS, citing Reuters). Russia logged 346 Ukrainian violations and Ukraine over 100 Russian ones, without missile strikes. Attacks before the truce on 23 Dec killed at least 20 people, which keeps the Alert, easing.
+Why it's at this level: About an hour after the 48-hour Christmas truce expired at 23:01 on 25 Dec, Russia launched ballistic missiles at Kyiv, injuring at least 11, damaging a residential block and cutting water and power across the left bank (Kyiv Independent). Zelenskyy and European leaders had called for the truce to be extended (Euronews, 25 Dec). Two more 48-hour pauses are planned for New Year and Orthodox Christmas. Renewed strikes on the capital keep the Alert.
 
-What this means for you: Follow FCDO travel advice, which advises against all travel to Ukraine. Energy and grain markets remain exposed to strikes on infrastructure and Black Sea ports.
+What this means for you: Travel to Ukraine carries severe risk; follow FCDO travel advice. Air-raid alerts and outages in Kyiv can change at short notice.
 
 Why it matters: Europe's largest war since 1945 shapes European security, energy, food exports and defence budgets.
 What moves it: Front-line offensives, strike campaigns on energy, Western aid, negotiations, nuclear plant safety.
@@ -19,6 +19,5 @@ What moves it: Front-line offensives, strike campaigns on energy, Western aid, n
 Rubric — Alert: Significant escalation — major new offensive, mass-casualty strikes, a nuclear-plant safety incident, or new state involvement. | Watch: Active war at sustained intensity, or a ceasefire under strain. | Normal: Ceasefire or peace deal holding.
 
 Sources:
-- SBS News — Christmas truce holds despite Russia and Ukraine accusing each other of violations (2026-12-25) https://www.sbs.com.au/news/article/christmas-truce-holds-despite-russia-and-ukraine-accusing-each-other-of-violations/j1gf86oe8
-- RTÉ — Christmas ceasefire between Russia and Ukraine ends (2026-12-25) https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/
-- Anadolu — Christmas ceasefire between Russia, Ukraine goes into effect (2026-12-24) https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217
+- Kyiv Independent — Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends (2026-12-26) https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/
+- Euronews — Russia and Ukraine accuse each other of breaching Christmas ceasefire (2026-12-25) https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i

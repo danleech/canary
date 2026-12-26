@@ -1,16 +1,16 @@
 # Major cyber incidents — WATCH (stable)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-25T23:43Z · text written 2026-12-25T05:46Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-26T13:43Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-26T05:51Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-26T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
-Value: Omaha ransomware; CSG recovery
-Rated on: Ransomware disrupting a large public service (Omaha/Douglas County) = Watch; no national-scale attack
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Omaha ransomware; recovery ongoing
+Rated on: Ransomware disrupting large public services = Watch; no national-scale infrastructure attack
+Basis: judged — The AI assessor's reading of 2 sources from 1 outlet against the rubric. Check the sources before relying on it.
 
-Ransomware hit Omaha and Douglas County systems, confirmed on 22 Dec; CSG billing services restored in stages
+Ransomware hit Omaha and Douglas County systems, confirmed on 22 Dec; recovery continued in stages
 
-Why it's at this level: Officials confirmed on 22 Dec that the cyberattack that shut about 70 Omaha and Douglas County offices from mid-December was ransomware; the sheriff's services were back online on 22 Dec (WOWT; The Record). Billing firm CSG has been restoring payment services for Comcast, DISH and Spectrum in stages since 20 Dec. Disruption to large public services meets Watch; no national outage in power, health or finance was found as of 25 Dec.
+Why it's at this level: Officials confirmed on 22 Dec that the cyberattack that shut Omaha and Douglas County offices from mid-December was ransomware; the sheriff's services were back online the same day and other services were restored in stages (WOWT). A report on 23 Dec traced the attack to a ransomware group's leak site. Disruption to large public services meets Watch; no national outage in power, health or finance was found as of 26 Dec.
 
-What this means for you: Follow NCSC guidance on backups and updates. Be wary of phishing that uses news of these attacks to ask for payments or details.
+What this means for you: Ransomware attacks often surge over holidays. The NCSC publishes guidance on backups and phishing; be wary of messages asking for payment or login details.
 
 Why it matters: Ransomware and state hacking now shut down hospitals, retailers, carmakers and airports for weeks.
 What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromises.
@@ -19,4 +19,4 @@ Rubric — Alert: National-scale attack on critical infrastructure (power, healt
 
 Sources:
 - WOWT — Cyberattack on Omaha, Douglas County was ransomware attack, officials say (2026-12-22) https://wowt.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/
-- The Record — Omaha cyberattack ransomware (2026-12-25) https://therecord.media/omaha-cyberattack-ransomware-nebraska
+- WOWT — Report sources Omaha-Douglas County ransomware attack to dark web site (2026-12-23) https://wowt.com/2026/12/23/report-sources-omaha-douglas-county-ransomware-attack-dark-web-site/
