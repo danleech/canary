@@ -1,16 +1,16 @@
 # Nuclear risk — WATCH (stable)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-26T23:42Z · text written 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T13:42Z
+id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-27T05:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T19:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
-Value: NK buildup vowed; no test
-Rated on: Explicit nuclear expansion pledges and arms-control lapse without replacement = Watch
+Value: NK nuclear goals; no test
+Rated on: Arms-control lapse (New START) and expansion pledges = Watch; no test
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Kim called for further nuclear expansion in 2027; no nuclear test or alert-level change found as of 26 Dec
+North Korea set new nuclear goals; Iran's 60% stockpile unverified; no test or alert-level change as of 27 Dec
 
-Why it's at this level: At a year-end party meeting reported on 22 Dec, Kim Jong Un called for further expansion of North Korea's nuclear forces in 2027 (NPR via KPBS). Iran's 60% enriched uranium stockpile remains outside full IAEA verification after the agency's referral to the UN Security Council (Arms Control Association). New START expired in February without replacement. No nuclear test or change in alert levels was found as of 26 Dec, so Watch holds.
+Why it's at this level: North Korea fired ballistic missiles on 9, 10 and 16 Dec and has pledged to expand its nuclear forces (Stars and Stripes). Iran's 60% enriched uranium stockpile remains outside full IAEA verification after the agency's referral to the UN Security Council (Arms Control Association). New START expired in February without replacement. No nuclear test or change in alert levels was found as of 27 Dec, so Watch holds.
 
-What this means for you: Nuclear risk is elevated but not acute. National emergency agencies publish preparedness guidance; nothing current calls for public action.
+What this means for you: No public action is needed; national emergency agencies publish guidance on radiation emergencies.
 
 Why it matters: Nuclear use anywhere would be a civilisational shock; arms-control treaties are weaker than at any time since the 1960s.
 What moves it: Threats in active wars, testing, doctrine changes, arms-control collapse, proliferation.
@@ -18,5 +18,5 @@ What moves it: Threats in active wars, testing, doctrine changes, arms-control c
 Rubric — Alert: A nuclear test, changes in deployment/alert levels, or threatened use in an active conflict. | Watch: Explicit threats, unusual exercises, doctrine changes, or arms-control lapses without replacement. | Normal: No explicit nuclear threats or tests; arms-control dialogue active.
 
 Sources:
-- KPBS (NPR) — Kim calls for further expansion of nuclear forces in 2027 (2026-12-22) https://kpbs.org/news/international/2026/12/22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
-- Arms Control Association — IAEA reports Iran to UN Security Council (2026-12-26) https://www.armscontrol.org/node/15501
+- Stars and Stripes — North Korea fires ballistic missiles (2026-12-23) https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html
+- Arms Control Association — Trump threatens new military action against Iran (2026-12-27) https://www.armscontrol.org/act/2026-01/news/trump-threatens-new-military-action-against-iran

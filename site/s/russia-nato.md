@@ -1,17 +1,17 @@
 # Russia–NATO — WATCH (stable)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-26T23:42Z · text written 2026-12-26T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T13:42Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-27T05:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-27T19:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Black Sea ship attacks; NATO counter-drone aid
-Rated on: Airspace violation and drone attacks attributed to Russia = Watch; no Article 4 or attack on NATO forces
+Value: Black Sea drone attacks; sabotage plots
+Rated on: Drone attacks in Romanian waters and sabotage attributed to Russia = Watch; no Article 4
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-NATO allies send counter-drone gear to Romania after drones hit ships in its waters on 18 Dec; no Article 4
+NATO counter-drone systems sent to Romania after drone attacks on ships in its waters; no Article 4 as of 27 Dec
 
-Why it's at this level: NATO allies have sent Romania drone-interception and jamming equipment after drones attacked three commercial ships in Romanian waters on 18 Dec, which President Nicusor Dan blamed on Russia (Romania Insider). Romanian F-16s shot down a drone that entered its airspace over the Black Sea on 19 Dec (Kyiv Independent). No new incident or Article 4 request was found as of 26 Dec, so Watch holds.
+Why it's at this level: NATO allies deployed anti-drone systems to Romania after drones attacked commercial ships in Romanian waters on 18 Dec, which Bucharest blamed on Russia (Washington Times, 21 Dec). Romania said on 18 Dec it had foiled several Russian-linked sabotage attempts (Al Jazeera). No new incursion, attack on NATO territory or Article 4 request was found as of 27 Dec, so Watch holds.
 
-What this means for you: Drone incidents near NATO's eastern flank can disrupt Black Sea shipping and local airspace. Travellers should follow FCDO advice for Romania and the region.
+What this means for you: Follow national authorities' guidance if you live near NATO's eastern border; travel to Romania and the Baltic states continues normally under FCDO advice.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Romania Insider — NATO allies reportedly send anti-drone equipment to Romania (2026-12-22) https://www.romania-insider.com/nato-allies-reportedly-send-anti-drone-equipment-romania
-- Kyiv Independent — Romanian F-16 pilots shoot down drone over Black Sea (2026-12-19) https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/
+- Washington Times — NATO deploys anti-drone systems to Romania (2026-12-21) https://www.washingtontimes.com/news/2026/dec/21/nato-deploys-anti-drone-systems-romania-russias-air-incursions/
+- Al Jazeera — Romania says it foiled multiple Russian-linked sabotage attempts (2026-12-18) https://aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts

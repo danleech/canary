@@ -1,16 +1,16 @@
 # Korean peninsula — WATCH (stable)
-id korea · Geopolitics · horizon acute · checked 2026-12-26T23:42Z · text written 2026-12-26T05:51Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-27T13:42Z
+id korea · Geopolitics · horizon acute · checked 2026-12-27T05:56Z · at this level since 2026-12-10T23:46Z · stale after 2026-12-27T19:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
-Value: Missile launch 16 Dec; nuclear buildup vowed
-Rated on: Ballistic missile launches in December = Watch; no nuclear test, ICBM overflight or clash
+Value: Missile launch 16 Dec; nuclear goals set
+Rated on: Ballistic missile launches (9, 10, 16 Dec) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-North Korea fired a ballistic missile on 16 Dec; Kim called for further nuclear expansion in 2027 at a year-end meeting
+North Korea fired close-range ballistic missiles on 16 Dec; Kim set new nuclear goals for 2027
 
-Why it's at this level: North Korea fired a ballistic missile into the Yellow Sea on 16 Dec, after launches on 9 and 10 Dec (The Defense Post). At a year-end party meeting reported on 22 Dec, Kim Jong Un called for further expansion of nuclear forces in 2027 (NPR via KPBS), and all but ruled out a freeze even if he meets Trump (SCMP). Launches keep Watch; no nuclear test, ICBM overflight of Japan or clash was found as of 26 Dec.
+Why it's at this level: North Korea fired close-range ballistic missiles toward the Yellow Sea on 16 Dec, after launches on 9 and 10 Dec (Stars and Stripes). Pyongyang has set new nuclear programme goals and rejected calls to denuclearise (Al Jazeera, 15 Dec). Recent launches keep Watch; no nuclear test, ICBM overflight of Japan or clash was found as of 27 Dec.
 
-What this means for you: Missile launches rarely affect daily life outside the region. Travellers to South Korea or Japan should follow FCDO advice and local alerts.
+What this means for you: Follow FCDO travel advice for South Korea and Japan; missile launches rarely affect daily life there but can trigger local alerts.
 
 Why it matters: North Korea is a nuclear state with ICBMs; tension here involves the US, China, Japan and Russia simultaneously.
 What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exercises, border incidents.
@@ -18,5 +18,5 @@ What moves it: Missile tests, Russia–DPRK military cooperation, US–ROK exerc
 Rubric — Alert: Nuclear test, ICBM overflight of Japan, or military clash. | Watch: Ballistic or cruise missile launches, or troop deployments abroad. | Normal: No missile launches in two weeks; no border incidents.
 
 Sources:
-- The Defense Post — North Korea fires projectile into Yellow Sea (2026-12-16) https://thedefensepost.com/2026/12/16/north-korea-projectile-yellow-sea/
-- KPBS (NPR) — Kim calls for further expansion of nuclear forces in 2027 (2026-12-22) https://kpbs.org/news/international/2026/12/22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027
+- Stars and Stripes — North Korea fires ballistic missiles (2026-12-23) https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html
+- Al Jazeera — North Korea sets nuclear programme goals (2026-12-15) https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise
