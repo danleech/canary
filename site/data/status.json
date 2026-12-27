@@ -20,7 +20,7 @@
    ],
    "value": "VIX 14.8, S&P -5.0%",
    "value_num": 14.82,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "S&P drawdown 4.96% has not yet cleared the 4.5% exit line, so Watch holds",
    "basis": "measured",
@@ -42,7 +42,7 @@
    ],
    "value": "10,938, -0.4% from high",
    "value_num": 10938.0,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 0.37% below the 5% Watch line",
    "basis": "measured",
@@ -69,7 +69,7 @@
    ],
    "value": "MOVE 83, 10y 5.03%",
    "value_num": 82.7331,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-02T23:42:22Z",
    "rubric_hit": "MOVE 82.7 below the 100 Watch line; US10y 1m move 18bp below the 40bp Watch line",
    "basis": "measured",
@@ -91,7 +91,7 @@
    ],
    "value": "HY OAS 3.55%",
    "value_num": 3.55,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.55% below the 4% Watch line",
    "basis": "measured",
@@ -111,13 +111,13 @@
      "date": "2026-12-27"
     }
    ],
-   "value": "DXY 106.1, 3m +4.9%",
-   "value_num": 106.124,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "value": "DXY 106.2, 3m +4.7%",
+   "value_num": 106.159,
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m move 4.87% has not yet cleared the 4.5% exit line, so Watch holds",
+   "rubric_hit": "DXY 3m move 4.72% has not yet cleared the 4.5% exit line, so Watch holds",
    "basis": "measured",
-   "basis_detail": "DXY 3m move %=4.87",
+   "basis_detail": "DXY 3m move %=4.72",
    "assessed_at": "2026-12-27T05:56:54Z"
   },
   "banking-stress": {
@@ -140,7 +140,7 @@
    ],
    "value": "STLFSI -0.24, CISS 0.01",
    "value_num": -0.2358,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.24 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
@@ -160,13 +160,13 @@
      "date": "2026-12-27"
     }
    ],
-   "value": "$3,652, 3m -12.4%",
-   "value_num": 3651.5,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "value": "$3,644, 3m -12.6%",
+   "value_num": 3644.4,
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "3m fall -12.4% (Watch)",
+   "rubric_hit": "3m fall -12.6% (Watch)",
    "basis": "measured",
-   "basis_detail": "Gold 3m gain %=-12.40; 3m fall -12.4%",
+   "basis_detail": "Gold 3m gain %=-12.57; 3m fall -12.6%",
    "assessed_at": "2026-12-27T05:56:54Z"
   },
   "crypto": {
@@ -182,46 +182,41 @@
      "date": "2026-12-27"
     }
    ],
-   "value": "BTC $49,904, -42% from high",
-   "value_num": 49903.63,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "value": "BTC $49,184, -43% from high",
+   "value_num": 49184.48,
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 42.4% has not yet cleared the 40.5% exit line, so Alert holds",
+   "rubric_hit": "BTC drawdown 43.2% has not yet cleared the 40.5% exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=42.38",
+   "basis_detail": "BTC drawdown %=43.21",
    "assessed_at": "2026-12-27T05:56:54Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
    "summary": "November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; December data due 8 Jan",
-   "state": "US employers shed 6,000 jobs in November while unemployment dipped to 4.0% (Fox Business, 4 Dec). That remains the latest release as of 27 Dec; the BLS schedule puts the December report on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03, far below the 0.30 line, and the 10y-2y spread is +0.19, so Watch rests on the payrolls trigger alone.",
-   "for_you": "A fall in payrolls is an early sign of a cooling US labour market; job seekers and workers in cyclical sectors tend to feel it first. One weak month is often revised, so the 8 Jan release will show whether it was a blip.",
+   "state": "US employers shed 6,000 jobs in November while unemployment fell to 4.0% (ITV News, 3 Dec; Korea Times, 5 Dec). That remains the latest release as of 27 Dec, with the December report due on 8 Jan. One negative payrolls release meets the Watch line. The Sahm indicator is -0.03, far below the 0.30 line, and the 10y-2y spread is +0.19, so Watch rests on the payrolls trigger alone.",
+   "for_you": "A falling payrolls print often precedes weaker hiring and slower wage growth; households and firms reliant on US demand are most exposed. The next jobs data on 8 Jan will show whether November was a one-off.",
    "sources": [
     {
-     "title": "Fox Business - US economy unexpectedly shed 6,000 jobs in November",
-     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
-     "date": "2026-12-04"
+     "title": "ITV News — US loses 6,000 jobs but unemployment falls",
+     "url": "https://www.itv.com/news/2026-12-03/us-reports-a-surprise-job-loss-for-november-and-weak-wage-growth",
+     "date": "2026-12-03"
     },
     {
-     "title": "Bay News 9 - November jobs report: 6,000 jobs cut",
-     "url": "https://baynews9.com/fl/tampa/business/2026/12/04/november-jobs-report-6-000-jobs-cut-",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "BLS - January 2027 release schedule",
-     "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
-     "date": "2026-12-27"
+     "title": "Korea Times — US suffers surprise job losses in November",
+     "url": "https://www.koreatimes.co.kr/world/20261205/us-suffers-surprise-job-losses-in-november-but-labor-market-not-unraveling",
+     "date": "2026-12-05"
     }
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -6000,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-05T05:51:46Z",
-   "rubric_hit": "Watch: payrolls negative in a release (Nov -6,000); Sahm -0.03 < 0.30",
+   "rubric_hit": "Payrolls negative in a release (Nov -6,000) = Watch; Sahm -0.03 < 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-27T17:54:29Z"
+   "assessed_at": "2026-12-27T23:43:18Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -398,13 +393,13 @@
      "date": "2026-12-26"
     }
    ],
-   "value": "$87.9, 1m -7%",
-   "value_num": 87.94,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "value": "$87.6, 1m -7%",
+   "value_num": 87.62,
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $87.9 ≥ $85 Watch line",
+   "rubric_hit": "Brent $87.6 ≥ $85 Watch line",
    "basis": "measured",
-   "basis_detail": "Brent $=87.94; Brent 1m %=-7.05",
+   "basis_detail": "Brent $=87.62; Brent 1m %=-7.39",
    "assessed_at": "2026-12-27T05:56:54Z"
   },
   "eu-gas": {
@@ -427,7 +422,7 @@
    ],
    "value": "€64/MWh",
    "value_num": 63.82,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €63.8/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
@@ -437,34 +432,34 @@
   "chokepoints": {
    "status": "red",
    "trend": "flat",
-   "summary": "Near-daily strikes on ships around Hormuz; 14 vessels crossed in 24 hours to 23 Dec, far below pre-war levels",
-   "state": "Windward counted 14 vessels crossing the Strait of Hormuz in the 24 hours to 23 Dec and said near-daily strikes remain the norm; a tanker was hit by a projectile south of Basra on 23 Dec (Engine, 24 Dec). The IMO has recorded 180 confirmed incidents involving ships in the region since the war began. Orbital Risk counted 15 ships struck on 12-18 Dec, and UKMTO corroborated 174 transits in the week to 16 Dec, about 80% below pre-conflict levels (gCaptain, 18 Dec). Hormuz is materially impeded.",
-   "for_you": "Disruption at Hormuz affects oil, LNG and fertiliser shipments and tends to push up fuel, energy and freight costs. Seafarers and operators follow UKMTO and national maritime security advisories.",
+   "summary": "Ships still struck around Hormuz and the Gulf: tanker hit near Jubail on 26 Dec; Hormuz traffic far below pre-war levels",
+   "state": "UKMTO reported a tanker struck by an unidentified projectile 69 nautical miles north-east of Jubail on 26 Dec (Iran International) and a tanker hit transiting Hormuz (Khaleej Times, 27 Dec). A bulk carrier caught fire after a projectile strike in the strait on 20 Dec and a tanker was hit off Al Faw, Iraq, on 21 Dec (Gulf News). Windward counted 14 vessels crossing Hormuz in the 24 hours to 23 Dec. Hormuz is materially impeded.",
+   "for_you": "Ships, crews and cargo moving through the Gulf face continuing risk; follow UKMTO advisories if operating in the region. Shipping delays and higher freight and insurance costs tend to feed through to energy and goods prices.",
    "sources": [
     {
-     "title": "Engine - Strait of Hormuz remains volatile chokepoint as 2026 ends",
-     "url": "https://engine.online/news/middle-east-war-strait-of-hormuz-remains-volatile-chokepoint-as-2026-ends-85fa",
-     "date": "2026-12-24"
+     "title": "Iran International — Live: tanker struck near Jubail, UKMTO",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "date": "2026-12-27"
     },
     {
-     "title": "gCaptain - Gulf shipping attacks reach wartime high",
-     "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
-     "date": "2026-12-18"
+     "title": "Gulf News — UKMTO reports projectile strike on bulk carrier in Strait of Hormuz",
+     "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+     "date": "2026-12-21"
     },
     {
-     "title": "Al Jazeera - Iran attacks most tankers in single day since start of war",
-     "url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-     "date": "2026-12-17"
+     "title": "Khaleej Times — US-Israel-Iran war live updates, 27 December",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026",
+     "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Hormuz ~14 transits/day; near-daily strikes",
-   "rubric_hit": "Alert: Hormuz traffic materially impeded (UKMTO: transits ~80% below pre-conflict; near-daily strikes)",
+   "value": "Hormuz ~14 transits/day; tanker hit 26 Dec",
+   "rubric_hit": "Hormuz traffic materially impeded (~14 transits/day, ongoing ship strikes) = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 14,
-   "assessed_at": "2026-12-27T17:54:29Z"
+   "assessed_at": "2026-12-27T23:43:18Z"
   },
   "freight": {
    "status": "red",
@@ -575,7 +570,7 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "Chip bill pending; China weighs curbs",
    "rubric_hit": "Major new export controls with threatened retaliation = Watch; no blockade or clash",
@@ -607,7 +602,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Likely Russian missile downed over Finland",
    "rubric_hit": "Watch: airspace violation (likely Russian cruise missile over Finland, 24 Dec); no Article 4 or attack",
@@ -619,28 +614,28 @@
   "iran-nuclear": {
    "status": "amber",
    "trend": "flat",
-   "summary": "IAEA still barred from Iran's bombed nuclear sites; Grossi says it cannot locate Iran's enriched uranium",
-   "state": "IAEA chief Grossi said on 9 Dec that inspectors have not been allowed into Iran's bombed nuclear sites since June 2025 and the agency does not know where Iran's enriched material is (The National, 10 Dec). Araghchi said on 5 Dec Iran is not considering NPT withdrawal, while officials said the supreme leader has not authorised nuclear talks; the IAEA estimates enrichment reached 60% (Al Jazeera, 8 Dec). Curtailed access and 60% enrichment keep Watch; no strike on a nuclear site or NPT withdrawal was found as of 27 Dec.",
-   "for_you": "There is no direct UK public safety risk. Developments mainly affect the risk of renewed strikes in the Gulf; FCDO travel advice covers Iran and the wider region.",
+   "summary": "Iran's nuclear chief said on 27 Dec work will go on 'stronger than before'; IAEA still barred from bombed sites",
+   "state": "Iran's atomic energy chief Mohammad Eslami said on 27 Dec that nuclear work would continue stronger than before and had not slowed; Trump questioned the claim (Al Jazeera). Eslami also ruled out talks on moving enriched uranium abroad (Iran International). IAEA chief Grossi said on 9 Dec inspectors have had no access to bombed sites since June 2025. Curtailed access and 60% enrichment keep Watch; no strike on a nuclear site or NPT withdrawal was found as of 27 Dec.",
+   "for_you": "No direct action is needed. Statements on Iran's programme can move energy prices and raise the risk of renewed strikes in the region.",
    "sources": [
     {
-     "title": "The National - Grossi on Iran nuclear inspections",
-     "url": "https://www.thenationalnews.com/news/us/2026/12/10/grossi-iran-nuclear/",
-     "date": "2026-12-10"
+     "title": "Al Jazeera — Iran war live, 27 December",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+     "date": "2026-12-27"
     },
     {
-     "title": "Al Jazeera - Iran reaffirms nuclear red lines amid calls for diplomacy",
-     "url": "https://aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
-     "date": "2026-12-08"
+     "title": "Iran International — Live updates, 26-27 December",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access to bombed sites; no talks",
-   "rubric_hit": "Watch: inspector access curtailed and enrichment at 60% (IAEA); no strikes on nuclear sites or NPT withdrawal",
+   "rubric_hit": "Inspector access curtailed and enrichment at 60% = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-27T17:54:29Z",
+   "assessed_at": "2026-12-27T23:43:18Z",
    "value_num": 440.9
   },
   "korea": {
@@ -661,7 +656,7 @@
      "date": "2026-12-15"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Missile launch 16 Dec; nuclear goals set",
    "rubric_hit": "Ballistic missile launches (9, 10, 16 Dec) = Watch",
@@ -688,7 +683,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "301 tariffs proposed; China weighs curbs",
    "rubric_hit": "Major new tariffs threatened between large economies = Watch",
@@ -779,7 +774,7 @@
      "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Kyiv strikes after truce; New Year warning",
    "value_num": 13,
@@ -790,29 +785,34 @@
   },
   "middle-east": {
    "status": "red",
-   "trend": "flat",
-   "summary": "Houthi missile debris killed two and injured 24 in Riyadh on 26 Dec; Houthi drone strike killed 7 in Taiz",
-   "state": "Saudi Civil Defence said debris from a Houthi cruise missile killed two women and injured 24 in the Riyadh region on 26 Dec, after Saudi air defences intercepted it (The National). A Houthi drone strike on a school sheltering displaced people in Taiz killed seven, Yemen's government said, and Iraq raised its forces' combat readiness after a Kataib Hezbollah warning near the US mission (Khaleej Times). Continuing cross-border strikes keep the Alert.",
-   "for_you": "Follow FCDO travel advice for Saudi Arabia, Yemen, Iraq, Israel and Lebanon, which can change quickly; heed local air-raid instructions.",
+   "trend": "up",
+   "summary": "Israeli strike near Beirut killed a Hezbollah commander on 26 Dec; Houthis claimed a hit on a Jeddah power site 27 Dec",
+   "state": "Hezbollah confirmed on 27 Dec that a senior commander was killed in an Israeli strike in the Chouf on 26 Dec, the closest to Beirut since the June ceasefire; Lebanon's President Aoun called it a dangerous escalation (ABC News). Israel also hit two Hezbollah sites in east Lebanon, and the Houthis claimed an attack on a Jeddah power transformer on 27 Dec, after a Houthi missile killed two in Riyadh on 26 Dec (Khaleej Times). Multi-front strikes keep the Alert.",
+   "for_you": "Follow FCDO travel advice for Lebanon, Israel, Saudi Arabia, Yemen and Iraq, which may change at short notice. Flights to Beirut have been disrupted.",
    "sources": [
     {
-     "title": "The National — Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
-     "date": "2026-12-26"
+     "title": "ABC News — Hezbollah confirms death of its chief of staff in Israeli strike",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "date": "2026-12-27"
     },
     {
-     "title": "Khaleej Times — Gulf war live updates, 26 December",
-     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026",
-     "date": "2026-12-26"
+     "title": "Al Jazeera — Iran war live: Israel claims killing Hezbollah official",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Khaleej Times — War live updates, 27 December",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026",
+     "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Houthi missile kills 2 in Riyadh",
-   "rubric_hit": "Cross-border missile strikes with casualties (Riyadh, 26 Dec) across several fronts = Alert",
+   "value": "Israeli strike near Beirut; Houthis hit Jeddah",
+   "rubric_hit": "Multi-front escalation: Israeli strike in Lebanon 26 Dec, Houthi strikes on Saudi Arabia 26-27 Dec = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-27T05:56:54Z",
+   "assessed_at": "2026-12-27T23:43:18Z",
    "value_num": 50
   },
   "sudan": {
@@ -940,7 +940,7 @@
      "date": "2026-12-20"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Border firing 17 Dec; diplomats summoned",
    "rubric_hit": "Fatal border firing and diplomatic protests = Watch; no cross-border strikes",
@@ -966,7 +966,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "NK nuclear goals; no test",
    "rubric_hit": "Arms-control lapse (New START) and expansion pledges = Watch; no test",
@@ -987,7 +987,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No tropical storm or hurricane threatening land within 5 days",
@@ -1009,7 +1009,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "1 green cyclone (French Polynesia)",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1058,7 +1058,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1080,7 +1080,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "GDACS: no orange/red",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1107,13 +1107,13 @@
      "date": "2026-12-26"
     }
    ],
-   "value": "Max M5.5, 0× M6+ (7d)",
-   "value_num": 5.5,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "value": "Max M5.8, 0× M6+ (7d)",
+   "value_num": 5.8,
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-25T17:53:22Z",
-   "rubric_hit": "max magnitude 5.5 below the 7 Watch line",
+   "rubric_hit": "max magnitude 5.8 below the 7 Watch line",
    "basis": "measured",
-   "basis_detail": "max magnitude=5.50",
+   "basis_detail": "max magnitude=5.80",
    "assessed_at": "2026-12-27T05:56:54Z"
   },
   "volcanic": {
@@ -1180,7 +1180,7 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
@@ -1315,7 +1315,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1342,7 +1342,7 @@
      "date": "2026-12-18"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "13,759 confirmed, 6,917 deaths (21 Dec)",
    "value_num": 13759,
@@ -1369,7 +1369,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Animal-linked cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1487,7 +1487,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-23T05:47:34Z",
    "value": "MERS cluster in Urumqi, source unknown",
    "rubric_hit": "Unexplained MERS cluster under international investigation = Watch",
@@ -1499,28 +1499,28 @@
   "cyber": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Florida's Orlando Health still restoring systems after a cyber incident; Rajasthan government sites offline since 24 Dec",
-   "state": "Orlando Health, which runs 28 hospitals in Florida, Alabama and Puerto Rico, took systems offline after a cyber incident in the week of 21 Dec; staff used paper records, and on 24 Dec it said MyChart was back only in part, with scheduling and refills unavailable (Spectrum News 13; Chief Healthcare Executive). Rajasthan took state government websites offline on 24 Dec after a suspected ransomware attack (Deccan Herald). This meets Watch; no national outage in power, health or finance was found as of 27 Dec.",
-   "for_you": "Patients of affected providers may face delays to appointments, refills and records while systems are restored. The UK NCSC and US CISA publish current advisories for organisations.",
+   "summary": "Cyberattack on payments firm CSG Forte disrupted US bill payments from 17 Dec; Orlando Health still restoring systems",
+   "state": "CSG said a security incident disrupted CSG Forte card, ACH and bill-payment services from 17 Dec; on 24 Dec it expected to restore customers through the holiday weekend (PYMNTS), and some tools were still degraded on 26 Dec, affecting rent and utility payments (Newsweek). Orlando Health, which runs 28 hospitals, has been restoring systems since a cyber incident in the week of 21 Dec. This meets Watch; no national outage in power, health or finance was found as of 27 Dec.",
+   "for_you": "Follow NCSC or CISA guidance. If a bill payment through an affected provider failed, check with the biller; be wary of messages asking for payment details that claim to relate to these incidents.",
    "sources": [
     {
-     "title": "Spectrum News 13 — Orlando Health confirms it defended against cyberattack",
-     "url": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+     "title": "PYMNTS — CSG Forte works to restore payments platform after weeklong cyberattack outage",
+     "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
      "date": "2026-12-24"
     },
     {
-     "title": "Chief Healthcare Executive — Orlando Health wrestles with cyberattack",
-     "url": "https://chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
-     "date": "2026-12-24"
+     "title": "Newsweek — CSG Forte cyberattack over Christmas",
+     "url": "https://newsweek.com/csg-forte-cyberattack-christmas-12868184",
+     "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-16T05:51:59Z",
-   "value": "Orlando Health systems down; Rajasthan sites",
-   "rubric_hit": "Attack disrupting a large hospital system (Orlando Health) = Watch; no national-scale outage",
+   "value": "CSG Forte payments hit; Orlando Health",
+   "rubric_hit": "Attack disrupting a large company and critical services (CSG Forte payments, Orlando Health) = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-27T11:41:56Z",
+   "assessed_at": "2026-12-27T23:43:18Z",
    "value_num": 81
   },
   "outages": {
@@ -1536,7 +1536,7 @@
      "date": "2026-12-26"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-16T17:57:41Z",
    "value": "No major cloud outage in 48h",
    "rubric_hit": "No major cloud/CDN/payments outage > 2h in past 48h",
@@ -1757,7 +1757,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y gilt about 5.03%",
    "value_num": 5.03,
@@ -1807,7 +1807,7 @@
     }
    ],
    "value": "No warnings",
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
    "rubric_hit": "worst warning: none",
@@ -1912,7 +1912,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=4.00; Fed repo ops 5d max $bn=0.00",
@@ -1948,12 +1948,12 @@
   "yen-carry": {
    "status": "green",
    "trend": "flat",
-   "value": "¥161.8/$, 1w +0.2%",
-   "value_num": 161.8,
+   "value": "¥161.9/$, 1w +0.2%",
+   "value_num": 161.901,
    "summary": "Yen near ¥161.8 per dollar on 25 Dec, little changed on the week and inside the 3% line",
    "state": "The dollar was near ¥161.8 on 25 Dec, 0.2% higher on the week and 1.6% on the month, inside the 3% and 6% Watch lines (Yahoo Finance). The yen is close to its 52-week low of about ¥163.9, near levels that drew intervention earlier in the year, but no new intervention was found as of 27 Dec, so Normal holds.",
    "for_you": "A weak yen makes Japanese exports cheaper and imports dearer; sudden yen moves can ripple through global markets. This describes market conditions only and is not financial advice.",
-   "rubric_hit": "USD/JPY 1w move 0.19% below the 3% Watch line; USD/JPY 1m move 1.62% below the 6% Watch line",
+   "rubric_hit": "USD/JPY 1w move 0.25% below the 3% Watch line; USD/JPY 1m move 1.69% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY (JPY=X)",
@@ -1961,10 +1961,10 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.19; USD/JPY 1m move %=1.62",
+   "basis_detail": "USD/JPY 1w move %=0.25; USD/JPY 1m move %=1.69",
    "assessed_at": "2026-12-27T05:56:54Z"
   },
   "jobless-claims": {
@@ -2095,7 +2095,7 @@
      "date": "2026-12-21"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2105,28 +2105,33 @@
   "gulf-iran": {
    "status": "red",
    "trend": "flat",
-   "value": "Ship attacks; US strike in Iraq; no talks",
-   "summary": "Attacks on Gulf shipping go on; a strike in Iraq killed three Iranians on 21 Dec; no serious US-Iran talks found",
-   "state": "A strike in Dhi Qar, Iraq, on 21 Dec killed three Iranians and an Iraqi; Tehran blamed the US, which has not claimed it, and ISW reports the dead included three IRGC commanders (Times of Israel; Critical Threats, 24 Dec). On 24 Dec Trump warned Iran would not 'be around very long' if it did not behave, while ISW found nothing significant on US-Iran negotiations. An AFP review found attacks on ships at about one a day since October. Strikes between states and attacks on shipping keep the Alert.",
-   "for_you": "Exposure is greatest for people in Iran, Iraq and the Gulf states, and for seafarers. Follow FCDO travel advice for the region and the Gulf states' own civil-defence instructions.",
-   "rubric_hit": "Alert: active strikes between states (Dhi Qar strike on Iranians, 21 Dec) and continuing attacks on Gulf shipping",
+   "value": "Ship attacks; Houthi hit on Jeddah; no talks",
+   "summary": "Tanker hit near Jubail on 26 Dec and Houthi attack on Jeddah power site on 27 Dec; US-Iran talks still stalled",
+   "state": "UKMTO reported a tanker struck by a projectile north-east of Jubail on 26 Dec; Iraqi officials said Iran denied involvement in recent attacks off Iraq (Iran International). The Houthis claimed an attack on a power transformer in Jeddah on 27 Dec (Khaleej Times). US-Iran talks remain stalled despite a June memorandum, with the US enforcing a naval blockade of Iranian ports (ABC News, 27 Dec). Strikes between states and attacks on shipping and energy sites keep the Alert.",
+   "for_you": "Follow FCDO travel advice for the Gulf, Iraq, Yemen and Iran, which may change at short notice. Energy and shipping costs remain exposed to further attacks in the region.",
+   "rubric_hit": "Attacks on Gulf energy infrastructure and shipping (Jubail tanker 26 Dec, Jeddah 27 Dec) = Alert",
    "sources": [
     {
-     "title": "Times of Israel — Liveblog, 25 December 2026: Trump on Iran, Hormuz and Iraq strikes",
-     "url": "https://www.timesofisrael.com/liveblog-december-25-2026/",
-     "date": "2026-12-25"
+     "title": "ABC News — Iran live updates",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "date": "2026-12-27"
     },
     {
-     "title": "Critical Threats (ISW/AEI) — Iran Update, December 24, 2026",
-     "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026",
-     "date": "2026-12-24"
+     "title": "Khaleej Times — Houthis claim attack on power station in Jeddah",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "Iran International — Live updates, 26-27 December",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-27T17:54:29Z",
+   "assessed_at": "2026-12-27T23:43:18Z",
    "value_num": 14
   },
   "other-conflicts": {
@@ -2253,7 +2258,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-12-25T05:46:27Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=6.00",
@@ -2329,15 +2334,15 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-27T17:54:29Z",
+   "checked_at": "2026-12-27T23:43:18Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 1 warnings",
    "assessed_at": "2026-12-27T05:56:54Z"
   }
  },
- "headline": "Gulf shipping attacks keep Hormuz impeded as Russia resumes strikes on Ukraine after the Christmas truce. Arctic sea ice hit a record low for the date on 26 Dec, and Brazil is under a top-level heatwave alert to 28 Dec.",
- "generated_at": "2026-12-27T17:54:29Z",
+ "headline": "Israel killed a senior Hezbollah commander near Beirut on 26 Dec and the Houthis hit a Jeddah power site on 27 Dec as Gulf shipping attacks go on; Kyiv still faces Russian strikes after the Christmas truce.",
+ "generated_at": "2026-12-27T23:43:18Z",
  "world": {
   "score": 42,
   "band": "Strained",
@@ -2368,7 +2373,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "up",
-   "summary": "Near-daily strikes on Gulf shipping; 14 ships crossed Hormuz in 24h to 23 Dec; strike in Iraq killed three Iranians on 21 Dec",
+   "summary": "Tanker struck near Jubail on 26 Dec; Houthi attack on Jeddah power site 27 Dec; Israeli strike near Beirut killed a Hezbollah commander 26 Dec",
    "signals": [
     "gulf-iran",
     "middle-east",

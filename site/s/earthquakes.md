@@ -1,10 +1,10 @@
 # Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-27T17:54Z · text written 2026-12-27T05:56Z · at this level since 2026-12-25T17:53Z · stale after 2026-12-28T07:54Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-27T23:43Z · text written 2026-12-27T05:56Z · at this level since 2026-12-25T17:53Z · stale after 2026-12-28T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
-Value: Max M5.5, 0× M6+ (7d)
-Rated on: max magnitude 5.5 below the 7 Watch line
-Basis: measured — Set by a fixed rule applied to open data (max magnitude = 5.50). Anyone can reproduce it from the public metrics file.
+Value: Max M5.8, 0× M6+ (7d)
+Rated on: max magnitude 5.8 below the 7 Watch line
+Basis: measured — Set by a fixed rule applied to open data (max magnitude = 5.80). Anyone can reproduce it from the public metrics file.
 
 No M6+ earthquake worldwide in the 7 days to 27 Dec; USGS alerts all green; GDACS orange for a China quake
 

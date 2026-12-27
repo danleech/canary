@@ -1,5 +1,5 @@
 # US equity stress — WATCH (improving)
-id equity-stress · Markets · horizon acute · checked 2026-12-27T17:54Z · text written 2026-12-27T05:56Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-28T07:54Z
+id equity-stress · Markets · horizon acute · checked 2026-12-27T23:43Z · text written 2026-12-27T05:56Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-28T13:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/equity-stress
 
 Value: VIX 14.8, S&P -5.0%

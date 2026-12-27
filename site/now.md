@@ -1,13 +1,13 @@
 # Canary — world risk status
-as_of 2026-12-27T17:54Z · next run ~23:40 UK · stale after 2026-12-28T07:54Z (36h for daily-tier signals)
+as_of 2026-12-27T23:43Z · next run ~05:40 UK · stale after 2026-12-28T13:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 46 Watch · 27 Normal
-Headline: Gulf shipping attacks keep Hormuz impeded as Russia resumes strikes on Ukraine after the Christmas truce. Arctic sea ice hit a record low for the date on 26 Dec, and Brazil is under a top-level heatwave alert to 28 Dec.
+Headline: Israel killed a senior Hezbollah commander near Beirut on 26 Dec and the Houthis hit a Jeddah power site on 27 Dec as Gulf shipping attacks go on; Kyiv still faces Russian strikes after the Christmas truce.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: Near-daily strikes on Gulf shipping; 14 ships crossed Hormuz in 24h to 23 Dec; strike in Iraq killed three Iranians on 21 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker struck near Jubail on 26 Dec; Houthi attack on Jeddah power site 27 Dec; Israeli strike near Beirut killed a Hezbollah commander 26 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
 - Russia–Ukraine war and NATO's flank [ALERT, worsening]: Russian strikes after the Christmas truce killed at least three on 26 Dec; Kyiv heating cut; Zelensky warns of New Year strike → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73 for Sep-Nov; Arctic sea ice at a record low for the date on 26 Dec; global temperature 1.66C above pre-industrial on 21 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
 - Ebola outbreak, DR Congo [ALERT, worsening]: 13,759 confirmed cases and 6,917 deaths in DR Congo by 21 Dec (ECDC); WHO emergency in force; Kenya declared Ebola-free 23 Dec → alert: ebola; watch: who-emergencies
@@ -29,7 +29,7 @@ Headline: Gulf shipping attacks keep Hormuz impeded as Russia resumes strikes on
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, other-conflicts, heat, volcanic, drought, cold-storms, who-emergencies, mpox, measles, novel-outbreaks, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, famine, civil-unrest, aid-funding, uk-rates, nhs-pressure
 
 ## Sentiment (measured from open data; context only, never changes a status)
-News tone vs own past 6 months (GDELT, 7 days to 2026-12-26; number = % of past weeks less negative): gloomier: tech (87); brighter: energy (14), climate (0), health (21); typical: economy, conflict, trade, disasters, migration
+News tone vs own past 6 months (GDELT, 7 days to 2026-12-27; number = % of past weeks less negative): gloomier: tech (89); brighter: climate (2), health (24); typical: economy, conflict, energy, trade, disasters, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
 Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 94% of the past year
 
