@@ -1,10 +1,10 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-27T05:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-27T19:56Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-27T11:41Z · text written 2026-12-27T05:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-28T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: 0 severe, 3 flood warnings
-Rated on: 0 severe warnings; 3 flood warnings < 10
-Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 3 warnings). Anyone can reproduce it from the public metrics file.
+Value: 0 severe, 2 flood warnings
+Rated on: EA: 0 severe, 2 warnings
+Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 2 warnings). Anyone can reproduce it from the public metrics file.
 
 Three Environment Agency flood warnings, in Cumbria and on the Mersey, and 17 alerts at 05:40 UTC on 27 Dec
 

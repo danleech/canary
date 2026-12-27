@@ -1,5 +1,5 @@
 # Novel / unexplained outbreaks — WATCH (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-27T05:56Z · at this level since 2026-12-23T05:47Z · stale after 2026-12-27T19:56Z
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-27T11:41Z · text written 2026-12-27T05:56Z · at this level since 2026-12-23T05:47Z · stale after 2026-12-28T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
 Value: MERS cluster in Urumqi, source unknown

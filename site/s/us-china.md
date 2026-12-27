@@ -1,5 +1,5 @@
 # US–China / Taiwan — WATCH (worsening)
-id us-china · Geopolitics · horizon acute · checked 2026-12-27T05:56Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-27T19:56Z
+id us-china · Geopolitics · horizon acute · checked 2026-12-27T11:41Z · text written 2026-12-27T05:56Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-28T01:41Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
 Value: Chip bill pending; China weighs curbs

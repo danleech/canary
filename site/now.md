@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-27T05:56Z · next run ~11:40 UK · stale after 2026-12-27T19:56Z (36h for daily-tier signals)
+as_of 2026-12-27T11:41Z · next run ~17:40 UK · stale after 2026-12-28T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 15 Alert · 46 Watch · 28 Normal
-Headline: Gulf war attacks persist: a Houthi missile killed two in Riyadh on 26 Dec and Iran claims more tankers hit mines near Hormuz. Russia resumed strikes on Kyiv after the Christmas truce; Ebola cases in DR Congo near 13,800.
+Headline: The Gulf war still weighs on shipping, with Iran claiming more tanker mine strikes near Hormuz on 26 Dec; Russia resumed strikes on Ukraine after the Christmas truce, and DR Congo's Ebola epidemic passed 13,700 cases.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Houthi missile debris killed two in Riyadh on 26 Dec; Iran claims four tankers hit mines near Hormuz; Araghchi says no serious US talks → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser

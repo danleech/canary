@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-27T05:56Z · next run ~11:40 UK · stale after 2026-12-27T19:56Z (36h for daily-tier signals)
+as_of 2026-12-27T11:41Z · next run ~17:40 UK · stale after 2026-12-28T01:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,8 +7,8 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | improving | measured | BTC $49,232, -43% from high | Bitcoin near $49,200 on 27 Dec, 43% below its 52-week high; under the 45% line but above the exit line |
-| eu-gas | ALERT | improving | measured | €63.8/MWh | European gas at €63.8/MWh on 24 Dec, 30% lower on the month and just above the €63 exit line |
+| crypto | ALERT | improving | measured | BTC $49,770, -43% from high | Bitcoin near $49,200 on 27 Dec, 43% below its 52-week high; under the 45% line but above the exit line |
+| eu-gas | ALERT | improving | measured | €64/MWh | European gas at €63.8/MWh on 24 Dec, 30% lower on the month and just above the €63 exit line |
 | chokepoints | ALERT | worsening | judged | Hormuz attacks; Iran mine claims 26 Dec | Iran claims four tankers hit mines near Hormuz on 26 Dec; Qatar protests LNG tanker attack at UN |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% w/w | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no 24 Dec reading found as of 26 Dec |
 | russia-ukraine | ALERT | worsening | judged | Kyiv strikes after truce; New Year warning | Russian strikes after the Christmas truce killed at least three on 26 Dec; Zelensky warns of a major pre-New Year attack |
@@ -24,7 +24,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-threat-level | ALERT | stable | judged | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
 | equity-stress | WATCH | improving | measured | VIX 14.8, S&P -5.0% | S&P 500 at 7,431 on 24 Dec, 4.96% below its high; VIX 14.8; US markets reopen 28 Dec after Christmas |
 | dollar | WATCH | stable | measured | DXY 106.1, 3m +4.9% | Dollar index at 106.1 on 24 Dec, near its 52-week high; three-month rise of 4.9% just under the 5% line |
-| gold | WATCH | stable | measured | $3,647, 3m -12.5% | Gold at $3,647 on 24 Dec, 1% lower on the week and 12.5% lower over three months |
+| gold | WATCH | stable | measured | $3,652, 3m -12.4% | Gold at $3,647 on 24 Dec, 1% lower on the week and 12.5% lower over three months |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Big private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs trade below 70% of NAV |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; December data due 8 Jan |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation 3.7% in November, down from 4.1% in October and inside the Watch band; December CPI due mid-January |
@@ -59,7 +59,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | novel-outbreaks | WATCH | stable | judged | MERS cluster in Urumqi, source unknown | Source of three MERS cases in Urumqi, China, still unknown; no secondary cases among contacts |
 | respiratory | WATCH | improving | judged | England flu admissions 12.6/100k, falling | England's flu activity eased to moderate, admissions 12.6 per 100,000; RSV rising to high levels; US season early |
 | medicine-shortages | WATCH | stable | published | 7 UK shortage protocols active | Seven UK Serious Shortage Protocols cover Creon, HRT patches and lansoprazole; no widespread rationing found |
-| cyber | WATCH | stable | judged | Rajasthan sites offline; Omaha recovery | India's Rajasthan state took government websites offline after a suspected ransomware attack on 24 Dec |
+| cyber | WATCH | stable | judged | Orlando Health systems down; Rajasthan sites | Florida's Orlando Health still restoring systems after a cyber incident; Rajasthan government sites offline since 24 Dec |
 | cables-gnss | WATCH | stable | judged | Baltic GNSS jamming; tanker plot reported | Finland says it tracked a shadow-fleet tanker reportedly planning to drag anchor near Baltic cables; no cable damaged |
 | semiconductors | WATCH | worsening | judged | Trump to sign chip export bill | Trump says he will sign the chip export controls bill passed on 21 Dec; China threatens countermeasures |
 | ai-governance | WATCH | stable | judged | Artex AI hacking tool behind attacks | AI hacking framework Artex linked to a wave of December cyberattacks that automate intrusions end to end |
@@ -95,4 +95,4 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | uk-weather | NORMAL | stable | measured | No warnings | No Met Office weather warnings in force at 05:40 UTC on 27 Dec |
 | uk-disruption | NORMAL | stable | judged | TPE conductor strikes 27 and 31 Dec | No national strike this week; RMT conductors at TransPennine Express strike on 27 and 31 Dec |
 | uk-supply-margins | NORMAL | stable | published | No margin notice found | No electricity or gas margin notice found as of 26 Dec; NESO expects its strongest winter margins in six years |
-| uk-floods | NORMAL | stable | measured | 0 severe, 3 flood warnings | Three Environment Agency flood warnings, in Cumbria and on the Mersey, and 17 alerts at 05:40 UTC on 27 Dec |
+| uk-floods | NORMAL | stable | measured | 0 severe, 2 flood warnings | Three Environment Agency flood warnings, in Cumbria and on the Mersey, and 17 alerts at 05:40 UTC on 27 Dec |
