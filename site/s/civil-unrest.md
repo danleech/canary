@@ -1,16 +1,16 @@
 # Civil unrest — WATCH (worsening)
-id civil-unrest · Humanitarian · horizon acute · checked 2026-12-26T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-28T05:49Z
+id civil-unrest · Humanitarian · horizon acute · checked 2026-12-27T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-29T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/civil-unrest
 
-Value: Bangladesh: 8 killed 19 Dec; troops deployed
-Rated on: Deadly unrest in one country (Bangladesh) = Watch; not nationwide
+Value: Bangladesh on alert for Hasina return 28 Dec
+Rated on: Watch: deadly unrest in one country - at least 9 killed in Bangladesh clashes on 19 Dec; not yet nationwide
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Bangladesh deployed thousands of security personnel after clashes with Awami League supporters killed 8 on 19 Dec
+Bangladesh tightened security for Sheikh Hasina's announced 28 Dec return after clashes on 19 Dec killed at least nine
 
-Why it's at this level: Clashes between security forces and supporters of the banned Awami League in Gopalganj and Madaripur on 19 Dec killed eight people and injured more than 50, and thousands of security personnel were deployed (Dawn, 21 Dec). Tension has risen since Sheikh Hasina, sentenced in absentia, said she would return from India in December (AFP via SCMP, 20 Dec). Deadly unrest in one country meets Watch; it was not nationwide as of 26 Dec, trending up.
+Why it's at this level: The banned Awami League says Sheikh Hasina, sentenced to death in absentia, will return through Benapole on 28 Dec; Bangladesh has tightened security in Dhaka, at border crossings and in 11 districts, with about 10,000 personnel reported deployed (National Herald, 25 Dec; The Week/PTI, 25 Dec). Clashes in Gopalganj and Madaripur on 19 Dec killed at least nine, and rail sabotage and arson followed. Deadly unrest in one country meets Watch; it was not nationwide as of 27 Dec, trending up.
 
-What this means for you: Follow your government's travel advice for Bangladesh and avoid demonstrations.
+What this means for you: Exposure is greatest for people in or travelling to Bangladesh, especially Dhaka and the south-west, around 28 Dec. Check FCDO travel advice for Bangladesh and avoid demonstrations as it advises.
 
 Why it matters: Mass protest and state crackdowns signal political fragility and can topple governments.
 What moves it: Cost of living, elections, corruption, repression, food and fuel prices.
@@ -18,5 +18,5 @@ What moves it: Cost of living, elections, corruption, repression, food and fuel 
 Rubric — Alert: Deadly nationwide unrest or a state crackdown in a major country. | Watch: Significant protests in several countries or deadly unrest in one. | Normal: No deadly mass unrest in large countries.
 
 Sources:
-- Dawn — Security in Bangladesh tightened as clashes leave eight dead (2026-12-21) https://www.dawn.com/news/2052686/security-in-bangladesh-tightened-as-clashes-leave-eight-dead
-- SCMP — Bangladesh tensions mount as Hasina's Awami League rallies for ousted PM (2026-12-20) https://scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm
+- National Herald — Bangladesh on edge as Hasina's Awami League announces her return on 28 Dec (2026-12-25) https://www.nationalheraldindia.com/international/bangladesh-sheikh-hasina-return-december-28-security-alert
+- The Week (PTI) — Bangladesh tightens security ahead of ousted PM Hasina's new return date (2026-12-25) https://www.theweek.in/wire-updates/international/2026/12/25/bangladesh-tightens-security-ahead-of-ousted-pm-hasina-s-new-return-date.html

@@ -1,5 +1,5 @@
 # Gold (fear gauge) — WATCH (stable)
-id gold · Markets · horizon acute · checked 2026-12-27T11:41Z · text written 2026-12-27T05:56Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-28T01:41Z
+id gold · Markets · horizon acute · checked 2026-12-27T17:54Z · text written 2026-12-27T05:56Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-28T07:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gold
 
 Value: $3,652, 3m -12.4%

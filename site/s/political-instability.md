@@ -1,16 +1,16 @@
 # Political instability — NORMAL (stable)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-26T17:49Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-28T05:49Z
+id political-instability · Geopolitics · horizon acute · checked 2026-12-27T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-29T05:54Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
-Value: No G20 collapse; Belgium, Malaysia strains
-Rated on: No G20 collapse, contested election or coup in past month = Normal
+Value: No G20 collapse; Malaysia's Anwar survives
+Rated on: Normal: no G20 government collapse, contested election or coup in the past month
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No G20 government collapse or coup found; Belgium's government fell on 12 Dec and Malaysia's coalition is strained
+No G20 government collapse or coup found; Malaysia's Anwar kept a majority after Barisan Nasional quit on 21 Dec
 
-Why it's at this level: Belgian Prime Minister Bart De Wever's government fell on 12 Dec and he has opened the way to early elections (The Star, 18 Dec), and Malaysia's UMNO withdrew support from Prime Minister Anwar's government around 24 Dec (Reuters via Devdiscourse); neither country is in the G20. France's 2027 budget was adopted on 18-19 Dec after no-confidence motions failed. No G20 government collapse, contested election or coup was found in the past month as of 26 Dec, so Normal holds.
+Why it's at this level: Malaysia's Barisan Nasional quit Prime Minister Anwar Ibrahim's government on 21 Dec, but he retains a majority of about 126 of 218 MPs and refused to dissolve parliament (Mothership; Al Jazeera, 24 Dec). Malaysia is not in the G20. No G20 government collapse, contested election or coup was found in the past month as of 27 Dec, so Normal holds.
 
-What this means for you: Political strains in Belgium and Malaysia may delay budgets and policy decisions there; no G20 government is in crisis.
+What this means for you: No action is needed. For travel, FCDO travel advice covers local political developments and any protests.
 
 Why it matters: Coups, contested elections and constitutional crises in large economies unsettle markets, alliances and policy.
 What moves it: Elections, government collapses, coups, emergency rule, mass protest movements.
@@ -18,5 +18,5 @@ What moves it: Elections, government collapses, coups, emergency rule, mass prot
 Rubric — Alert: Coup or constitutional crisis in a G20 country, or deadly unrest threatening a G20 government. | Watch: Government collapse or contested election in a G20 country, or a coup anywhere. | Normal: No G20 government collapse, contested election or coup in the past month.
 
 Sources:
-- The Star — Outgoing Belgian PM opens way to early elections after government collapse (2026-12-18) https://www.thestar.com.my/news/world/2026/12/18/outgoing-belgian-pm-opens-way-to-early-elections-after-government-collapse
-- Devdiscourse (Reuters) — World news summary (2026-12-24) https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary
+- Mothership - BN withdraws support for Anwar (2026-12-21) https://mothership.sg/2026/12/bn-withdraw-support-anwar/
+- Al Jazeera - Malaysia's Anwar survives Barisan Nasional exit, but tough tests lie ahead (2026-12-24) https://aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead
