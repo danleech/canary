@@ -1,16 +1,16 @@
 # India–Pakistan — WATCH (stable)
-id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-27T23:43Z · text written 2026-12-27T05:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-28T13:43Z
+id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-28T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-28T19:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/india-pakistan
 
 Value: Border firing 17 Dec; diplomats summoned
-Rated on: Fatal border firing and diplomatic protests = Watch; no cross-border strikes
+Rated on: Border fire incident with diplomatic protests = Watch; no strikes
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
 Tension after Indian border fire killed a Pakistani civilian on 17 Dec; both summoned diplomats on 20 Dec
 
-Why it's at this level: Indian Border Security Force personnel fired near Kasur on 17 Dec, killing a Pakistani civilian; Pakistan called it unprovoked while India cited an infiltration attempt, and both summoned each other's diplomats on 20 Dec (Al Jazeera; Khaleej Times). No further border incident, cross-border strike or mobilisation was found as of 27 Dec, so Watch holds.
+Why it's at this level: Indian Border Security Force personnel fired near Kasur on 17 Dec, killing a Pakistani civilian; Pakistan called it unprovoked while India cited an infiltration attempt, and both summoned each other's diplomats on 20 Dec (Al Jazeera; Khaleej Times). No further border incident, cross-border strike or mobilisation was found as of 28 Dec, so Watch holds.
 
-What this means for you: Follow FCDO travel advice for India and Pakistan, especially near the border and Line of Control.
+What this means for you: Check FCDO travel advice for India and Pakistan, especially near the border and Line of Control.
 
 Why it matters: Two nuclear-armed neighbours with a history of rapid escalation after terrorist attacks.
 What moves it: Kashmir attacks, Line of Control firing, water disputes (Indus), domestic politics.

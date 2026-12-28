@@ -1,14 +1,14 @@
 # Canary — world risk status
-as_of 2026-12-27T23:43Z · next run ~05:40 UK · stale after 2026-12-28T13:43Z (36h for daily-tier signals)
+as_of 2026-12-28T05:45Z · next run ~11:40 UK · stale after 2026-12-28T19:45Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 46 Watch · 27 Normal
-Headline: Israel killed a senior Hezbollah commander near Beirut on 26 Dec and the Houthis hit a Jeddah power site on 27 Dec as Gulf shipping attacks go on; Kyiv still faces Russian strikes after the Christmas truce.
+Headline: Gulf war keeps oil, gas and shipping on alert: tankers struck off Saudi Arabia and in Hormuz on 27 Dec. Russia hit Kyiv on 27 Dec ahead of a 30 Dec truce; Israel killed a senior Hezbollah commander.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker struck near Jubail on 26 Dec; Houthi attack on Jeddah power site 27 Dec; Israeli strike near Beirut killed a Hezbollah commander 26 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
-- Russia–Ukraine war and NATO's flank [ALERT, worsening]: Russian strikes after the Christmas truce killed at least three on 26 Dec; Kyiv heating cut; Zelensky warns of New Year strike → alert: russia-ukraine; watch: russia-nato, nuclear-plants
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Tankers struck off Saudi Arabia and in Hormuz on 27 Dec; Houthi attack on Jeddah power site; Israel killed a senior Hezbollah commander 27 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
+- Russia–Ukraine war and NATO's flank [ALERT, worsening]: Russian drones hit Kyiv on 27 Dec, killing one; Zelensky warns of a mass strike before the 30 Dec-1 Jan truce → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73 for Sep-Nov; Arctic sea ice at a record low for the date on 26 Dec; global temperature 1.66C above pre-industrial on 21 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
 - Ebola outbreak, DR Congo [ALERT, worsening]: 13,759 confirmed cases and 6,917 deaths in DR Congo by 21 Dec (ECDC); WHO emergency in force; Kenya declared Ebola-free 23 Dec → alert: ebola; watch: who-emergencies
 - Sudan war [ALERT, stable]: Drone strikes on displacement camps: MSF says at least 43 killed in Nyala on 19 Dec; 3 killed near Ed Damazin, Blue Nile, around 25 Dec → alert: sudan
@@ -17,7 +17,7 @@ Headline: Israel killed a senior Hezbollah commander near Beirut on 26 Dec and t
 - US-China chip and rare-earth standoff [WATCH, worsening]: China weighs wider rare-earth curbs over the US chip export bill Trump says he will sign; trade truce runs to July 2027 → watch: semiconductors, critical-minerals, us-china
 
 ## Other Alerts
-- Crypto stress [crypto] improving: Bitcoin near $49,200 on 27 Dec, 43% below its 52-week high; under the 45% line but above the exit line
+- Crypto stress [crypto] improving: Bitcoin near $48,200 on 28 Dec, 44% below its 52-week high; under the 45% line but above the exit line
 - Cholera & mosquito-borne [cholera-dengue] stable, AI-judged: WHO counts 1,779 cholera deaths in DR Congo in 2026 amid conflict in the east; Africa toll at 2,466 deaths
 - UK terrorism threat level [uk-threat-level] stable, AI-judged: UK terrorism threat level is Severe, meaning an attack is highly likely
 
@@ -31,6 +31,6 @@ equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-e
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-27; number = % of past weeks less negative): gloomier: tech (89); brighter: climate (2), health (24); typical: economy, conflict, energy, trade, disasters, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.4× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 94% of the past year
+Uncertainty: US policy uncertainty 1.3× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 94% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.
