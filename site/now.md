@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-28T17:48Z · next run ~23:40 UK · stale after 2026-12-29T07:48Z (36h for daily-tier signals)
+as_of 2026-12-28T23:41Z · next run ~05:40 UK · stale after 2026-12-29T13:41Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 43/100 (Strained) · 17 Alert · 45 Watch · 27 Normal
-Headline: US strikes on Havana on 28 Dec put a capital under attack, while Gulf shipping attacks continue and Ukraine warns of a mass Russian strike before the 30 Dec truce. The US chip export bill becomes law on 1 Jan.
+Headline: The US–Iran war keeps Hormuz materially impeded, with tanker attacks continuing on 28 Dec. Ukraine warns of a large Russian missile strike before the 30 Dec New Year truce; Israel–Hezbollah strikes and DR Congo's Ebola epidemic keep Alerts.
 
 ## Situations (9 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker hit in Hormuz on 28 Dec, the latest of several since 24 Dec; Iran rules out talks while the US blockade lasts (28 Dec) → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
@@ -24,8 +24,6 @@ Headline: US strikes on Havana on 28 Dec put a capital under attack, while Gulf 
 
 ## Changed in last 24h
 - Other armed conflicts [other-conflicts]: WATCH→ALERT — The US struck a military site and the port in Havana, Cuba, on 28 Dec; Trump warned of more severe attacks (2026-12-28T17:48Z)
-- Polar sea ice [sea-ice]: WATCH→ALERT — Arctic sea ice at a record low for the date on 26 Dec, 1.57 million km2 below average; Antarctic fourth lowest (2026-12-27T17:54Z)
-- Extreme heat [heat]: NORMAL→WATCH — Brazil's Inmet issued a top-level heatwave alert across several regions to 28 Dec, with Rio near 40C (2026-12-27T17:54Z)
 
 ## Watch (ids; detail at /s/{id}.md)
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, heat, volcanic, drought, cold-storms, who-emergencies, mpox, measles, novel-outbreaks, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, famine, civil-unrest, aid-funding, uk-rates, nhs-pressure
@@ -33,6 +31,6 @@ equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-e
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-27; number = % of past weeks less negative): gloomier: tech (89); brighter: climate (2), health (24); typical: economy, conflict, energy, trade, disasters, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.3× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) lower than 75% of the past year
+Uncertainty: US policy uncertainty 1.3× its 1-year median · Geopolitical risk in the news 0.8× its 1-year median · Market fear (VIX) lower than 84% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.

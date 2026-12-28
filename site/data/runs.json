@@ -1,5 +1,37 @@
 [
  {
+  "t": "2026-12-28T23:41:24Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [],
+  "note": "Late-evening run: searches found nothing material after the 17:48 UK text for any listed signal, so 20 holds; us-recession rewritten (no hold allowed).",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 20,
+   "published": 2,
+   "judged": 19
+  },
+  "held": 40,
+  "sources": {
+   "citations": 3,
+   "news_citations": 1,
+   "outlets": 2,
+   "top_news_outlets": [
+    [
+     "6abc.com",
+     1
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 20,
+   "predicted_active": 0,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": []
+  }
+ },
+ {
   "t": "2026-12-28T17:48:13Z",
   "applied": 89,
   "changed": [],
@@ -9610,54 +9642,6 @@
    "quiet_but_trend_changed": [
     "korea"
    ]
-  }
- },
- {
-  "t": "2026-11-18T23:42:24Z",
-  "applied": 41,
-  "changed": [],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 21,
-   "published": 0,
-   "judged": 20
-  },
-  "held": 38,
-  "sources": {
-   "citations": 6,
-   "news_citations": 6,
-   "outlets": 6,
-   "top_news_outlets": [
-    [
-     "aljazeera.com",
-     1
-    ],
-    [
-     "cbsnews.com",
-     1
-    ],
-    [
-     "cp24.com",
-     1
-    ],
-    [
-     "koreatimes.co.kr",
-     1
-    ],
-    [
-     "kyivindependent.com",
-     1
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 18,
-   "predicted_active": 2,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
   }
  }
 ]
