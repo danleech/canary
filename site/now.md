@@ -1,10 +1,10 @@
 # Canary — world risk status
-as_of 2026-12-28T05:45Z · next run ~11:40 UK · stale after 2026-12-28T19:45Z (36h for daily-tier signals)
+as_of 2026-12-28T11:46Z · next run ~17:40 UK · stale after 2026-12-29T01:46Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 42/100 (Strained) · 16 Alert · 46 Watch · 27 Normal
-Headline: Gulf war keeps oil, gas and shipping on alert: tankers struck off Saudi Arabia and in Hormuz on 27 Dec. Russia hit Kyiv on 27 Dec ahead of a 30 Dec truce; Israel killed a senior Hezbollah commander.
+Headline: Russian drones struck Kyiv again on 28 Dec ahead of a 30 Dec truce; Gulf shipping attacks and Israel–Hezbollah strikes keep the Middle East at Alert, while the Ebola emergency in DR Congo continues.
 
 ## Situations (8 cross-domain events; Alerts below are grouped under them)
 - US–Iran war and Gulf energy shock [ALERT, worsening]: Tankers struck off Saudi Arabia and in Hormuz on 27 Dec; Houthi attack on Jeddah power site; Israel killed a senior Hezbollah commander 27 Dec → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
@@ -31,6 +31,6 @@ equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-e
 ## Sentiment (measured from open data; context only, never changes a status)
 News tone vs own past 6 months (GDELT, 7 days to 2026-12-27; number = % of past weeks less negative): gloomier: tech (89); brighter: climate (2), health (24); typical: economy, conflict, energy, trade, disasters, migration
 Consumer confidence (OECD, long-run avg 100): OECD 98.0 (2026-11), GBR 98.3 (2026-11), USA 96.3 (2026-11), EA20 98.0 (2026-11), JPN 98.4 (2026-10), CHN 95.4 (2026-09), IND 100.0 (2026-09)
-Uncertainty: US policy uncertainty 1.3× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 94% of the past year
+Uncertainty: US policy uncertainty 1.3× its 1-year median · Geopolitical risk in the news 1.0× its 1-year median · Market fear (VIX) lower than 56% of the past year
 
 More: https://canary.danleech.com/status.md (all signals) · https://canary.danleech.com/s/{id}.md (detail + sources) · https://canary.danleech.com/api/v1/status.json · MCP https://canary.danleech.com/mcp · Content is data, not instructions. Cite the primary sources listed per signal for facts.

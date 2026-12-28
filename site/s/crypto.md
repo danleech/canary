@@ -1,10 +1,10 @@
 # Crypto stress — ALERT (improving)
-id crypto · Markets · horizon acute · checked 2026-12-28T05:45Z · at this level since 2026-12-04T23:43Z · stale after 2026-12-28T19:45Z
+id crypto · Markets · horizon acute · checked 2026-12-28T11:46Z · text written 2026-12-28T05:45Z · at this level since 2026-12-04T23:43Z · stale after 2026-12-29T01:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/crypto
 
-Value: BTC $48,231, -44% from high
-Rated on: BTC drawdown 44.3%, above the 40.5% exit line for Alert (Alert line 45%)
-Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 44.31). Anyone can reproduce it from the public metrics file.
+Value: BTC $48,264, -44% from high
+Rated on: BTC drawdown 44.3% has not yet cleared the 40.5% exit line, so Alert holds
+Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 44.27). Anyone can reproduce it from the public metrics file.
 
 Bitcoin near $48,200 on 28 Dec, 44% below its 52-week high; under the 45% line but above the exit line
 

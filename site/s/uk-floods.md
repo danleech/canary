@@ -1,9 +1,9 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-28T05:45Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-28T19:45Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-28T11:46Z · text written 2026-12-28T05:45Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-29T01:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
 Value: 0 severe, 1 flood warnings
-Rated on: 0 severe, 1 flood warning < 10 = Normal
+Rated on: EA: 0 severe, 1 warnings
 Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 1 warnings). Anyone can reproduce it from the public metrics file.
 
 One Environment Agency flood warning, at Keswick Campsite, and 10 alerts at 05:40 UTC on 28 Dec
