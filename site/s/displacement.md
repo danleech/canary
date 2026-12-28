@@ -1,16 +1,16 @@
 # Forced displacement — NORMAL (worsening)
-id displacement · Humanitarian · horizon acute · checked 2026-12-27T17:54Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-29T05:54Z
+id displacement · Humanitarian · horizon acute · checked 2026-12-28T17:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T05:48Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/displacement
 
-Value: Yemen ~412,000 since Aug; Uvira ~200,000
-Rated on: Normal: no new event above 500,000 displaced in a month; Yemen ~412,000 over five months (UNHCR, 22 Dec)
-Basis: published — Follows UNHCR, IOM DTM and IDMC figures, read from the cited source by the AI assessor and checked against the rubric.
+Value: Yemen 400,000+ since Aug; Gallabat ~5,000
+Rated on: No new event displacing more than 500,000 in a month; Yemen 400,000+ over almost five months
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Displacement is rising in Yemen, eastern DR Congo and Haiti, but no new event has displaced more than 500,000 in a month
+Displacement rising in Yemen, eastern DR Congo and on Sudan-Ethiopia border; no new event over 500,000 in a month
 
-Why it's at this level: UNHCR's 22 Dec update counts about 412,000 people newly displaced in Yemen since 1 Aug, up from about 360,000 in its previous update, spread over almost five months. UN data cited by MSF puts about 200,000 people fleeing fighting around Uvira, eastern DR Congo, since late November (Koaci, 25 Dec), and UN agencies count over 30,000 displaced near Port-au-Prince. None is a new event displacing more than 500,000 in a month as of 27 Dec, so Normal holds, with pressure rising.
+Why it's at this level: UNHCR said on 22 Dec that more than 400,000 people have been displaced inside Yemen since early August and fears the figure may exceed 800,000 by May 2027 (DevelopmentAid). IOM estimated 4,975 people fled Gallabat, on Sudan's Ethiopian border, on 25 Dec (Yeni Safak). About 200,000 have fled fighting around Uvira since late November. None is a new event displacing more than 500,000 in a month as of 28 Dec, so Normal holds, with pressure rising.
 
-What this means for you: Exposure is greatest for host communities and aid operations in Yemen, eastern DR Congo and Haiti. Further displacement there tends to strain shelter, water and health services first.
+What this means for you: People in Yemen, eastern DR Congo and Sudan's border areas are most exposed. New displacement tends to strain host areas and neighbouring countries and to raise demand on already stretched aid budgets.
 
 Why it matters: Over 120 million people are forcibly displaced; new mass displacement drives regional instability and migration politics.
 What moves it: Conflict, disasters, persecution, economic collapse.
@@ -18,6 +18,5 @@ What moves it: Conflict, disasters, persecution, economic collapse.
 Rubric — Alert: A new event displacing > 1 million in a month. | Watch: A new event displacing > 500,000 people in a month. | Normal: No new mass displacement events this month.
 
 Sources:
-- UNHCR — Yemen emergency: external update, 22 December 2026 (2026-12-22) https://www.unhcr.org/docs/default/2026-12/yemen-emergency-unhcr-external-update-22-december-2026.pdf
-- Koaci — RDC: a Uvira, l'hopital deborde par les blesses, MSF alerte sur l'acces aux soins (2026-12-25) https://www.koaci.com/article/2026/12/25/congo-rdc/societe/rdc-a-uvira-lhopital-deborde-par-les-blesses-msf-alerte-sur-lacces-aux-soins_204081.html
-- Euronews — Haitians flee by boat as fighting with gangs grips Port-au-Prince area (2026-12-22) https://www.euronews.com/2026/12/22/haitians-flee-by-boat-as-fighting-with-gangs-grips-port-au-prince-area
+- DevelopmentAid — UNHCR appeals for $61.5 million as Yemen displacement surges (2026-12-24) https://www.developmentaid.org/news-stream/post/216537/unhcr-appeals-for-61-5-million
+- Yeni Safak — Nearly 5,000 flee Gallabat on Sudan-Ethiopia border in 1 day: UN (2026-12-27) https://en.yenisafak.com/world/nearly-5000-flee-gallabat-on-sudan-ethiopia-border-in-1-day-un-3727203

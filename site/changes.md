@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-28T11:46Z · next run ~17:40 UK · stale after 2026-12-29T01:46Z (36h for daily-tier signals)
+as_of 2026-12-28T17:48Z · next run ~23:40 UK · stale after 2026-12-29T07:48Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 11 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-28T17:48Z Other armed conflicts [other-conflicts]: WATCH→ALERT — The US struck a military site and the port in Havana, Cuba, on 28 Dec; Trump warned of more severe attacks
 - 2026-12-27T17:54Z Polar sea ice [sea-ice]: WATCH→ALERT — Arctic sea ice at a record low for the date on 26 Dec, 1.57 million km2 below average; Antarctic fourth lowest
 - 2026-12-27T17:54Z Extreme heat [heat]: NORMAL→WATCH — Brazil's Inmet issued a top-level heatwave alert across several regions to 28 Dec, with Rio near 40C
 - 2026-12-26T17:49Z NHS & respiratory [nhs-pressure]: ALERT→WATCH — UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels
