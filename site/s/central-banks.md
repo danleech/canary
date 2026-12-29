@@ -1,17 +1,17 @@
-# Central bank stress — WATCH (stable)
-id central-banks · Economy · horizon acute · checked 2026-12-28T17:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T05:48Z
+# Central bank stress — WATCH (worsening)
+id central-banks · Economy · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T05:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/central-banks
 
-Value: Yen 161.87/$ on 25 Dec, near 162
-Rated on: Stagflationary dilemma and yen near the level of July's G7 FX intervention: Watch; no emergency move
+Value: Yen 162.7/$ on 29 Dec, near 163
+Rated on: Risk of FX intervention by a G7 bank, yen 162.7/$ = Watch; no emergency move
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-Yen stuck near 162 per dollar, close to July's intervention level, despite a Bank of Japan rate rise
+Yen near 163 per dollar, close to the level that led Japan to intervene in July; Tokyo has pledged decisive action
 
-Why it's at this level: The yen traded at 161.87 per dollar in thin trading on 25 Dec, with some traders seeing 162 as a possible trigger for Japanese intervention (Finimize, 25 Dec). The Bank of Japan raised rates to their highest since 1995 on 18 Dec, but the yen has kept weakening, and officials have warned they could act again (Al Jazeera, 16 Dec). Rate rises into slowing growth and the risk of G7 FX intervention keep Watch; no intervention or emergency move was found as of 28 Dec.
+Why it's at this level: The yen traded at about 162.7 per dollar on 29 Dec, close to the 163.99 low that preceded a 15.4 trillion yen intervention by Japan on 31 July. Finance Minister Satsuki Katayama has pledged decisive action if needed, but analysts told Reuters that US support is less likely this time. The Bank of Japan raised rates on 18 Dec without halting the slide. The risk of G7 currency intervention keeps Watch; none was found as of 29 Dec.
 
-What this means for you: A weak yen raises import costs for Japanese households and can move currency markets sharply if Tokyo intervenes, as it did at the end of July. Holiday trading tends to amplify sudden moves.
+What this means for you: Currency swings affect the cost of travel to Japan and of Japanese goods. Sudden intervention can move wider markets.
 
 Why it matters: Central banks are the shock absorbers; when they are boxed in or their independence is challenged, markets lose their backstop.
 What moves it: Inflation vs growth trade-off, political pressure, currency moves, financial stability.
@@ -19,5 +19,5 @@ What moves it: Inflation vs growth trade-off, political pressure, currency moves
 Rubric — Alert: Emergency inter-meeting moves, attempt to remove a central-bank head, or coordinated intervention. | Watch: Stagflationary dilemma, open political pressure on a major central bank, or FX intervention by a G7 bank. | Normal: Fed, ECB and BoJ acting orderly and on schedule; independence unquestioned.
 
 Sources:
-- Finimize — Japanese bonds edge higher as yen stays near intervention level (2026-12-25) https://finimize.com/content/japanese-bonds-edge-higher-as-yen-stays-near-intervention-level
-- Al Jazeera — Japan's yen continues slide, nearing low that triggered intervention (2026-12-16) https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention
+- Yahoo Finance (Reuters) — Explainer: Japan's yen intervention dilemma (2026-12-16) https://ca.finance.yahoo.com/news/explainer-japans-yen-intervention-dilemma-034919361.html
+- Jiji (The Nation) — Yen nears 163 per dollar as markets weigh intervention risk (2026-12-28) https://jen.jiji.com/partners/nation/20261228NATION-40075170/

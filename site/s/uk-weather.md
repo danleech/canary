@@ -1,5 +1,5 @@
 # UK weather warnings — NORMAL (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-29T11:42Z · text written 2026-12-29T05:51Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-30T01:42Z
+id uk-weather · UK Watch · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-12-02T17:57Z · stale after 2026-12-30T07:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
 Value: 5 warning(s), worst yellow

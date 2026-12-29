@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-29T11:42Z · next run ~17:40 UK · stale after 2026-12-30T01:42Z (36h for daily-tier signals)
+as_of 2026-12-29T17:56Z · next run ~23:40 UK · stale after 2026-12-30T07:56Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-29T17:56Z Cold waves & winter storms [cold-storms]: WATCH→ALERT — A nor'easter killed at least four people on the US East Coast and cut power to more than 700,000 customers on 28 Dec
 - 2026-12-28T17:48Z Other armed conflicts [other-conflicts]: WATCH→ALERT — The US struck a military site and the port in Havana, Cuba, on 28 Dec; Trump warned of more severe attacks
 - 2026-12-27T17:54Z Polar sea ice [sea-ice]: WATCH→ALERT — Arctic sea ice at a record low for the date on 26 Dec, 1.57 million km2 below average; Antarctic fourth lowest
 - 2026-12-27T17:54Z Extreme heat [heat]: NORMAL→WATCH — Brazil's Inmet issued a top-level heatwave alert across several regions to 28 Dec, with Rio near 40C
@@ -14,4 +15,3 @@ Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judge
 - 2026-12-24T17:53Z Cold waves & winter storms [cold-storms]: NORMAL→WATCH — Blizzard warnings for 1.4 million in Iowa and Minnesota on 23 Dec; over 200,000 US customers lost power
 - 2026-12-24T17:53Z Extreme heat [heat]: WATCH→NORMAL — A cool change ended the heatwave in south-east Australia by 24 Dec; Perth forecast 34C on Christmas Day
 - 2026-12-23T05:47Z Novel / unexplained outbreaks [novel-outbreaks]: NORMAL→WATCH — WHO investigating three MERS cases of unknown source in Urumqi, China, one fatal; no secondary cases among 367 contacts
-- 2026-12-22T17:54Z Polar sea ice [sea-ice]: ALERT→WATCH — Both poles second lowest for the date on 21 Dec; Arctic no longer at a record low, so Watch

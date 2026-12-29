@@ -1,16 +1,16 @@
 # Euro-area economy — NORMAL (improving)
-id euro-growth · Economy · horizon acute · checked 2026-12-28T17:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T05:48Z
+id euro-growth · Economy · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T05:56Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/euro-growth
 
 Value: Composite PMI 51.3 (Dec flash), from 51.9
-Rated on: Composite PMI 51.3 > 50 with positive growth: Normal
+Rated on: Composite PMI 51.3 > 50 with positive growth = Normal
 Basis: published — Follows Eurostat GDP and HCOB PMI, read from the cited source by the AI assessor and checked against the rubric.
 
-Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low, as rate rises bite
+Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low
 
-Why it's at this level: The HCOB flash euro-area composite PMI fell to 51.3 in December from 51.9, a six-month low, as higher interest rates take a growing toll on activity (S&P Global, 16 Dec). Commerzbank said there was no year-end rally. The index remains above 50, consistent with modest growth, so Normal holds as of 28 Dec, trending down; the final December PMI is due in early January.
+Why it's at this level: The flash euro-area composite PMI fell to 51.3 in December from 51.9, a six-month low, with services at 50.9 and manufacturing at 52.1 (S&P Global, 16 Dec). Germany slowed to 53.1 and France stayed in contraction at 46.0. The survey is consistent with growth of about 0.2% in the fourth quarter. The index remains above 50, so Normal holds as of 29 Dec, trending down.
 
-What this means for you: Euro-area firms and workers face slower growth as borrowing costs rise, but activity is still expanding. A fall in the PMI below 50 would signal contraction.
+What this means for you: Slower euro-area demand tends to affect UK exporters and firms with customers in France and Germany first.
 
 Why it matters: The euro area is the UK's largest trading partner; stagnation there hits UK exports and European markets.
 What moves it: Energy prices, German industry, ECB policy, fiscal rules, China demand.
@@ -19,4 +19,4 @@ Rubric — Alert: Technical recession, or PMI < 45, or bond-spread fragmentation
 
 Sources:
 - S&P Global — Eurozone flash PMI slips to six-month low in December as higher interest rates take a growing toll (2026-12-16) https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll
-- Commerzbank — Euro area PMI: No year-end rally (2026-12-16) https://commerzbank.de/group/newsroom/publications/261216-eb-euro-area-pmi-e.html
+- ActionForex — Eurozone PMI composite falls to 51.3 (2026-12-16) https://www.actionforex.com/live-comments/664349-eurozone-pmi-composite-falls-to-51-3-as-cooling-inflation-tempers-ecb-hike-expectations/
