@@ -1,9 +1,9 @@
 # Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-29T05:51Z · at this level since 2026-12-25T17:53Z · stale after 2026-12-29T19:51Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-29T11:42Z · text written 2026-12-29T05:51Z · at this level since 2026-12-25T17:53Z · stale after 2026-12-30T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
 Value: Max M5.8, 0× M6+ (7d)
-Rated on: No M7+ and no PAGER orange/red in 7 days = Normal
+Rated on: max magnitude 5.8 below the 7 Watch line
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 5.80). Anyone can reproduce it from the public metrics file.
 
 No M6+ earthquake worldwide in the 7 days to 29 Dec; largest M5.8 off Papua New Guinea on 27 Dec

@@ -1,10 +1,10 @@
 # European gas (TTF) — ALERT (improving)
-id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-29T19:51Z
+id eu-gas · Energy & Commodities · horizon acute · checked 2026-12-29T11:42Z · text written 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/eu-gas
 
-Value: €66/MWh
-Rated on: TTF €66, above €63 exit line of >€70 Alert
-Basis: measured — Set by a fixed rule applied to open data (TTF €/MWh = 65.95). Anyone can reproduce it from the public metrics file.
+Value: €67/MWh
+Rated on: TTF €67/MWh has not yet cleared the €63/MWh exit line, so Alert holds
+Basis: measured — Set by a fixed rule applied to open data (TTF €/MWh = 67.00). Anyone can reproduce it from the public metrics file.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
 European gas at €66/MWh on 28 Dec, 21% lower on the month and above the €63 exit line
