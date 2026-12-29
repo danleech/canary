@@ -1,16 +1,16 @@
 # Crypto stress — ALERT (improving)
-id crypto · Markets · horizon acute · checked 2026-12-28T23:41Z · text written 2026-12-28T05:45Z · at this level since 2026-12-04T23:43Z · stale after 2026-12-29T13:41Z
+id crypto · Markets · horizon acute · checked 2026-12-29T05:51Z · at this level since 2026-12-04T23:43Z · stale after 2026-12-29T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/crypto
 
-Value: BTC $48,989, -43% from high
-Rated on: BTC drawdown 43.4% has not yet cleared the 40.5% exit line, so Alert holds
-Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 43.43). Anyone can reproduce it from the public metrics file.
+Value: BTC $49,213, -43% from high
+Rated on: BTC drawdown 43.2%, above 40.5% exit line of >45% Alert
+Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 43.17). Anyone can reproduce it from the public metrics file.
 
-Bitcoin near $48,200 on 28 Dec, 44% below its 52-week high; under the 45% line but above the exit line
+Bitcoin near $49,200 on 29 Dec, 43% below its 52-week high; under the 45% line but above the exit line
 
-Why it's at this level: Bitcoin was near $48,231 at 05:40 UTC on 28 Dec, 44.3% below its 52-week high of about $86,600, 2.6% higher on the week and 1.8% on the month (Yahoo Finance). The drawdown is under the 45% Alert line but has not cleared the 40.5% exit line used to avoid flip-flopping, so Alert holds, easing. No major stablecoin break or top-10 exchange failure was found as of 28 Dec.
+Why it's at this level: Bitcoin was near $49,213 at 05:40 UTC on 29 Dec, 43.2% below its 52-week high of about $86,600, flat on the week and 4.1% higher on the month (Yahoo Finance). The drawdown is under the 45% Alert line but has not cleared the 40.5% exit line used to avoid flip-flopping, so Alert holds, easing. No major stablecoin break or top-10 exchange failure was found as of 29 Dec.
 
-What this means for you: Crypto prices remain far below their highs. Anyone holding crypto assets is exposed to large swings; the FCA warns such assets are high risk.
+What this means for you: Crypto holders are sitting on deep losses from the peak; prices can still swing sharply.
 
 Why it matters: Crypto is now plumbed into mainstream finance via ETFs and stablecoins; a crash or de-peg can spill into funding markets.
 What moves it: Liquidity, leverage, regulation, stablecoin reserves, exchange solvency.
@@ -18,4 +18,4 @@ What moves it: Liquidity, leverage, regulation, stablecoin reserves, exchange so
 Rubric — Alert: Drawdown > 45%, or a major stablecoin de-pegs (> 3% for > 24h), or a top-10 exchange fails. | Watch: Drawdown 25–45%, or a top-10 exchange/stablecoin under stress. | Normal: Bitcoin drawdown from 52-week high < 25% and no major stablecoin/exchange incidents.
 
 Sources:
-- Yahoo Finance — Bitcoin USD (BTC-USD) (2026-12-28) https://finance.yahoo.com/quote/BTC-USD
+- Yahoo Finance — Bitcoin USD (2026-12-29) https://finance.yahoo.com/quote/BTC-USD

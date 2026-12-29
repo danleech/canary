@@ -1,17 +1,17 @@
 # Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-28T23:41Z · text written 2026-12-28T17:48Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-29T13:41Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-29T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
 Value: 3 airspace breaches in 4 days: Finland, Poland
-Rated on: Airspace violations in Finland (23, 25 Dec) and Poland (26 Dec) = Watch; no Article 4 or attack for Alert
+Rated on: Repeated airspace/drone violations of NATO members = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Likely Russian missile over Finland on 23 Dec, then an aircraft over Finland on 25 Dec and a drone in Poland on 26 Dec
+Finland downed a flying object 23 Dec; Finland and Poland reported new Russian airspace breaches 26 Dec
 
-Why it's at this level: After Finland downed what it says was highly likely a Russian cruise missile on 23 Dec, a suspected Russian An-124 transport aircraft entered Finnish airspace off Porvoo on 25 Dec, and on 26 Dec a drone Poland's defence minister said was most likely Russian crashed near Hrubieszow (Euromaidan Press, 27 Dec). Nordic and Baltic leaders said they would defend every inch of allied territory (Seoul Economic Daily, 28 Dec). Airspace violations keep Watch; no Article 4 request was found as of 28 Dec.
+Why it's at this level: Finland shot down a flying object on 23 Dec and opened a probe into a suspected airspace violation (Al Jazeera). On 26 Dec Poland's army said a Russian drone breached its airspace and Finland reported a Russian military aircraft violation (Moscow Times; Al Jazeera). Airspace violations keep Watch, rising; no Article 4 request or direct clash was found as of 29 Dec.
 
-What this means for you: No direct risk to UK residents has been reported. Travellers to Finland, Poland or the Baltic states can check FCDO travel advice for updates.
+What this means for you: No change for travellers; follow national authorities in Finland, Poland and the Baltic states if alerts are issued.
 
 Why it matters: Direct Russia–NATO confrontation is the most likely path to a European war involving the UK.
 What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclear signalling, Ukraine war spillover.
@@ -19,5 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Euromaidan Press — Russia's war crosses NATO borders three times in four days (2026-12-27) https://euromaidanpress.com/2026/12/27/russias-war-crosses-nato-borders-three-times-in-four-days-cruise-missile-and-transport-plane-over-finland-then-drone-in-poland/
-- Seoul Economic Daily — Russian missiles, drones breach NATO airspace (2026-12-28) https://en.sedaily.com/world/2026/12/28/russian-missiles-drones-breach-nato-airspace-global-morning
+- Al Jazeera — Poland and Finland report new Russian military airspace violations (2026-12-26) https://aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations
+- Moscow Times — Polish army says airspace breached by Russian drone (2026-12-26) https://themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621

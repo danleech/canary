@@ -1,16 +1,16 @@
-# US equity stress — WATCH (improving)
-id equity-stress · Markets · horizon acute · checked 2026-12-28T23:41Z · text written 2026-12-28T05:45Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-29T13:41Z
+# US equity stress — WATCH (stable)
+id equity-stress · Markets · horizon acute · checked 2026-12-29T05:51Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-29T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/equity-stress
 
 Value: VIX 15.4, S&P -5.1%
-Rated on: S&P drawdown 5.12% ≥ 5% Watch line
+Rated on: S&P drawdown 5.1% in 5-15% Watch band; VIX 15.4 < 20
 Basis: measured — Set by a fixed rule applied to open data (VIX = 15.43 · S&P drawdown % = 5.12). Anyone can reproduce it from the public metrics file.
 
-S&P 500 at 7,431 on 24 Dec, 4.96% below its high; VIX 14.8; US markets reopen 28 Dec after Christmas
+S&P 500 at 7,419 on 28 Dec, 5.1% below its high; VIX 15.4
 
-Why it's at this level: The S&P 500 last closed at 7,431 on 24 Dec, 1.8% higher on the week and 4.96% below its 52-week high of 7,819 (Yahoo Finance); US markets reopen on 28 Dec. The drawdown is just under the 5% Watch line but has not cleared the 4.5% exit line used to avoid flip-flopping, so Watch holds, easing. The VIX was 14.8, well under 20, and no circuit breaker tripped.
+Why it's at this level: The S&P 500 closed at 7,419 on 28 Dec, 1.0% higher on the week but 5.1% below its 52-week high of 7,819, back over the 5% Watch line after the first post-Christmas session (Yahoo Finance). The VIX was 15.4, well under 20, and no circuit breaker tripped. The drawdown alone keeps Watch.
 
-What this means for you: US share prices are close to recent highs and volatility is low. Pension and investment values linked to US equities move with these conditions.
+What this means for you: Share-based savings and pensions are slightly below their recent peak; conditions are calm, with low volatility.
 
 Why it matters: The S&P 500 is the world's risk barometer; sharp falls and spiking volatility transmit to pensions, credit and confidence globally.
 What moves it: Earnings, interest-rate expectations, liquidity, geopolitical shocks, positioning and leverage.
@@ -18,5 +18,5 @@ What moves it: Earnings, interest-rate expectations, liquidity, geopolitical sho
 Rubric — Alert: VIX > 30, or drawdown > 15%, or a market-wide circuit breaker trips. | Watch: VIX 20–30, or drawdown 5–15%. | Normal: VIX < 20 and S&P 500 drawdown from 52-week high < 5%.
 
 Sources:
-- Yahoo Finance — S&P 500 (^GSPC) (2026-12-28) https://finance.yahoo.com/quote/%5EGSPC
-- Yahoo Finance — CBOE VIX (^VIX) (2026-12-28) https://finance.yahoo.com/quote/%5EVIX
+- Yahoo Finance — S&P 500 (^GSPC) (2026-12-29) https://finance.yahoo.com/quote/%5EGSPC
+- Yahoo Finance — CBOE VIX (^VIX) (2026-12-29) https://finance.yahoo.com/quote/%5EVIX

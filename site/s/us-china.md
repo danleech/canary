@@ -1,17 +1,17 @@
 # US–China / Taiwan — WATCH (worsening)
-id us-china · Geopolitics · horizon acute · checked 2026-12-28T23:41Z · text written 2026-12-28T17:48Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-29T13:41Z
+id us-china · Geopolitics · horizon acute · checked 2026-12-29T05:51Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-29T19:51Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
-Value: US chip curbs to become law; Beijing vows reply
-Rated on: Major new export controls (chip act becoming law) = Watch; no blockade, clash or severed channels for Alert
+Value: US chip curbs law on 1 Jan; Beijing vows reply
+Rated on: Major new export controls (chip act law 1 Jan) = Watch
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US-China chip and rare-earth standoff [us-china-tech]
 
-Trump will let the chip export bill become law unsigned, saying it damages ties with China; Beijing vows retaliation
+US chip export curbs take effect as law on 1 Jan without Trump's signature; Beijing has vowed retaliation
 
-Why it's at this level: Trump said on 27 Dec he would not sign the Export Controls Modernization Act, which restricts China's access to advanced chips, but would let it become law, saying it does serious damage to the US relationship with China (ABC News). In the same posts he again described chips as made in China, adding Taiwan in brackets (SCMP, 28 Dec). Beijing has vowed retaliation and is weighing rare-earth curbs. Major new controls keep Watch, rising; no blockade or clash around Taiwan was found as of 28 Dec.
+Why it's at this level: Trump said on 27 Dec he would not sign the Export Controls Modernization Act but would let it become law, with the controls taking effect on 1 Jan (CTV News). China's commerce ministry vowed to retaliate and Reuters reported Beijing is weighing a broader rare-earth export ban, though a truce extended to 10 July 2027 bars new tariff rises (Fortune, 24 Dec). Major new controls keep Watch, rising; no blockade or clash around Taiwan was found as of 29 Dec.
 
-What this means for you: Businesses reliant on US or Chinese chips, rare earths or farm trade are most exposed; tit-for-tat controls tend to bring supply delays and price rises in electronics first.
+What this means for you: Firms trading with China may face new export rules and possible countermeasures; consumers are unlikely to see quick effects.
 
 Why it matters: The world's two largest economies; a Taiwan crisis would halt most advanced chip supply and risk great-power war.
 What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan politics, South China Sea incidents.
@@ -19,5 +19,5 @@ What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan polit
 Rubric — Alert: Blockade or 'quarantine' of Taiwan, military clash, or severed diplomatic channels. | Watch: Large-scale PLA exercises around Taiwan, major new sanctions/controls, or a naval/air incident. | Normal: Managed relations; dialogue channels open; routine PLA activity.
 
 Sources:
-- ABC News — Trump says he won't sign chip export control bill but will let it become law (2026-12-27) https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507
-- SCMP — Trump says he won't sign 'misguided' China chip bill but will let it become law (2026-12-28) https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law
+- CTV News — Trump says he won't sign chips export control bill, but it can become law without him (2026-12-27) https://www.ctvnews.ca/business/article/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/
+- Fortune — US-China trade truce extended as Congress passes chip bills (2026-12-24) https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/
