@@ -129,7 +129,7 @@ GitHub repo (public) ──► Cloudflare Pages (auto-deploy on push) ──► 
 - At most ~3 status flips per signal per week, unless reality genuinely moved.
 - Page loads in under 1s (Lighthouse ≥ 95 performance and accessibility).
 - ~~Dan reviews 10 random signals and agrees with ≥ 8 of the statuses.~~ Replaced on 2 Nov 2026 (§17): it calibrated the board to the same priors that shaped the catalogue.
-- **External agreement (replaces the line above).** At day 30, compare Canary with independent trackers on the same dates: Crisis Group CrisisWatch (conflict and geopolitics deteriorations), IPC/FEWS NET (famine), WHO Disease Outbreak News (health), GDACS red alerts (hazards). Target: every event those trackers flag at their top level appears on Canary at Watch or above, with no unexplained Alerts. Record disagreements and what they taught.
+- ~~External agreement (replaces the line above). At day 30, compare Canary with independent trackers on the same dates: Crisis Group CrisisWatch (conflict and geopolitics deteriorations), IPC/FEWS NET (famine), WHO Disease Outbreak News (health), GDACS red alerts (hazards). Target: every event those trackers flag at their top level appears on Canary at Watch or above, with no unexplained Alerts. Record disagreements and what they taught.~~ Dropped by Dan on 29 Dec 2026; not carried out.
 - **Judgement share is visible.** Every status shows its basis, and the share of AI judgements is published on the board and in `runs.json`.
 
 ## 11. Name & domain
@@ -231,7 +231,7 @@ Dan asked what the project's blind spots were, and whether his early prompts had
 **Not yet done (next steps, in order):**
 
 1. Backtest the metric rubrics against 2008, 2020 and 2022 with FRED and other open series, and record the results before the freeze ends.
-2. Run the day-30 external agreement check (§10) around 30 Nov.
+2. ~~Run the day-30 external agreement check (§10) around 30 Nov.~~ Dropped by Dan on 29 Dec 2026.
 3. Design a slow-risk panel (monthly, no traffic light) for structural gaps such as inequality, biodiversity, low-income debt distress and antimicrobial resistance.
 4. Deliberate regional and non-English sourcing: add regional outlets to the trusted list and the catalogue `hints`.
 5. After the freeze: decide which coverage gaps deserve signals, using the inclusion rules.
