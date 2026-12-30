@@ -1,5 +1,56 @@
 [
  {
+  "t": "2026-12-30T11:42:26Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [],
+  "note": "Data feeds were unreachable from the run environment, so metrics are from the 03:28 UTC workflow fetch.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 20,
+   "published": 2,
+   "judged": 19
+  },
+  "held": 33,
+  "sources": {
+   "citations": 20,
+   "news_citations": 18,
+   "outlets": 16,
+   "top_news_outlets": [
+    [
+     "thedefensepost.com",
+     2
+    ],
+    [
+     "thenationalnews.com",
+     2
+    ],
+    [
+     "yahoo.com",
+     2
+    ],
+    [
+     "aa.com.tr",
+     1
+    ],
+    [
+     "abcnews.com",
+     1
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "hybrid-threats",
+    "outages"
+   ]
+  }
+ },
+ {
   "t": "2026-12-30T05:45:18Z",
   "applied": 41,
   "changed": [
@@ -9605,54 +9656,6 @@
     [
      "kyivindependent.com",
      1
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 18,
-   "predicted_active": 2,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
-  }
- },
- {
-  "t": "2026-11-20T05:49:38Z",
-  "applied": 41,
-  "changed": [],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 21,
-   "published": 2,
-   "judged": 18
-  },
-  "held": 0,
-  "sources": {
-   "citations": 82,
-   "news_citations": 47,
-   "outlets": 43,
-   "top_news_outlets": [
-    [
-     "gulfnews.com",
-     4
-    ],
-    [
-     "tradingeconomics.com",
-     4
-    ],
-    [
-     "aljazeera.com",
-     3
-    ],
-    [
-     "coindesk.com",
-     3
-    ],
-    [
-     "aa.com.tr",
-     2
     ]
    ]
   },

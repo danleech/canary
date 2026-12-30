@@ -1,9 +1,9 @@
 # Wildfires — NORMAL (stable)
-id wildfires · Weather & Hazards · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T19:45Z
+id wildfires · Weather & Hazards · horizon acute · checked 2026-12-30T11:42Z · text written 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/wildfires
 
 Value: 0 red/orange alerts; 54 green fires
-Rated on: 0 red and 0 orange GDACS wildfire alerts = Normal
+Rated on: GDACS wildfire: 0 red / 0 orange
 Basis: measured — Set by a fixed rule applied to open data (GDACS wildfire: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
 GDACS shows 54 active wildfire events on 30 Dec, all at the lowest alert level

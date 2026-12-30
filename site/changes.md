@@ -1,5 +1,5 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-30T05:45Z · next run ~11:40 UK · stale after 2026-12-30T19:45Z (36h for daily-tier signals)
+as_of 2026-12-30T11:42Z · next run ~17:40 UK · stale after 2026-12-31T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -15,4 +15,3 @@ Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judge
 - 2026-12-24T17:53Z Exploited vulnerabilities [exploited-vulns]: ALERT→WATCH — CISA added 16 exploited flaws in the 7 days to 23 Dec; NemesIIS attacks continue but have eased since mid-December
 - 2026-12-24T17:53Z Cold waves & winter storms [cold-storms]: NORMAL→WATCH — Blizzard warnings for 1.4 million in Iowa and Minnesota on 23 Dec; over 200,000 US customers lost power
 - 2026-12-24T17:53Z Extreme heat [heat]: WATCH→NORMAL — A cool change ended the heatwave in south-east Australia by 24 Dec; Perth forecast 34C on Christmas Day
-- 2026-12-23T05:47Z Novel / unexplained outbreaks [novel-outbreaks]: NORMAL→WATCH — WHO investigating three MERS cases of unknown source in Urumqi, China, one fatal; no secondary cases among 367 contacts

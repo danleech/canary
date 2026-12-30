@@ -1,9 +1,9 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-30T19:45Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-30T11:42Z · text written 2026-12-30T05:45Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: 1 warning, 8 alerts, 0 severe
-Rated on: 1 flood warning, 0 severe = Normal
+Value: 0 severe, 1 flood warnings
+Rated on: EA: 0 severe, 1 warnings
 Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 1 warnings). Anyone can reproduce it from the public metrics file.
 
 One flood warning in force in England early on 30 Dec, at Ulverston in Cumbria, plus eight flood alerts

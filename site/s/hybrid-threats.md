@@ -1,14 +1,14 @@
-# Europe hybrid attacks — WATCH (stable)
-id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-30T19:45Z
+# Europe hybrid attacks — WATCH (worsening)
+id hybrid-threats · Geopolitics · horizon acute · checked 2026-12-30T11:42Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/hybrid-threats
 
-Value: Polish drone incident; no new sabotage
-Rated on: Incident attributed to a state (Poland, 26 Dec) = Watch; no multi-country shutdowns
+Value: German probe of Russia-linked arson plot
+Rated on: Sabotage plot attributed by prosecutors to a state = Watch; no casualties or major outage
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Poland attributes the 26 Dec drone to Russia; no new sabotage or multi-country airport shutdowns found by 30 Dec
+German federal prosecutors took over a probe into an arson plot allegedly ordered on behalf of Russian state agencies
 
-Why it's at this level: Polish authorities attributed the drone that damaged three homes near Hrubieszow on 26 Dec to Russia, which denies it. Ukrainian analysts counted 106 Russian actions against Europe in 2026 (Euromaidan Press, 28 Dec). No newly attributed sabotage and no repeated airport shutdowns across several countries were found as of 30 Dec, so Watch holds.
+Why it's at this level: Germany's federal prosecutors have taken over the case of two Latvian men accused of plotting to burn a site of a firm that makes parts for interceptor drones. Prosecutors say the orders came on behalf of Russian state agencies; Moscow has denied involvement in such attacks (Reuters, 30 Dec). Poland also attributes a drone that damaged homes on 26 Dec to Russia. No attack was carried out in Germany and no multi-country airport shutdowns were found as of 30 Dec, so Watch holds.
 
 What this means for you: Air passengers may see short-notice disruption if drones are sighted. MI5 and police ask people to report suspicious activity.
 
@@ -18,5 +18,5 @@ What moves it: Russia–NATO tensions, drone and cyber capabilities, proxy recru
 Rubric — Alert: Repeated airport or infrastructure shutdowns across several countries, or sabotage causing casualties or a major outage. | Watch: Drone incursions close an airport or military base, or a sabotage incident is attributed to a state. | Normal: No significant attributed sabotage or airspace incursions in Europe this week.
 
 Sources:
+- Reuters via Yahoo News UK — German prosecutors intensify probe into suspected Russia-led arson plot (2026-12-30) https://uk.news.yahoo.com/german-prosecutors-intensify-probe-suspected-105148439.html
 - Notes from Poland — Downed drone "unequivocally Russian", says Polish PM after Putin denial (2026-12-29) https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/
-- Euromaidan Press — Ukrainian analysts tally 106 Russian actions against Europe in 2026 (2026-12-28) https://euromaidanpress.com/2026/12/28/ukrainian-analysts-tally-106-russian-actions-against-europe-in-2026-and-22-more-suspicious-cases-didnt-make-the-list/

@@ -1,14 +1,14 @@
 # Canary — world risk status
-as_of 2026-12-30T05:45Z · next run ~11:40 UK · stale after 2026-12-30T19:45Z (36h for daily-tier signals)
+as_of 2026-12-30T11:42Z · next run ~17:40 UK · stale after 2026-12-31T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 44/100 (Strained) · 18 Alert · 45 Watch · 26 Normal
-Headline: Russian missiles hit Kyiv hours before a New Year ceasefire is due to begin, another tanker was struck in the Strait of Hormuz, and bird flu moves to Watch over a cluster of five linked cases in US dairy workers in October and November.
+Headline: Russia hit Ukraine's power and water supply with about 55 missiles and 350 drones on 30 Dec, hours before a New Year ceasefire due at 21:00 GMT. A tanker was struck at Saudi Arabia's Jazan refinery as attacks on Gulf shipping continue.
 
 ## Situations (10 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: Tanker hit in Hormuz late on 29 Dec; Axios reports Trump is weighing new strikes; transits about a quarter of pre-war → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
-- Russia–Ukraine war and NATO's flank [ALERT, worsening]: Missiles hit Kyiv early on 30 Dec, hours before a New Year ceasefire; Poland says the 26 Dec drone was Russian → alert: russia-ukraine; watch: russia-nato, nuclear-plants
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Tankers hit in Hormuz late on 29 Dec and at Saudi Arabia's Jazan refinery on 30 Dec; Axios reports Trump weighs new strikes → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
+- Russia–Ukraine war and NATO's flank [ALERT, worsening]: About 55 missiles and 350 drones hit Ukraine on 30 Dec; a 48-hour New Year ceasefire is due at 21:00 GMT → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73 for Sep-Nov; Arctic sea ice at a record low for the date on 27 Dec; global temperature 1.68C above pre-industrial on 22 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
 - Ebola outbreak, DR Congo [ALERT, worsening]: Africa CDC reports 14,032 Ebola cases and 7,070 deaths by 28 Dec; new cases near Kisangani; WHO emergency in force → alert: ebola; watch: who-emergencies
 - Sudan war [ALERT, worsening]: UN Security Council met on 28 Dec over the Sudan-Ethiopia border; 3,550 more people fled Gedaref on 26-27 Dec → alert: sudan

@@ -1,9 +1,9 @@
 # Major floods — NORMAL (stable)
-id floods · Weather & Hazards · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T19:45Z
+id floods · Weather & Hazards · horizon acute · checked 2026-12-30T11:42Z · text written 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/floods
 
 Value: 0 red/orange alerts; 7 green floods
-Rated on: 0 red and 0 orange GDACS flood alerts = Normal
+Rated on: GDACS flood: 0 red / 0 orange
 Basis: measured — Set by a fixed rule applied to open data (GDACS flood: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
 GDACS shows seven flood events on 30 Dec, all at the lowest alert level

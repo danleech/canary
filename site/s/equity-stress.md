@@ -1,9 +1,9 @@
 # US equity stress — WATCH (stable)
-id equity-stress · Markets · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-30T19:45Z
+id equity-stress · Markets · horizon acute · checked 2026-12-30T11:42Z · text written 2026-12-30T05:45Z · at this level since 2026-11-26T17:51Z · stale after 2026-12-31T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/equity-stress
 
-Value: S&P 7,393; -5.4% from high; VIX 15.6
-Rated on: S&P 500 5.4% below its 52-week high, past the 5% Watch line; VIX 15.6
+Value: VIX 15.6, S&P -5.4%
+Rated on: S&P drawdown 5.44% ≥ 5% Watch line
 Basis: measured — Set by a fixed rule applied to open data (VIX = 15.55 · S&P drawdown % = 5.44). Anyone can reproduce it from the public metrics file.
 
 S&P 500 slipped 0.3% to 7,393 on 29 Dec, 5.4% below its high; the VIX is calm at 15.6
