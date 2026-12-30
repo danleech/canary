@@ -1,5 +1,5 @@
 # Dollar funding stress — NORMAL (stable)
-id funding-stress · Markets · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-12-10T17:57Z · stale after 2026-12-30T17:46Z
+id funding-stress · Markets · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-12-10T17:57Z · stale after 2026-12-30T19:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/funding-stress
 
 Value: SOFR 7bp over IORB; repo ops ~0

@@ -1,15 +1,15 @@
 # Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-30T03:46Z · text written 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T17:46Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T19:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Putin: missile over Finland was Russian
-Rated on: Airspace and drone violations of NATO members = Watch; no new Article 4 consultations found
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Value: Tusk: drone in Poland was Russian
+Rated on: Airspace violations of Poland and Finland = Watch; no Article 4 consultation found
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Putin said a missile that crossed into Finland was Russian and blamed a fault; Poland rejects his denial over a drone
+Poland says a drone that exploded on its soil on 26 Dec was Russian, rejects Putin's denial and weighs a response
 
-Why it's at this level: Putin told Finnish President Stubb that the cruise missile shot down over Finland last week was Russian and blamed a technical fault (Anadolu, 29 Dec). He denied that a drone which hit Poland on 26 Dec was Russian. Polish prosecutors said it was most likely a Russian Geran-5, and Prime Minister Tusk said on 29 Dec he would send the evidence to the Kremlin and inform NATO leaders. Airspace violations keep Watch, rising; no new Article 4 request or direct clash was found as of 29 Dec.
+Why it's at this level: Prime Minister Tusk said on 29 Dec that military counterintelligence and prosecutors had confirmed the drone that came down near Hrubieszow on 26 Dec was Russian, and that he would brief NATO leaders and send the evidence to the Kremlin. President Putin denied it, but told Finland's president that a cruise missile shot down there last week was Russian, blaming a malfunction. Airspace violations keep Watch, rising. No Article 4 request or direct clash was found as of 30 Dec.
 
 What this means for you: Travellers to Poland, Finland and the Baltic states can check FCDO travel advice for airspace or border disruption.
 
@@ -19,6 +19,5 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
-- Notes from Poland — Downed drone "unequivocally Russian", says Polish PM after Putin denial (2026-12-29) https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/
-- NPR — Putin admits Russian missile crossed into Finland in an 'unintentional' incident (2026-12-29) https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile
-- Anadolu — Morning Briefing: Dec. 29, 2026 (2026-12-29) https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163
+- The Defense Post — Poland's Tusk warns Russia trying to divide NATO (2026-12-29) https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/
+- NPR — Putin admits Russian missile crossed into Finland in an unintentional incident (2026-12-29) https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile

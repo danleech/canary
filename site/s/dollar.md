@@ -1,5 +1,5 @@
 # US dollar — WATCH (worsening)
-id dollar · Markets · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-30T17:46Z
+id dollar · Markets · horizon acute · checked 2026-12-30T05:45Z · at this level since 2026-12-01T17:53Z · stale after 2026-12-30T19:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/dollar
 
 Value: DXY 106.8; +5.3% in 3 months

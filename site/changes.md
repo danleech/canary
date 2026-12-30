@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-30T03:46Z · next run ~05:40 UK · stale after 2026-12-30T17:46Z (36h for daily-tier signals)
+as_of 2026-12-30T05:45Z · next run ~11:40 UK · stale after 2026-12-30T19:45Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
-Basis: 26 measured from open data, 13 follow a published figure, 50 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
+Basis: 26 measured from open data, 12 follow a published figure, 51 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-30T05:45Z H5N1 bird flu [h5n1]: NORMAL→WATCH — Five H5N1 cases in dairy workers in Oregon and Washington, one fatal, form a cluster; no spread between people found
 - 2026-12-29T17:56Z Cold waves & winter storms [cold-storms]: WATCH→ALERT — A nor'easter killed at least four people on the US East Coast and cut power to more than 700,000 customers on 28 Dec
 - 2026-12-28T17:48Z Other armed conflicts [other-conflicts]: WATCH→ALERT — The US struck a military site and the port in Havana, Cuba, on 28 Dec; Trump warned of more severe attacks
 - 2026-12-27T17:54Z Polar sea ice [sea-ice]: WATCH→ALERT — Arctic sea ice at a record low for the date on 26 Dec, 1.57 million km2 below average; Antarctic fourth lowest
