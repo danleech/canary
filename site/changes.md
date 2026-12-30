@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-30T17:46Z · next run ~23:40 UK · stale after 2026-12-31T07:46Z (36h for daily-tier signals)
+as_of 2026-12-30T23:42Z · next run ~05:40 UK · stale after 2026-12-31T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-30T23:42Z Exploited vulnerabilities [exploited-vulns]: NORMAL→WATCH — CISA added 15 known exploited flaws in a week, eight of them on 30 Dec in Trellix, VMware vCenter and PaperCut products
 - 2026-12-30T17:46Z UK weather warnings [uk-weather]: NORMAL→WATCH — Yellow snow, ice and wind warnings cover much of Great Britain from 31 Dec to 1 Jan
 - 2026-12-30T17:46Z Civil unrest [civil-unrest]: WATCH→ALERT — Bangladesh launched a nationwide army and police operation after clashes over Sheikh Hasina killed at least 17
 - 2026-12-30T05:45Z H5N1 bird flu [h5n1]: NORMAL→WATCH — Five H5N1 cases in dairy workers in Oregon and Washington, one fatal, form a cluster; no spread between people found
