@@ -1,16 +1,16 @@
 # Gold (fear gauge) — WATCH (stable)
-id gold · Markets · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-30T07:56Z
+id gold · Markets · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gold
 
-Value: $3,602, 3m -14.0%
-Rated on: 3m fall -14.0% (Watch)
-Basis: measured — Set by a fixed rule applied to open data (Gold 3m gain % = -13.96 · 3m fall -14.0%). Anyone can reproduce it from the public metrics file.
+Value: $3,563/oz; -14.9% in 3 months
+Rated on: Gold -14.9% over 3 months = Watch
+Basis: measured — Set by a fixed rule applied to open data (Gold 3m gain % = -14.90 · 3m fall -14.9%). Anyone can reproduce it from the public metrics file.
 
-Gold at $3,617 on 29 Dec, 0.3% higher on the week and 13.6% lower over three months
+Gold at $3,563 on 30 Dec, down 14.9% in three months and 33% below its high
 
-Why it's at this level: Gold futures were $3,617 early on 29 Dec, 0.3% higher on the week, 1.3% lower on the month and 13.6% lower over three months, about 32% below the 52-week high of $5,318 (Yahoo Finance). The three-month fall of more than 8% keeps Watch; the weekly move is far inside the 7% Alert line.
+Why it's at this level: Gold traded at about $3,563 an ounce on 30 Dec, down 1.2% on the week, 2.8% on the month and 14.9% over three months. It is 33% below its 52-week high of $5,318. The size of the three-month move keeps Watch, although the pace has slowed.
 
-What this means for you: Gold has given back much of its earlier surge; prices remain volatile for holders.
+What this means for you: Large moves in gold often go with shifts in interest rates and the dollar. Jewellery and coin prices follow with a short lag.
 
 Why it matters: Gold is the oldest crisis hedge; disorderly surges signal fear about currencies, inflation or geopolitics.
 What moves it: Real interest rates, central-bank buying, geopolitical fear, dollar moves.
@@ -18,4 +18,4 @@ What moves it: Real interest rates, central-bank buying, geopolitical fear, doll
 Rubric — Alert: 3-month gain > 20%, or a single-week move > 7% either way. | Watch: 3-month gain 10–20%, or a fall > 8%. | Normal: 3-month change between −8% and +10%.
 
 Sources:
-- Yahoo Finance — Gold futures (2026-12-29) https://finance.yahoo.com/quote/GC%3DF
+- Yahoo Finance — Gold futures (2026-12-30) https://finance.yahoo.com/quote/GC%3DF

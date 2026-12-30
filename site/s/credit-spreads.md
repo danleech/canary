@@ -1,16 +1,16 @@
 # Credit spreads — NORMAL (improving)
-id credit-spreads · Markets · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T07:56Z
+id credit-spreads · Markets · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/credit-spreads
 
-Value: HY OAS 3.53%
-Rated on: HY OAS 3.53% below the 4% Watch line
-Basis: measured — Set by a fixed rule applied to open data (HY OAS % = 3.53). Anyone can reproduce it from the public metrics file.
+Value: US HY spread 3.52% (28 Dec)
+Rated on: US high-yield OAS 3.52%, below the Watch line = Normal
+Basis: measured — Set by a fixed rule applied to open data (HY OAS % = 3.52). Anyone can reproduce it from the public metrics file.
 
-US high-yield spreads at 3.53% on 24 Dec, down from a one-year high of 3.91% and under the 4% line
+US high-yield credit spread narrowed to 3.52 points on 28 Dec, 25bp tighter on the month
 
-Why it's at this level: The US high-yield option-adjusted spread was 3.53% on 24 Dec, 24bp narrower on the month and 38bp below its one-year high of 3.91% earlier in December (FRED). That is 47bp short of the 4% Watch line, with no sharp monthly widening, so Normal holds as spreads narrow.
+Why it's at this level: The ICE BofA US high-yield spread was 3.52 percentage points on 28 Dec, 25 basis points narrower than a month earlier and below its 52-week high of 3.91. Lenders are not demanding unusual compensation for default risk, so Normal holds.
 
-What this means for you: Riskier companies are borrowing on easier terms than earlier in December; no sign of a credit squeeze.
+What this means for you: Companies with weaker credit ratings can still borrow on fairly normal terms relative to government debt.
 
 Why it matters: High-yield spreads show how much lenders demand to fund weaker companies — an early warning of defaults and credit crunches.
 What moves it: Default expectations, risk appetite, rates, private-credit stress, fund outflows.
@@ -18,4 +18,4 @@ What moves it: Default expectations, risk appetite, rates, private-credit stress
 Rubric — Alert: HY OAS > 6.0%, or widened > 200bp in a month. | Watch: HY OAS 4.0–6.0%, or widened > 100bp in a month. | Normal: US HY option-adjusted spread < 4.0%.
 
 Sources:
-- FRED — ICE BofA US High Yield OAS (2026-12-29) https://fred.stlouisfed.org/series/BAMLH0A0HYM2
+- FRED — ICE BofA US High Yield OAS (2026-12-28) https://fred.stlouisfed.org/series/BAMLH0A0HYM2

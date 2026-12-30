@@ -1,16 +1,16 @@
 # Dollar funding stress — NORMAL (stable)
-id funding-stress · Markets · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-12-10T17:57Z · stale after 2026-12-30T07:56Z
+id funding-stress · Markets · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-12-10T17:57Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/funding-stress
 
-Value: SOFR–IORB +7bp, repo $0.0bn
-Rated on: SOFR–IORB 5d max 7bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line
+Value: SOFR 7bp over IORB; repo ops ~0
+Rated on: SOFR-IORB +7bp and repo operations near zero = Normal
 Basis: measured — Set by a fixed rule applied to open data (SOFR–IORB 5d max bp = 7.00 · Fed repo ops 5d max $bn = 0.00). Anyone can reproduce it from the public metrics file.
 
-SOFR 7bp above the Fed's IORB on 24 Dec, inside the 10bp line; Fed repo use near zero on 28 Dec
+US overnight funding is calm: SOFR 4.22%, 7bp above the Fed reserve rate on 28 Dec
 
-Why it's at this level: SOFR was 4.22% on 24 Dec, 7bp above the Fed's 4.15% interest on reserves, the widest gap in five days but under the 10bp Watch line (FRED). Fed overnight repo operations were near zero on 28 Dec, far below $15bn (FRED). No emergency Fed facility was found as of 29 Dec, with year-end funding pressure still ahead.
+Why it's at this level: The secured overnight financing rate was 4.22% on 28 Dec, 7 basis points above the 4.15% the Federal Reserve pays on reserves. Use of the Fed's temporary repo operations was close to zero on 29 Dec. Year-end can bring brief spikes, but none was visible in this data, so Normal holds.
 
-What this means for you: Short-term dollar funding markets are working normally; year-end often brings brief pressure.
+What this means for you: Short-term money markets are working normally. This is mainly a matter for banks and large funds.
 
 Why it matters: Overnight dollar funding is the plumbing of global finance; repo-rate spikes came before the market seizures of September 2019 and March 2020.
 What moves it: Bank reserves, Treasury issuance and cash balances, quarter-end window dressing, Fed balance-sheet policy.
@@ -18,5 +18,5 @@ What moves it: Bank reserves, Treasury issuance and cash balances, quarter-end w
 Rubric — Alert: SOFR more than 25bp above IORB, or Fed repo operations above $50bn in a day, or emergency Fed liquidity facilities. | Watch: SOFR 10–25bp above IORB on any day in the past week (the top ~10% of weeks since 2024), or Fed repo operations of $15–50bn in a day. | Normal: SOFR less than 10bp above the Fed's interest on reserves (IORB) on every day of the past week, and Fed repo operations under $15bn.
 
 Sources:
-- FRED — SOFR (2026-12-29) https://fred.stlouisfed.org/series/SOFR
-- FRED — Fed overnight repo operations (2026-12-29) https://fred.stlouisfed.org/series/RPONTSYD
+- FRED — Secured Overnight Financing Rate (2026-12-28) https://fred.stlouisfed.org/series/SOFR
+- FRED — Overnight repurchase agreements (2026-12-29) https://fred.stlouisfed.org/series/RPONTSYD

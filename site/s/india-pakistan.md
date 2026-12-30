@@ -1,5 +1,5 @@
 # India–Pakistan — WATCH (stable)
-id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T07:56Z
+id india-pakistan · Armed Conflict · horizon acute · checked 2026-12-30T03:46Z · text written 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/india-pakistan
 
 Value: Border firing 17 Dec; diplomats summoned

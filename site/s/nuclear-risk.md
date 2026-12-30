@@ -1,16 +1,16 @@
-# Nuclear risk — WATCH (stable)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T07:56Z
+# Nuclear risk — WATCH (worsening)
+id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
-Value: NK nuclear expansion; no test
-Rated on: Arms-control lapse without replacement and explicit expansion pledges = Watch
+Value: NK: 2 ICBM units on alert from Jan
+Rated on: Explicit nuclear expansion and planned alert-duty change, unconfirmed = Watch; no nuclear test
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-North Korea pushes nuclear expansion after a record year of missile tests; no test or alert change as of 29 Dec
+North Korea says two new mobile ICBM units will go on combat alert in January; Alert not yet confirmed
 
-Why it's at this level: North Korea conducted more than 66 missile tests in 2026, a record, and analysts describe it as increasingly a deterrence problem (Stars and Stripes, 23 Dec); Kim called for further nuclear expansion at a year-end party meeting. Iran's nuclear chief said on 27 Dec work would continue stronger than before (Der Standard). New START expired in February without replacement. No test or change in alert levels was found as of 29 Dec, so Watch holds.
+Why it's at this level: Kim Jong Un said on 29 Dec that ICBM systems were deployed in three areas this year and two more mobile units will go on combat alert in January, according to state media. A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim rests on North Korean state media, the units are not yet reported on duty, and no independent verification was found as of 30 Dec. No nuclear test was found either, so Watch holds with the trend up.
 
-What this means for you: No public action needed; official civil-protection guidance is unchanged.
+What this means for you: No change to official public guidance was found. This affects regional security planning more than daily life.
 
 Why it matters: Nuclear use anywhere would be a civilisational shock; arms-control treaties are weaker than at any time since the 1960s.
 What moves it: Threats in active wars, testing, doctrine changes, arms-control collapse, proliferation.
@@ -18,5 +18,5 @@ What moves it: Threats in active wars, testing, doctrine changes, arms-control c
 Rubric — Alert: A nuclear test, changes in deployment/alert levels, or threatened use in an active conflict. | Watch: Explicit threats, unusual exercises, doctrine changes, or arms-control lapses without replacement. | Normal: No explicit nuclear threats or tests; arms-control dialogue active.
 
 Sources:
-- Stars and Stripes — North Korea missile tests in 2026 (2026-12-23) https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html
-- Der Standard — Iran will Atomaktivitäten stärker als zuvor fortsetzen (2026-12-27) https://www.derstandard.at/story/3000000356000/iran-will-atomaktivitaeten-staerker-als-zuvor-fortsetzen
+- Yahoo News (Reuters) — Key points from Kim Jong Un's year-end policy speech (2026-12-30) https://www.yahoo.com/news/articles/key-points-north-korean-leader-024547691.html
+- Korea JoongAng Daily — Kim Jong-un opens door to US ties, rejects South Korea and vows nuclear expansion (2026-12-30) https://www.koreajoongangdaily.com/korea/norths-kim-leaves-door-open-to-us-ties-but-vows-outright-rejection-of-south-korea/13046140

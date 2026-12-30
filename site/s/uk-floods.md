@@ -1,16 +1,16 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-30T07:56Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: No flood warnings
-Rated on: EA: 0 severe, 0 warnings
-Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 0 warnings). Anyone can reproduce it from the public metrics file.
+Value: 1 warning, 8 alerts, 0 severe
+Rated on: 1 flood warning, 0 severe = Normal
+Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 1 warnings). Anyone can reproduce it from the public metrics file.
 
-One Environment Agency flood warning, at Keswick Campsite, and 7 alerts at 05:41 UTC on 29 Dec
+One flood warning in force in England early on 30 Dec, at Ulverston in Cumbria, plus eight flood alerts
 
-Why it's at this level: At 05:41 UTC on 29 Dec the Environment Agency had one flood warning in force in England, for Keswick Campsite in Cumbria, plus 7 lower-level flood alerts and no severe flood warnings (Environment Agency). This is within the Normal band of fewer than 10 warnings.
+Why it's at this level: The Environment Agency had one flood warning, eight flood alerts and no severe warnings in force at 03:28 UTC on 30 Dec. The warning is for Dragley Beck at Ulverston, Cumbria. This is a low count for late December, so Normal holds.
 
-What this means for you: Check the Environment Agency flood service if you live or are staying near the River Greta in Keswick.
+What this means for you: People near Dragley Beck can check the GOV.UK flood service. Others can look up their postcode there.
 
 Why it matters: Flooding is the UK's most common natural hazard; Environment Agency flood warnings are separate from Met Office weather warnings.
 What moves it: Heavy rain, saturated ground, storm surges, high river levels.
@@ -18,4 +18,4 @@ What moves it: Heavy rain, saturated ground, storm surges, high river levels.
 Rubric — Alert: Any severe flood warning (danger to life) in force in the UK. | Watch: 10 or more flood warnings in force in England, or major flooding in Scotland, Wales or Northern Ireland. | Normal: No severe flood warnings and fewer than 10 Environment Agency flood warnings in force.
 
 Sources:
-- Environment Agency — Check for flooding (2026-12-29) https://check-for-flooding.service.gov.uk/
+- GOV.UK — Check for flooding (2026-12-30) https://check-for-flooding.service.gov.uk/

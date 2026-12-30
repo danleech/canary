@@ -1,16 +1,16 @@
 # Pacific & Indian cyclones — NORMAL (stable)
-id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-29T17:56Z · text written 2026-12-29T05:51Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-30T07:56Z
+id other-cyclones · Weather & Hazards · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-11-20T05:49Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-cyclones
 
-Value: No active cyclones
-Rated on: GDACS cyclone: 0 red / 0 orange
+Value: 0 active cyclones on GDACS
+Rated on: 0 red and 0 orange GDACS cyclone alerts = Normal
 Basis: measured — Set by a fixed rule applied to open data (GDACS cyclone: 0 red / 0 orange). Anyone can reproduce it from the public metrics file.
 
-GDACS lists no active tropical cyclones and no orange or red alerts on 29 Dec
+No active tropical cyclones on the UN-backed GDACS system early on 30 Dec
 
-Why it's at this level: At 05:41 UTC on 29 Dec GDACS listed no active tropical cyclones worldwide and no orange or red cyclone alerts (GDACS). No typhoon or severe cyclone threatening a populated coast within 72 hours was found, so Normal holds.
+Why it's at this level: GDACS listed no active tropical cyclones, and no red or orange cyclone alerts, at 03:28 UTC on 30 Dec. The southern hemisphere season is under way, so new storms can form over the coming weeks. Normal holds.
 
-What this means for you: Nothing to do; check local meteorological services if travelling in the southern hemisphere cyclone season.
+What this means for you: Travellers to the South Pacific, Australia and the southern Indian Ocean can check national weather services and FCDO travel advice.
 
 Why it matters: Typhoons and cyclones are the deadliest weather events, threatening densely populated coasts in Asia and the Indian Ocean.
 What moves it: Ocean heat, ENSO phase, season (W Pacific peaks Jul–Oct; N Indian Apr–Jun & Oct–Dec).
@@ -18,4 +18,4 @@ What moves it: Ocean heat, ENSO phase, season (W Pacific peaks Jul–Oct; N Indi
 Rubric — Alert: GDACS red cyclone alert, or a super-typhoon/severe cyclone landfall on a populated coast. | Watch: GDACS orange cyclone alert, or a typhoon/cyclone threatening land within 72h. | Normal: No GDACS orange/red tropical cyclone alerts.
 
 Sources:
-- GDACS — Global Disaster Alert and Coordination System (2026-12-29) https://www.gdacs.org/
+- GDACS — Global Disaster Alert and Coordination System (2026-12-30) https://www.gdacs.org/

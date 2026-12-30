@@ -3,199 +3,199 @@
   "equity-stress": {
    "status": "amber",
    "trend": "flat",
-   "summary": "S&P 500 at 7,419 on 28 Dec, 5.1% below its high; VIX 15.4",
-   "state": "The S&P 500 closed at 7,419 on 28 Dec, 1.0% higher on the week but 5.1% below its 52-week high of 7,819, back over the 5% Watch line after the first post-Christmas session (Yahoo Finance). The VIX was 15.4, well under 20, and no circuit breaker tripped. The drawdown alone keeps Watch.",
-   "for_you": "Share-based savings and pensions are slightly below their recent peak; conditions are calm, with low volatility.",
+   "summary": "S&P 500 slipped 0.3% to 7,393 on 29 Dec, 5.4% below its high; the VIX is calm at 15.6",
+   "state": "The S&P 500 closed at 7,393.40 on 29 Dec, down 0.3% on the day but up 1.0% on the week. It stands 5.4% below its 52-week high of 7,819, just past the 5% Watch line. The VIX volatility index was 15.55, well below stress levels. The drawdown alone keeps Watch.",
+   "for_you": "Share prices are below their peak but volatility is low. Pension and fund values linked to US shares reflect the fall from the high.",
    "sources": [
     {
-     "title": "Yahoo Finance — S&P 500 (^GSPC)",
+     "title": "Yahoo Finance — S&P 500",
      "url": "https://finance.yahoo.com/quote/%5EGSPC",
      "date": "2026-12-29"
     },
     {
-     "title": "Yahoo Finance — CBOE VIX (^VIX)",
+     "title": "Yahoo Finance — CBOE Volatility Index",
      "url": "https://finance.yahoo.com/quote/%5EVIX",
      "date": "2026-12-29"
     }
    ],
-   "value": "VIX 15.8, S&P -5.1%",
+   "value": "S&P 7,393; -5.4% from high; VIX 15.6",
    "value_num": 15.8,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "S&P drawdown 5.12% ≥ 5% Watch line",
+   "rubric_hit": "S&P 500 5.4% below its 52-week high, past the 5% Watch line; VIX 15.6",
    "basis": "measured",
-   "basis_detail": "VIX=15.80; S&P drawdown %=5.12",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "VIX=15.55; S&P drawdown %=5.44",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "ftse": {
    "status": "green",
    "trend": "flat",
-   "summary": "FTSE 100 last closed at 10,938 on 24 Dec, 0.4% below its 52-week high; London reopens 29 Dec",
-   "state": "The FTSE 100 last closed at 10,938 in the shortened 24 Dec session, 2.4% higher on the week and 3.1% on the month, 0.4% below its 52-week high of 10,978 (Yahoo Finance). London markets were shut on 25 and 28 Dec and reopen on 29 Dec. No daily fall in the past week came near the 2.5% line, so Normal holds.",
-   "for_you": "UK share prices sit near record highs; nothing unusual for savers or pension holders.",
+   "summary": "FTSE 100 at 10,945 on 29 Dec, 0.3% below its record and up 1.8% on the week",
+   "state": "The FTSE 100 closed at 10,945 on 29 Dec, 0.3% below its 52-week high of 10,978. It is up 1.8% on the week and 2.3% on the month. There is no drawdown of note, so Normal holds.",
+   "for_you": "UK-listed large companies are trading close to their highest level of the year.",
    "sources": [
     {
-     "title": "Yahoo Finance — FTSE 100 (^FTSE)",
+     "title": "Yahoo Finance — FTSE 100",
      "url": "https://finance.yahoo.com/quote/%5EFTSE",
      "date": "2026-12-29"
     }
    ],
-   "value": "10,935, -0.4% from high",
+   "value": "FTSE 100 10,945; -0.3% from high",
    "value_num": 10934.84,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-23T17:52:18Z",
-   "rubric_hit": "FTSE drawdown 0.39% below the 5% Watch line",
+   "rubric_hit": "FTSE 100 0.3% below its 52-week high = Normal",
    "basis": "measured",
-   "basis_detail": "FTSE drawdown %=0.39",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "FTSE drawdown %=0.30",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "bond-volatility": {
    "status": "green",
    "trend": "flat",
-   "summary": "Treasury volatility index MOVE at 88.7 on 28 Dec, below the 100 line; 10-year yield 5.04%",
-   "state": "The MOVE index of Treasury volatility was 88.7 on 28 Dec, up from 82.7 before Christmas but 7% lower on the month and below the 100 Watch line (Yahoo Finance). The US 10-year yield was 5.04%, about 10bp higher than a month earlier, inside the 40bp line. No weak auction or emergency Fed action was found as of 29 Dec.",
-   "for_you": "Borrowing costs remain high but bond markets are trading in an orderly way.",
+   "summary": "US bond volatility is contained with the MOVE index at 89, though the 10-year yield is 5.06%",
+   "state": "The MOVE index of US Treasury volatility was 89.1 on 29 Dec. The 10-year Treasury yield was 5.06%, up 14 basis points over the month. Yields are high but daily swings remain contained, so Normal holds.",
+   "for_you": "High long-term US yields tend to keep mortgage and corporate borrowing costs up in many countries, including the UK.",
    "sources": [
     {
-     "title": "Yahoo Finance — ICE BofA MOVE index",
+     "title": "Yahoo Finance — ICE BofA MOVE Index",
      "url": "https://finance.yahoo.com/quote/%5EMOVE",
      "date": "2026-12-29"
     },
     {
-     "title": "Yahoo Finance — US 10-year yield (^TNX)",
+     "title": "Yahoo Finance — US 10-year Treasury yield",
      "url": "https://finance.yahoo.com/quote/%5ETNX",
      "date": "2026-12-29"
     }
    ],
-   "value": "MOVE 89, 10y 5.04%",
+   "value": "MOVE 89.1; US 10y 5.06%",
    "value_num": 88.688,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-02T23:42:22Z",
-   "rubric_hit": "MOVE 88.7 below the 100 Watch line; US10y 1m move 10bp below the 40bp Watch line",
+   "rubric_hit": "MOVE 89.1, below the Watch line = Normal",
    "basis": "measured",
-   "basis_detail": "MOVE=88.69; US10y 1m move bp=10.00",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "MOVE=89.14; US10y 1m move bp=14.10",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "credit-spreads": {
    "status": "green",
    "trend": "down",
-   "summary": "US high-yield spreads at 3.53% on 24 Dec, down from a one-year high of 3.91% and under the 4% line",
-   "state": "The US high-yield option-adjusted spread was 3.53% on 24 Dec, 24bp narrower on the month and 38bp below its one-year high of 3.91% earlier in December (FRED). That is 47bp short of the 4% Watch line, with no sharp monthly widening, so Normal holds as spreads narrow.",
-   "for_you": "Riskier companies are borrowing on easier terms than earlier in December; no sign of a credit squeeze.",
+   "summary": "US high-yield credit spread narrowed to 3.52 points on 28 Dec, 25bp tighter on the month",
+   "state": "The ICE BofA US high-yield spread was 3.52 percentage points on 28 Dec, 25 basis points narrower than a month earlier and below its 52-week high of 3.91. Lenders are not demanding unusual compensation for default risk, so Normal holds.",
+   "for_you": "Companies with weaker credit ratings can still borrow on fairly normal terms relative to government debt.",
    "sources": [
     {
      "title": "FRED — ICE BofA US High Yield OAS",
      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-     "date": "2026-12-29"
+     "date": "2026-12-28"
     }
    ],
-   "value": "HY OAS 3.53%",
+   "value": "US HY spread 3.52% (28 Dec)",
    "value_num": 3.53,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "HY OAS 3.53% below the 4% Watch line",
+   "rubric_hit": "US high-yield OAS 3.52%, below the Watch line = Normal",
    "basis": "measured",
-   "basis_detail": "HY OAS %=3.53",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "HY OAS %=3.52",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "dollar": {
    "status": "amber",
-   "trend": "flat",
-   "summary": "Dollar index at 106.5 on 29 Dec, near its 52-week high; three-month rise of 4.9%",
-   "state": "The DXY dollar index was 106.5 early on 29 Dec, 0.3% higher on the week, 2.0% on the month and 4.9% over three months, just below its 52-week high of 106.6 (Yahoo Finance). The three-month rise is under the 5% Watch line but not below the 4.5% exit line used to avoid flip-flopping, and the level is inside 90-108, so Watch holds in thin holiday trading.",
-   "for_you": "A strong dollar makes US-priced goods, travel and dollar debts dearer for people and firms outside the US.",
+   "trend": "up",
+   "summary": "Dollar index at 106.8 on 30 Dec, a 52-week high and up 5.3% in three months",
+   "state": "The dollar index reached 106.8 on 30 Dec, a 52-week high. It is up 0.7% on the week, 2.3% on the month and 5.3% over three months, which is just past the 5% Watch line. The rise is broad and gradual, with no sign of disorderly moves in this data.",
+   "for_you": "A strong dollar makes dollar-priced goods such as fuel dearer elsewhere, and raises costs for people travelling to the US.",
    "sources": [
     {
      "title": "Yahoo Finance — US Dollar Index",
      "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "value": "DXY 106.5, 3m +5.0%",
+   "value": "DXY 106.8; +5.3% in 3 months",
    "value_num": 106.489,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m move 4.97% has not yet cleared the 4.5% exit line, so Watch holds",
+   "rubric_hit": "DXY +5.3% over 3 months, past the 5% Watch line",
    "basis": "measured",
-   "basis_detail": "DXY 3m move %=4.97",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "DXY 3m move %=5.30",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "banking-stress": {
    "status": "green",
    "trend": "flat",
-   "summary": "Stress gauges below Watch lines: St Louis Fed index -0.24 to 18 Dec, ECB indicator 0.013 on 25 Dec",
-   "state": "The St Louis Fed Financial Stress Index was -0.24 in the week to 18 Dec, below the 0 Watch line (FRED). The ECB's systemic stress indicator was 0.013 on 25 Dec, far below 0.25 (ECB). No failure or rescue of a mid-sized or larger bank was found as of 29 Dec, so Normal holds.",
-   "for_you": "Bank funding markets look calm; deposit protection schemes are unchanged.",
+   "summary": "US and euro-area financial stress indices remain below average in the latest readings",
+   "state": "The St. Louis Fed Financial Stress Index was -0.24 for the week to 18 Dec, where zero is average. The ECB composite indicator of systemic stress was 0.013 on 25 Dec, close to its floor. Neither gauge shows strain in the banking system, so Normal holds.",
+   "for_you": "No sign of system-wide banking strain in official gauges. The FSCS website explains how UK deposits are protected.",
    "sources": [
     {
-     "title": "FRED — St Louis Fed Financial Stress Index",
+     "title": "FRED — St. Louis Fed Financial Stress Index",
      "url": "https://fred.stlouisfed.org/series/STLFSI4",
-     "date": "2026-12-29"
+     "date": "2026-12-18"
     },
     {
-     "title": "ECB — CISS",
+     "title": "ECB — Composite Indicator of Systemic Stress",
      "url": "https://data.ecb.europa.eu/data/datasets/CISS",
-     "date": "2026-12-29"
+     "date": "2026-12-25"
     }
    ],
-   "value": "STLFSI -0.24, CISS 0.01",
+   "value": "STLFSI -0.24; CISS 0.013",
    "value_num": -0.2358,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "STLFSI -0.24 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
+   "rubric_hit": "STLFSI -0.24 (below zero) and CISS 0.013 = Normal",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.24; ECB CISS=0.01",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "gold": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Gold at $3,617 on 29 Dec, 0.3% higher on the week and 13.6% lower over three months",
-   "state": "Gold futures were $3,617 early on 29 Dec, 0.3% higher on the week, 1.3% lower on the month and 13.6% lower over three months, about 32% below the 52-week high of $5,318 (Yahoo Finance). The three-month fall of more than 8% keeps Watch; the weekly move is far inside the 7% Alert line.",
-   "for_you": "Gold has given back much of its earlier surge; prices remain volatile for holders.",
+   "summary": "Gold at $3,563 on 30 Dec, down 14.9% in three months and 33% below its high",
+   "state": "Gold traded at about $3,563 an ounce on 30 Dec, down 1.2% on the week, 2.8% on the month and 14.9% over three months. It is 33% below its 52-week high of $5,318. The size of the three-month move keeps Watch, although the pace has slowed.",
+   "for_you": "Large moves in gold often go with shifts in interest rates and the dollar. Jewellery and coin prices follow with a short lag.",
    "sources": [
     {
      "title": "Yahoo Finance — Gold futures",
      "url": "https://finance.yahoo.com/quote/GC%3DF",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "value": "$3,602, 3m -14.0%",
+   "value": "$3,563/oz; -14.9% in 3 months",
    "value_num": 3602.1,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "3m fall -14.0% (Watch)",
+   "rubric_hit": "Gold -14.9% over 3 months = Watch",
    "basis": "measured",
-   "basis_detail": "Gold 3m gain %=-13.96; 3m fall -14.0%",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "Gold 3m gain %=-14.90; 3m fall -14.9%",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "crypto": {
    "status": "red",
-   "trend": "down",
-   "summary": "Bitcoin near $49,200 on 29 Dec, 43% below its 52-week high; under the 45% line but above the exit line",
-   "state": "Bitcoin was near $49,213 at 05:40 UTC on 29 Dec, 43.2% below its 52-week high of about $86,600, flat on the week and 4.1% higher on the month (Yahoo Finance). The drawdown is under the 45% Alert line but has not cleared the 40.5% exit line used to avoid flip-flopping, so Alert holds, easing. No major stablecoin break or top-10 exchange failure was found as of 29 Dec.",
-   "for_you": "Crypto holders are sitting on deep losses from the peak; prices can still swing sharply.",
+   "trend": "flat",
+   "summary": "Bitcoin near $48,200 on 30 Dec, 44.4% below its 52-week high and down 40.7% in three months",
+   "state": "Bitcoin traded at about $48,182 at 03:28 UTC on 30 Dec, 44.4% below its 52-week high of $86,603. It is down 3.4% on the week, 4.4% on the month and 40.7% over three months. The drawdown has not recovered past the 40.5% exit line, so the Alert holds.",
+   "for_you": "Holders of crypto assets have seen large losses from the peak. The FCA says people in crypto should be prepared to lose all the money they put in.",
    "sources": [
     {
      "title": "Yahoo Finance — Bitcoin USD",
      "url": "https://finance.yahoo.com/quote/BTC-USD",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "value": "BTC $48,186, -44% from high",
+   "value": "Bitcoin $48,182; -44.4% from high",
    "value_num": 48186.41,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 44.4% has not yet cleared the 40.5% exit line, so Alert holds",
+   "rubric_hit": "Bitcoin 44.4% below its 52-week high; has not cleared the 40.5% exit line = Alert",
    "basis": "measured",
    "basis_detail": "BTC drawdown %=44.36",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "us-recession": {
    "status": "amber",
    "trend": "flat",
    "summary": "November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; jobless claims remain very low",
-   "state": "US employers shed 6,000 jobs in November while unemployment dipped to 4%, per the report published on 4 Dec. One negative payrolls release meets the Watch line, and no newer report was out as of 29 Dec; December data are due in early January. Other measures are calm: the Sahm indicator is -0.03, the 10y-2y spread was +0.19 on 28 Dec (FRED) and jobless claims were 181,000 in the week to 19 Dec.",
+   "state": "US employers shed 6,000 jobs in November while unemployment dipped to 4%, per the report published on 4 Dec. One negative payrolls release meets the Watch line, and December data are due in early January. Other measures are calm: the Sahm indicator is -0.03, the 10y-2y spread was +0.22 on 29 Dec (FRED) and jobless claims were 181,000 in the week to 19 Dec.",
    "for_you": "Job seekers in the US face slower hiring, though layoffs remain low. A US slowdown tends to weigh on UK exporters with some delay.",
    "sources": [
     {
@@ -211,12 +211,12 @@
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -0.03,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "rubric_hit": "Negative payrolls release (Nov -6,000) = Watch; Sahm -0.03 below 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-29T17:56:01Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -376,73 +376,68 @@
   },
   "oil": {
    "status": "amber",
-   "trend": "flat",
-   "summary": "Brent at $89.1 on 29 Dec, 7% lower on the month; Hormuz traffic still about a quarter of pre-war",
-   "state": "Brent futures were $89.1 early on 29 Dec, 5.1% lower on the week and 6.9% lower on the month (Yahoo Finance). US forces facilitated about 35 Hormuz transits a day on 24-26 Dec against about 138 a day in 2025, and JMIC kept its threat level at severe (Gulf News, 28 Dec). The price is above the $85 Watch line and well short of $110, so Watch holds.",
-   "for_you": "Fuel and heating costs stay elevated while Gulf shipping is disrupted.",
+   "trend": "down",
+   "summary": "Brent at about $86.50 early on 30 Dec, down 7.9% in a week despite new tanker attacks near Hormuz",
+   "state": "Brent crude traded at $86.48 a barrel at 03:18 UTC on 30 Dec, down 7.9% on the week and 9.6% on the month. That is just above the $85 Watch line. Prices have eased even as more tankers were reported hit in and near the Strait of Hormuz from 28 Dec, which leaves supply exposed to further disruption.",
+   "for_you": "Pump prices tend to follow crude with a lag of a few weeks. Drivers and hauliers feel changes first.",
    "sources": [
     {
      "title": "Yahoo Finance — Brent crude futures",
      "url": "https://finance.yahoo.com/quote/BZ%3DF",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     },
     {
-     "title": "Gulf News — US facilitated 105 vessel transits through Hormuz between December 24 and 26",
-     "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725",
-     "date": "2026-12-28"
+     "title": "Anadolu — Morning Briefing: Dec. 29, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163",
+     "date": "2026-12-29"
     }
    ],
-   "value": "$87.9, 1m -8%",
+   "value": "Brent $86.48; -7.9% on the week",
    "value_num": 87.86,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $87.9 ≥ $85 Watch line",
+   "rubric_hit": "Brent $86.48 > $85 Watch line",
    "basis": "measured",
-   "basis_detail": "Brent $=87.86; Brent 1m %=-8.15",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "Brent $=86.48; Brent 1m %=-9.60",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "eu-gas": {
    "status": "red",
    "trend": "down",
-   "summary": "European gas at €66/MWh on 28 Dec, 21% lower on the month and above the €63 exit line",
-   "state": "Dutch TTF gas futures were €66.0/MWh on 28 Dec, 3.6% lower on the week and 21% lower on the month (Yahoo Finance). The price is below the €70 Alert line but above the €63 exit level used to avoid flip-flopping, so Alert holds, easing. Gulf LNG supply risk stays high: a Qatari LNG tanker was damaged in mid-December as attacks on Hormuz shipping reached a wartime high (gCaptain).",
-   "for_you": "Household energy bills in Europe stay exposed to Gulf LNG disruption; Ofgem's cap sets UK unit rates.",
+   "summary": "European gas at €63.99 on 29 Dec, down 25.5% in a month but still above the €63 line for leaving Alert",
+   "state": "Dutch TTF gas was €63.99 per MWh on 29 Dec, down 8.7% on the week and 25.5% on the month. It is below the €70 Alert line but has not fallen past the €63 exit line, so the Alert holds for now. No supply cut-off was found in this check, though shipping through Hormuz, a key LNG route, remains impeded.",
+   "for_you": "Wholesale gas feeds into UK energy bills through the price cap months later. Ofgem publishes the current cap and support options.",
    "sources": [
     {
      "title": "Yahoo Finance — Dutch TTF gas futures",
      "url": "https://finance.yahoo.com/quote/TTF%3DF",
      "date": "2026-12-29"
-    },
-    {
-     "title": "gCaptain — Qatari LNG tanker damaged as fresh attacks hit Hormuz shipping",
-     "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
-     "date": "2026-12-14"
     }
    ],
-   "value": "€67/MWh",
+   "value": "TTF €63.99/MWh (29 Dec)",
    "value_num": 67.0,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €67/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
+   "rubric_hit": "TTF €63.99, below €70 but not past the €63 exit line = Alert holds",
    "basis": "measured",
-   "basis_detail": "TTF €/MWh=67.00",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "TTF €/MWh=63.99",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "chokepoints": {
    "status": "red",
    "trend": "up",
-   "summary": "Several ships hit in and near Hormuz on 28-29 Dec, killing one seafarer; transits about a quarter of pre-war",
-   "state": "A drone hit the cargo ship Ocean Freedom near Hormuz on 28 Dec, killing an Indian seafarer; two tankers were struck off Oman and the Qatari LNG carrier Bu Samra was damaged the same day (Gulf News). Iranian state media said three tankers hit mines in the strait early on 29 Dec (AP). US-facilitated transits ran at about 35 a day on 24-26 Dec against roughly 138 before the war, with about 310 vessels waiting on 27 Dec. Hormuz is materially impeded.",
+   "summary": "More tankers reported hit in Hormuz on 30 Dec; transits run at about a quarter of the pre-war level",
+   "state": "UKMTO reported a tanker struck by an unknown projectile in the Strait of Hormuz early on 30 Dec, and Iran's navy said another hit a mine in the eastern strait (Gulf News). On 28 Dec an Indian seafarer was killed on a cargo ship and the LNG carrier Bu Samra was damaged. Transits ran at about 35 a day on 24-26 Dec against roughly 138 before the war. Hormuz is materially impeded, so the Alert holds.",
    "for_you": "Expect continued pressure on fuel, gas and freight costs. Seafarers and shippers can follow UKMTO notices.",
    "sources": [
     {
-     "title": "Gulf News — Indian seafarer killed in drone attack amid Hormuz crisis",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
-     "date": "2026-12-29"
+     "title": "Gulf News — Another tanker struck in Strait of Hormuz",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+     "date": "2026-12-30"
     },
     {
-     "title": "WBBM (AP) — 28 people killed by strike in Yemen, and other Mideast news",
-     "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
+     "title": "Gulf News — Indian seafarer killed in drone attack amid Hormuz crisis",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
      "date": "2026-12-29"
     },
     {
@@ -451,14 +446,14 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Hormuz ~35 transits/day vs ~138 pre-war",
    "rubric_hit": "Hormuz traffic materially impeded: ~35 transits a day vs ~138 = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 35,
-   "assessed_at": "2026-12-29T17:56:01Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "freight": {
    "status": "red",
@@ -539,29 +534,29 @@
   "us-china": {
    "status": "amber",
    "trend": "up",
-   "summary": "US chip export curbs take effect as law on 1 Jan without Trump's signature; Beijing has vowed retaliation",
-   "state": "Trump said on 27 Dec he would not sign the Export Controls Modernization Act but would let it become law, with the controls taking effect on 1 Jan (CTV News). China's commerce ministry vowed to retaliate and Reuters reported Beijing is weighing a broader rare-earth export ban, though a truce extended to 10 July 2027 bars new tariff rises (Fortune, 24 Dec). Major new controls keep Watch, rising; no blockade or clash around Taiwan was found as of 29 Dec.",
-   "for_you": "Firms trading with China may face new export rules and possible countermeasures; consumers are unlikely to see quick effects.",
+   "summary": "China warns of resolute countermeasures if a US chip export law takes effect as planned on 1 Jan",
+   "state": "China's foreign ministry said it would take resolute countermeasures if the US chip export law is implemented; the law is due on 1 Jan. New Chinese export controls on robots and components took effect on 29 Dec, and Beijing is weighing rare-earth curbs (Seoul Economic Daily, 30 Dec). The trade truce between the two runs to July 2027 and was formally in place as of 30 Dec, so Watch holds with the trend up.",
+   "for_you": "Firms that rely on advanced chips, rare earths or Chinese robotics parts are most exposed to new controls.",
    "sources": [
     {
-     "title": "CTV News — Trump says he won't sign chips export control bill, but it can become law without him",
-     "url": "https://www.ctvnews.ca/business/article/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
-     "date": "2026-12-27"
+     "title": "Seoul Economic Daily — China weighs rare earths, robots law to counter US chip act",
+     "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
+     "date": "2026-12-30"
     },
     {
-     "title": "Fortune — US-China trade truce extended as Congress passes chip bills",
-     "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/",
+     "title": "Taipei Times — US-China chip export curbs",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-07T05:46:46Z",
-   "value": "US chip curbs law on 1 Jan; Beijing vows reply",
-   "rubric_hit": "Major new export controls (chip act law 1 Jan) = Watch",
+   "value": "US chip law due 1 Jan; Beijing warns",
+   "rubric_hit": "New export controls and threatened countermeasures, truce still in force = Watch",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 23,
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "russia-nato": {
    "status": "amber",
@@ -586,7 +581,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Putin: missile over Finland was Russian",
    "rubric_hit": "Airspace and drone violations of NATO members = Watch; no new Article 4 consultations found",
@@ -613,7 +608,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "No IAEA access to bombed sites; no talks",
    "rubric_hit": "Inspector access curtailed = Watch",
@@ -624,61 +619,61 @@
   },
   "korea": {
    "status": "amber",
-   "trend": "flat",
-   "summary": "North Korea fired ballistic missiles on 9, 10 and 16 Dec, capping a record year of more than 66 tests",
-   "state": "North Korea fired close-range ballistic missiles toward the Yellow Sea on 16 Dec, after launches on 9 and 10 Dec, bringing 2026 to more than 66 known missile tests on at least 20 days, against 11 in 2025 (Stars and Stripes, 23 Dec). Recent launches keep Watch; no nuclear test, ICBM overflight of Japan or clash was found as of 29 Dec.",
-   "for_you": "No change for travellers to South Korea or Japan; follow FCDO travel advice.",
+   "trend": "up",
+   "summary": "Kim said two more mobile ICBM units will go on combat alert in January; last known missile launch was 16 Dec",
+   "state": "Kim Jong Un told the Supreme People's Assembly on 29 Dec that mobile and underground ICBM systems were deployed in three areas this year, and that two more mobile units will go on combat alert in January. He rejected ties with South Korea but left the door open to the US. The last known launch was on 16 Dec, in a year of more than 66 tests. No nuclear test, ICBM overflight of Japan or clash was found as of 30 Dec, so Watch holds with the trend up.",
+   "for_you": "Little direct effect outside the region for now. FCDO travel advice covers South Korea and Japan.",
    "sources": [
+    {
+     "title": "Yahoo News (Reuters) — Key points from Kim Jong Un's year-end policy speech",
+     "url": "https://www.yahoo.com/news/articles/key-points-north-korean-leader-024547691.html",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Korea JoongAng Daily — Kim Jong-un opens door to US ties, rejects South Korea and vows nuclear expansion",
+     "url": "https://www.koreajoongangdaily.com/korea/norths-kim-leaves-door-open-to-us-ties-but-vows-outright-rejection-of-south-korea/13046140",
+     "date": "2026-12-30"
+    },
     {
      "title": "Stars and Stripes — North Korea missile tests in 2026",
      "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html",
      "date": "2026-12-23"
-    },
-    {
-     "title": "Al Jazeera — North Korea spends second day launching ballistic missiles",
-     "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
-     "date": "2026-12-10"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-10T23:46:50Z",
-   "value": "Missile launch 16 Dec; 66+ tests in 2026",
-   "rubric_hit": "Ballistic missile launches (latest 16 Dec) = Watch",
+   "value": "Two more ICBM units due on duty in Jan",
+   "rubric_hit": "Ballistic missile launches (latest 16 Dec) = Watch; no test, overflight or clash",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-29T05:51:09Z",
+   "assessed_at": "2026-12-30T03:46:25Z",
    "value_num": 66
   },
   "trade-war": {
    "status": "amber",
    "trend": "up",
-   "summary": "Trump lets chip export curbs become law, citing damage to farmers and China ties; Beijing vows countermeasures",
-   "state": "Trump said on 27 Dec he would not sign the chip export bill, citing damage to US farmers and ties with China, but would let it become law (Fox Business; Newsweek). China has threatened countermeasures, including a possible rare-earth ban, while the US-China truce extended on 23-24 Dec to 10 July 2027 bars new tariff rises (Fortune). Threatened measures keep Watch, rising; no broad new tariffs with retaliation were in force as of 29 Dec.",
-   "for_you": "Exporters and farmers face uncertainty over Chinese demand; shop prices are unlikely to move quickly.",
+   "summary": "China threatens countermeasures over a US chip law due on 1 Jan; two Chinese trade probes have concluded",
+   "state": "China concluded two trade investigations on 27 Dec without publishing the findings (Storm Media), and its foreign ministry has promised countermeasures if a US chip law takes effect on 1 Jan (Seoul Economic Daily). The US-China truce runs to 10 July 2027. No broad new tariffs with retaliation were found as of 30 Dec, so Watch holds with the trend up.",
+   "for_you": "Importers and manufacturers with US-China supply chains are most exposed. Price effects usually take months to reach shops.",
    "sources": [
     {
-     "title": "Fox Business — Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
-     "url": "https://foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+     "title": "Seoul Economic Daily — China weighs rare earths, robots law to counter US chip act",
+     "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Storm Media — China concludes trade probes",
+     "url": "https://world.storm.mg/articles/1194872",
      "date": "2026-12-27"
-    },
-    {
-     "title": "Newsweek — Trump reverses course on AI chip export bill",
-     "url": "https://newsweek.com/trump-reverses-course-on-ai-chip-export-bill-bad-and-dangerous-12878154",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Fortune — US-China trade truce extended to July 2027",
-     "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/",
-     "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Chip curbs law; China vows countermeasures",
-   "rubric_hit": "Major new measures threatened between US and China = Watch",
+   "value": "US-China truce to 10 Jul 2027 at risk",
+   "rubric_hit": "Major measures threatened between large economies, none in force with retaliation = Watch",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-29T05:51:09Z",
+   "assessed_at": "2026-12-30T03:46:25Z",
    "value_num": 14
   },
   "sanctions": {
@@ -738,34 +733,34 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "up",
-   "summary": "Russian attacks killed at least 14 in a day to 28 Dec; Kyiv warns of a strike with about 70 missiles before the truce",
-   "state": "Russian attacks killed at least 14 people across five regions in the 24 hours to the evening of 28 Dec (Euromaidan Press, citing Suspilne), and three more in Zaporizhzhia by 29 Dec. Russia launched 169 drones overnight, of which Ukraine said 130 were stopped. Ukraine's General Staff warned on 28 Dec of a strike with about 70 missiles within 48 hours, before a New Year truce due late on 30 Dec. A 700-for-700 prisoner swap is planned for 30-31 Dec. Repeated deadly strikes keep the Alert.",
-   "for_you": "FCDO travel advice covers Ukraine. Strikes on energy sites tend to raise European gas and power prices.",
+   "summary": "Russian ballistic missiles hit Kyiv early on 30 Dec, a day before a New Year ceasefire is due to begin",
+   "state": "Russia fired ballistic missiles at Kyiv shortly after midnight on 30 Dec, striking a social services building in the Dniprovskyi district; three people were reported injured (Kyiv Independent). President Zelenskyy warned on 29 Dec that Russia was preparing a massive New Year missile strike (Al Jazeera). A New Year ceasefire is due to begin late on 30 Dec and run until late on 1 Jan, Kyiv time. Strikes on the capital keep the Alert, and it is not yet clear whether the truce will hold.",
+   "for_you": "FCDO travel advice covers Ukraine and Russia. Further strikes on energy sites tend to affect power supply in Ukraine and gas prices in Europe.",
    "sources": [
     {
-     "title": "Al Jazeera — Russian attacks kill three in Ukraine's Zaporizhzhia before prisoner swap",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-     "date": "2026-12-29"
+     "title": "Kyiv Independent — Russia attacks Kyiv with ballistic missiles, strikes building",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+     "date": "2026-12-30"
     },
     {
-     "title": "Euromaidan Press — Russia kills at least 14 in a day by one count, then sends jet drones at Kyiv",
-     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/",
-     "date": "2026-12-29"
+     "title": "France 24 — Russian missile attack hits Kyiv hours before New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+     "date": "2026-12-30"
     },
     {
-     "title": "Euronews — Russian strikes kill three in Ukraine's northeast as both sides prepare prisoner swap",
-     "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap",
+     "title": "Al Jazeera — Zelenskyy warns Russia planning massive New Year's Eve missile strike",
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "169 drones overnight; mass strike warned",
+   "value": "Ballistic missiles hit Kyiv on 30 Dec",
    "value_num": 13,
-   "rubric_hit": "Repeated mass strikes with 14+ killed in a day = Alert",
+   "rubric_hit": "Ballistic missile strike on the capital during active large-scale war = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-29T17:56:01Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "middle-east": {
    "status": "red",
@@ -790,7 +785,7 @@
      "date": "2026-12-28"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Lebanon strikes; Gaza toll since truce 1,851",
    "rubric_hit": "Cross-border strikes on Lebanon and continuing deaths in Gaza: multi-front escalation = Alert",
@@ -928,7 +923,7 @@
      "date": "2026-12-20"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Border firing 17 Dec; diplomats summoned",
    "rubric_hit": "Border violation with diplomatic protests = Watch",
@@ -938,29 +933,29 @@
   },
   "nuclear-risk": {
    "status": "amber",
-   "trend": "flat",
-   "summary": "North Korea pushes nuclear expansion after a record year of missile tests; no test or alert change as of 29 Dec",
-   "state": "North Korea conducted more than 66 missile tests in 2026, a record, and analysts describe it as increasingly a deterrence problem (Stars and Stripes, 23 Dec); Kim called for further nuclear expansion at a year-end party meeting. Iran's nuclear chief said on 27 Dec work would continue stronger than before (Der Standard). New START expired in February without replacement. No test or change in alert levels was found as of 29 Dec, so Watch holds.",
-   "for_you": "No public action needed; official civil-protection guidance is unchanged.",
+   "trend": "up",
+   "summary": "North Korea says two new mobile ICBM units will go on combat alert in January; Alert not yet confirmed",
+   "state": "Kim Jong Un said on 29 Dec that ICBM systems were deployed in three areas this year and two more mobile units will go on combat alert in January, according to state media. A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim rests on North Korean state media, the units are not yet reported on duty, and no independent verification was found as of 30 Dec. No nuclear test was found either, so Watch holds with the trend up.",
+   "for_you": "No change to official public guidance was found. This affects regional security planning more than daily life.",
    "sources": [
     {
-     "title": "Stars and Stripes — North Korea missile tests in 2026",
-     "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html",
-     "date": "2026-12-23"
+     "title": "Yahoo News (Reuters) — Key points from Kim Jong Un's year-end policy speech",
+     "url": "https://www.yahoo.com/news/articles/key-points-north-korean-leader-024547691.html",
+     "date": "2026-12-30"
     },
     {
-     "title": "Der Standard — Iran will Atomaktivitäten stärker als zuvor fortsetzen",
-     "url": "https://www.derstandard.at/story/3000000356000/iran-will-atomaktivitaeten-staerker-als-zuvor-fortsetzen",
-     "date": "2026-12-27"
+     "title": "Korea JoongAng Daily — Kim Jong-un opens door to US ties, rejects South Korea and vows nuclear expansion",
+     "url": "https://www.koreajoongangdaily.com/korea/norths-kim-leaves-door-open-to-us-ties-but-vows-outright-rejection-of-south-korea/13046140",
+     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "NK nuclear expansion; no test",
-   "rubric_hit": "Arms-control lapse without replacement and explicit expansion pledges = Watch",
+   "value": "NK: 2 ICBM units on alert from Jan",
+   "rubric_hit": "Explicit nuclear expansion and planned alert-duty change, unconfirmed = Watch; no nuclear test",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "atlantic-cyclones": {
    "status": "green",
@@ -980,7 +975,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active = Normal",
@@ -992,23 +987,23 @@
   "other-cyclones": {
    "status": "green",
    "trend": "flat",
-   "summary": "GDACS lists no active tropical cyclones and no orange or red alerts on 29 Dec",
-   "state": "At 05:41 UTC on 29 Dec GDACS listed no active tropical cyclones worldwide and no orange or red cyclone alerts (GDACS). No typhoon or severe cyclone threatening a populated coast within 72 hours was found, so Normal holds.",
-   "for_you": "Nothing to do; check local meteorological services if travelling in the southern hemisphere cyclone season.",
+   "summary": "No active tropical cyclones on the UN-backed GDACS system early on 30 Dec",
+   "state": "GDACS listed no active tropical cyclones, and no red or orange cyclone alerts, at 03:28 UTC on 30 Dec. The southern hemisphere season is under way, so new storms can form over the coming weeks. Normal holds.",
+   "for_you": "Travellers to the South Pacific, Australia and the southern Indian Ocean can check national weather services and FCDO travel advice.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-20T05:49:33Z",
-   "value": "No active cyclones",
-   "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
+   "value": "0 active cyclones on GDACS",
+   "rubric_hit": "0 red and 0 orange GDACS cyclone alerts = Normal",
    "basis": "measured",
    "basis_detail": "GDACS cyclone: 0 red / 0 orange",
-   "assessed_at": "2026-12-29T05:51:09Z",
+   "assessed_at": "2026-12-30T03:46:25Z",
    "value_num": 0
   },
   "heat": {
@@ -1041,68 +1036,68 @@
   "wildfires": {
    "status": "green",
    "trend": "flat",
-   "summary": "No GDACS orange or red wildfire alerts on 29 Dec",
-   "state": "GDACS listed no orange or red wildfire alerts at 05:41 UTC on 29 Dec, only green-level fire events (GDACS). No fire forcing mass evacuation was found, so Normal holds.",
-   "for_you": "Nothing to do; follow local fire authorities if travelling to areas in fire season.",
+   "summary": "GDACS shows 54 active wildfire events on 30 Dec, all at the lowest alert level",
+   "state": "GDACS listed 54 wildfire events at 03:28 UTC on 30 Dec, all green, its lowest humanitarian-impact level. There were no red or orange alerts, so Normal holds.",
+   "for_you": "Travellers to fire-prone parts of the southern hemisphere can follow local emergency services during the summer season.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "GDACS: no orange/red",
-   "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
+   "value": "0 red/orange alerts; 54 green fires",
+   "rubric_hit": "0 red and 0 orange GDACS wildfire alerts = Normal",
    "basis": "measured",
    "basis_detail": "GDACS wildfire: 0 red / 0 orange",
-   "assessed_at": "2026-12-29T05:51:09Z",
+   "assessed_at": "2026-12-30T03:46:25Z",
    "value_num": 0
   },
   "floods": {
    "status": "green",
    "trend": "flat",
-   "summary": "No GDACS orange or red flood alerts on 29 Dec",
-   "state": "GDACS listed no orange or red flood alerts at 05:41 UTC on 29 Dec (GDACS). No new flood displacing more than 50,000 people in one event was found, so Normal holds.",
-   "for_you": "Nothing to do at global level; follow national flood services where you live.",
+   "summary": "GDACS shows seven flood events on 30 Dec, all at the lowest alert level",
+   "state": "GDACS listed seven flood events at 03:28 UTC on 30 Dec, all green, its lowest humanitarian-impact level. There were no red or orange alerts, so Normal holds.",
+   "for_you": "Local flooding can still disrupt travel. National weather and civil protection agencies carry area warnings.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "GDACS: no orange/red",
-   "rubric_hit": "GDACS flood: 0 red / 0 orange",
+   "value": "0 red/orange alerts; 7 green floods",
+   "rubric_hit": "0 red and 0 orange GDACS flood alerts = Normal",
    "basis": "measured",
    "basis_detail": "GDACS flood: 0 red / 0 orange",
-   "assessed_at": "2026-12-29T05:51:09Z",
+   "assessed_at": "2026-12-30T03:46:25Z",
    "value_num": 0
   },
   "earthquakes": {
    "status": "green",
    "trend": "flat",
-   "summary": "No M6+ earthquake worldwide in the 7 days to 29 Dec; largest M5.8 off Papua New Guinea on 27 Dec",
-   "state": "USGS lists no M6+ earthquake worldwide in the seven days to 29 Dec; the largest was M5.8 about 216km south-east of Lorengau, Papua New Guinea, on 27 Dec, and all PAGER alerts were green (USGS). With no M7+, no orange PAGER alert and no tsunami warning, Normal holds.",
-   "for_you": "Nothing to do; follow local guidance in earthquake-prone areas.",
+   "summary": "No magnitude 6 or stronger earthquake in the week to 30 Dec; the largest was M5.8 off Papua New Guinea",
+   "state": "USGS recorded no earthquake of magnitude 6 or above in the seven days to 30 Dec. The largest was an M5.8 on 27 Dec, 216km south-east of Lorengau, Papua New Guinea, with a green PAGER impact estimate. Normal holds.",
+   "for_you": "No action needed. People in seismic zones can find preparedness advice from their national emergency agency.",
    "sources": [
     {
-     "title": "USGS — Latest earthquakes (M4.5+, past 7 days)",
+     "title": "USGS — Latest earthquakes",
      "url": "https://earthquake.usgs.gov/earthquakes/map/",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "value": "Max M5.8, 0× M6+ (7d)",
+   "value": "No M6+ in 7 days; max M5.8",
    "value_num": 5.8,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-25T17:53:22Z",
-   "rubric_hit": "max magnitude 5.8 below the 7 Watch line",
+   "rubric_hit": "No M6+ earthquake in 7 days; PAGER green = Normal",
    "basis": "measured",
    "basis_detail": "max magnitude=5.80",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "volcanic": {
    "status": "amber",
@@ -1166,24 +1161,24 @@
   "space-weather": {
    "status": "green",
    "trend": "flat",
-   "summary": "NOAA scales at G0 S0 R0 in the 24 hours to 29 Dec; no storm forecast",
-   "state": "NOAA's space weather scales showed no geomagnetic storm, radiation storm or radio blackout in the 24 hours to 05:40 UTC on 29 Dec, and the forecast shows no storm (NOAA SWPC). This is inside the Normal band.",
-   "for_you": "Nothing to do; GPS, radio and power grids are unaffected.",
+   "summary": "Space weather is quiet early on 30 Dec, with at most a minor G1 geomagnetic storm forecast",
+   "state": "NOAA's Space Weather Prediction Center showed no geomagnetic storm, radiation storm or radio blackout (G0, S0, R0) at 03:27 UTC on 30 Dec. The strongest storm in its forecast is G1, the lowest level. Normal holds.",
+   "for_you": "No effect expected on power, GPS or flights. The Met Office publishes UK space weather and aurora forecasts.",
    "sources": [
     {
-     "title": "NOAA Space Weather Prediction Center",
+     "title": "NOAA SWPC — Space weather conditions",
      "url": "https://www.swpc.noaa.gov/",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "value": "G0 S0 R0",
+   "value": "G0 S0 R0; max G1 forecast",
    "value_num": 0,
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "NOAA G0 S0 R0 (24h max)",
+   "rubric_hit": "NOAA scales G0 S0 R0, forecast maximum G1 = Normal",
    "basis": "measured",
    "basis_detail": "NOAA G0 S0 R0 (24h max)",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "global-temp": {
    "status": "red",
@@ -1322,7 +1317,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1354,7 +1349,7 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "14,032 cases, 7,070 deaths (28 Dec)",
    "value_num": 14032,
@@ -1381,7 +1376,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Animal-linked cases; no human spread",
    "rubric_hit": "Sporadic animal-to-human cases only = Normal",
@@ -1487,7 +1482,7 @@
      "date": "2026-12-21"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-23T05:47:34Z",
    "value": "MERS cluster in Urumqi, source unknown",
    "rubric_hit": "Unexplained cluster under investigation (MERS, Urumqi) = Watch",
@@ -1514,7 +1509,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-16T05:51:59Z",
    "value": "Wyoming emergency; Phoenix Contact hit",
    "rubric_hit": "Attacks disrupting state services and a large company = Watch; not national-scale",
@@ -1541,7 +1536,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-16T17:57:41Z",
    "value": "No major cloud outage in 48h",
    "rubric_hit": "No major multi-hour outage in 48h = Normal",
@@ -1764,7 +1759,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y gilt 5.07% on 29 Dec",
    "value_num": 5.07,
@@ -1801,25 +1796,30 @@
   },
   "uk-weather": {
    "status": "green",
-   "trend": "flat",
-   "summary": "No Met Office weather warnings in force at 05:41 UTC on 29 Dec",
-   "state": "At 05:41 UTC on 29 Dec the Met Office listed no yellow, amber or red weather warnings anywhere in the UK (Met Office). This is inside the Normal band.",
-   "for_you": "Nothing to do; check the Met Office forecast before travelling.",
+   "trend": "up",
+   "summary": "Met Office yellow snow and ice warnings cover much of Scotland on 30 Dec; none elsewhere in the UK",
+   "state": "Yellow snow and ice warnings cover five Scottish regions on 30 Dec, from Dumfries and Galloway to the Highlands. About 2-5cm of snow is expected above 200m and up to 20cm on the highest ground. The warnings are at the lowest level and confined to Scotland, so Normal holds, with the trend up.",
+   "for_you": "Travel in Scotland may be slower on higher roads and railways. The Met Office and Traffic Scotland carry the latest warnings.",
    "sources": [
     {
      "title": "Met Office — UK weather warnings",
      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
+    },
+    {
+     "title": "NewsBytes — Yellow snow warning issued for Scotland",
+     "url": "https://www.newsbytesapp.com/news/world/yellow-snow-warning-issued-for-scotland-on-december-30/tldr",
+     "date": "2026-12-30"
     }
    ],
-   "value": "5 warning(s), worst yellow",
-   "checked_at": "2026-12-29T17:56:01Z",
+   "value": "Yellow snow and ice warnings, Scotland",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-02T17:57:53Z",
    "value_num": 0,
-   "rubric_hit": "worst warning: yellow",
+   "rubric_hit": "Yellow warnings only, confined to Scotland; no amber or red = Normal",
    "basis": "measured",
    "basis_detail": "worst warning: yellow",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "nhs-pressure": {
    "status": "amber",
@@ -1899,29 +1899,29 @@
   "funding-stress": {
    "status": "green",
    "trend": "flat",
-   "value": "SOFR–IORB +7bp, repo $0.0bn",
+   "value": "SOFR 7bp over IORB; repo ops ~0",
    "value_num": 7.0,
-   "summary": "SOFR 7bp above the Fed's IORB on 24 Dec, inside the 10bp line; Fed repo use near zero on 28 Dec",
-   "state": "SOFR was 4.22% on 24 Dec, 7bp above the Fed's 4.15% interest on reserves, the widest gap in five days but under the 10bp Watch line (FRED). Fed overnight repo operations were near zero on 28 Dec, far below $15bn (FRED). No emergency Fed facility was found as of 29 Dec, with year-end funding pressure still ahead.",
-   "for_you": "Short-term dollar funding markets are working normally; year-end often brings brief pressure.",
-   "rubric_hit": "SOFR–IORB 5d max 7bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line",
+   "summary": "US overnight funding is calm: SOFR 4.22%, 7bp above the Fed reserve rate on 28 Dec",
+   "state": "The secured overnight financing rate was 4.22% on 28 Dec, 7 basis points above the 4.15% the Federal Reserve pays on reserves. Use of the Fed's temporary repo operations was close to zero on 29 Dec. Year-end can bring brief spikes, but none was visible in this data, so Normal holds.",
+   "for_you": "Short-term money markets are working normally. This is mainly a matter for banks and large funds.",
+   "rubric_hit": "SOFR-IORB +7bp and repo operations near zero = Normal",
    "sources": [
     {
-     "title": "FRED — SOFR",
+     "title": "FRED — Secured Overnight Financing Rate",
      "url": "https://fred.stlouisfed.org/series/SOFR",
-     "date": "2026-12-29"
+     "date": "2026-12-28"
     },
     {
-     "title": "FRED — Fed overnight repo operations",
+     "title": "FRED — Overnight repurchase agreements",
      "url": "https://fred.stlouisfed.org/series/RPONTSYD",
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-10T17:57:24Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=7.00; Fed repo ops 5d max $bn=0.00",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "private-credit": {
    "status": "amber",
@@ -1948,24 +1948,24 @@
   "yen-carry": {
    "status": "green",
    "trend": "flat",
-   "value": "¥162.7/$, 1w +0.6%",
+   "value": "Yen 162.8/$; +2.0% in a month",
    "value_num": 162.734,
-   "summary": "Yen near ¥162.8 per dollar on 29 Dec, 0.7% weaker on the week and inside the 3% line",
-   "state": "The dollar was near ¥162.8 early on 29 Dec, 0.7% higher on the week and 2.0% on the month, inside the 3% and 6% Watch lines (Yahoo Finance). The yen is close to its 52-week low of about ¥163.9, near levels that drew intervention earlier in the year, but no new intervention was found as of 29 Dec, so Normal holds.",
-   "for_you": "A weak yen makes Japan cheaper for visitors and raises import costs inside Japan.",
-   "rubric_hit": "USD/JPY 1w move 0.64% below the 3% Watch line; USD/JPY 1m move 1.99% below the 6% Watch line",
+   "summary": "Yen at 162.8 per dollar on 30 Dec, weak but moving gradually; no sharp carry-trade unwind",
+   "state": "The dollar bought about 162.8 yen on 30 Dec, up 0.7% on the week and 2.0% on the month, near the yen's 52-week low of about 163.9. Carry-trade stress shows up as a sudden rise in the yen, and none is visible, so Normal holds.",
+   "for_you": "A sharp yen rebound could unsettle wider markets. For travellers, Japan remains relatively cheap in dollar terms.",
+   "rubric_hit": "No rapid yen appreciation: dollar-yen +0.7% on the week = Normal",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY",
      "url": "https://finance.yahoo.com/quote/JPY%3DX",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.64; USD/JPY 1m move %=1.99",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "USD/JPY 1w move %=0.73; USD/JPY 1m move %=1.99",
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "jobless-claims": {
    "status": "green",
@@ -2095,7 +2095,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2105,33 +2105,33 @@
   "gulf-iran": {
    "status": "red",
    "trend": "up",
-   "value": "Ships hit; 28 reported dead in Yemen strike",
-   "summary": "Ships hit in Hormuz on 28-29 Dec; Houthi authorities say a strike they blame on Saudi Arabia killed 28 in Mokha",
-   "state": "Several ships were hit in or near Hormuz on 28-29 Dec under the US naval blockade of Iran, and US forces destroyed a suspected Iranian mine-laying sea drone (Gulf News; Anadolu). The Houthi-run health ministry said a strike in Mokha on 28 Dec killed at least 28 people and blamed Saudi Arabia; AP could not verify this and Riyadh had not responded. Houthi attacks have hit Saudi energy sites. Iran says it will not negotiate unless sanctions and the blockade are lifted. Strikes between states keep the Alert.",
-   "for_you": "FCDO travel advice covers the Gulf states, Yemen and Iran. Fuel and gas prices remain sensitive to events there.",
-   "rubric_hit": "Attacks on Gulf shipping and active cross-border strikes = Alert",
+   "value": "Tanker hit in Hormuz on 30 Dec",
+   "summary": "Another tanker was struck in the Strait of Hormuz early on 30 Dec; Kuwait's air defences engaged drones",
+   "state": "UKMTO reported a tanker hit by an unknown projectile in the Strait of Hormuz early on 30 Dec, with the crew safe; Iran's navy said another tanker hit a mine in the eastern strait and caught fire. Kuwait said its air defences responded to drones, and the US warned of Houthi attacks on Saudi airports and infrastructure (Gulf News). Several other ships were hit on 28-29 Dec under the US naval blockade of Iran. Attacks on shipping keep the Alert.",
+   "for_you": "FCDO travel advice covers the Gulf states, where airspace and flight changes are possible at short notice.",
+   "rubric_hit": "Active hostilities and attacks on Gulf shipping, 28-30 Dec = Alert",
    "sources": [
     {
-     "title": "WBBM (AP) — 28 people killed by strike in Yemen, and other Mideast news",
-     "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84",
+     "title": "Gulf News — Another tanker struck in Strait of Hormuz",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Anadolu — Morning Briefing: Dec. 29, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163",
      "date": "2026-12-29"
     },
     {
-     "title": "Gulf News — US/Israel-Iran war: key updates, Dec. 29",
-     "url": "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "Critical Threats — Iran Update, December 28, 2026",
+     "title": "Critical Threats — Iran Update, 28 December 2026",
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-28-2026",
      "date": "2026-12-28"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-29T17:56:01Z",
+   "assessed_at": "2026-12-30T03:46:25Z",
    "value_num": 14
   },
   "other-conflicts": {
@@ -2250,24 +2250,24 @@
   "exploited-vulns": {
    "status": "green",
    "trend": "flat",
-   "value": "7 KEV adds (7d), 62 (30d)",
+   "value": "7 KEV additions in 7 days",
    "value_num": 7,
-   "summary": "CISA added 7 exploited flaws in the 7 days to 28 Dec, including SonicWall SMA1000, under the 11 line",
-   "state": "CISA added 7 vulnerabilities to its Known Exploited Vulnerabilities catalogue in the 7 days to 28 Dec, including a flaw in SonicWall SMA1000 appliances, below the 11 Watch line; 62 were added in 30 days (CISA). No emergency directive or mass exploitation of a ubiquitous product was found as of 29 Dec, so Normal holds.",
-   "for_you": "Keep devices and software updated; organisations should follow CISA and NCSC patching guidance.",
-   "rubric_hit": "KEV additions 7d 7 below the 11 Watch line",
+   "summary": "CISA added seven known exploited flaws in the week to 29 Dec, including GLPI and SonicWall SMA1000",
+   "state": "CISA added seven entries to its Known Exploited Vulnerabilities catalogue in the seven days to 29 Dec, and 64 in 30 days. The latest include flaws in GLPI and CAREL boss Supervisors (29 Dec) and SonicWall SMA1000 (28 Dec). The weekly count is within the normal range.",
+   "for_you": "IT teams using GLPI, CAREL boss or SonicWall SMA1000 can check the CISA catalogue and vendor advisories. The NCSC has UK guidance on patching.",
+   "rubric_hit": "7 KEV additions in 7 days, below the Watch line = Normal",
    "sources": [
     {
-     "title": "CISA — Known Exploited Vulnerabilities catalogue",
+     "title": "CISA — Known Exploited Vulnerabilities Catalog",
      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-12-25T05:46:27Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=7.00",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "assessed_at": "2026-12-30T03:46:25Z"
   },
   "aid-funding": {
    "status": "amber",
@@ -2324,28 +2324,28 @@
   "uk-floods": {
    "status": "green",
    "trend": "flat",
-   "value": "No flood warnings",
+   "value": "1 warning, 8 alerts, 0 severe",
    "value_num": 0,
-   "summary": "One Environment Agency flood warning, at Keswick Campsite, and 7 alerts at 05:41 UTC on 29 Dec",
-   "state": "At 05:41 UTC on 29 Dec the Environment Agency had one flood warning in force in England, for Keswick Campsite in Cumbria, plus 7 lower-level flood alerts and no severe flood warnings (Environment Agency). This is within the Normal band of fewer than 10 warnings.",
-   "for_you": "Check the Environment Agency flood service if you live or are staying near the River Greta in Keswick.",
-   "rubric_hit": "EA: 0 severe, 0 warnings",
+   "summary": "One flood warning in force in England early on 30 Dec, at Ulverston in Cumbria, plus eight flood alerts",
+   "state": "The Environment Agency had one flood warning, eight flood alerts and no severe warnings in force at 03:28 UTC on 30 Dec. The warning is for Dragley Beck at Ulverston, Cumbria. This is a low count for late December, so Normal holds.",
+   "for_you": "People near Dragley Beck can check the GOV.UK flood service. Others can look up their postcode there.",
+   "rubric_hit": "1 flood warning, 0 severe = Normal",
    "sources": [
     {
-     "title": "Environment Agency — Check for flooding",
+     "title": "GOV.UK — Check for flooding",
      "url": "https://check-for-flooding.service.gov.uk/",
-     "date": "2026-12-29"
+     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-29T17:56:01Z",
+   "checked_at": "2026-12-30T03:46:25Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "EA: 0 severe, 0 warnings",
-   "assessed_at": "2026-12-29T05:51:09Z"
+   "basis_detail": "EA: 0 severe, 1 warnings",
+   "assessed_at": "2026-12-30T03:46:25Z"
   }
  },
- "headline": "Cuba cut ties with the US after strikes on Havana. More ships were hit near Hormuz, Kyiv expects a mass missile strike before a New Year truce, and a deadly nor'easter cut power on the US East Coast.",
- "generated_at": "2026-12-29T17:56:01Z",
+ "headline": "Russian ballistic missiles hit Kyiv early on 30 Dec before a planned New Year ceasefire, another tanker was struck in the Strait of Hormuz, and North Korea said two more ICBM units will go on combat alert in January.",
+ "generated_at": "2026-12-30T03:46:25Z",
  "world": {
   "score": 43,
   "band": "Strained",
@@ -2376,7 +2376,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "up",
-   "summary": "Several ships hit in or near Hormuz on 28-29 Dec; transits about 35 a day on 24-26 Dec against 138 before the war",
+   "summary": "Tankers reported hit in Hormuz early on 30 Dec; transits about 35 a day on 24-26 Dec against 138 before the war",
    "signals": [
     "gulf-iran",
     "middle-east",
@@ -2395,7 +2395,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "up",
-   "summary": "At least 14 killed in a day to 28 Dec; Kyiv warns of a 70-missile strike; Putin says the missile over Finland was Russian",
+   "summary": "Russian ballistic missiles hit Kyiv early on 30 Dec, before a New Year ceasefire due to begin late that day",
    "signals": [
     "russia-ukraine",
     "russia-nato",
@@ -2442,7 +2442,7 @@
    "name": "Energy shock feeding inflation",
    "status": "amber",
    "trend": "flat",
-   "summary": "US CPI 3.7% in November; yen near 163 per dollar on 29 Dec; Bank of England held at 4% on 17 Dec by 5-4",
+   "summary": "US CPI 3.7% in November; dollar index at a 52-week high on 30 Dec; Bank of England held at 4% on 17 Dec by 5-4",
    "signals": [
     "us-inflation",
     "central-banks",
@@ -2469,7 +2469,7 @@
    "name": "US-China chip and rare-earth standoff",
    "status": "amber",
    "trend": "up",
-   "summary": "US chip export curbs due to become law on 1 Jan; China weighs rare-earth curbs, Reuters reported on 23 Dec",
+   "summary": "US chip law due on 1 Jan; China promises countermeasures and put new robot export controls in force on 29 Dec",
    "signals": [
     "semiconductors",
     "critical-minerals",

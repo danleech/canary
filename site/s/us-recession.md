@@ -1,5 +1,5 @@
 # US recession risk — WATCH (stable)
-id us-recession · Economy · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-30T07:56Z
+id us-recession · Economy · horizon acute · checked 2026-12-30T03:46Z · at this level since 2026-12-05T05:51Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-recession
 
 Value: Nov payrolls -6,000; Sahm -0.03
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 November payrolls fell 6,000, still the latest US jobs report and a Watch trigger; jobless claims remain very low
 
-Why it's at this level: US employers shed 6,000 jobs in November while unemployment dipped to 4%, per the report published on 4 Dec. One negative payrolls release meets the Watch line, and no newer report was out as of 29 Dec; December data are due in early January. Other measures are calm: the Sahm indicator is -0.03, the 10y-2y spread was +0.19 on 28 Dec (FRED) and jobless claims were 181,000 in the week to 19 Dec.
+Why it's at this level: US employers shed 6,000 jobs in November while unemployment dipped to 4%, per the report published on 4 Dec. One negative payrolls release meets the Watch line, and December data are due in early January. Other measures are calm: the Sahm indicator is -0.03, the 10y-2y spread was +0.22 on 29 Dec (FRED) and jobless claims were 181,000 in the week to 19 Dec.
 
 What this means for you: Job seekers in the US face slower hiring, though layoffs remain low. A US slowdown tends to weigh on UK exporters with some delay.
 

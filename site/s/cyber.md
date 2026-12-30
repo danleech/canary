@@ -1,5 +1,5 @@
 # Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-30T07:56Z
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-30T03:46Z · text written 2026-12-29T17:56Z · at this level since 2026-11-16T05:51Z · stale after 2026-12-30T17:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
 Value: Wyoming emergency; Phoenix Contact hit
