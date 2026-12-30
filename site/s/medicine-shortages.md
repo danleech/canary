@@ -1,5 +1,5 @@
 # Medicine shortages — WATCH (stable)
-id medicine-shortages · Global Health · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T05:56Z
+id medicine-shortages · Global Health · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/medicine-shortages
 
 Value: 7 UK shortage protocols active
@@ -8,7 +8,7 @@ Basis: published — Follows FDA, EMA and NHSBSA shortage lists, read from the c
 
 Seven UK Serious Shortage Protocols cover Creon, Estradot HRT patches and lansoprazole; two run to 15 Jan
 
-Why it's at this level: NHSBSA lists seven active Serious Shortage Protocols, last checked on 28 Dec: Creon 25000 capsules and four strengths of Estradot HRT patches, valid to 8 Jan 2027, and two strengths of lansoprazole orodispersible tablets, valid to 15 Jan 2027. Protocols for widely used medicines meet Watch. No widespread rationing or cancelled treatment across major health systems was found as of 29 Dec.
+Why it's at this level: NHSBSA lists seven active Serious Shortage Protocols, last checked on 28 Dec: Creon 25000 capsules and four strengths of Estradot HRT patches, valid to 8 Jan 2027, and two strengths of lansoprazole orodispersible tablets, valid to 15 Jan 2027. Protocols for widely used medicines meet Watch. No widespread rationing or cancelled treatment across major health systems was found as of 30 Dec.
 
 What this means for you: Under these protocols pharmacists can supply a set alternative. The NHS advises speaking to a pharmacist or GP about supply problems.
 

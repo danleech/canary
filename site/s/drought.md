@@ -1,5 +1,5 @@
 # Drought — WATCH (worsening)
-id drought · Weather & Hazards · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T05:56Z
+id drought · Weather & Hazards · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drought
 
 Value: El Nino drought: Zimbabwe to South Africa
@@ -9,7 +9,7 @@ Situation: Super El Niño [super-el-nino]
 
 El Nino drought has hit early-season crops from Zimbabwe to South Africa, with a dry outlook to February
 
-Why it's at this level: The European Commission's Joint Research Centre reported on 9 Dec that El Nino had driven early-season drought across Botswana, Zimbabwe, southern Mozambique and South Africa, with drier-than-average weather forecast to February 2027. Rains began late in Zimbabwe, delaying planting. No newer assessment was found as of 29 Dec; the next is due at the end of January. Severe dryness in a major crop region keeps Watch; no drought-driven famine or major exporter's harvest failure in the region was found.
+Why it's at this level: The European Commission's Joint Research Centre reported on 9 Dec that El Nino had driven early-season drought across Botswana, Zimbabwe, southern Mozambique and South Africa, with drier-than-average weather forecast to February 2027. Rains began late in Zimbabwe, delaying planting. No newer assessment was found as of 30 Dec; the next is due at the end of January. Severe dryness in a major crop region keeps Watch; no drought-driven famine or major exporter's harvest failure in the region was found.
 
 What this means for you: Households in southern Africa face the most direct risk to food supplies. Regional maize prices tend to respond first.
 

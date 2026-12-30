@@ -1,5 +1,5 @@
 # Cholera & mosquito-borne — ALERT (stable)
-id cholera-dengue · Global Health · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-11-06T17:59Z · stale after 2026-12-31T05:56Z
+id cholera-dengue · Global Health · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-11-06T17:59Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cholera-dengue
 
 Value: DR Congo: 1,779 cholera deaths in 2026
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 DR Congo has 72,093 suspected cholera cases and 1,779 deaths in 2026, on top of its Ebola epidemic
 
-Why it's at this level: DR Congo has recorded 72,093 suspected cholera cases and 1,779 deaths since January, according to figures reported in late December (Afreeque). ECDC's global overview of 24 Nov is the latest found. No newer count had been published as of 29 Dec. High mortality in a country with active conflict in the east, and a health system also dealing with Ebola, keeps the Alert.
+Why it's at this level: DR Congo has recorded 72,093 suspected cholera cases and 1,779 deaths since January, according to figures reported in late December (Afreeque). ECDC's global overview of 24 Nov is the latest found. No newer count had been published as of 30 Dec. High mortality in a country with active conflict in the east, and a health system also dealing with Ebola, keeps the Alert.
 
 What this means for you: Travellers can check vaccine and water-safety advice on the NHS Fit for Travel and TravelHealthPro sites.
 

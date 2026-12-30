@@ -1,16 +1,16 @@
 # UK flood warnings — NORMAL (stable)
-id uk-floods · UK Watch · horizon acute · checked 2026-12-30T11:42Z · text written 2026-12-30T05:45Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T01:42Z
+id uk-floods · UK Watch · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T07:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-floods
 
-Value: 0 severe, 1 flood warnings
-Rated on: EA: 0 severe, 1 warnings
-Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 1 warnings). Anyone can reproduce it from the public metrics file.
+Value: 0 severe, 0 flood warnings, 4 alerts
+Rated on: EA: 0 severe, 0 warnings
+Basis: measured — Set by a fixed rule applied to open data (EA: 0 severe, 0 warnings). Anyone can reproduce it from the public metrics file.
 
-One flood warning in force in England early on 30 Dec, at Ulverston in Cumbria, plus eight flood alerts
+No flood warnings in force in England at 12:45 UTC on 30 Dec; four lower-level flood alerts
 
-Why it's at this level: The Environment Agency had one flood warning, eight flood alerts and no severe warnings in force at 03:28 UTC on 30 Dec. The warning is for Dragley Beck at Ulverston, Cumbria. This is a low count for late December, so Normal holds.
+Why it's at this level: The Environment Agency had no severe flood warnings, no flood warnings and four flood alerts in force at 12:45 UTC on 30 Dec. The earlier warning at Ulverston, Cumbria, is no longer in force. This is a low count for late December, so Normal holds.
 
-What this means for you: People near Dragley Beck can check the GOV.UK flood service. Others can look up their postcode there.
+What this means for you: People can look up their postcode on the GOV.UK flood service.
 
 Why it matters: Flooding is the UK's most common natural hazard; Environment Agency flood warnings are separate from Met Office weather warnings.
 What moves it: Heavy rain, saturated ground, storm surges, high river levels.

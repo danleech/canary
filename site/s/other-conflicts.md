@@ -1,15 +1,15 @@
-# Other armed conflicts — ALERT (worsening)
-id other-conflicts · Armed Conflict · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-12-28T17:48Z · stale after 2026-12-31T05:56Z
+# Other armed conflicts — ALERT (stable)
+id other-conflicts · Armed Conflict · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-28T17:48Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/other-conflicts
 
-Value: Cuba cuts US ties after strikes on Havana
+Value: No new US strikes on Cuba; UN met 29 Dec
 Rated on: A capital under attack in a conflict not tracked elsewhere (Havana, 28 Dec) = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US strikes on Cuba [us-cuba-strikes]
 
-Cuba broke diplomatic ties with the US after strikes on Havana on 28 Dec; the UN Security Council met on 29 Dec
+No new US strikes on Cuba were reported by 30 Dec; the UN Security Council met on 29 Dec without taking action
 
-Why it's at this level: US aircraft struck a naval shipyard and military facility in Havana's port before dawn on 28 Dec; Trump said the target was a drone and missile programme, which Cuba denies having. Cuba said one person was injured, cut diplomatic ties and ordered US diplomats out (PBS/AP). Trump warned of a crippling attack if Cuba retaliates; no retaliation had been reported as of 29 Dec. UN chief Guterres said the strikes violated international law, and the Security Council met on 29 Dec. A capital under attack sets the Alert.
+Why it's at this level: US aircraft struck a military facility in Havana before dawn on 28 Dec; Washington said it targeted drones that posed a threat, which Cuba denies. Cuba said one person was injured and broke off diplomatic ties. The UN Security Council met on 29 Dec without taking action, and diplomats of both countries were still in place (AP via OPB, 30 Dec). Trump has not ruled out further action (PBS). An attack on a capital within the past few days keeps the Alert; no new strikes or military retaliation had been reported.
 
 What this means for you: FCDO travel advice covers Cuba. Flights and consular services there may change at short notice.
 
@@ -19,6 +19,6 @@ What moves it: Coups, border clashes, insurgencies, state collapse, outside inte
 Rubric — Alert: A new interstate war, a capital under attack, or mass-atrocity warnings in a conflict not tracked elsewhere. | Watch: Crisis Group's CrisisWatch or credible reporting shows a significant deterioration in a conflict not tracked elsewhere. | Normal: No conflict outside the named list is escalating sharply.
 
 Sources:
-- PBS News (AP) — The latest on US strikes on Cuba (2026-12-29) https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba
-- The Defense Post — Cuba breaks diplomatic ties with US, orders American diplomats out (2026-12-29) https://thedefensepost.com/2026/12/29/cuba-breaks-ties-us/
+- OPB (AP) — US and Cuban diplomats spar at United Nations over airstrikes (2026-12-30) https://www.opb.org/article/2026/12/30/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/
+- PBS News — What we know about the US military strike on Cuba () https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba
 - ABC News (Australia) — Trump tells Cuba retaliation would be foolish (2026-12-29) https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794

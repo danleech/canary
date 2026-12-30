@@ -1,5 +1,5 @@
 # Famine — WATCH (stable)
-id famine · Humanitarian · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T05:56Z
+id famine · Humanitarian · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/famine
 
 Value: Famine projected: 3 Jonglei areas by March
@@ -8,7 +8,7 @@ Basis: published — Follows IPC classifications and FEWS NET, read from the cit
 
 IPC projects famine in Nyirol, Uror and Akobo West, South Sudan, by the end of March 2027
 
-Why it's at this level: The IPC projects famine in Nyirol, Uror and Akobo West in Jonglei, South Sudan, before the end of March 2027, with Akobo East at risk from December. About 7.3 million people face high acute food insecurity through March, including more than 152,000 in the most severe phase. Its review committee said in December that improvement is highly unlikely without major change. These are projections, not a current Famine classification, so Watch holds as of 29 Dec.
+Why it's at this level: The IPC projects famine in Nyirol, Uror and Akobo West in Jonglei, South Sudan, before the end of March 2027, with Akobo East at risk from December. About 7.3 million people face high acute food insecurity through March, including more than 152,000 in the most severe phase. Its review committee said in December that improvement is highly unlikely without major change. These are projections, not a current Famine classification, so Watch holds as of 30 Dec.
 
 What this means for you: Aid agencies including WFP and the UN publish updates on the response in South Sudan.
 

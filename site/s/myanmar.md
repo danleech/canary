@@ -1,5 +1,5 @@
 # Myanmar — WATCH (stable)
-id myanmar · Armed Conflict · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-12-14T17:52Z · stale after 2026-12-31T05:56Z
+id myanmar · Armed Conflict · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-14T17:52Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/myanmar
 
 Value: Air strike in Kachin, 26 Dec: 5 reported dead
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 Residents say an air strike killed at least five civilians in Kachin on 26 Dec; no major city has fallen
 
-Why it's at this level: Residents said military jets bombed near a monastery in Mansi township, Kachin state, on 26 Dec, killing at least five civilians including a child (MoeMaKa). Further strikes were reported in Sagaing and Karenni on 25-26 Dec, and five civilians were killed in Karenni earlier in the week (Khaosod). The monitoring group AAPP counts 8,933 civilians killed since the 2021 coup. No major city has fallen and no cross-border escalation was found as of 29 Dec, so Watch holds.
+Why it's at this level: Residents said military jets bombed near a monastery in Mansi township, Kachin state, on 26 Dec, killing at least five civilians including a child (MoeMaKa). Further strikes were reported in Sagaing and Karenni on 25-26 Dec, and five civilians were killed in Karenni earlier in the week (Khaosod). The monitoring group AAPP counts 8,933 civilians killed since the 2021 coup. No major city has fallen and no cross-border escalation was found as of 30 Dec, so Watch holds.
 
 What this means for you: FCDO travel advice covers Myanmar and the Thai border area.
 

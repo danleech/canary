@@ -1,5 +1,5 @@
 # Euro-area economy — NORMAL (improving)
-id euro-growth · Economy · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T05:56Z
+id euro-growth · Economy · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/euro-growth
 
 Value: Composite PMI 51.3 (Dec flash), from 51.9
@@ -8,7 +8,7 @@ Basis: published — Follows Eurostat GDP and HCOB PMI, read from the cited sour
 
 Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low
 
-Why it's at this level: The flash euro-area composite PMI fell to 51.3 in December from 51.9, a six-month low, with services at 50.9 and manufacturing at 52.1 (S&P Global, 16 Dec). Germany slowed to 53.1 and France stayed in contraction at 46.0. The survey is consistent with growth of about 0.2% in the fourth quarter. The index remains above 50, so Normal holds as of 29 Dec, trending down.
+Why it's at this level: The flash euro-area composite PMI fell to 51.3 in December from 51.9, a six-month low, with services at 50.9 and manufacturing at 52.1 (S&P Global, 16 Dec). Germany slowed to 53.1 and France stayed in contraction at 46.0. The survey is consistent with growth of about 0.2% in the fourth quarter. The index remains above 50, so Normal holds as of 30 Dec, trending down.
 
 What this means for you: Slower euro-area demand tends to affect UK exporters and firms with customers in France and Germany first.
 

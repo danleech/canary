@@ -1,5 +1,5 @@
 # Volcanic & aviation ash — WATCH (stable)
-id volcanic · Weather & Hazards · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-12-06T17:51Z · stale after 2026-12-31T05:56Z
+id volcanic · Weather & Hazards · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-06T17:51Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/volcanic
 
 Value: Sheveluch, Great Sitkin code Orange
@@ -8,7 +8,7 @@ Basis: published — Follows Volcano observatories' aviation colour codes, VAACs
 
 Sheveluch and Great Sitkin stay at aviation code Orange; Semeru ash reached 16,000 ft on 28 Dec; no Red code
 
-Why it's at this level: The Smithsonian and USGS weekly report for 17-23 Dec kept Sheveluch in Kamchatka and Great Sitkin in Alaska at aviation code Orange, with no volcano at Red. An advisory on 28 Dec put ash from Semeru, Indonesia, at up to 16,000 ft. Kilauea in Hawaii was lowered from Orange to Yellow on 28 Dec after its latest eruptive episode (USGS). Orange codes near North Pacific air routes keep Watch; no Red code, VEI 4+ eruption or major airspace closure was found as of 29 Dec.
+Why it's at this level: The Smithsonian and USGS weekly report for 17-23 Dec kept Sheveluch in Kamchatka and Great Sitkin in Alaska at aviation code Orange, with no volcano at Red. An advisory on 28 Dec put ash from Semeru, Indonesia, at up to 16,000 ft. Kilauea in Hawaii was lowered from Orange to Yellow on 28 Dec after its latest eruptive episode (USGS). Orange codes near North Pacific air routes keep Watch; no Red code, VEI 4+ eruption or major airspace closure was found as of 30 Dec.
 
 What this means for you: Passengers on North Pacific and Indonesian routes may see delays or diversions; airlines and airports publish updates.
 

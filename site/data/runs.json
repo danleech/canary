@@ -1,5 +1,64 @@
 [
  {
+  "t": "2026-12-30T17:46:15Z",
+  "applied": 89,
+  "changed": [
+   "civil-unrest",
+   "uk-weather"
+  ],
+  "warnings": [],
+  "note": "Data feeds were unreachable from the run environment, so metrics are from the 12:45 UTC workflow fetch.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 25,
+   "published": 12,
+   "judged": 52
+  },
+  "held": 34,
+  "sources": {
+   "citations": 121,
+   "news_citations": 91,
+   "outlets": 93,
+   "top_news_outlets": [
+    [
+     "aljazeera.com",
+     4
+    ],
+    [
+     "thenationalnews.com",
+     4
+    ],
+    [
+     "tradingeconomics.com",
+     4
+    ],
+    [
+     "abc.net.au",
+     3
+    ],
+    [
+     "aa.com.tr",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 58,
+   "predicted_active": 4,
+   "quiet_but_status_changed": [
+    "civil-unrest"
+   ],
+   "quiet_but_trend_changed": [
+    "aid-funding",
+    "outages",
+    "respiratory",
+    "sanctions",
+    "sovereign-debt"
+   ]
+  }
+ },
+ {
   "t": "2026-12-30T11:42:26Z",
   "applied": 41,
   "changed": [],
@@ -9627,44 +9686,6 @@
     "other-conflicts",
     "semiconductors"
    ]
-  }
- },
- {
-  "t": "2026-11-20T11:42:08Z",
-  "applied": 41,
-  "changed": [
-   "gold"
-  ],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 21,
-   "published": 2,
-   "judged": 18
-  },
-  "held": 39,
-  "sources": {
-   "citations": 4,
-   "news_citations": 3,
-   "outlets": 3,
-   "top_news_outlets": [
-    [
-     "unn.ua",
-     2
-    ],
-    [
-     "kyivindependent.com",
-     1
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 18,
-   "predicted_active": 2,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
   }
  }
 ]

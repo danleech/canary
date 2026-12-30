@@ -1,15 +1,15 @@
-# Respiratory variants & flu — WATCH (stable)
-id respiratory · Global Health · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T05:56Z
+# Respiratory variants & flu — WATCH (worsening)
+id respiratory · Global Health · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/respiratory
 
-Value: England flu 12.6/100k; US flu 10m+ cases
+Value: US flu 12m+ cases; England 12.6/100k
 Rated on: Unusually early flu season in the northern hemisphere = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Early, severe UK flu season [uk-flu-season]
 
-US flu passes 10 million illnesses in an early season rated low severity overall; flu in England is easing
+US flu passes 12 million illnesses, with high activity in two-thirds of states; flu in England is easing
 
-Why it's at this level: CDC estimates at least 10 million flu illnesses, 140,000 hospitalisations and 7,800 deaths in the US this season as of 12 Dec, with outpatient visits above baseline for six weeks; it rates overall severity as low so far, and moderate for over-65s. In England, flu admissions fell to 12.60 per 100,000 in the week to 20 Dec while RSV rose (UKHSA, 24 Dec). An early northern season keeps Watch; no WHO variant of concern was found as of 29 Dec.
+Why it's at this level: CDC estimates at least 12 million flu illnesses, 170,000 hospitalisations and 9,700 deaths in the US this season as of 19 Dec, with high or very high activity in two-thirds of states (ABC News, 30 Dec). In England, flu admissions fell to 12.60 per 100,000 in the week to 20 Dec while RSV rose (UKHSA, 24 Dec). The COVID-19 variant PJ.2.1 is spreading; WHO lists it as under monitoring, its lowest tier (Gavi). An early northern season keeps Watch; no WHO variant of concern was found as of 30 Dec.
 
 What this means for you: The NHS offers flu, COVID-19 and RSV vaccines to eligible groups; its website lists who can have them.
 
@@ -19,5 +19,6 @@ What moves it: Viral evolution, waning immunity, seasonal patterns, vaccine matc
 Rubric — Alert: WHO designates a variant of concern, or flu or COVID-19 hospitalisations strain several countries' health systems. | Watch: WHO designates a new variant of interest, or a hemisphere's flu season is unusually early or severe. | Normal: No WHO variant of interest rising fast; flu seasons of normal severity.
 
 Sources:
-- CDC — FluView: week 49, ending 12 December 2026 (2026-12-18) https://www.cdc.gov/fluview/surveillance/2026-week-49.html
+- ABC News (US) — Two-thirds of US states reporting high flu activity, CDC says (2026-12-30) https://abcnews.go.com/Health/thirds-us-states-reporting-high-flu-activity-cdc/story?id=139258021
+- Gavi — COVID variant perijove is spreading: what we know () https://www.gavi.org/vaccineswork/covid-variant-perijove-spreading-here-what-we-know
 - UKHSA — National flu and COVID-19 surveillance report: 24 December 2026 (2026-12-24) https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-24-december-2026-week-52

@@ -1,14 +1,14 @@
-# Civil unrest — WATCH (worsening)
-id civil-unrest · Humanitarian · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T05:56Z
+# Civil unrest — ALERT (worsening)
+id civil-unrest · Humanitarian · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-30T17:46Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/civil-unrest
 
-Value: Bangladesh: 17 killed, ~16 of 64 districts
-Rated on: Deadly unrest in one country (17 killed) = Watch; about a quarter of districts, not nationwide
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Bangladesh: 17 killed; nationwide army operation
+Rated on: Deadly nationwide unrest (17 killed) and a nationwide security crackdown in a major country = Alert
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Deaths in Bangladesh unrest over Sheikh Hasina rise to 17, with violence in about a quarter of districts
+Bangladesh launched a nationwide army and police operation after clashes over Sheikh Hasina killed at least 17
 
-Why it's at this level: At least 17 people have been killed in unrest in Bangladesh since former prime minister Sheikh Hasina tried to return from India on 28 Dec, authorities said on 29 Dec. Nine died near Gopalganj and eight in other districts, and violence spread to about a quarter of the country's 64 districts. Police arrested more than 200 people in Dhaka (Reuters). Deadly unrest in one country meets Watch, rising. It has not been reported as nationwide, so Alert is not met.
+Why it's at this level: At least 17 people were killed and nearly 200 injured in what Al Jazeera described as nationwide clashes on 28 Dec, after former prime minister Sheikh Hasina tried to return from India. The government then launched a nationwide operation by the army, police and border guards, with troops deployed in at least five districts (Al Jazeera; Business Standard). It says the aim is to restore order and recover illegal weapons. Deadly unrest on this scale with a nationwide security operation moves this from Watch to Alert.
 
 What this means for you: FCDO travel advice covers Bangladesh, including areas to avoid and transport disruption.
 
@@ -18,5 +18,6 @@ What moves it: Cost of living, elections, corruption, repression, food and fuel 
 Rubric — Alert: Deadly nationwide unrest or a state crackdown in a major country. | Watch: Significant protests in several countries or deadly unrest in one. | Normal: No deadly mass unrest in large countries.
 
 Sources:
+- Al Jazeera — Bangladesh launches security crackdown after Sheikh Hasina's failed return (2026-12-30) https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return
+- Business Standard — Bangladesh launches nationwide operation amid violence over Hasina return (2026-12-29) https://business-standard.com/amp/world-news/bangladesh-launches-nationwide-operation-amid-violence-over-hasina-return-126122901346_1.html
 - Kathmandu Post (Reuters) — Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held (2026-12-29) https://kathmandupost.com/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-held
-- The Quint — At least 17 killed, dozens injured in Bangladesh violence amid Hasina entry row (2026-12-29) https://www.thequint.com/news/breaking-news/at-least-17-killed-dozens-injured-in-bangladesh-violence-amid-hasina-entry-row

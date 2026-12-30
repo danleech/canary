@@ -1,5 +1,5 @@
 # UK strikes & disruption — NORMAL (stable)
-id uk-disruption · UK Watch · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-12-25T17:53Z · stale after 2026-12-31T05:56Z
+id uk-disruption · UK Watch · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-25T17:53Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-disruption
 
 Value: TPE and Chiltern strikes, 31 Dec
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 No national strike this week; rail strikes at TransPennine Express and Chiltern are due on 31 Dec
 
-Why it's at this level: RMT members at TransPennine Express and Chiltern Railways struck on 27 Dec and further walkouts are due on 31 Dec, with engineering works adding to delays on other routes (UKNIP). Planned London Underground strikes have reportedly been suspended. This is action at two regional operators. No national-scale strike or infrastructure failure was found as of 29 Dec, so Normal holds.
+Why it's at this level: RMT members at TransPennine Express and Chiltern Railways struck on 27 Dec and further walkouts are due on 31 Dec, with engineering works adding to delays on other routes (UKNIP). Planned London Underground strikes have reportedly been suspended. This is action at two regional operators. No national-scale strike or infrastructure failure was found as of 30 Dec, so Normal holds.
 
 What this means for you: Rail passengers can check National Rail for service changes around 31 Dec.
 

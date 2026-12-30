@@ -1,15 +1,15 @@
 # Israel, Gaza & region — ALERT (stable)
-id middle-east · Armed Conflict · horizon acute · checked 2026-12-30T11:42Z · text written 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T01:42Z
+id middle-east · Armed Conflict · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T07:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/middle-east
 
-Value: Israeli strikes in Lebanon, Gaza, Syria
-Rated on: Multi-front escalation: Lebanon, Gaza and Syria, 26-29 Dec = Alert
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Israeli strike near Tripoli, north Lebanon
+Rated on: Multi-front escalation: Lebanon, Gaza and Syria, 26-30 Dec = Alert
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Israeli strikes reported in south Lebanon on 29 Dec, after strikes in Lebanon, Gaza and Syria on 26-27 Dec
+Israel struck a vehicle near Tripoli on 30 Dec that it said carried Hezbollah weapons, a rare attack in north Lebanon
 
-Why it's at this level: Lebanese sources reported Israeli strikes in south Lebanon on 29 Dec (Jerusalem Post). On 26-27 Dec Israel killed a senior Hezbollah commander south of Beirut and struck the Bekaa region, strikes in Gaza killed nine Palestinians including a child, and Israeli shelling damaged a water station in southern Syria (ABC Australia). Military action on several fronts keeps the Alert.
+Why it's at this level: Israel said on 30 Dec it struck a weapons shipment bound for Hezbollah near Tripoli, a rare attack in north Lebanon. Lebanese state media said a drone hit a bus; no deaths were reported (The National). On 26-27 Dec Israel killed a senior Hezbollah commander near Beirut and struck the Bekaa region, strikes in Gaza killed nine Palestinians including a child, and shelling damaged a water station in southern Syria (ABC Australia). Military action on several fronts keeps the Alert.
 
 What this means for you: FCDO travel advice covers Israel, Lebanon and the Palestinian territories, and can change at short notice.
 
@@ -19,5 +19,6 @@ What moves it: Ceasefire status, Iran-linked groups, hostage talks, humanitarian
 Rubric — Alert: Multi-front escalation, major cross-border strikes between Israel and its neighbours, or mass-casualty events. | Watch: Ongoing hostilities on one front, or a ceasefire repeatedly violated. | Normal: Ceasefires holding across fronts (Gaza, Lebanon, Syria, Yemen).
 
 Sources:
+- The National — Israel strikes Hezbollah weapons shipment in rare attack on north Lebanon (2026-12-30) https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/
+- WHBL (Reuters) — Israeli military says it struck weapons shipment in Lebanon (2026-12-30) https://whbl.com/2026/12/30/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-for-hezbollah/
 - ABC News (Australia) — Israel escalates strikes on Lebanon after killing Hezbollah commander (2026-12-28) https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456
-- Jerusalem Post — Live updates, 29 December (2026-12-29) https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640

@@ -1,5 +1,5 @@
 # US jobless claims — NORMAL (stable)
-id jobless-claims · Economy · horizon acute · checked 2026-12-29T17:56Z · at this level since 2026-11-01T17:51Z · stale after 2026-12-31T05:56Z
+id jobless-claims · Economy · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-01T05:46Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/jobless-claims
 
 Value: 181k; 4wk avg 184,500 (19 Dec)
@@ -8,7 +8,7 @@ Basis: measured — Set by a fixed rule applied to open data (4wk avg % above 52
 
 US initial jobless claims 181,000 in the week to 19 Dec; four-week average 184,500, the lowest since 1969
 
-Why it's at this level: Initial US jobless claims were 181,000 in the week to 19 Dec, unchanged on the week, and the four-week average fell to 184,500, its lowest since 1969 and equal to its 52-week low (FRED, fetched 29 Dec). That is far below the line of 15% above the low that would mean Watch. No newer weekly figure had been published as of 29 Dec.
+Why it's at this level: Initial US jobless claims were 181,000 in the week to 19 Dec, unchanged on the week, and the four-week average fell to 184,500, its lowest since 1969 and equal to its 52-week low (FRED, fetched 30 Dec). That is far below the line of 15% above the low that would mean Watch. The next weekly figure is due on 31 Dec.
 
 What this means for you: US layoffs remain rare, even though hiring has slowed.
 
