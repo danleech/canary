@@ -1,14 +1,14 @@
 # DR Congo (east) — WATCH (worsening)
-id drc-east · Armed Conflict · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
+id drc-east · Armed Conflict · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/drc-east
 
-Value: FRN reported in Uvira suburbs, 30 Dec
+Value: FRN reported in Uvira; fall not confirmed
 Rated on: Active fighting at Uvira = Watch; capture of a major city not confirmed
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Rebels are reported to have entered suburbs of Uvira; the city's capture has not been confirmed
+Rebels are reported inside parts of Uvira and demand that the army surrender; the city's capture is not confirmed
 
-Why it's at this level: Rwandan outlet Taarifa reported on 30 Dec that FRN rebels, led by former president Joseph Kabila, had entered suburbs of Uvira and were advancing on its southern districts. The Defense Post described the city as relatively calm the same day and said Burundi's president believes the FRN is ready for talks. The rebels took Katabona on 27 Dec. Entry into the city is not independently confirmed and no report found by 30 Dec says it has fallen, so Watch holds, rising; its capture would meet the Alert line.
+Why it's at this level: Rwandan outlet Taarifa reported on 30 Dec that FRN rebels, led by former president Joseph Kabila, had entered parts of Uvira and were advancing on several neighbourhoods. Kabila demanded that Congolese forces lay down their arms and Burundian troops leave. The Defense Post described the city as relatively calm the same day and said Burundi's president believes the FRN is ready for talks. No report found by 31 Dec confirms that Uvira has fallen, so Watch holds, rising; its capture would meet the Alert line.
 
 What this means for you: FCDO travel advice covers eastern DR Congo and neighbouring Burundi.
 

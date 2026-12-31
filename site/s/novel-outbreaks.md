@@ -1,14 +1,14 @@
-# Novel / unexplained outbreaks — WATCH (stable)
-id novel-outbreaks · Global Health · horizon acute · checked 2026-12-31T11:42Z · text written 2026-12-31T05:44Z · at this level since 2026-12-23T05:47Z · stale after 2027-01-01T01:42Z
+# Novel / unexplained outbreaks — WATCH (worsening)
+id novel-outbreaks · Global Health · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-12-23T05:47Z · stale after 2027-01-01T07:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/novel-outbreaks
 
-Value: MERS cluster in Urumqi, source unknown
-Rated on: Unexplained MERS cluster under investigation = Watch; no human-to-human spread reported
+Value: MERS, Urumqi: contact has antibodies
+Rated on: Unexplained MERS cluster under investigation = Watch; person-to-person spread not established
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-Source of three MERS cases in Urumqi, China, is still unknown; no secondary infections have been identified
+A household contact of a MERS patient in Urumqi, China, has antibodies; WHO is checking for person-to-person spread
 
-Why it's at this level: Three people in Urumqi, Xinjiang, were confirmed with MERS and one died. None had a known link to camels or to regions where the virus is endemic, and no secondary infections have been identified (El Heraldo, 30 Dec). WHO's expert group called on 24 Dec for animal testing and wider surveillance, and WHO advises no travel or trade restrictions. Mexico has issued a travel notice for the city. The source was still unknown as of 31 Dec, which keeps Watch.
+Why it's at this level: WHO said on 31 Dec that an adult living with one of three confirmed MERS patients in Urumqi, China, has antibodies to the virus but no symptoms. It is too early to count this as a fourth case or to conclude that it passed between people, and WHO reports no sustained person-to-person transmission. One of the three patients died, and none had camel exposure or a known link to the others. The unexplained source keeps Watch, with the trend up; no spread across borders was found.
 
 What this means for you: No travel restrictions advised; follow NHS advice if unwell after travel.
 
@@ -18,5 +18,5 @@ What moves it: Surveillance reports, unknown illnesses, new pathogens.
 Rubric — Alert: A novel pathogen with evidence of human-to-human spread across borders. | Watch: An unexplained cluster or novel pathogen under investigation. | Normal: No unexplained clusters under international investigation.
 
 Sources:
-- El Heraldo — Mexico issues travel alert for Urumqi, China, after MERS-CoV cases confirmed (2026-12-30) https://www.heraldousa.com/mexico-en/2026/12/30/mexico-issues-travel-alert-for-urumqi-china-after-mers-cov-cases-confirmed-108590.html
-- WHO — TAG-VE statement on MERS coronavirus (2026-12-24) https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus
+- WHO — Middle East respiratory syndrome, China (DON639) (2026-12-31) https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639
+- Antigua News — MERS antibodies found in patient's relative in China (2026-12-31) https://antigua.news/2026/12/31/china-mers-antibodies-urumqi-household-contact

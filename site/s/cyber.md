@@ -1,14 +1,14 @@
-# Major cyber incidents — WATCH (worsening)
-id cyber · Technology & Cyber · horizon acute · checked 2026-12-31T11:42Z · at this level since 2026-11-16T05:51Z · stale after 2027-01-01T01:42Z
+# Major cyber incidents — ALERT (worsening)
+id cyber · Technology & Cyber · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-12-31T17:47Z · stale after 2027-01-01T07:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cyber
 
-Value: Malta, Dutch bank services still limited
-Rated on: Suspected attack disrupting a large bank = Watch; no confirmed national-scale attack on critical infrastructure
+Value: Italy: online banking off for 5m customers
+Rated on: National-scale attack disrupting finance: CSE, Italy, ~5m online banking users = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Malta's largest bank restored some payments but online banking is still shut; a Dutch incident delayed welfare payments
+An attacked IT provider is shutting online banking for about 5 million Italians to 4 Jan; 18+ European banks have limits
 
-Why it's at this level: Bank of Valletta, Malta's largest bank, has restored some payment systems after a cyberattack, but online banking was still suspended and transfers to other banks restricted (The Shift News, 31 Dec). In the Netherlands an incident at public-sector lender BNG delayed some welfare payments, and two savings banks limited access; the Dutch cyber centre says most attacks are failing (NL Times). This is near the Alert line, but no confirmed national-scale attack on finance, power or health was found, so Watch holds, rising.
+Why it's at this level: CSE, which runs IT for more than 200 Italian banks and financial firms, was attacked on 25-28 Dec and is suspending online banking for about 5 million users from 31 Dec to 4 Jan as a precaution (Il Fatto Quotidiano). At least 18 banks in six European countries have limited online services in two weeks, some after breaches (The Record), and France's prime minister called the attacks there unprecedented (Reuters via Dawn). National-scale disruption to finance moves this from Watch to Alert. No authority has linked the incidents.
 
 What this means for you: Customers of affected banks can check their bank's own notices. The NCSC publishes guidance on phishing, passwords and data breaches.
 
@@ -18,6 +18,6 @@ What moves it: Ransomware gangs, state actors, zero-days, supply-chain compromis
 Rubric — Alert: National-scale attack on critical infrastructure (power, health, finance), or a destructive state-attributed attack. | Watch: Ransomware or attack disrupting a large company or critical service, or a mass-exploited zero-day. | Normal: No major incidents disrupting critical services this week.
 
 Sources:
-- The Shift News — BOV restores payment systems but online banking remains suspended (2026-12-31) https://theshiftnews.com/2026/12/31/bov-restores-payment-systems-but-online-banking-remains-suspended/
-- NL Times — National cybersecurity center sees increase in cyber threat affecting financial sector (2026-12-30) https://nltimes.nl/2026/12/30/national-cybersecurity-center-sees-increase-cyber-threat-affecting-financial-sector
+- The Record — European banks shut off online services as cyberattacks surge (2026-12-31) https://therecord.media/european-banks-shut-online-services-amid-ai-fears
+- Il Fatto Quotidiano — Attacco hacker banche: home banking e app spenti fino al 4 gennaio (2026-12-31) https://www.ilfattoquotidiano.it/2026/12/31/attacco-hacker-banche-home-banking-notizie/8616822/
 - Dawn — Banks strengthen their defences amid wave of year-end cyber attacks (2026-12-31) https://dawn.com/news/2054916/banks-strengthen-their-defences-amid-wave-of-year-end-cyber-attacks

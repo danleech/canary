@@ -1,5 +1,5 @@
 # Private credit stress — WATCH (stable)
-id private-credit · Markets · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-01T05:46Z
+id private-credit · Markets · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/private-credit
 
 Value: Apollo ADS requests 13.3%, capped at 5%
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 1 source from 1 outlet against th
 
 Big private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs traded below 70% of NAV
 
-Why it's at this level: Apollo Debt Solutions received Q4 repurchase requests of 13.3% of shares, down from 14.7% in Q3, and plans to repurchase about $700m, its usual 5% limit. Fitch's US private-credit default rate eased to 5.8% in November from 6.2%, but 50 borrowers moved to partial payment-in-kind in Q3, up from 32 in Q1 (Reuters, 24 Dec). Morningstar DBRS counted 26 of 45 listed BDCs below 70% of NAV in early December. No forced sales or bank losses were found as of 30 Dec, so Watch holds.
+Why it's at this level: Apollo Debt Solutions received Q4 repurchase requests of 13.3% of shares, down from 14.7% in Q3, and plans to repurchase about $700m, its usual 5% limit. Fitch's US private-credit default rate eased to 5.8% in November from 6.2%, but 50 borrowers moved to partial payment-in-kind in Q3, up from 32 in Q1 (Reuters, 24 Dec). Morningstar DBRS counted 26 of 45 listed BDCs below 70% of NAV in early December. No newer data, forced sales or bank losses were found as of 31 Dec, so Watch holds.
 
 What this means for you: Investors in semi-liquid credit funds may face limits on withdrawals. Businesses that borrow from private lenders may see tighter terms.
 

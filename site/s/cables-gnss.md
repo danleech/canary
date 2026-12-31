@@ -1,14 +1,14 @@
 # Undersea cables & GPS — WATCH (stable)
-id cables-gnss · Technology & Cyber · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
+id cables-gnss · Technology & Cyber · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/cables-gnss
 
 Value: 2,355 GPS spoofing cases on UK airlines in 1 yr
 Rated on: Widespread GNSS interference affecting aviation = Watch; no cable cuts found
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 30 Dec
+Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 31 Dec
 
-Why it's at this level: The six largest UK airlines recorded 2,355 GPS spoofing incidents in the past year, about 1,500 of them in eastern Europe near Russia's border and Kaliningrad (Militarnyi, 29 Dec). Finland and NATO allies tracked a Russian-flagged tanker from the Baltic to the Atlantic in early December after a tip-off that its crew planned to drag its anchor over cables; it passed without incident and the plot is unproven (Tom's Hardware). Widespread interference keeps Watch. No new undersea cable cut or confirmed sabotage was found as of 30 Dec.
+Why it's at this level: The six largest UK airlines recorded 2,355 GPS spoofing incidents in the past year, about 1,500 of them in eastern Europe near Russia's border and Kaliningrad (Militarnyi, 29 Dec). Finland and NATO allies tracked a Russian-flagged tanker from the Baltic to the Atlantic in early December after a tip-off that its crew planned to drag its anchor over cables; it passed without incident and the plot is unproven (Tom's Hardware). Widespread interference keeps Watch. No new undersea cable cut or confirmed sabotage was found as of 31 Dec.
 
 What this means for you: Flights near the Baltic, Black Sea and Middle East may be rerouted. The UK Civil Aviation Authority oversees airline safety.
 

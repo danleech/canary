@@ -1,5 +1,5 @@
 # El Niño / La Niña — ALERT (stable)
-id enso · Climate · horizon seasonal · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
+id enso · Climate · horizon seasonal · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/enso
 
 Value: ONI +2.73 (El Nino, Sep-Nov)
@@ -9,7 +9,7 @@ Situation: Super El Niño [super-el-nino]
 
 Very strong El Nino: NOAA's index +2.73C for September-November, far above the 1.5C strong-event line
 
-Why it's at this level: NOAA's Oceanic Nino Index for September-November stands at +2.73C, far above the +1.5C threshold for a strong event (NOAA CPC, fetched 30 Dec). No newer value had been published as of 30 Dec; the October-December figure is due in early January. Strong El Nino events tend to bring drought to southern Africa, Indonesia and Australia and heavy rain to parts of South America.
+Why it's at this level: NOAA's Oceanic Nino Index for September-November stands at +2.73C, far above the +1.5C threshold for a strong event (NOAA CPC, fetched 31 Dec). No newer value had been published as of 31 Dec; the October-December figure is due in early January. Strong El Nino events tend to bring drought to southern Africa, Indonesia and Australia and heavy rain to parts of South America.
 
 What this means for you: Food prices and weather in the tropics are most affected. The Met Office publishes guidance on seasonal outlooks.
 
@@ -19,4 +19,4 @@ What moves it: Pacific trade winds and ocean heat content.
 Rubric — Alert: |ONI| ≥ 1.5 (strong event). | Watch: |ONI| 0.5–1.5 (weak/moderate event). | Normal: Oceanic Niño Index between −0.5 and +0.5 (neutral).
 
 Sources:
-- NOAA CPC — Oceanic Nino Index (ONI v5) (2026-12-30) https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php
+- NOAA CPC — Oceanic Nino Index (ONI v5) (2026-12-31) https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php

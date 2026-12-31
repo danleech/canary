@@ -1,10 +1,10 @@
 # FTSE 100 — NORMAL (stable)
-id ftse · Markets · horizon acute · checked 2026-12-31T11:42Z · text written 2026-12-31T05:44Z · at this level since 2026-11-23T17:52Z · stale after 2027-01-01T01:42Z
+id ftse · Markets · horizon acute · checked 2026-12-31T17:47Z · text written 2026-12-31T05:44Z · at this level since 2026-11-23T17:52Z · stale after 2027-01-01T07:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ftse
 
-Value: 10,949, -0.3% from high
-Rated on: FTSE drawdown 0.27% below the 5% Watch line
-Basis: measured — Set by a fixed rule applied to open data (FTSE drawdown % = 0.27). Anyone can reproduce it from the public metrics file.
+Value: 10,954, -0.2% from high
+Rated on: FTSE drawdown 0.22% below the 5% Watch line
+Basis: measured — Set by a fixed rule applied to open data (FTSE drawdown % = 0.22). Anyone can reproduce it from the public metrics file.
 
 FTSE 100 at 10,949 on 30 Dec, 0.3% below its record and up 1.4% on the week
 

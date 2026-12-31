@@ -1,5 +1,5 @@
 # Chip supply — WATCH (worsening)
-id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
+id semiconductors · Technology & Cyber · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/semiconductors
 
 Value: US chip export law due at start of January
@@ -9,7 +9,7 @@ Situation: US-China chip and rare-earth standoff [us-china-tech]
 
 US chip export controls are about to become law; Samsung and SK hynix licences for China plants expire on 31 Dec
 
-Why it's at this level: The US Export Controls Modernization Act is expected to become law at the start of January after Trump said he would let it take effect unsigned. US approvals for Samsung and SK hynix to ship chip-making tools to their China plants expire on 31 Dec, and no 2027 renewal had been reported by 28 Dec (Tech Times). Both are also exposed if China answers with rare-earth curbs (Korea Times). New controls keep Watch, rising; no disruption to TSMC or Samsung output was found as of 30 Dec.
+Why it's at this level: The US Export Controls Modernization Act is due to take effect on 1 or 2 Jan after President Trump said he would let it become law unsigned. US approvals for Samsung and SK hynix to ship chip-making tools to their China plants expire on 31 Dec, and no renewal had been reported in the coverage found (Tech Times). Both are also exposed if China answers with rare-earth curbs (Korea Times). New controls keep Watch, rising; no disruption to TSMC or Samsung output was found as of 31 Dec.
 
 What this means for you: Electronics and car makers are most exposed. Any shortages tend to show up as longer waits and higher prices for devices.
 

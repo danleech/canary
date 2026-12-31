@@ -1,5 +1,5 @@
 # Political instability — NORMAL (stable)
-id political-instability · Geopolitics · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
+id political-instability · Geopolitics · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/political-instability
 
 Value: No G20 collapse; France passes 2027 budget
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 No G20 government collapse or coup found in the past month; France's government passed its 2027 budget
 
-Why it's at this level: France's government passed its 2027 budget after surviving all no-confidence votes, France 24 reported on 18 Dec. Belgium's government, outside the G20's national members, collapsed over its budget in mid-December (Al Jazeera, 12 Dec). No G20 government collapse, contested election or coup was found in the past month as of 30 Dec, so Normal holds.
+Why it's at this level: France's government passed its 2027 budget after surviving all no-confidence votes, France 24 reported on 18 Dec. Belgium's government, outside the G20's national members, collapsed over its budget in mid-December (Al Jazeera, 12 Dec). No G20 government collapse, contested election or coup was found in the past month as of 31 Dec, so Normal holds.
 
 What this means for you: No direct effect for most readers. FCDO travel advice covers countries with political tension.
 

@@ -1,14 +1,14 @@
 # UK strikes & disruption — NORMAL (stable)
-id uk-disruption · UK Watch · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-25T17:53Z · stale after 2027-01-01T05:46Z
+id uk-disruption · UK Watch · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-12-25T17:53Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-disruption
 
-Value: TPE and Chiltern strikes, 31 Dec
+Value: TPE and Chiltern strikes on 31 Dec
 Rated on: Strikes at two regional operators, not national scale = Normal
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No national strike this week; rail strikes at TransPennine Express and Chiltern are due on 31 Dec
+No national strike; TransPennine Express is running a much reduced service on 31 Dec because of an RMT strike
 
-Why it's at this level: RMT members at TransPennine Express and Chiltern Railways struck on 27 Dec and further walkouts are due on 31 Dec, with engineering works adding to delays on other routes (UKNIP). Planned London Underground strikes have reportedly been suspended. This is action at two regional operators. No national-scale strike or infrastructure failure was found as of 30 Dec, so Normal holds.
+Why it's at this level: TransPennine Express is running a much reduced timetable on 31 Dec because of an RMT strike, with very limited services on some routes (Yahoo News UK). RMT also called a strike at Chiltern Railways for the same day over driver-only operation. This is action at two regional operators. No national-scale strike or infrastructure failure was found as of 31 Dec, so Normal holds.
 
 What this means for you: Rail passengers can check National Rail for service changes around 31 Dec.
 
@@ -18,5 +18,5 @@ What moves it: Pay disputes, infrastructure failures, cyber incidents, weather.
 Rubric — Alert: Multiple simultaneous national strikes, or nationwide infrastructure failure. | Watch: National strike in one sector or major infrastructure disruption. | Normal: No national-scale strikes or disruption this week.
 
 Sources:
-- UKNIP — UK train strikes: passengers urged not to travel amid disruption (2026-12-28) https://uknip.co.uk/news/uk/uk-news/uk-train-strikes-december-2026-rail-disruption-new-years-eve/
-- JustPark — TransPennine Express strikes December 2026 () https://www.justpark.com/resource-centre/transpennine-express-strikes-december-2026-where-to-park
+- Yahoo News UK — New Year's Eve rail disruption as TransPennine Express cuts services (2026-12-31) https://uk.news.yahoo.com/eve-rail-disruption-transpennine-express-105700161.html
+- RMT — Chiltern New Year's Eve strike against driver-only operation (2026-12-31) https://www.rmt.org.uk/news/chiltern-new-years-eve-strike-against-driver-only-operation/

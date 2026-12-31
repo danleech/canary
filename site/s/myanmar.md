@@ -1,14 +1,14 @@
 # Myanmar — WATCH (stable)
-id myanmar · Armed Conflict · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-12-14T17:52Z · stale after 2027-01-01T05:46Z
+id myanmar · Armed Conflict · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-12-14T17:52Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/myanmar
 
-Value: Air strike in Kachin, 26 Dec: 5 reported dead
+Value: New offensive reported in Tedim, Chin state
 Rated on: Civil war at sustained intensity = Watch
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 
-Residents say an air strike killed at least five civilians in Kachin on 26 Dec; no major city has fallen
+Mizzima reports air strikes and a ground offensive in Tedim, Chin state; no major city has fallen
 
-Why it's at this level: Residents said military jets bombed near a monastery in Mansi township, Kachin state, on 26 Dec, killing at least five civilians including a child (MoeMaKa). Further strikes were reported in Sagaing and Karenni on 25-26 Dec, and five civilians were killed in Karenni earlier in the week (Khaosod). The monitoring group AAPP counts 8,933 civilians killed since the 2021 coup. No major city has fallen and no cross-border escalation was found as of 30 Dec, so Watch holds.
+Why it's at this level: Troops launched air strikes and a ground offensive in Tedim, Chin state, after mine attacks reportedly killed or injured at least 10 people, Mizzima reported on 31 Dec. Residents said an air strike in Mansi township, Kachin state, killed at least five civilians on 26 Dec (MoeMaKa), and five more were killed in Karenni earlier in the month (Khaosod). No major city has fallen and no cross-border escalation was found as of 31 Dec, so Watch holds.
 
 What this means for you: FCDO travel advice covers Myanmar and the Thai border area.
 
@@ -18,5 +18,6 @@ What moves it: Resistance offensives, junta airstrikes, Chinese mediation, elect
 Rubric — Alert: Major city falls, mass-casualty airstrikes, or cross-border escalation. | Watch: Civil war at sustained intensity. | Normal: Nationwide ceasefire holding.
 
 Sources:
+- Mizzima — Junta troops launch airstrikes and ground offensive in Tedim (2026-12-31) https://eng.mizzima.com/2026/12/31/42493
 - MoeMaKa — December 27, 2026: m.CDM domestic news (2026-12-27) https://moemaka.net/eng/2026/12/december-27-2026-m-cdm-domestic-news/
 - Khaosod English — Myanmar air strike on Karenni village near Thai border, killing 5 civilians (2026-12-23) https://www.khaosodenglish.com/politics/2026/12/23/myanmar-air-strike-on-karenni-village-near-thai-border-killing-5-civilians/

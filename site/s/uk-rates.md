@@ -1,5 +1,5 @@
 # UK inflation & rates — WATCH (stable)
-id uk-rates · UK Watch · horizon acute · checked 2026-12-30T17:46Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T05:46Z
+id uk-rates · UK Watch · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-rates
 
 Value: CPI 3.6% (Nov); Bank Rate held at 4%
@@ -9,7 +9,7 @@ Situation: Energy shock feeding inflation [energy-inflation]
 
 UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote
 
-Why it's at this level: CPI inflation was 3.6% in November, unchanged from October. The Bank of England held Bank Rate at 4% on 17 Dec by five votes to four, with the minority preferring a rise to 4.25%. The next decision is due on 4 Feb 2027 (Trading Economics). Inflation inside the 2.5-4.0% band keeps Watch as of 30 Dec.
+Why it's at this level: CPI inflation was 3.6% in November, unchanged from October. The Bank of England held Bank Rate at 4% on 17 Dec by five votes to four, with the minority preferring a rise to 4.25%. The next decision is due on 4 Feb 2027 (Trading Economics). Inflation inside the 2.5-4.0% band keeps Watch as of 31 Dec.
 
 What this means for you: Households coming off fixed-rate mortgages and people with variable-rate debt are most exposed to rate changes.
 
