@@ -1,15 +1,15 @@
 # Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-30T23:42Z · text written 2026-12-30T05:45Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T13:42Z
+id russia-nato · Geopolitics · horizon acute · checked 2026-12-31T05:44Z · at this level since 2026-10-31T11:26Z · stale after 2026-12-31T19:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
-Value: Tusk: drone in Poland was Russian
-Rated on: Airspace violations of Poland and Finland = Watch; no Article 4 consultation found
-Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
+Value: Russian threat over radars; drone in Poland
+Rated on: Airspace violation and explicit threat against members = Watch; no Article 4 request over the 26 Dec drone
+Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
-Poland says a drone that exploded on its soil on 26 Dec was Russian, rejects Putin's denial and weighs a response
+Russia's spy agency said Poland and Romania would be hit first in a war with NATO, days after a drone fell in Poland
 
-Why it's at this level: Prime Minister Tusk said on 29 Dec that military counterintelligence and prosecutors had confirmed the drone that came down near Hrubieszow on 26 Dec was Russian, and that he would brief NATO leaders and send the evidence to the Kremlin. President Putin denied it, but told Finland's president that a cruise missile shot down there last week was Russian, blaming a malfunction. Airspace violations keep Watch, rising. No Article 4 request or direct clash was found as of 30 Dec.
+Why it's at this level: Russia's foreign intelligence service said on 28 Dec that Poland and Romania would be hit first if NATO attacked Russia, in response to talks on hosting German missile-warning radars (Grosswald). Poland says a drone that hit the ground near Hrubieszow on 26 Dec was Russian, which President Putin denies. Poland had not asked for Article 4 talks as of 30 Dec (Rio Times). Airspace violations and an explicit threat to members keep Watch, rising.
 
 What this means for you: Travellers to Poland, Finland and the Baltic states can check FCDO travel advice for airspace or border disruption.
 
@@ -19,5 +19,6 @@ What moves it: Airspace and drone incursions, sabotage, Baltic incidents, nuclea
 Rubric — Alert: Article 4 consultations, a direct military clash, or an attack on NATO territory. | Watch: Airspace/drone violations, sabotage attributed to Russia, or explicit threats against members. | Normal: No notable incidents on NATO territory in the past two weeks.
 
 Sources:
+- Grosswald — German missile-warning radars draw a Russian threat (2026-12-29) https://www.grosswald.org/signal-no-219-trl-4d-lr-german-missile-warning-radars-draw-a-russian-threat/
+- Rio Times — What NATO's Article 4 does after a drone strike (2026-12-30) https://www.riotimesonline.com/nato-article-4-explained-poland-drone-2026/
 - The Defense Post — Poland's Tusk warns Russia trying to divide NATO (2026-12-29) https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/
-- NPR — Putin admits Russian missile crossed into Finland in an unintentional incident (2026-12-29) https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile

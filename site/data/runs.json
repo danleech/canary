@@ -1,5 +1,53 @@
 [
  {
+  "t": "2026-12-31T05:44:42Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [],
+  "note": "Data feeds were unreachable from the run environment, so metrics are from the 03:39 UTC workflow fetch.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 19,
+   "published": 2,
+   "judged": 20
+  },
+  "held": 0,
+  "sources": {
+   "citations": 80,
+   "news_citations": 46,
+   "outlets": 44,
+   "top_news_outlets": [
+    [
+     "thedefensepost.com",
+     4
+    ],
+    [
+     "aljazeera.com",
+     3
+    ],
+    [
+     "tradingeconomics.com",
+     3
+    ],
+    [
+     "arabnews.com",
+     2
+    ],
+    [
+     "iranintl.com",
+     2
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": []
+  }
+ },
+ {
   "t": "2026-12-30T23:42:55Z",
   "applied": 41,
   "changed": [
@@ -9634,54 +9682,6 @@
    "method": "persistence-v0",
    "predicted_quiet": 18,
    "predicted_active": 2,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
-  }
- },
- {
-  "t": "2026-11-20T17:51:03Z",
-  "applied": 89,
-  "changed": [],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 27,
-   "published": 9,
-   "judged": 53
-  },
-  "held": 38,
-  "sources": {
-   "citations": 104,
-   "news_citations": 82,
-   "outlets": 72,
-   "top_news_outlets": [
-    [
-     "aljazeera.com",
-     7
-    ],
-    [
-     "tradingeconomics.com",
-     5
-    ],
-    [
-     "nst.com.my",
-     4
-    ],
-    [
-     "thestar.com.my",
-     3
-    ],
-    [
-     "beckershospitalreview.com",
-     2
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 58,
-   "predicted_active": 4,
    "quiet_but_status_changed": [],
    "quiet_but_trend_changed": []
   }

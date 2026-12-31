@@ -1,15 +1,15 @@
 # US–China / Taiwan — WATCH (worsening)
-id us-china · Geopolitics · horizon acute · checked 2026-12-30T23:42Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-31T13:42Z
+id us-china · Geopolitics · horizon acute · checked 2026-12-31T05:44Z · at this level since 2026-11-07T05:46Z · stale after 2026-12-31T19:44Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
-Value: US chip law due 1 Jan; Taiwan remarks
+Value: US chip law imminent; Xi speech on 31 Dec
 Rated on: Major new export controls and threatened countermeasures = Watch; no clash or blockade
-Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
+Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 Situation: US-China chip and rare-earth standoff [us-china-tech]
 
-Taiwan rejected remarks by Trump implying it is part of China; a US chip export law is due to take effect on 1 Jan
+Xi gives his New Year speech on 31 Dec after Trump called Taiwan part of China; a US chip law is about to take effect
 
-Why it's at this level: A US law barring advanced AI chip sales to China is due to take effect on 1 Jan without President Trump's signature (CBS News). China says the bill severely damages ties. Taiwan's foreign ministry rejected a Trump post that appeared to describe the island as part of China (Al Jazeera, 29 Dec). Chinese civilian ships ran a law-enforcement operation east of Taiwan on 23-26 Dec (AEI). The trade truce runs to 10 July 2027 and no naval clash was found as of 30 Dec, so Watch holds with the trend up.
+Why it's at this level: President Xi's New Year speech was due on the evening of 31 Dec, days after President Trump called Taiwan part of China and warned that a US chip bill could prompt an invasion (Reuters). The bill, restricting AI chip and chip-tool exports, is due to become law on 1 or 2 Jan. Chinese experts expect small, measured retaliation at first (The Edge Malaysia). A $14bn US arms package for Taiwan is stalled. No blockade or clash was found as of 31 Dec, so Watch holds with the trend up.
 
 What this means for you: Firms that rely on advanced chips, rare earths or Chinese robotics parts are most exposed to new controls.
 
@@ -19,6 +19,5 @@ What moves it: PLA exercises, tariffs and tech controls, diplomacy, Taiwan polit
 Rubric — Alert: Blockade or 'quarantine' of Taiwan, military clash, or severed diplomatic channels. | Watch: Large-scale PLA exercises around Taiwan, major new sanctions/controls, or a naval/air incident. | Normal: Managed relations; dialogue channels open; routine PLA activity.
 
 Sources:
-- CBS News — A new law will bar advanced AI chip sales to China starting Jan. 1 () https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/
-- Al Jazeera — Trump snubs AI chip curbs, calls Taiwan part of China (2026-12-29) https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it
-- AEI — China and Taiwan Update, 29 December 2026 (2026-12-29) https://www.aei.org/commentary/china-taiwan-update-december-29-2026/
+- Reuters via Yahoo News UK — Trump's Taiwan comments become backdrop to annual speech by China's Xi (2026-12-31) https://uk.news.yahoo.com/trumps-taiwan-comments-become-backdrop-053519179.html
+- The Edge Malaysia — China expected to start with measured retaliation over US chip curbs (2026-12-30) https://theedgemalaysia.com/node/831518
