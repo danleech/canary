@@ -18,13 +18,13 @@
      "date": "2026-12-30"
     }
    ],
-   "value": "VIX 17.9, S&P -6.2%",
-   "value_num": 17.88,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "VIX 17.7, S&P -7.1%",
+   "value_num": 17.69,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-26T17:51:12Z",
-   "rubric_hit": "S&P drawdown 6.23% ≥ 5% Watch line",
+   "rubric_hit": "S&P drawdown 7.08% ≥ 5% Watch line",
    "basis": "measured",
-   "basis_detail": "VIX=17.88; S&P drawdown %=6.23",
+   "basis_detail": "VIX=17.69; S&P drawdown %=7.08",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "ftse": {
@@ -40,41 +40,41 @@
      "date": "2026-12-30"
     }
    ],
-   "value": "10,954, -0.2% from high",
-   "value_num": 10954.15,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "10,960, -0.2% from high",
+   "value_num": 10960.29,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-23T17:52:18Z",
-   "rubric_hit": "FTSE drawdown 0.22% below the 5% Watch line",
+   "rubric_hit": "FTSE drawdown 0.16% below the 5% Watch line",
    "basis": "measured",
-   "basis_detail": "FTSE drawdown %=0.22",
+   "basis_detail": "FTSE drawdown %=0.16",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "bond-volatility": {
-   "status": "green",
-   "trend": "flat",
-   "summary": "US bond volatility is contained with the MOVE index at 89, though the 10-year yield is 5.06%",
-   "state": "The MOVE index of US Treasury volatility was 88.6 on 30 Dec. The 10-year Treasury yield was 5.06%, almost unchanged from a month earlier. Yields are high but daily swings remain contained, so Normal holds.",
+   "status": "amber",
+   "trend": "up",
+   "summary": "US bond volatility rose to the Watch line on 31 Dec as the 10-year Treasury yield jumped to 5.20%",
+   "state": "The MOVE index of US Treasury volatility rose to 100.3 on 31 Dec, just over the 100 Watch line, from 88.6 a day earlier. The 10-year Treasury yield reached 5.20%, from 5.06%, after oil prices jumped on reports that the US may resume strikes on Iran and Fed minutes showed most policymakers expect more rate rises in 2027 (BNN Bloomberg). The yield is up about 12bp on the month, well short of 40bp. The move is orderly, so this goes from Normal to Watch.",
    "for_you": "High long-term US yields tend to keep mortgage and corporate borrowing costs up in many countries, including the UK.",
    "sources": [
     {
      "title": "Yahoo Finance — ICE BofA MOVE Index",
      "url": "https://finance.yahoo.com/quote/%5EMOVE",
-     "date": "2026-12-30"
+     "date": "2026-12-31"
     },
     {
-     "title": "Yahoo Finance — US 10-year Treasury yield",
-     "url": "https://finance.yahoo.com/quote/%5ETNX",
-     "date": "2026-12-30"
+     "title": "BNN Bloomberg (AP) — Markets dip, oil prices soar and US Treasury yields rise",
+     "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+     "date": "2026-12-31"
     }
    ],
-   "value": "MOVE 89, 10y 5.06%",
-   "value_num": 88.642,
-   "checked_at": "2026-12-31T17:47:13Z",
-   "changed_at": "2026-12-02T23:42:22Z",
-   "rubric_hit": "MOVE 88.6 below the 100 Watch line; US10y 1m move 0.2bp below the 40bp Watch line",
+   "value": "MOVE 100, 10y 5.20%",
+   "value_num": 100.29,
+   "checked_at": "2026-12-31T23:42:46Z",
+   "changed_at": "2026-12-31T23:42:46Z",
+   "rubric_hit": "MOVE 100.3 above the 100 Watch line; US10y 1m move 12bp below the 40bp line",
    "basis": "measured",
-   "basis_detail": "MOVE=88.64; US10y 1m move bp=0.20",
-   "assessed_at": "2026-12-31T05:44:42Z"
+   "basis_detail": "MOVE=100.29; US10y 1m move bp=12.40",
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "credit-spreads": {
    "status": "green",
@@ -89,13 +89,13 @@
      "date": "2026-12-29"
     }
    ],
-   "value": "HY OAS 3.51%",
-   "value_num": 3.51,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "HY OAS 3.56%",
+   "value_num": 3.56,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "HY OAS 3.51% below the 4% Watch line",
+   "rubric_hit": "HY OAS 3.56% below the 4% Watch line",
    "basis": "measured",
-   "basis_detail": "HY OAS %=3.51",
+   "basis_detail": "HY OAS %=3.56",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "dollar": {
@@ -111,13 +111,13 @@
      "date": "2026-12-31"
     }
    ],
-   "value": "DXY 107.0, 3m +5.0%",
-   "value_num": 107.047,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "DXY 107.4, 3m +5.4%",
+   "value_num": 107.449,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-01T17:53:40Z",
-   "rubric_hit": "DXY 3m move 5.02% ≥ 5% Watch line",
+   "rubric_hit": "DXY 3m move 5.41% ≥ 5% Watch line",
    "basis": "measured",
-   "basis_detail": "DXY 3m move %=5.02",
+   "basis_detail": "DXY 3m move %=5.41",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "banking-stress": {
@@ -140,7 +140,7 @@
    ],
    "value": "STLFSI -0.72, CISS 0.01",
    "value_num": -0.7245,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.72 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
@@ -160,13 +160,13 @@
      "date": "2026-12-31"
     }
    ],
-   "value": "$3,567, 3m -14.3%",
-   "value_num": 3567.0,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "$3,589, 3m -13.8%",
+   "value_num": 3588.9,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-23T05:53:09Z",
-   "rubric_hit": "3m fall -14.3% (Watch)",
+   "rubric_hit": "3m fall -13.8% (Watch)",
    "basis": "measured",
-   "basis_detail": "Gold 3m gain %=-14.30; 3m fall -14.3%",
+   "basis_detail": "Gold 3m gain %=-13.78; 3m fall -13.8%",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "crypto": {
@@ -182,13 +182,13 @@
      "date": "2026-12-31"
     }
    ],
-   "value": "BTC $50,948, -41% from high",
-   "value_num": 50947.53,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "BTC $49,487, -43% from high",
+   "value_num": 49486.92,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 41.2% has not yet cleared the 40.5% exit line, so Alert holds",
+   "rubric_hit": "BTC drawdown 42.9% has not yet cleared the 40.5% exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=41.17",
+   "basis_detail": "BTC drawdown %=42.86",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "us-recession": {
@@ -216,12 +216,12 @@
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -0.03,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "rubric_hit": "Negative payrolls release (Nov -6,000) = Watch; Sahm -0.03 below 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-31T17:47:13Z"
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -402,13 +402,13 @@
      "date": "2026-12-31"
     }
    ],
-   "value": "$89.1, 1m -7%",
-   "value_num": 89.08,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "$90.3, 1m -5%",
+   "value_num": 90.26,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-06T17:59:39Z",
-   "rubric_hit": "Brent $89.1 ≥ $85 Watch line",
+   "rubric_hit": "Brent $90.3 ≥ $85 Watch line",
    "basis": "measured",
-   "basis_detail": "Brent $=89.08; Brent 1m %=-6.56",
+   "basis_detail": "Brent $=90.26; Brent 1m %=-5.32",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "eu-gas": {
@@ -424,46 +424,41 @@
      "date": "2026-12-30"
     }
    ],
-   "value": "€66/MWh",
-   "value_num": 65.99,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "value": "€67/MWh",
+   "value_num": 66.625,
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "rubric_hit": "TTF €66/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
+   "rubric_hit": "TTF €66.6/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "TTF €/MWh=65.99",
+   "basis_detail": "TTF €/MWh=66.62",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "chokepoints": {
    "status": "red",
    "trend": "up",
-   "summary": "Iran says nine tankers hit mines in Hormuz; the Saudi-led coalition says Houthis are laying mines in the Red Sea",
-   "state": "Iran's military said on 31 Dec that nine tankers had caught fire after hitting sea mines in the Strait of Hormuz; Reuters could not verify it, and US Central Command has disputed similar claims. The Saudi-led coalition says the Houthis have begun deploying drifting mines in the southern Red Sea (Reuters via Al-Monitor). Hormuz traffic was last put at about 35 transits a day on 24-26 Dec against roughly 138 before the war. Two chokepoints disrupted at once, one of them materially impeded, keep the Alert.",
+   "summary": "The Saudi-led coalition says 26 Houthi mines were removed from the Red Sea; Iran says nine tankers hit mines in Hormuz",
+   "state": "The Saudi-led coalition says the Houthis are laying drifting mines in the southern Red Sea and that 26 have been removed. Iran has stepped up attacks on shipping around Hormuz, and the UN's maritime body says at least seven sailors were killed in the region in December (The National, 31 Dec). Iran's claim that nine tankers hit mines there is unverified (Reuters via Al-Monitor). Hormuz traffic was last put at about 35 transits a day on 24-26 Dec against roughly 138 before the war. The Alert holds.",
    "for_you": "Expect continued pressure on fuel, gas and freight costs. Seafarers and shippers can follow UKMTO notices.",
    "sources": [
+    {
+     "title": "The National — Tehran says armed forces locked and loaded as Trump weighs more strikes",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
+     "date": "2026-12-31"
+    },
     {
      "title": "Al-Monitor (Reuters) — Iran says it is ready for renewed war as Trump weighs resuming strikes",
      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes",
      "date": "2026-12-31"
-    },
-    {
-     "title": "gCaptain — Vehicle carrier ablaze after attack off UAE coast",
-     "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
-     "date": "2026-12-30"
-    },
-    {
-     "title": "Al Jazeera — Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Iran: 9 tankers hit mines; Red Sea mines too",
+   "value": "26 mines cleared in Red Sea; Hormuz attacks",
    "rubric_hit": "Hormuz traffic materially impeded and Red Sea route disrupted = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 35,
-   "assessed_at": "2026-12-31T17:47:13Z"
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "freight": {
    "status": "red",
@@ -549,34 +544,34 @@
   "us-china": {
    "status": "amber",
    "trend": "up",
-   "summary": "Xi called for work towards reunification with Taiwan in his New Year message; a US chip law is due in early January",
-   "state": "In his New Year message on 31 Dec President Xi said he hoped more people in Taiwan would take part in peaceful cross-strait development and reunification, with no new threat in the published text (Dot Dot News). It followed remarks by President Trump calling Taiwan part of China (Reuters). A US chip export law takes effect on 1 or 2 Jan, and Chinese advisers expect small, calibrated retaliation first (Storm Media). No blockade or clash was found as of 31 Dec, so Watch holds with the trend up.",
+   "summary": "Trump signed a ban on Chinese cars of at least 15 years on 31 Dec; a US chip export law takes effect on 1 or 2 Jan",
+   "state": "President Trump signed a law on 31 Dec banning Chinese cars and vehicle technology from the US for at least 15 years, citing security (PBS; Al Jazeera). A US chip export law takes effect on 1 or 2 Jan, and Chinese advisers expect small, calibrated retaliation first (Storm Media). In his New Year message President Xi restated the aim of reunification with Taiwan, with no new threat in the published text. Major new controls keep Watch, rising; no blockade, clash or cut in diplomatic channels was found as of 31 Dec.",
    "for_you": "Firms that rely on advanced chips, rare earths or Chinese robotics parts are most exposed to new controls.",
    "sources": [
     {
-     "title": "Dot Dot News — Full text: President Xi Jinping's 2027 New Year message",
-     "url": "https://english.dotdotnews.com/a/202612/31/AP6b363b22e4b0769bc1d21971.html",
+     "title": "PBS News — Trump signs bill banning Chinese autos from US for at least 15 years",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Al Jazeera — Trump signs law targeting Chinese vehicle technology over US security fears",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
      "date": "2026-12-31"
     },
     {
      "title": "Storm Media — China holds back big punches as US chip curbs become law, advisers say",
      "url": "https://world.storm.mg/articles/1196227",
      "date": "2026-12-31"
-    },
-    {
-     "title": "Reuters via Yahoo News UK — Trump's Taiwan comments become backdrop to annual speech by China's Xi",
-     "url": "https://uk.news.yahoo.com/trumps-taiwan-comments-become-backdrop-053519179.html",
-     "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-07T05:46:46Z",
-   "value": "Xi speech restates Taiwan aim; chip law due",
-   "rubric_hit": "Major new export controls and threatened countermeasures = Watch; no clash or blockade",
+   "value": "US bans Chinese cars; chip law takes effect",
+   "rubric_hit": "Major new US controls on China = Watch; no blockade, clash or severed channels",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 23,
-   "assessed_at": "2026-12-31T11:42:19Z"
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "russia-nato": {
    "status": "amber",
@@ -601,7 +596,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Russian threat over radars; drone in Poland",
    "rubric_hit": "Airspace violation and explicit threat against members = Watch; no Article 4 request over the 26 Dec drone",
@@ -613,14 +608,14 @@
   "iran-nuclear": {
    "status": "amber",
    "trend": "up",
-   "summary": "Iran blocks checks at bombed nuclear sites and says it is ready for war as Trump weighs new strikes",
-   "state": "The IAEA says it cannot establish the size or location of Iran's enriched uranium stockpile, and Iran's atomic energy chief ruled out on 27 Dec sending it abroad (The Boston Report; CNBC). President Trump is weighing new strikes, and Iran said on 31 Dec it was ready for war (Reuters via Al-Monitor). Curtailed access and credible strike threats keep Watch, rising; no strike on a nuclear site or NPT withdrawal was found by the afternoon of 31 Dec.",
+   "summary": "Iran blocks checks at bombed nuclear sites; Trump is reported to be deciding within days on new strikes",
+   "state": "President Trump will decide within days whether to strike Iran, sources told the Jerusalem Post on 31 Dec. The IAEA says it cannot establish the size or location of Iran's enriched uranium stockpile (The Boston Report), and Iran ruled out on 27 Dec sending it abroad (CNBC). Blasts were reported near Bandar Abbas and Isfahan late on 31 Dec, but Iranian sources denied a strike at Isfahan and nothing links them to a nuclear site. Curtailed access and credible strike threats keep Watch, rising.",
    "for_you": "No direct effect on the public; the issue feeds into wider Gulf tension and energy prices.",
    "sources": [
     {
-     "title": "Al-Monitor (Reuters) — Iran says it is ready for renewed war as Trump weighs resuming strikes",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes",
-     "date": "2026-12-31"
+     "title": "Jerusalem Post — Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+     "date": "2027-01-01"
     },
     {
      "title": "The Boston Report — Iran nuclear chief: stronger than before",
@@ -633,13 +628,13 @@
      "date": "2026-12-27"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "No IAEA access to bombed sites",
+   "value": "No IAEA access; US decision within days",
    "rubric_hit": "Inspector access curtailed and credible strike threats = Watch; no strike on nuclear sites",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-31T17:47:13Z",
+   "assessed_at": "2026-12-31T23:42:46Z",
    "value_num": 440.9
   },
   "korea": {
@@ -665,7 +660,7 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "Two new ICBM units due on duty in Jan",
    "rubric_hit": "Ballistic missile launches (latest 16 Dec) = Watch; no test, overflight or clash",
@@ -677,10 +672,15 @@
   "trade-war": {
    "status": "amber",
    "trend": "up",
-   "summary": "The US will tax refined copper imports at 15% from 1 Jan; China is expected to answer the US chip law in small steps",
-   "state": "President Trump signed a 15% tariff on refined copper imports from 1 Jan 2027, rising to 30% in 2028. Chile supplies 46% of US imports, and no retaliation was reported (Yahoo Finance, 31 Dec). The US-China truce runs to 10 July 2027, but China has vowed countermeasures to a US chip law due at the start of January (The Edge Malaysia). A US plan for tariffs of up to 20% on many Chinese goods is open for comment to 5 Jan. Nothing broad is in force with retaliation, so Watch holds, rising.",
+   "summary": "The US banned Chinese cars for at least 15 years and will tax refined copper at 15% from 1 Jan; no retaliation yet",
+   "state": "President Trump signed a law on 31 Dec banning Chinese cars from the US for at least 15 years (PBS). A 15% tariff on refined copper imports starts on 1 Jan and rises to 30% in 2028 (Yahoo Finance). The US-China truce runs to 10 July 2027, but China has vowed countermeasures to a US chip law due at the start of January (The Edge Malaysia). A US plan for tariffs of up to 20% on many Chinese goods is open for comment to 5 Jan. No retaliation was reported by late on 31 Dec, so Watch holds, rising.",
    "for_you": "Importers and manufacturers with US-China supply chains are most exposed. Price effects usually take months to reach shops.",
    "sources": [
+    {
+     "title": "PBS News — Trump signs bill banning Chinese autos from US for at least 15 years",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+     "date": "2026-12-31"
+    },
     {
      "title": "Yahoo Finance — Trump signs proclamation imposing 15% tariff on refined copper",
      "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
@@ -690,20 +690,15 @@
      "title": "The Edge Malaysia — China expected to start with measured retaliation over US chip curbs",
      "url": "https://theedgemalaysia.com/node/831518",
      "date": "2026-12-30"
-    },
-    {
-     "title": "Tech Times — US-China trade truce extended; Beijing tariff waivers face December 31 cutoff",
-     "url": "https://www.techtimes.com/articles/332990/20261225/us-china-trade-truce-extended-beijing-tariff-waivers-face-december-31-cutoff.htm",
-     "date": "2026-12-25"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "US 15% copper tariff from 1 Jan",
-   "rubric_hit": "New major tariff announced and others threatened = Watch; none broad with retaliation",
+   "value": "US bans Chinese cars; 15% copper tariff",
+   "rubric_hit": "New major trade measures between large economies = Watch; none broad with retaliation",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-31T17:47:13Z",
+   "assessed_at": "2026-12-31T23:42:46Z",
    "value_num": 14
   },
   "sanctions": {
@@ -767,11 +762,16 @@
   },
   "russia-ukraine": {
    "status": "red",
-   "trend": "down",
-   "summary": "The 48-hour truce was largely holding on 31 Dec, though a child was reported killed by a drone in Kharkiv",
-   "state": "The 48-hour truce that began late on 30 Dec was largely holding on 31 Dec: Russia said front-line fighting had eased but alleged 420 Ukrainian violations. Kharkiv's mayor said a Russian drone killed a child in a car. Each side freed 350 prisoners (Al Jazeera). Strikes just before the truce killed 21 people in Lgov, Russia says. As with the Christmas truce, the Alert stays for now: the pause ends late on 1 Jan and mass-casualty strikes took place on 30 Dec. Talks could resume in January.",
+   "trend": "flat",
+   "summary": "Ukraine says three people have been killed and alleges 3,940 Russian violations since the New Year truce began",
+   "state": "Ukraine's military alleged 3,940 Russian violations of the 48-hour truce, mostly drone attacks, and says three people have been killed since it began late on 30 Dec; Russia alleged 420 Ukrainian violations (ABC News Australia). Each side freed 350 prisoners on 31 Dec, and Russia said front-line fighting had eased (Al Jazeera). Strikes just before the truce killed 21 people in Lgov, Russia says. The Alert stays for now: the pause ends late on 1 Jan and mass-casualty strikes took place on 30 Dec.",
    "for_you": "FCDO travel advice covers Ukraine and Russia. Strikes on energy sites tend to affect power supply in Ukraine and gas prices in Europe.",
    "sources": [
+    {
+     "title": "ABC News (Australia) — Russia, Ukraine trade accusations of breaking New Year truce",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+     "date": "2027-01-01"
+    },
     {
      "title": "Al Jazeera — Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
@@ -781,21 +781,16 @@
      "title": "AFP via Yahoo News UK — Russia-Ukraine New Year's truce appears to hold",
      "url": "https://uk.news.yahoo.com/russia-ukraine-years-truce-appears-105358863.html",
      "date": "2026-12-31"
-    },
-    {
-     "title": "Kyiv Independent — Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
-     "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
-     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "New Year truce largely holding on 31 Dec",
+   "value": "Truce strained: 3,940 violations alleged",
    "value_num": 13,
    "rubric_hit": "Mass-casualty strikes on 30 Dec = Alert; the truce is temporary and ends late on 1 Jan",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-31T17:47:13Z"
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "middle-east": {
    "status": "red",
@@ -820,7 +815,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "UNIFIL mandate ends; strikes in Lebanon, Gaza",
    "rubric_hit": "Multi-front escalation: Gaza, Syria and Lebanon, 30-31 Dec = Alert",
@@ -973,7 +968,7 @@
      "date": "2026-12-20"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Dispute over mine attack and border firing",
    "rubric_hit": "Major attack with blame assigned, and border firing on 17 Dec = Watch; no cross-border strikes",
@@ -999,7 +994,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "NK: 2 ICBM units on alert from Jan",
    "rubric_hit": "Nuclear expansion and planned alert-duty change, unconfirmed = Watch; no nuclear test",
@@ -1020,7 +1015,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days = Normal",
@@ -1042,7 +1037,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "0 active cyclones on GDACS",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
@@ -1096,7 +1091,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "0 red/orange alerts; 56 green fires",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
@@ -1123,7 +1118,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "0 red/orange alerts; 8 green floods",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
@@ -1152,7 +1147,7 @@
    ],
    "value": "Max M6.0, 2× M6+ (7d)",
    "value_num": 6,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-25T17:53:22Z",
    "rubric_hit": "max magnitude 6 below the 7 Watch line",
    "basis": "measured",
@@ -1228,7 +1223,7 @@
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
@@ -1372,7 +1367,7 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
@@ -1384,14 +1379,14 @@
   "ebola": {
    "status": "red",
    "trend": "up",
-   "summary": "DR Congo's Ebola death toll reached 7,184 on 28 Dec, with 55 new cases in a day and a new health zone affected",
-   "state": "Congolese health authorities reported 7,184 deaths and 55 new confirmed cases in their 28 Dec report, 37 of the cases in North Kivu and 18 in Ituri (UN News). Kamango in North Kivu is a newly affected health zone (GSM Global News). The US CDC count to 27 Dec is 14,172 confirmed cases, 14,141 of them in DR Congo, with others in Uganda, Kenya, Nigeria and France. Cases far exceed the 1,000 Alert line.",
+   "summary": "DR Congo's Ebola death toll reached 7,184 on 28 Dec; four provinces have gone 42 days without a case",
+   "state": "Congolese health authorities reported 7,184 deaths and 55 new confirmed cases in their 28 Dec report, all in Ituri and North Kivu, where Kamango is a newly affected health zone. Four of the eight affected provinces have gone 42 days without a new case (3News, 31 Dec). The US CDC count to 27 Dec is 14,172 confirmed cases, 14,141 of them in DR Congo, with others in Uganda, Kenya, Nigeria and France. Cases far exceed the 1,000 Alert line.",
    "for_you": "The risk to people in the UK is not reported as raised. UKHSA and FCDO publish advice for travellers to affected areas.",
    "sources": [
     {
-     "title": "UN News — Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-     "url": "https://news.un.org/en/story/2026/12/1169090",
-     "date": "2026-12-30"
+     "title": "3News — Four DR Congo provinces have had no Ebola for 42 days, but it is still killing in two",
+     "url": "https://3news.com/news/world/ebola-dr-congo-four-provinces-42-days-no-case",
+     "date": "2026-12-31"
     },
     {
      "title": "US CDC — Ebola outbreak: current situation",
@@ -1404,14 +1399,14 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "14,172 cases (27 Dec); 7,184 deaths (28 Dec)",
    "value_num": 14172,
    "rubric_hit": "14,172 cases > 1,000 Alert line",
    "basis": "published",
    "basis_detail": "WHO, Africa CDC and ECDC case counts",
-   "assessed_at": "2026-12-31T05:44:42Z"
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "h5n1": {
    "status": "amber",
@@ -1431,7 +1426,7 @@
      "date": "2026-12-02"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-30T05:45:18Z",
    "value": "5 linked US dairy-worker cases, 1 death",
    "rubric_hit": "Human cluster under investigation (5 cases, Oregon and Washington) = Watch; no human-to-human spread",
@@ -1543,7 +1538,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-23T05:47:34Z",
    "value": "MERS, Urumqi: contact has antibodies",
    "rubric_hit": "Unexplained MERS cluster under investigation = Watch; person-to-person spread not established",
@@ -1575,7 +1570,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-31T17:47:13Z",
    "value": "Italy: online banking off for 5m customers",
    "rubric_hit": "National-scale attack disrupting finance: CSE, Italy, ~5m online banking users = Alert",
@@ -1602,7 +1597,7 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-31T17:47:13Z",
    "value": "Italy: CSE bank apps off, 31 Dec to 4 Jan",
    "rubric_hit": "Multi-day outage of a shared banking platform (~5m users) = Watch; not global",
@@ -1845,7 +1840,7 @@
      "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y gilt 5.14% on 31 Dec, up 7bp",
    "value_num": 5.14,
@@ -1883,29 +1878,29 @@
   "uk-weather": {
    "status": "amber",
    "trend": "up",
-   "summary": "20 yellow Met Office warnings on 31 Dec: ice in the north, then snow in the south and gales in Cornwall on 1 Jan",
-   "state": "The Met Office had 20 yellow warnings in force or issued on 31 Dec and none at amber or red. Ice affects many northern areas into New Year's Day. Rain may turn to heavy snow overnight in Wales, the southern Midlands and central southern England, easing on the afternoon of 1 Jan, with strong winds in Cornwall and Scilly. UKHSA has raised its cold-health alert to amber for northern England until 08:00 on 4 Jan, with yellow elsewhere. Widespread yellow warnings keep Watch.",
+   "summary": "20 yellow Met Office warnings: ice into 1 Jan, then snow in the south and gales in the far south-west",
+   "state": "The Met Office had 20 yellow warnings and none at amber or red at 22:37 UTC on 31 Dec. Ice warnings cover much of Scotland and all of Northern Ireland until 11:00 on 1 Jan. A snow warning covers parts of England and Wales from 03:00 to 15:00 on 1 Jan, and a wind warning covers Cornwall, Devon and Scilly from 03:00 to 12:00, with gusts of 60-70mph possible. UKHSA has an amber cold-health alert for northern England until 08:00 on 4 Jan. Widespread yellow warnings keep Watch.",
    "for_you": "New Year travel may be slower on roads, pavements and railways. The Met Office has the latest warnings; UKHSA and the NHS publish cold-weather advice.",
    "sources": [
+    {
+     "title": "Two Scots Abroad — Storm Eric New Year's Day: France alerts and UK warnings",
+     "url": "https://twoscotsabroad.com/storm-eric-new-years-day-travel/",
+     "date": "2026-12-31"
+    },
     {
      "title": "Met Office — Snow and strong winds as ice risk continues",
      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/snow-and-strong-winds-as-ice-risk-continues",
      "date": "2026-12-31"
-    },
-    {
-     "title": "Met Office — UK weather warnings",
-     "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
-     "date": "2026-12-31"
     }
    ],
    "value": "20 yellow warnings; snow and wind 1 Jan",
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-30T17:46:15Z",
    "value_num": 0,
    "rubric_hit": "Widespread yellow warnings across Great Britain = Watch; none amber or red",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2026-12-31T17:47:13Z"
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "nhs-pressure": {
    "status": "amber",
@@ -1984,31 +1979,31 @@
    "value_num": 2
   },
   "funding-stress": {
-   "status": "green",
-   "trend": "flat",
-   "value": "SOFR–IORB +6bp, repo $0.0bn",
-   "value_num": 6.0,
-   "summary": "US overnight funding is calm: SOFR 4.21%, 6bp above the Fed reserve rate on 29 Dec",
-   "state": "The secured overnight financing rate was 4.21% on 29 Dec, 6 basis points above the 4.15% the Federal Reserve pays on reserves. Use of the Fed's temporary repo operations was zero on 30 Dec. Year-end can bring brief spikes, but none was visible in this data, so Normal holds.",
-   "for_you": "Short-term money markets are working normally. This is mainly a matter for banks and large funds.",
-   "rubric_hit": "SOFR–IORB 5d max 7bp below the 10bp Watch line; Fed repo ops 5d max $0bn below the $15bn Watch line",
+   "status": "amber",
+   "trend": "up",
+   "value": "SOFR-IORB +5bp, Fed repo $20.5bn",
+   "value_num": 20,
+   "summary": "Banks drew $20.5bn from the Fed's standing repo facility at year-end, above the $15bn Watch line; rates stayed calm",
+   "state": "The Federal Reserve's standing repo facility supplied $20.5bn on 31 Dec, the last day of the year, above the $15bn Watch line (Reuters via Yahoo Finance). That is well below the $74.6bn drawn at the end of 2025 (MLQ) and about $42bn on 30 Nov, and the loans mature on 4 Jan. The overnight financing rate was 4.20% on 30 Dec, 5bp above the rate the Fed pays on reserves. Year-end demand is a routine pattern, but the rubric line is met, so this moves from Normal to Watch.",
+   "for_you": "Year-end demand for short-term cash is common and usually fades in early January. This is mainly a matter for banks and large funds.",
+   "rubric_hit": "Fed repo operations $20.5bn, inside the $15-50bn Watch band; SOFR-IORB 5d max 7bp below 10bp",
    "sources": [
     {
-     "title": "FRED — Secured Overnight Financing Rate",
-     "url": "https://fred.stlouisfed.org/series/SOFR",
-     "date": "2026-12-29"
+     "title": "Yahoo Finance (Reuters) — Fed injects $20.5B in repo facility ahead of year-end",
+     "url": "https://finance.yahoo.com/economy/policy/articles/fed-injects-20-5b-repo-161134115.html",
+     "date": "2026-12-31"
     },
     {
-     "title": "FRED — Overnight repurchase agreements",
-     "url": "https://fred.stlouisfed.org/series/RPONTSYD",
-     "date": "2026-12-30"
+     "title": "MLQ — Fed's year-end repo lending falls to $20.5 billion from $74.6 billion",
+     "url": "https://mlq.ai/news/feds-year-end-repo-lending-falls-to-205-billion-from-746-billion/",
+     "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
-   "changed_at": "2026-12-10T17:57:24Z",
+   "checked_at": "2026-12-31T23:42:46Z",
+   "changed_at": "2026-12-31T23:42:46Z",
    "basis": "measured",
-   "basis_detail": "SOFR–IORB 5d max bp=7.00; Fed repo ops 5d max $bn=0.00",
-   "assessed_at": "2026-12-31T05:44:42Z"
+   "basis_detail": "SOFR–IORB 5d max bp=7.00; Fed repo ops 5d max $bn=20.00",
+   "assessed_at": "2026-12-31T23:42:46Z"
   },
   "private-credit": {
    "status": "amber",
@@ -2035,12 +2030,12 @@
   "yen-carry": {
    "status": "green",
    "trend": "flat",
-   "value": "¥162.6/$, 1w +0.5%",
-   "value_num": 162.555,
+   "value": "¥162.8/$, 1w +0.6%",
+   "value_num": 162.75,
    "summary": "Yen at 162.3 per dollar on 31 Dec, weak but moving gradually; no sharp carry-trade unwind",
    "state": "The dollar bought about 162.3 yen early on 31 Dec, up 0.3% on the week and 1.0% on the month, near the yen's 52-week low of about 163.9. Carry-trade stress shows up as a sudden rise in the yen, and none is visible, so Normal holds.",
    "for_you": "A sharp yen rebound could unsettle wider markets. For travellers, Japan remains relatively cheap in dollar terms.",
-   "rubric_hit": "USD/JPY 1w move 0.46% below the 3% Watch line; USD/JPY 1m move 1.15% below the 6% Watch line",
+   "rubric_hit": "USD/JPY 1w move 0.58% below the 3% Watch line; USD/JPY 1m move 1.27% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY",
@@ -2048,10 +2043,10 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.46; USD/JPY 1m move %=1.15",
+   "basis_detail": "USD/JPY 1w move %=0.58; USD/JPY 1m move %=1.27",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "jobless-claims": {
@@ -2192,7 +2187,7 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
@@ -2202,33 +2197,33 @@
   "gulf-iran": {
    "status": "red",
    "trend": "up",
-   "value": "Iran \"ready for war\"; US weighs strikes",
-   "summary": "Iran says it is ready for war as Trump weighs new strikes; the Saudi-led coalition shot down a missile near Riyadh",
-   "state": "Iran said on 31 Dec it was ready for war after President Trump met security aides about resuming strikes; a US official said he had not decided. Qatar and Oman are holding new talks (Reuters via Al-Monitor; Times of Israel). The Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at the Riyadh region early on 31 Dec, with no casualties reported (The Defense Post). Brent crude rose more than 5% to about $89 that morning. Cross-border strikes and attacks on shipping keep the Alert.",
+   "value": "Blasts reported near Bandar Abbas; cause unclear",
+   "summary": "Explosions were reported near Bandar Abbas and Qeshm late on 31 Dec; Iranian officials deny the airport was hit",
+   "state": "Explosions were reported near Bandar Abbas and on Qeshm Island in southern Iran late on 31 Dec. The cause was not clear by 23:45 UTC; the governor's office said the airport had not been hit and the reports were not confirmed (Jerusalem Post), and no US announcement of strikes was found. President Trump is reported to be deciding within days on renewed strikes. The Saudi-led coalition said it intercepted a Houthi cruise missile, two drones and an explosive boat (Iran International). Attacks across borders and on shipping keep the Alert.",
    "for_you": "FCDO travel advice covers the Gulf states, where airspace and flight changes are possible at short notice.",
-   "rubric_hit": "Cross-border missile attacks on Saudi Arabia and attacks on Gulf shipping, 30-31 Dec = Alert",
+   "rubric_hit": "Houthi attacks on Saudi Arabia and attacks on Gulf shipping = Alert; Bandar Abbas blasts unconfirmed",
    "sources": [
     {
-     "title": "Al-Monitor (Reuters) — Iran says it is ready for renewed war as Trump weighs resuming strikes",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes",
+     "title": "Jerusalem Post — Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Iran International — Live updates, 31 December 2026",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
      "date": "2026-12-31"
     },
     {
-     "title": "The Defense Post — Saudi-led coalition says it intercepted Houthi missile fired at Riyadh",
-     "url": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
-     "date": "2026-12-31"
-    },
-    {
-     "title": "Times of Israel — Liveblog, 31 December 2026",
-     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/",
+     "title": "The National — Tehran says armed forces locked and loaded as Trump weighs more strikes",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/",
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2026-12-31T17:47:13Z",
+   "assessed_at": "2026-12-31T23:42:46Z",
    "value_num": 14
   },
   "other-conflicts": {
@@ -2355,12 +2350,12 @@
   "exploited-vulns": {
    "status": "amber",
    "trend": "up",
-   "value": "15 KEV adds (7d), 72 (30d)",
-   "value_num": 15,
+   "value": "16 KEV adds (7d), 73 (30d)",
+   "value_num": 16,
    "summary": "CISA added 15 known exploited flaws in a week, eight of them on 30 Dec in Trellix, VMware vCenter and PaperCut products",
    "state": "CISA added 15 entries to its Known Exploited Vulnerabilities catalogue in the seven days to 30 Dec, and 72 in 30 days. Eight were added on 30 Dec, covering Trellix HX Console, VMware vCenter and PaperCut; US agencies have until 2 Jan to fix the Trellix flaws (Forethreat). The weekly count is above the Watch line of 11. No emergency directive was found as of 31 Dec.",
    "for_you": "IT teams using Trellix HX, VMware vCenter or PaperCut can check the CISA catalogue and vendor advisories. The NCSC has UK guidance on patching.",
-   "rubric_hit": "KEV additions 7d 15 ≥ 11 Watch line",
+   "rubric_hit": "KEV additions 7d 16 ≥ 11 Watch line",
    "sources": [
     {
      "title": "CISA — CISA adds eight known exploited vulnerabilities to catalog",
@@ -2373,10 +2368,10 @@
      "date": "2026-12-30"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-12-30T23:42:55Z",
    "basis": "measured",
-   "basis_detail": "KEV additions 7d=15.00",
+   "basis_detail": "KEV additions 7d=16.00",
    "assessed_at": "2026-12-31T05:44:42Z"
   },
   "aid-funding": {
@@ -2452,26 +2447,26 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2026-12-31T17:47:13Z",
+   "checked_at": "2026-12-31T23:42:46Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
    "assessed_at": "2026-12-31T05:44:42Z"
   }
  },
- "headline": "After a wave of cyberattacks, about 5 million users in Italy lose online banking until 4 Jan. Heat is linked to 37 deaths in Argentina. Iran says it is ready for war as Trump weighs strikes; the Ukraine truce is largely holding.",
- "generated_at": "2026-12-31T17:47:13Z",
+ "headline": "Explosions are reported near Bandar Abbas in Iran, with the cause unclear and officials denying the airport was hit; Trump is weighing strikes. The US bans Chinese cars. US bond volatility and year-end cash demand reach Watch.",
+ "generated_at": "2026-12-31T23:42:46Z",
  "world": {
-  "score": 48,
+  "score": 49,
   "band": "Strained",
   "status": "amber",
   "counts": {
-   "green": 23,
-   "amber": 45,
+   "green": 21,
+   "amber": 47,
    "red": 21
   },
   "by_domain": {
-   "markets": 30,
+   "markets": 35,
    "economy": 29,
    "energy": 62,
    "geopolitics": 43,
@@ -2491,7 +2486,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "up",
-   "summary": "Iran says it is ready for war as Trump weighs new strikes; Iran says nine tankers hit mines in Hormuz",
+   "summary": "Blasts reported near Bandar Abbas late on 31 Dec, cause unclear; Trump is reported to be deciding within days on strikes",
    "signals": [
     "gulf-iran",
     "middle-east",
@@ -2510,7 +2505,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "flat",
-   "summary": "A 48-hour truce was largely holding on 31 Dec; Zaporizhzhia nuclear plant lost off-site power twice on 30 Dec",
+   "summary": "A 48-hour truce ends late on 1 Jan; Ukraine alleges 3,940 violations and three deaths, Russia alleges 420",
    "signals": [
     "russia-ukraine",
     "russia-nato",
@@ -2557,7 +2552,7 @@
    "name": "Energy shock feeding inflation",
    "status": "amber",
    "trend": "flat",
-   "summary": "US CPI 3.7% in November; yen near 162.4 per dollar and UK 10-year yield at 5.14% on 31 Dec",
+   "summary": "US 10-year yield at 5.20% on 31 Dec as Brent neared $90; US CPI 3.7% in November",
    "signals": [
     "us-inflation",
     "central-banks",
@@ -2584,7 +2579,7 @@
    "name": "US-China chip and rare-earth standoff",
    "status": "amber",
    "trend": "up",
-   "summary": "US chip law due on 1 or 2 Jan; China vows countermeasures and weighs rare-earth curbs",
+   "summary": "Trump signed a ban on Chinese cars on 31 Dec; US chip law takes effect on 1 or 2 Jan; China vows countermeasures",
    "signals": [
     "semiconductors",
     "critical-minerals",

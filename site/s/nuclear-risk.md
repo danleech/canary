@@ -1,5 +1,5 @@
 # Nuclear risk — WATCH (worsening)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-31T17:47Z · text written 2026-12-31T05:44Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T07:47Z
+id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-31T23:42Z · text written 2026-12-31T05:44Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
 Value: NK: 2 ICBM units on alert from Jan

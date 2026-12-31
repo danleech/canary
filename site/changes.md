@@ -1,8 +1,10 @@
 # Canary — status changes, last 7 days
-as_of 2026-12-31T17:47Z · next run ~23:40 UK · stale after 2027-01-01T07:47Z (36h for daily-tier signals)
+as_of 2026-12-31T23:42Z · next run ~05:40 UK · stale after 2027-01-01T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2026-12-31T23:42Z Dollar funding stress [funding-stress]: NORMAL→WATCH — Banks drew $20.5bn from the Fed's standing repo facility at year-end, above the $15bn Watch line; rates stayed calm
+- 2026-12-31T23:42Z Bond market volatility [bond-volatility]: NORMAL→WATCH — US bond volatility rose to the Watch line on 31 Dec as the 10-year Treasury yield jumped to 5.20%
 - 2026-12-31T17:47Z Internet & cloud outages [outages]: NORMAL→WATCH — Online banking at many Italian banks is off from 18:00 on 31 Dec to 07:00 on 4 Jan after an attack on their IT provider
 - 2026-12-31T17:47Z Major cyber incidents [cyber]: WATCH→ALERT — An attacked IT provider is shutting online banking for about 5 million Italians to 4 Jan; 18+ European banks have limits
 - 2026-12-31T17:47Z Extreme heat [heat]: WATCH→ALERT — Officials link 37 deaths in Argentina to extreme heat; Brazil's red heat alert covers about 98 million people
@@ -18,6 +20,3 @@ Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judge
 - 2026-12-25T17:53Z Earthquakes & tsunami [earthquakes]: WATCH→NORMAL — No M6+ earthquake worldwide in the 7 days to 25 Dec after the Hokkaido M7.1 left the window; largest M5.8
 - 2026-12-25T17:53Z UK strikes & disruption [uk-disruption]: WATCH→NORMAL — No national strike found for this week; RMT conductors at TransPennine Express strike on 24, 27 and 31 Dec
 - 2026-12-25T05:46Z Exploited vulnerabilities [exploited-vulns]: WATCH→NORMAL — CISA added 6 exploited flaws in the 7 days to 23 Dec, under the 11 line; NemesIIS exploitation has eased
-- 2026-12-24T17:53Z Exploited vulnerabilities [exploited-vulns]: ALERT→WATCH — CISA added 16 exploited flaws in the 7 days to 23 Dec; NemesIIS attacks continue but have eased since mid-December
-- 2026-12-24T17:53Z Cold waves & winter storms [cold-storms]: NORMAL→WATCH — Blizzard warnings for 1.4 million in Iowa and Minnesota on 23 Dec; over 200,000 US customers lost power
-- 2026-12-24T17:53Z Extreme heat [heat]: WATCH→NORMAL — A cool change ended the heatwave in south-east Australia by 24 Dec; Perth forecast 34C on Christmas Day

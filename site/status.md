@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-31T17:47Z · next run ~23:40 UK · stale after 2027-01-01T07:47Z (36h for daily-tier signals)
+as_of 2026-12-31T23:42Z · next run ~05:40 UK · stale after 2027-01-01T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,14 +7,14 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | improving | measured | BTC $50,948, -41% from high | Bitcoin near $51,000 on 31 Dec, 41.1% below its 52-week high but up 8.7% on the month |
-| eu-gas | ALERT | improving | measured | €66/MWh | European gas at €63.71 on 30 Dec, down 24% in a month but still just above the €63 line for leaving Alert |
-| chokepoints | ALERT | worsening | judged | Iran: 9 tankers hit mines; Red Sea mines too | Iran says nine tankers hit mines in Hormuz; the Saudi-led coalition says Houthis are laying mines in the Red Sea |
+| crypto | ALERT | improving | measured | BTC $49,487, -43% from high | Bitcoin near $51,000 on 31 Dec, 41.1% below its 52-week high but up 8.7% on the month |
+| eu-gas | ALERT | improving | measured | €67/MWh | European gas at €63.71 on 30 Dec, down 24% in a month but still just above the €63 line for leaving Alert |
+| chokepoints | ALERT | worsening | judged | 26 mines cleared in Red Sea; Hormuz attacks | The Saudi-led coalition says 26 Houthi mines were removed from the Red Sea; Iran says nine tankers hit mines in Hormuz |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 31 Dec |
-| russia-ukraine | ALERT | improving | judged | New Year truce largely holding on 31 Dec | The 48-hour truce was largely holding on 31 Dec, though a child was reported killed by a drone in Kharkiv |
+| russia-ukraine | ALERT | stable | judged | Truce strained: 3,940 violations alleged | Ukraine says three people have been killed and alleges 3,940 Russian violations since the New Year truce began |
 | middle-east | ALERT | stable | judged | UNIFIL mandate ends; strikes in Lebanon, Gaza | The UN peacekeeping mandate in Lebanon ended on 31 Dec as Israeli strikes continued in Lebanon and Gaza |
 | sudan | ALERT | worsening | judged | Hotel drone strike kills 3 in Gedaref | A drone strike on a hotel in Gedaref killed three people, including an Al Jazeera cameraman, and wounded 18 |
-| gulf-iran | ALERT | worsening | judged | Iran "ready for war"; US weighs strikes | Iran says it is ready for war as Trump weighs new strikes; the Saudi-led coalition shot down a missile near Riyadh |
+| gulf-iran | ALERT | worsening | judged | Blasts reported near Bandar Abbas; cause unclear | Explosions were reported near Bandar Abbas and Qeshm late on 31 Dec; Iranian officials deny the airport was hit |
 | other-conflicts | ALERT | stable | judged | No new US strikes on Cuba by 31 Dec | No new US strikes on Cuba reported by 31 Dec; Cuba's president says it will not surrender as Trump cites "good talks" |
 | heat | ALERT | worsening | judged | Argentina: 37 heat deaths; Brazil on red alert | Officials link 37 deaths in Argentina to extreme heat; Brazil's red heat alert covers about 98 million people |
 | cold-storms | ALERT | worsening | judged | Kashmir avalanche: about 60 feared dead | About 60 people are feared dead in an avalanche in Kashmir after its heaviest snowfall in decades |
@@ -22,31 +22,33 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | sea-ice | ALERT (c) | worsening | measured | Arctic record low; Antarctic -1.53M km2 | Arctic sea ice at a record low for the date on 30 Dec, 1.57 million km2 below average |
 | co2 | ALERT (c) | stable | measured | 430.98 ppm, +3.35/yr (20 Dec) | CO2 430.98 ppm in the week of 20 Dec, up 3.35 ppm on a year and above the 3.0 ppm Alert line |
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, far above the 1.5C strong-event line |
-| ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | DR Congo's Ebola death toll reached 7,184 on 28 Dec, with 55 new cases in a day and a new health zone affected |
+| ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | DR Congo's Ebola death toll reached 7,184 on 28 Dec; four provinces have gone 42 days without a case |
 | cholera-dengue | ALERT | worsening | judged | Africa: 160,799 cholera cases, 2,466 deaths | Cholera has killed 2,466 people in 19 African countries in 2026, over half in DR Congo; Mozambique has a new outbreak |
 | cyber | ALERT | worsening | judged | Italy: online banking off for 5m customers | An attacked IT provider is shutting online banking for about 5 million Italians to 4 Jan; 18+ European banks have limits |
 | civil-unrest | ALERT | worsening | judged | Bangladesh: 15-20 killed on 28 Dec; army out | Bangladesh's army and police continue a nationwide operation after deadly clashes over Sheikh Hasina's failed return |
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
-| equity-stress | WATCH | worsening | measured | VIX 17.9, S&P -6.2% | S&P 500 fell 0.8% to 7,331 on 30 Dec, its third daily drop; it is 6.2% below its high, with the VIX at 16.8 |
-| dollar | WATCH | worsening | measured | DXY 107.0, 3m +5.0% | Dollar index at 107.0 early on 31 Dec, at its 52-week high and up 4.8% in three months |
-| gold | WATCH | stable | measured | $3,567, 3m -14.3% | Gold at $3,580 early on 31 Dec, down 14.8% in three months and 33% below its high |
+| equity-stress | WATCH | worsening | measured | VIX 17.7, S&P -7.1% | S&P 500 fell 0.8% to 7,331 on 30 Dec, its third daily drop; it is 6.2% below its high, with the VIX at 16.8 |
+| bond-volatility | WATCH | worsening | measured | MOVE 100, 10y 5.20% | US bond volatility rose to the Watch line on 31 Dec as the 10-year Treasury yield jumped to 5.20% |
+| dollar | WATCH | worsening | measured | DXY 107.4, 3m +5.4% | Dollar index at 107.0 early on 31 Dec, at its 52-week high and up 4.8% in three months |
+| gold | WATCH | stable | measured | $3,589, 3m -13.8% | Gold at $3,580 early on 31 Dec, down 14.8% in three months and 33% below its high |
+| funding-stress | WATCH | worsening | measured | SOFR-IORB +5bp, Fed repo $20.5bn | Banks drew $20.5bn from the Fed's standing repo facility at year-end, above the $15bn Watch line; rates stayed calm |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Big private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs traded below 70% of NAV |
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, the latest US jobs report and a Watch trigger; weekly jobless claims stay very low |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation 3.7% in November, down from 4.1% in October and inside the Watch band; December CPI due mid-January |
 | china-economy | WATCH | stable | judged | Factory PMI 49.5 (Dec), third month below 50 | China's official factory PMI edged up to 49.5 in December, a third month of contraction; output rose but orders fell |
 | central-banks | WATCH | worsening | judged | Yen ~162.4/$ on 31 Dec; intervention risk | Yen near 162.4 per dollar on 31 Dec, close to the level that preceded July's intervention; none reported |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~144bp; French 10y 4.73% | France's 10-year yield is about 144bp over Germany's, near the top of the 80-150bp Watch band |
-| oil | WATCH | worsening | measured | $89.1, 1m -7% | Brent at about $87 early on 31 Dec, up on the day as Trump weighs new strikes on Iran |
+| oil | WATCH | worsening | measured | $90.3, 1m -5% | Brent at about $87 early on 31 Dec, up on the day as Trump weighs new strikes on Iran |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure due 8 Jan |
 | critical-minerals | WATCH | worsening | judged | US copper tariff from 1 Jan; China weighs ban | The US will put a 15% tariff on refined copper from 1 Jan; China is still weighing rare-earth export curbs |
 | fertiliser | WATCH | improving | judged | Urea $382.50/t, -8% on the month | Urea futures fell about 8% in a month to $382.50 a tonne; attacks on Gulf shipping keep the export route at risk |
 | nuclear-plants | WATCH | worsening | judged | ZNPP lost off-site power twice on 30 Dec | Zaporizhzhia nuclear plant lost all off-site power twice on 30 Dec; diesel generators worked and power was restored |
-| us-china | WATCH | worsening | judged | Xi speech restates Taiwan aim; chip law due | Xi called for work towards reunification with Taiwan in his New Year message; a US chip law is due in early January |
+| us-china | WATCH | worsening | judged | US bans Chinese cars; chip law takes effect | Trump signed a ban on Chinese cars of at least 15 years on 31 Dec; a US chip export law takes effect on 1 or 2 Jan |
 | russia-nato | WATCH | worsening | judged | Russian threat over radars; drone in Poland | Russia's spy agency said Poland and Romania would be hit first in a war with NATO, days after a drone fell in Poland |
-| iran-nuclear | WATCH | worsening | judged | No IAEA access to bombed sites | Iran blocks checks at bombed nuclear sites and says it is ready for war as Trump weighs new strikes |
+| iran-nuclear | WATCH | worsening | judged | No IAEA access; US decision within days | Iran blocks checks at bombed nuclear sites; Trump is reported to be deciding within days on new strikes |
 | korea | WATCH | worsening | judged | Two new ICBM units due on duty in Jan | Kim says two new ICBM units start combat duty in January; Seoul calls for dialogue; last known launch was 16 Dec |
-| trade-war | WATCH | worsening | judged | US 15% copper tariff from 1 Jan | The US will tax refined copper imports at 15% from 1 Jan; China is expected to answer the US chip law in small steps |
+| trade-war | WATCH | worsening | judged | US bans Chinese cars; 15% copper tariff | The US banned Chinese cars for at least 15 years and will tax refined copper at 15% from 1 Jan; no retaliation yet |
 | sanctions | WATCH | worsening | judged | EU signals more Russia curbs; 735 ships listed | The European Commission said on 29 Dec it would answer Russian strikes on Ukraine with new restrictive measures |
 | hybrid-threats | WATCH | worsening | judged | German probe of Russia-linked arson plot | German federal prosecutors took over a probe into an arson plot allegedly ordered on behalf of Russian state agencies |
 | drc-east | WATCH | worsening | judged | FRN reported in Uvira; fall not confirmed | Rebels are reported inside parts of Uvira and demand that the army surrender; the city's capture is not confirmed |
@@ -67,18 +69,16 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | cables-gnss | WATCH | stable | judged | 2,355 GPS spoofing cases on UK airlines in 1 yr | Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 31 Dec |
 | semiconductors | WATCH | worsening | judged | US chip export law due at start of January | US chip export controls are about to become law; Samsung and SK hynix licences for China plants expire on 31 Dec |
 | ai-governance | WATCH | worsening | judged | AI-assisted hacks blamed; Gemini code stolen | Officials in Italy and some US states blame AI-assisted hacking for major disruption; Google confirms code theft |
-| exploited-vulns | WATCH | worsening | measured | 15 KEV adds (7d), 72 (30d) | CISA added 15 known exploited flaws in a week, eight of them on 30 Dec in Trellix, VMware vCenter and PaperCut products |
+| exploited-vulns | WATCH | worsening | measured | 16 KEV adds (7d), 73 (30d) | CISA added 15 known exploited flaws in a week, eight of them on 30 Dec in Trellix, VMware vCenter and PaperCut products |
 | famine | WATCH | stable | published | Famine projected: 3 Jonglei areas by March | IPC projects famine in Nyirol, Uror and Akobo West, South Sudan, by the end of March 2027 |
 | aid-funding | WATCH | worsening | judged | WFP cuts: Sudan 900,000 people; Gaza from Jan | WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January |
 | uk-rates | WATCH | stable | judged | CPI 3.6% (Nov); Bank Rate held at 4% | UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote |
-| uk-weather | WATCH | worsening | judged | 20 yellow warnings; snow and wind 1 Jan | 20 yellow Met Office warnings on 31 Dec: ice in the north, then snow in the south and gales in Cornwall on 1 Jan |
+| uk-weather | WATCH | worsening | judged | 20 yellow warnings; snow and wind 1 Jan | 20 yellow Met Office warnings: ice into 1 Jan, then snow in the south and gales in the far south-west |
 | nhs-pressure | WATCH | improving | published | Flu moderate, falling; RSV high, rising | UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels |
-| ftse | NORMAL | stable | measured | 10,954, -0.2% from high | FTSE 100 at 10,949 on 30 Dec, 0.3% below its record and up 1.4% on the week |
-| bond-volatility | NORMAL | stable | measured | MOVE 89, 10y 5.06% | US bond volatility is contained with the MOVE index at 89, though the 10-year yield is 5.06% |
-| credit-spreads | NORMAL | improving | measured | HY OAS 3.51% | US high-yield credit spread at 3.51 points on 29 Dec, 17bp tighter on the month |
+| ftse | NORMAL | stable | measured | 10,960, -0.2% from high | FTSE 100 at 10,949 on 30 Dec, 0.3% below its record and up 1.4% on the week |
+| credit-spreads | NORMAL | improving | measured | HY OAS 3.56% | US high-yield credit spread at 3.51 points on 29 Dec, 17bp tighter on the month |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.72, CISS 0.01 | US and euro-area financial stress indices are below average, and the US gauge eased in the latest week |
-| funding-stress | NORMAL | stable | measured | SOFR–IORB +6bp, repo $0.0bn | US overnight funding is calm: SOFR 4.21%, 6bp above the Fed reserve rate on 29 Dec |
-| yen-carry | NORMAL | stable | measured | ¥162.6/$, 1w +0.5% | Yen at 162.3 per dollar on 31 Dec, weak but moving gradually; no sharp carry-trade unwind |
+| yen-carry | NORMAL | stable | measured | ¥162.8/$, 1w +0.6% | Yen at 162.3 per dollar on 31 Dec, weak but moving gradually; no sharp carry-trade unwind |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash), from 51.9 | Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov) | J.P.Morgan Global Composite PMI 52.4 in November, a five-month low but above the 51 line |
 | jobless-claims | NORMAL | stable | measured | 188k; 4wk avg 186,250 (26 Dec) | US jobless claims rose 6,000 to 188,000 in the week to 26 Dec; cyberattacks on state systems cloud the data |
