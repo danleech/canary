@@ -1,14 +1,14 @@
 # Canary — world risk status
-as_of 2026-12-31T05:44Z · next run ~11:40 UK · stale after 2026-12-31T19:44Z (36h for daily-tier signals)
+as_of 2026-12-31T11:42Z · next run ~17:40 UK · stale after 2027-01-01T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 46/100 (Strained) · 19 Alert · 46 Watch · 24 Normal
-Headline: The Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh, while President Trump weighs new strikes on Iran. A 48-hour Russia-Ukraine truce is in force. Malta's largest bank has online services shut after a suspected cyberattack.
+Headline: President Trump is weighing new strikes on Iran, which says seven more tankers hit mines near Hormuz. The New Year truce between Russia and Ukraine appears largely to hold. Yellow ice, snow and wind warnings cover much of the UK into 1 Jan.
 
 ## Situations (10 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: Coalition says it shot down a Houthi missile aimed at Riyadh; Trump undecided on new Iran strikes; Hormuz impeded → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
-- Russia–Ukraine war and NATO's flank [ALERT, worsening]: A 48-hour truce is in force until late on 1 Jan, after deadly strikes in both countries on 30 Dec → alert: russia-ukraine; watch: russia-nato, nuclear-plants
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Trump weighs new strikes on Iran; Iran says seven more tankers hit mines near Hormuz; Houthi missile fired at Riyadh → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
+- Russia–Ukraine war and NATO's flank [ALERT, stable]: A 48-hour truce appeared largely to hold on 31 Dec, with violations claimed by both sides; it ends late on 1 Jan → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73; Arctic sea ice at a record low for the date on 29 Dec; global temperature +1.73C on 24 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
 - Ebola outbreak, DR Congo [ALERT, worsening]: DR Congo reports 7,184 Ebola deaths by 28 Dec and a newly affected health zone; WHO emergency in force → alert: ebola; watch: who-emergencies
 - Sudan war [ALERT, worsening]: RSF drones hit Gedaref on 30 Dec; the UK urged a halt to the offensive → alert: sudan
@@ -28,7 +28,6 @@ Headline: The Saudi-led coalition says it shot down a Houthi missile aimed at Ri
 - Exploited vulnerabilities [exploited-vulns]: NORMAL→WATCH — CISA added 15 known exploited flaws in a week, eight of them on 30 Dec in Trellix, VMware vCenter and PaperCut products (2026-12-30T23:42Z)
 - UK weather warnings [uk-weather]: NORMAL→WATCH — Yellow snow, ice and wind warnings cover much of Great Britain from 31 Dec to 1 Jan (2026-12-30T17:46Z)
 - Civil unrest [civil-unrest]: WATCH→ALERT — Bangladesh launched a nationwide army and police operation after clashes over Sheikh Hasina killed at least 17 (2026-12-30T17:46Z)
-- H5N1 bird flu [h5n1]: NORMAL→WATCH — Five H5N1 cases in dairy workers in Oregon and Washington, one fatal, form a cluster; no spread between people found (2026-12-30T05:45Z)
 
 ## Watch (ids; detail at /s/{id}.md)
 equity-stress, dollar, gold, private-credit, us-recession, us-inflation, china-economy, central-banks, sovereign-debt, oil, food-prices, critical-minerals, fertiliser, nuclear-plants, us-china, russia-nato, iran-nuclear, korea, trade-war, sanctions, hybrid-threats, drc-east, sahel, myanmar, india-pakistan, nuclear-risk, heat, volcanic, drought, who-emergencies, h5n1, mpox, measles, novel-outbreaks, respiratory, medicine-shortages, cyber, cables-gnss, semiconductors, ai-governance, exploited-vulns, famine, aid-funding, uk-rates, uk-weather, nhs-pressure

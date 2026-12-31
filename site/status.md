@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2026-12-31T05:44Z · next run ~11:40 UK · stale after 2026-12-31T19:44Z (36h for daily-tier signals)
+as_of 2026-12-31T11:42Z · next run ~17:40 UK · stale after 2027-01-01T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -9,12 +9,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 |---|---|---|---|---|---|
 | crypto | ALERT | improving | measured | BTC $50,978, -41% from high | Bitcoin near $51,000 on 31 Dec, 41.1% below its 52-week high but up 8.7% on the month |
 | eu-gas | ALERT | improving | measured | €64/MWh | European gas at €63.71 on 30 Dec, down 24% in a month but still just above the €63 line for leaving Alert |
-| chokepoints | ALERT | worsening | judged | Ships hit off Fujairah and at Jazan, 30 Dec | A vehicle carrier was hit off Fujairah and a tanker at Jazan on 30 Dec; traffic through Hormuz stays impeded |
+| chokepoints | ALERT | worsening | judged | Iran: 7 more tankers hit mines near Hormuz | Iran says seven tankers caught fire after hitting mines near Hormuz overnight to 31 Dec; not independently verified |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 30 Dec |
-| russia-ukraine | ALERT | stable | judged | New Year truce in force to late 1 Jan | A 48-hour truce is in force until late on 1 Jan, after strikes on 30 Dec that killed people in both countries |
-| middle-east | ALERT | stable | judged | Israeli raid in Syria; strike near Tripoli | Syrian state media say Israeli forces killed one person in a raid in Daraa; Israel hit a bus in north Lebanon on 30 Dec |
+| russia-ukraine | ALERT | improving | judged | New Year truce largely holding on 31 Dec | The 48-hour truce appeared largely to hold on 31 Dec, though Russia and Ukraine each report violations |
+| middle-east | ALERT | stable | judged | Two killed in Gaza strike; raid in Syria | An Israeli strike in Gaza killed two people on 30 Dec; Israeli forces also acted in southern Syria and north Lebanon |
 | sudan | ALERT | worsening | judged | Drones hit Gedaref; UK urges RSF to halt | RSF drones hit army sites in Gedaref on 30 Dec; the UK called for an immediate halt to the RSF offensive |
-| gulf-iran | ALERT | worsening | judged | Missile fired at Riyadh; US weighs strikes | The Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh; Trump is undecided on new Iran strikes |
+| gulf-iran | ALERT | worsening | judged | US weighs strikes; Houthi missile at Riyadh | Trump is weighing new strikes on Iran; the Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh |
 | other-conflicts | ALERT | stable | judged | No new US strikes on Cuba; UN met 29 Dec | No new US strikes on Cuba were reported by 30 Dec; the UN Security Council met on 29 Dec without taking action |
 | cold-storms | ALERT | improving | judged | US nor'easter: 5+ dead; 58,000 still cut off | The US nor'easter killed at least five people; about 58,000 New England customers had no power on 30 Dec |
 | global-temp | ALERT (c) | stable | measured | +1.73C vs pre-industrial (24 Dec) | Global temperature 1.73C above pre-industrial on 24 Dec, above the 1.6C Alert line though not a record for the date |
@@ -40,7 +40,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | critical-minerals | WATCH | worsening | judged | China weighs REE ban; US chip law imminent | China is weighing rare-earth export curbs, possibly a ban, in response to a US chip law due at the start of January |
 | fertiliser | WATCH | improving | judged | Urea $382.50/t, -8% on the month | Urea futures fell about 8% in a month to $382.50 a tonne; attacks on Gulf shipping keep the export route at risk |
 | nuclear-plants | WATCH | stable | judged | ZNPP on 20 days' diesel; power line talks | IAEA says Zaporizhzhia has about 20 days of diesel if power fails again; work continues to restore a second line |
-| us-china | WATCH | worsening | judged | US chip law imminent; Xi speech on 31 Dec | Xi gives his New Year speech on 31 Dec after Trump called Taiwan part of China; a US chip law is about to take effect |
+| us-china | WATCH | worsening | judged | Xi speech restates Taiwan aim; chip law due | Xi called for work towards reunification with Taiwan in his New Year message; a US chip law is due in early January |
 | russia-nato | WATCH | worsening | judged | Russian threat over radars; drone in Poland | Russia's spy agency said Poland and Romania would be hit first in a war with NATO, days after a drone fell in Poland |
 | iran-nuclear | WATCH | worsening | judged | No IAEA access to bombed sites | Iran blocks checks at bombed nuclear sites; Trump met security aides on new strikes on 30 Dec without a decision |
 | korea | WATCH | worsening | judged | Two new ICBM units due on duty in Jan | Kim says two new ICBM units start combat duty in January; Seoul calls for dialogue; last known launch was 16 Dec |
@@ -62,7 +62,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | novel-outbreaks | WATCH | stable | judged | MERS cluster in Urumqi, source unknown | Source of three MERS cases in Urumqi, China, is still unknown; no secondary infections have been identified |
 | respiratory | WATCH | worsening | judged | US flu 12m+ cases; England 12.6/100k | US flu passes 12 million illnesses, with high activity in two-thirds of states; flu in England is easing |
 | medicine-shortages | WATCH | stable | published | 7 UK shortage protocols active | Seven UK Serious Shortage Protocols cover Creon, Estradot HRT patches and lansoprazole; two run to 15 Jan |
-| cyber | WATCH | worsening | judged | Malta bank's online services shut for 3 days | Malta's biggest bank kept online services shut for a third day on 30 Dec; Dutch and Belgian banks limited access |
+| cyber | WATCH | worsening | judged | Malta, Dutch bank services still limited | Malta's largest bank restored some payments but online banking is still shut; a Dutch incident delayed welfare payments |
 | cables-gnss | WATCH | stable | judged | 2,355 GPS spoofing cases on UK airlines in 1 yr | Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 30 Dec |
 | semiconductors | WATCH | worsening | judged | US chip export law due at start of January | US chip export controls are about to become law; Samsung and SK hynix licences for China plants expire on 31 Dec |
 | ai-governance | WATCH | worsening | judged | FBI reported probing Gemini code theft | The FBI is reported to be investigating the theft of Gemini 4 code; Google has not said if model weights were taken |
@@ -70,13 +70,13 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | famine | WATCH | stable | published | Famine projected: 3 Jonglei areas by March | IPC projects famine in Nyirol, Uror and Akobo West, South Sudan, by the end of March 2027 |
 | aid-funding | WATCH | worsening | judged | WFP cuts: Sudan 900,000 people; Gaza from Jan | WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January |
 | uk-rates | WATCH | stable | judged | CPI 3.6% (Nov); Bank Rate held at 4% | UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote |
-| uk-weather | WATCH | stable | judged | Yellow warnings: snow, ice, wind to 1 Jan | Yellow snow and ice warnings on 31 Dec for Scotland and northern England; snow and wind warnings for 1 Jan |
+| uk-weather | WATCH | worsening | judged | Yellow: ice tonight; snow and wind 1 Jan | New yellow ice warnings cover much of the UK from 16:00 on 31 Dec; snow and wind warnings follow on 1 Jan |
 | nhs-pressure | WATCH | improving | published | Flu moderate, falling; RSV high, rising | UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels |
 | ftse | NORMAL | stable | measured | 10,949, -0.3% from high | FTSE 100 at 10,949 on 30 Dec, 0.3% below its record and up 1.4% on the week |
 | bond-volatility | NORMAL | stable | measured | MOVE 89, 10y 5.06% | US bond volatility is contained with the MOVE index at 89, though the 10-year yield is 5.06% |
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.51% | US high-yield credit spread at 3.51 points on 29 Dec, 17bp tighter on the month |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.72, CISS 0.01 | US and euro-area financial stress indices are below average, and the US gauge eased in the latest week |
-| funding-stress | NORMAL | stable | measured | SOFR-IORB +6bp, repo $0.0bn | US overnight funding is calm: SOFR 4.21%, 6bp above the Fed reserve rate on 29 Dec |
+| funding-stress | NORMAL | stable | measured | SOFR–IORB +6bp, repo $0.0bn | US overnight funding is calm: SOFR 4.21%, 6bp above the Fed reserve rate on 29 Dec |
 | yen-carry | NORMAL | stable | measured | ¥162.3/$, 1w +0.3% | Yen at 162.3 per dollar on 31 Dec, weak but moving gradually; no sharp carry-trade unwind |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash), from 51.9 | Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov) | J.P.Morgan Global Composite PMI 52.4 in November, a five-month low but above the 51 line |
@@ -87,12 +87,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | other-cyclones | NORMAL | stable | measured | 0 active cyclones on GDACS | No active tropical cyclones on the UN-backed GDACS system early on 31 Dec |
 | wildfires | NORMAL | stable | measured | 0 red/orange alerts; 56 green fires | GDACS shows 56 active wildfire events on 31 Dec, all at the lowest alert level |
 | floods | NORMAL | worsening | measured | 0 red/orange alerts; 8 green floods | No red or orange flood alerts on GDACS; storms brought local flooding and evacuation orders in California on 30 Dec |
-| earthquakes | NORMAL | stable | measured | Max M6.0, 2 at M6+ (7d) | Two magnitude 6.0 earthquakes, in Argentina on 30 Dec and off Java on 31 Dec, both with green impact ratings |
+| earthquakes | NORMAL | stable | measured | Max M6.0, 2× M6+ (7d) | Two magnitude 6.0 earthquakes, in Argentina on 30 Dec and off Java on 31 Dec, both with green impact ratings |
 | space-weather | NORMAL | stable | measured | G0 S0 R0 | Space weather is quiet early on 31 Dec, with at most a minor G1 geomagnetic storm forecast |
 | coral-bleaching | NORMAL (c) | worsening | judged | Mass bleaching forecast, not declared | Scientists warn a fifth global bleaching event is likely by May 2027; none had been declared as of 30 Dec |
-| outages | NORMAL | stable | judged | No major cloud outage found, 29-30 Dec | No major cloud or payments-network outage found for 29-30 Dec; some European banks' online services are limited |
+| outages | NORMAL | stable | judged | ICICI Bank app faults reported on 31 Dec | ICICI Bank users in India reported app and login faults on 31 Dec; no major cloud or payments-network outage found |
 | displacement | NORMAL | worsening | judged | Blue Nile 378,000 in 2026; Yemen 400,000+ | More than 378,000 displaced in Sudan's Blue Nile in 2026; no new event over 500,000 people in a month found |
 | gilts | NORMAL | stable | judged | 10y gilt 5.07%, 30y about 5.65% (30 Dec) | UK 10-year gilt yield 5.07% on 30 Dec, lower than a month earlier; 30-year at about 5.65% |
 | uk-disruption | NORMAL | stable | judged | TPE and Chiltern strikes, 31 Dec | No national strike this week; rail strikes at TransPennine Express and Chiltern are due on 31 Dec |
 | uk-supply-margins | NORMAL | stable | judged | No margin notice in force on 30 Dec | No electricity margin notice or gas warning in force on 30 Dec; the last margin notice was for 8 Dec |
-| uk-floods | NORMAL | stable | measured | 0 severe, 0 flood warnings, 2 alerts | No flood warnings in force in England early on 31 Dec; two lower-level flood alerts |
+| uk-floods | NORMAL | stable | measured | No flood warnings | No flood warnings in force in England early on 31 Dec; two lower-level flood alerts |

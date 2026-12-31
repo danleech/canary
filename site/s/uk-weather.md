@@ -1,16 +1,16 @@
-# UK weather warnings — WATCH (stable)
-id uk-weather · UK Watch · horizon acute · checked 2026-12-31T05:44Z · at this level since 2026-12-30T17:46Z · stale after 2026-12-31T19:44Z
+# UK weather warnings — WATCH (worsening)
+id uk-weather · UK Watch · horizon acute · checked 2026-12-31T11:42Z · at this level since 2026-12-30T17:46Z · stale after 2027-01-01T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
-Value: Yellow warnings: snow, ice, wind to 1 Jan
+Value: Yellow: ice tonight; snow and wind 1 Jan
 Rated on: Widespread yellow warnings across Great Britain = Watch; none amber or red
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. The data alone would rate it lower; it was raised on reported events. Check the sources before relying on it.
 
-Yellow snow and ice warnings on 31 Dec for Scotland and northern England; snow and wind warnings for 1 Jan
+New yellow ice warnings cover much of the UK from 16:00 on 31 Dec; snow and wind warnings follow on 1 Jan
 
-Why it's at this level: Yellow snow and ice warnings run until noon on 31 Dec across Scotland, northern England, Yorkshire and Derbyshire. On 1 Jan, yellow snow warnings cover Wales, the West Midlands and much of southern and eastern England from 03:00 to 15:00, with a yellow wind warning in the far south-west as Storm Eric passes. Snow of 2-5cm is likely mainly on hills, and the track is uncertain (Netweather). Widespread yellow warnings keep Watch; none of the 17 regional warnings was amber or red at 03:39 UTC.
+Why it's at this level: A yellow ice warning covers much of Scotland down to north Wales and the Midlands from 16:00 on 31 Dec to 11:00 on 1 Jan, with another for Northern Ireland from 18:00. On 1 Jan, yellow snow warnings cover parts of southern, central and eastern England and Wales from 03:00 to 15:00, and gusts of up to 70mph are forecast in the far south-west. UKHSA has a yellow cold-health alert for England to 4 Jan (Yahoo News UK). Widespread yellow warnings keep Watch; no amber or red warning was found.
 
-What this means for you: New Year travel may be slower on roads and railways. The Met Office carries the latest warnings and advice for each area.
+What this means for you: New Year travel may be slower on roads, pavements and railways. The Met Office has the latest warnings; UKHSA and the NHS publish cold-weather advice.
 
 Why it matters: Met Office warnings are the official signal for disruption to travel, power and safety in the UK.
 What moves it: Storms, heavy rain, snow and ice, heat, fog, thunderstorms.
@@ -18,5 +18,5 @@ What moves it: Storms, heavy rain, snow and ice, heat, fog, thunderstorms.
 Rubric — Alert: Any red warning in force. | Watch: Widespread yellow or any amber warning in force. | Normal: No warnings, or only localised yellow warnings.
 
 Sources:
-- Netweather — Meteo France names Storm Eric, which might bring snow to southern Britain (2026-12-30) https://netweather.tv/weather-forecasts/news/13708-meteo-france-names-storm-eric-a-new-years-day-low-which-might-bring-snow-to-southern-britain
+- Yahoo News UK — Storm Eric to bring rise in deaths as new year snow warning issued by Met Office (2026-12-31) https://uk.news.yahoo.com/storm-eric-bring-rise-deaths-105016563.html
 - Met Office — UK weather warnings (2026-12-31) https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings

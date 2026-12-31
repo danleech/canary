@@ -1,5 +1,57 @@
 [
  {
+  "t": "2026-12-31T11:42:19Z",
+  "applied": 41,
+  "changed": [],
+  "warnings": [
+   "sources: yahoo.com supplies 4 of 25 news citations (16%); diversify next run (errors above 20%)"
+  ],
+  "note": "Data feeds were unreachable from the run environment, so metrics are from the 03:39 UTC workflow fetch.",
+  "catalogue": "1.3",
+  "basis": {
+   "measured": 19,
+   "published": 2,
+   "judged": 20
+  },
+  "held": 31,
+  "sources": {
+   "citations": 28,
+   "news_citations": 25,
+   "outlets": 21,
+   "top_news_outlets": [
+    [
+     "yahoo.com",
+     4
+    ],
+    [
+     "aljazeera.com",
+     2
+    ],
+    [
+     "newarab.com",
+     2
+    ],
+    [
+     "timesofisrael.com",
+     2
+    ],
+    [
+     "aawsat.com",
+     1
+    ]
+   ]
+  },
+  "triage": {
+   "method": "persistence-v0",
+   "predicted_quiet": 19,
+   "predicted_active": 1,
+   "quiet_but_status_changed": [],
+   "quiet_but_trend_changed": [
+    "russia-ukraine"
+   ]
+  }
+ },
+ {
   "t": "2026-12-31T05:44:42Z",
   "applied": 41,
   "changed": [],
@@ -9600,50 +9652,6 @@
  },
  {
   "t": "2026-11-20T23:42:49Z",
-  "applied": 41,
-  "changed": [],
-  "warnings": [],
-  "note": "",
-  "catalogue": "1.3",
-  "basis": {
-   "measured": 21,
-   "published": 2,
-   "judged": 18
-  },
-  "held": 39,
-  "sources": {
-   "citations": 6,
-   "news_citations": 6,
-   "outlets": 4,
-   "top_news_outlets": [
-    [
-     "aa.com.tr",
-     2
-    ],
-    [
-     "gulfnews.com",
-     2
-    ],
-    [
-     "aljazeera.com",
-     1
-    ],
-    [
-     "tasnimnews.ir",
-     1
-    ]
-   ]
-  },
-  "triage": {
-   "method": "persistence-v0",
-   "predicted_quiet": 18,
-   "predicted_active": 2,
-   "quiet_but_status_changed": [],
-   "quiet_but_trend_changed": []
-  }
- },
- {
-  "t": "2026-11-20T23:42:42Z",
   "applied": 41,
   "changed": [],
   "warnings": [],

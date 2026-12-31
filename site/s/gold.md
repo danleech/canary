@@ -1,9 +1,9 @@
 # Gold (fear gauge) — WATCH (stable)
-id gold · Markets · horizon acute · checked 2026-12-31T05:44Z · at this level since 2026-11-23T05:53Z · stale after 2026-12-31T19:44Z
+id gold · Markets · horizon acute · checked 2026-12-31T11:42Z · text written 2026-12-31T05:44Z · at this level since 2026-11-23T05:53Z · stale after 2027-01-01T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gold
 
 Value: $3,580, 3m -14.8%
-Rated on: 3m fall -15.8% (Watch)
+Rated on: 3m fall -14.8% (Watch)
 Basis: measured — Set by a fixed rule applied to open data (Gold 3m gain % = -14.80 · 3m fall -14.8%). Anyone can reproduce it from the public metrics file.
 
 Gold at $3,580 early on 31 Dec, down 14.8% in three months and 33% below its high

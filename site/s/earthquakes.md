@@ -1,8 +1,8 @@
 # Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-31T05:44Z · at this level since 2026-12-25T17:53Z · stale after 2026-12-31T19:44Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2026-12-31T11:42Z · text written 2026-12-31T05:44Z · at this level since 2026-12-25T17:53Z · stale after 2027-01-01T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
-Value: Max M6.0, 2 at M6+ (7d)
+Value: Max M6.0, 2× M6+ (7d)
 Rated on: max magnitude 6 below the 7 Watch line
 Basis: measured — Set by a fixed rule applied to open data (max magnitude = 6.00). Anyone can reproduce it from the public metrics file.
 
