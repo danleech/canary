@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2027-01-01T17:45Z · next run ~23:40 UK · stale after 2027-01-02T07:45Z (36h for daily-tier signals)
+as_of 2027-01-01T23:42Z · next run ~05:40 UK · stale after 2027-01-02T13:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,14 +7,14 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $49,486, -43% from high | Bitcoin near $49,200 on 1 Jan, 43% below its 52-week high and flat on the week |
-| eu-gas | ALERT | worsening | measured | €67/MWh | European gas rose to €66.6 on 31 Dec, up 4.4% on the week, moving away from the €63 line for leaving Alert |
-| chokepoints | ALERT | worsening | judged | Iran: 4 tankers hit mines near Hormuz | Iran says four tankers exploded on mines near Hormuz; another ship was hit off Oman overnight |
+| crypto | ALERT | worsening | measured | BTC $47,682, -45% from high | Bitcoin near $47,700 late on 1 Jan, 45% below its 52-week high and lower on the day |
+| eu-gas | ALERT | worsening | measured | €67/MWh | European gas was €66.6 on 31 Dec, before the new strikes on Iran; it is above the €63 line for leaving Alert |
+| chokepoints | ALERT | worsening | judged | New strikes on Iran raise Hormuz risk | New US and Israeli strikes on Iran raise the risk to shipping; Iran says four tankers hit mines near Hormuz |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 1 Jan |
-| russia-ukraine | ALERT | stable | judged | Truce strained: 6 killed, Ukraine says | Ukraine says six civilians, including a child, have been killed during the New Year truce, which ends late on 1 Jan |
-| middle-east | ALERT | worsening | judged | About 20 killed in Gaza on 1 Jan | At least 20 people were killed in Gaza on 1 Jan, Palestinian officials say, the deadliest day since early December |
+| russia-ukraine | ALERT | worsening | judged | New Year truce expired late on 1 Jan | The New Year truce expired late on 1 Jan; Ukrainian monitors warn of a large Russian drone attack |
+| middle-east | ALERT | worsening | judged | Iran fires missiles at Israel | Iran fired missiles at Israel after new US and Israeli strikes; about 20 people were killed in Gaza earlier on 1 Jan |
 | sudan | ALERT | worsening | judged | 150,000+ fled Gedaref in December | More than 150,000 people fled Gedaref state in December; Sudan's army chief says attacks came from Ethiopia |
-| gulf-iran | ALERT | worsening | judged | Tehran to host regional talks; strikes weighed | Trump says no strike on Iran is imminent; Tehran is to host five regional ministers; six killed in a Yemen port strike |
+| gulf-iran | ALERT | worsening | judged | US and Israel resume major strikes on Iran | The US and Israel launched new joint strikes on Iran late on 1 Jan; Iran has fired missiles at Israel in response |
 | other-conflicts | ALERT | stable | judged | No new US strikes on Cuba by 1 Jan | Cuba says serious talks with the US are possible after the 28 Dec strike on Havana; no new strikes found |
 | heat | ALERT | worsening | judged | Brazil red alert; Argentina: 37 heat deaths | Brazil's top heat alert covers 1,964 municipalities; officials link 37 deaths in Argentina to extreme heat |
 | cold-storms | ALERT | worsening | judged | Kashmir avalanches: 72 dead, 10 missing | Avalanches in the Gurez Valley, Kashmir, have killed 72 people; 10 are missing and bad weather slows rescues |
@@ -24,7 +24,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, far above the 1.5C strong-event line |
 | ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | Ebola deaths in DR Congo reached 7,184 by 28 Dec; a one-month humanitarian pause in the east leaves out Ituri |
 | cholera-dengue | ALERT | worsening | judged | Africa: 160,799 cholera cases, 2,466 deaths | Cholera has killed 2,466 people in 19 African countries in 2026, over half in DR Congo; Mozambique has a new outbreak |
-| cyber | ALERT | worsening | judged | Italy banks offline; Michelin hit | Online banking is off for about 5 million Italians to 4 Jan after an attack; Michelin reports an incident |
+| cyber | ALERT | worsening | judged | Italy banks offline; 5 US state emergencies | Five US states have declared cyber emergencies; online banking is off for about 5 million Italians to 4 Jan |
 | civil-unrest | ALERT | worsening | judged | Bangladesh crackdown; Hasina relatives held | Bangladesh's army-led crackdown reached Sheikh Hasina's home district, where 28 people were arrested |
 | uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166, in force from 1 Jan | Ofgem's cap rose 26% to £2,166 a year for a typical household on 1 Jan, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
@@ -39,14 +39,14 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | china-economy | WATCH | stable | judged | Factory PMI 49.5 (Dec), third month below 50 | China's official factory PMI edged up to 49.5 in December, a third month of contraction; output rose but orders fell |
 | central-banks | WATCH | worsening | judged | Yen ~162.6/$ on 1 Jan; intervention risk | Yen near 162.6 per dollar on 1 Jan, close to the level that preceded July's intervention; none reported |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~144bp; French 10y 4.73% | France's 10-year yield is about 144bp over Germany's, near the top of the 80-150bp Watch band |
-| oil | WATCH | worsening | measured | $90.3, 1m -5% | Brent ended 2026 at about $90 after a late jump as Trump weighs new strikes on Iran |
+| oil | WATCH | worsening | measured | $90.3, 1m -5% | Brent ended 2026 at about $90; no market price yet reflects the new strikes on Iran launched late on 1 Jan |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure due 8 Jan |
 | critical-minerals | WATCH | worsening | judged | 15% US copper tariff; China weighs curbs | A 15% US tariff on refined copper applies from 1 Jan; China is still weighing rare-earth export curbs |
 | fertiliser | WATCH | improving | judged | Urea $382.50/t, -8% on the month | Urea futures fell about 8% in a month to $382.50 a tonne; attacks on Gulf shipping keep the export route at risk |
 | nuclear-plants | WATCH | worsening | judged | ZNPP relies on one line after 2 power losses | Zaporizhzhia nuclear plant lost all off-site power twice on 30 Dec; power is back, but only one line remains |
 | us-china | WATCH | worsening | judged | China vows response to US car and chip laws | A US chip export law took effect on 1 Jan; China promises countermeasures to it and to the ban on its cars |
 | russia-nato | WATCH | worsening | judged | NATO radar plane due over Nordics in Jan | NATO plans radar flights over the Nordics in January after a Russian missile reached Finland on 23 Dec |
-| iran-nuclear | WATCH | worsening | judged | No IAEA access; strikes still weighed | Iran blocks checks at bombed nuclear sites; Trump says no strike is imminent but does not rule one out |
+| iran-nuclear | WATCH | worsening | judged | Strikes resume; no nuclear site hit confirmed | Israel says new strikes on Iran aim to degrade its nuclear programme; no hit on a nuclear site is confirmed |
 | korea | WATCH | worsening | judged | NK claims missile-defence test success | North Korea says a 16 Dec test intercepted ballistic missiles; two new ICBM units are due on duty in January |
 | trade-war | WATCH | worsening | judged | China vows response; 15% copper tariff on | China vowed to retaliate over the US ban on its cars; a 15% US tariff on refined copper started on 1 Jan |
 | sanctions | WATCH | worsening | judged | EU signals more Russia curbs; 735 ships listed | The European Commission said on 29 Dec it would answer Russian strikes on Ukraine with new restrictive measures |
@@ -74,7 +74,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | displacement | WATCH | worsening | judged | South Kivu: 665,000+ fled since November | More than 665,000 people have fled fighting in South Kivu, DR Congo, since November, the UN aid chief says |
 | aid-funding | WATCH | worsening | judged | WFP cuts: Sudan 900,000 people; Gaza from Jan | WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January |
 | uk-rates | WATCH | stable | judged | CPI 3.6% (Nov); Bank Rate held at 4% | UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote |
-| uk-weather | WATCH | stable | judged | Yellow ice warning to 11:00 on 2 Jan | Ice warnings follow Storm Eric: parts of England and Wales are under a yellow warning until 11:00 on 2 Jan |
+| uk-weather | WATCH | stable | judged | 15 yellow ice warnings to 11:00 on 2 Jan | Yellow ice warnings cover much of the UK, including London, Scotland and Northern Ireland, overnight into 2 Jan |
 | nhs-pressure | WATCH | improving | published | Flu moderate, falling; RSV high, rising | UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels |
 | ftse | NORMAL | stable | measured | 10,960, -0.2% from high | FTSE 100 ended 2026 at 10,960, 0.2% below its record and up 1.6% on the month |
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.56% | US high-yield credit spread at 3.56 points on 30 Dec, 4bp tighter on the month |

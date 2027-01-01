@@ -1,14 +1,14 @@
-# Crypto stress — ALERT (stable)
-id crypto · Markets · horizon acute · checked 2027-01-01T17:45Z · text written 2027-01-01T05:43Z · at this level since 2026-12-04T23:43Z · stale after 2027-01-02T07:45Z
+# Crypto stress — ALERT (worsening)
+id crypto · Markets · horizon acute · checked 2027-01-01T23:42Z · at this level since 2026-12-04T23:43Z · stale after 2027-01-02T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/crypto
 
-Value: BTC $49,486, -43% from high
-Rated on: BTC drawdown 42.9% has not yet cleared the 40.5% exit line, so Alert holds
-Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 42.86). Anyone can reproduce it from the public metrics file.
+Value: BTC $47,682, -45% from high
+Rated on: BTC drawdown 44.9% has not cleared the 40.5% exit line, so Alert holds
+Basis: measured — Set by a fixed rule applied to open data (BTC drawdown % = 44.94). Anyone can reproduce it from the public metrics file.
 
-Bitcoin near $49,200 on 1 Jan, 43% below its 52-week high and flat on the week
+Bitcoin near $47,700 late on 1 Jan, 45% below its 52-week high and lower on the day
 
-Why it's at this level: Bitcoin traded at about $49,220 at 03:44 UTC on 1 Jan, 43.2% below its 52-week high of $86,603. It is flat on the week and up 4.9% on the month, but down 36.2% over three months. The drawdown has not recovered past the 40.5% exit line, so the Alert holds.
+Why it's at this level: Bitcoin traded at about $47,682 at 22:41 UTC on 1 Jan, 44.9% below its 52-week high of $86,603 and down from about $49,500 earlier in the day. The drawdown has moved further from the 40.5% exit line, so the Alert holds.
 
 What this means for you: Holders of crypto assets have seen large losses from the peak. The FCA says people in crypto should be prepared to lose all the money they put in.
 

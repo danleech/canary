@@ -1,5 +1,5 @@
 # Gilt market — NORMAL (worsening)
-id gilts · UK Watch · horizon acute · checked 2027-01-01T17:45Z · text written 2027-01-01T05:43Z · at this level since 2026-12-17T17:54Z · stale after 2027-01-02T07:45Z
+id gilts · UK Watch · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T05:43Z · at this level since 2026-12-17T17:54Z · stale after 2027-01-02T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gilts
 
 Value: 10y gilt 5.14% at year-end

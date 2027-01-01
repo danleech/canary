@@ -1,5 +1,5 @@
 # US–China / Taiwan — WATCH (worsening)
-id us-china · Geopolitics · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-07T05:46Z · stale after 2027-01-02T07:45Z
+id us-china · Geopolitics · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T17:45Z · at this level since 2026-11-07T05:46Z · stale after 2027-01-02T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/us-china
 
 Value: China vows response to US car and chip laws

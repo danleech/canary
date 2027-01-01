@@ -1,14 +1,14 @@
 # UK weather warnings — WATCH (stable)
-id uk-weather · UK Watch · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-12-30T17:46Z · stale after 2027-01-02T07:45Z
+id uk-weather · UK Watch · horizon acute · checked 2027-01-01T23:42Z · at this level since 2026-12-30T17:46Z · stale after 2027-01-02T13:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-weather
 
-Value: Yellow ice warning to 11:00 on 2 Jan
-Rated on: Widespread yellow ice and snow warnings on 1-2 Jan = Watch; none amber or red
+Value: 15 yellow ice warnings to 11:00 on 2 Jan
+Rated on: Widespread yellow ice warnings (15 regional) overnight into 2 Jan = Watch; none amber or red
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. The data alone would rate it lower; it was raised on reported events. Check the sources before relying on it.
 
-Ice warnings follow Storm Eric: parts of England and Wales are under a yellow warning until 11:00 on 2 Jan
+Yellow ice warnings cover much of the UK, including London, Scotland and Northern Ireland, overnight into 2 Jan
 
-Why it's at this level: The Met Office has a yellow ice warning for parts of England and Wales from 17:00 on 1 Jan to 11:00 on 2 Jan, with 2-5cm of snow possible above 200 metres (BostonVibe). It follows Storm Eric, whose snow closed the A417 in Gloucestershire on the morning of 1 Jan (Yahoo News UK). There were 21 yellow regional warnings and none at amber or red at 13:34 UTC on 1 Jan. UKHSA amber cold-health alerts cover northern England until 08:00 on 4 Jan. Widespread yellow warnings keep Watch.
+Why it's at this level: The Met Office had 15 yellow warnings, and none at amber or red, at 22:41 UTC on 1 Jan. Those listed are for ice and cover much of Scotland, Northern Ireland, Wales and England, including London. The warning for parts of England and Wales runs to 11:00 on 2 Jan (BostonVibe). They follow Storm Eric, whose snow closed the A417 in Gloucestershire on the morning of 1 Jan (Yahoo News UK). UKHSA amber cold-health alerts cover northern England until 08:00 on 4 Jan. Widespread yellow warnings keep Watch.
 
 What this means for you: Roads, pavements and railways may be icy on the morning of 2 Jan. The Met Office has the latest warnings; UKHSA and the NHS publish cold-weather advice.
 
