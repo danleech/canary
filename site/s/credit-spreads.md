@@ -1,14 +1,14 @@
 # Credit spreads — NORMAL (improving)
-id credit-spreads · Markets · horizon acute · checked 2026-12-31T23:42Z · text written 2026-12-31T05:44Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T13:42Z
+id credit-spreads · Markets · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/credit-spreads
 
 Value: HY OAS 3.56%
 Rated on: HY OAS 3.56% below the 4% Watch line
 Basis: measured — Set by a fixed rule applied to open data (HY OAS % = 3.56). Anyone can reproduce it from the public metrics file.
 
-US high-yield credit spread at 3.51 points on 29 Dec, 17bp tighter on the month
+US high-yield credit spread at 3.56 points on 30 Dec, 4bp tighter on the month
 
-Why it's at this level: The ICE BofA US high-yield spread was 3.51 percentage points on 29 Dec, 17 basis points narrower than a month earlier and below its 52-week high of 3.91. Lenders are not demanding unusual compensation for default risk, so Normal holds.
+Why it's at this level: The ICE BofA US high-yield spread was 3.56 percentage points on 30 Dec, 4 basis points narrower than a month earlier and below its 52-week high of 3.91. Lenders are not demanding unusual compensation for default risk, so Normal holds.
 
 What this means for you: Companies with weaker credit ratings can still borrow on fairly normal terms relative to government debt.
 
@@ -18,4 +18,4 @@ What moves it: Default expectations, risk appetite, rates, private-credit stress
 Rubric — Alert: HY OAS > 6.0%, or widened > 200bp in a month. | Watch: HY OAS 4.0–6.0%, or widened > 100bp in a month. | Normal: US HY option-adjusted spread < 4.0%.
 
 Sources:
-- FRED — ICE BofA US High Yield OAS (2026-12-29) https://fred.stlouisfed.org/series/BAMLH0A0HYM2
+- FRED — ICE BofA US High Yield OAS (2026-12-30) https://fred.stlouisfed.org/series/BAMLH0A0HYM2

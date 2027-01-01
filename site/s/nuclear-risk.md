@@ -1,5 +1,5 @@
 # Nuclear risk — WATCH (worsening)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2026-12-31T23:42Z · text written 2026-12-31T05:44Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T13:42Z
+id nuclear-risk · Armed Conflict · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
 Value: NK: 2 ICBM units on alert from Jan
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against 
 
 North Korea says two new ICBM units go on combat alert duty in January; Alert not yet confirmed
 
-Why it's at this level: Kim Jong Un said on 29 Dec that two new units will put mobile ICBMs on combat duty from January, calling it a renewal of the country's nuclear posture (The Defense Post; Seoul Economic Daily). A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim comes from North Korea's leader and state media, the units are not reported on duty yet, and no independent verification was found as of 31 Dec. No nuclear test was found either, so Watch holds with the trend up.
+Why it's at this level: Kim Jong Un said on 29 Dec that two new units will put mobile ICBMs on combat duty from January, calling it a renewal of the country's nuclear posture (The Defense Post; Seoul Economic Daily). A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim comes from North Korea's leader and state media, the units are not reported on duty yet, and no independent verification was found as of 1 Jan. No nuclear test was found either, so Watch holds with the trend up.
 
 What this means for you: No change to official public guidance was found. This affects regional security planning more than daily life.
 

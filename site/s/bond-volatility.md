@@ -1,5 +1,5 @@
 # Bond market volatility — WATCH (worsening)
-id bond-volatility · Markets · horizon acute · checked 2026-12-31T23:42Z · at this level since 2026-12-31T23:42Z · stale after 2027-01-01T13:42Z
+id bond-volatility · Markets · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-12-31T23:42Z · stale after 2027-01-01T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 100, 10y 5.20%
@@ -7,9 +7,9 @@ Rated on: MOVE 100.3 above the 100 Watch line; US10y 1m move 12bp below the 40bp
 Basis: measured — Set by a fixed rule applied to open data (MOVE = 100.29 · US10y 1m move bp = 12.40). Anyone can reproduce it from the public metrics file.
 Situation: Energy shock feeding inflation [energy-inflation]
 
-US bond volatility rose to the Watch line on 31 Dec as the 10-year Treasury yield jumped to 5.20%
+US bond volatility ended 2026 just over the Watch line, with the 10-year Treasury yield at 5.20%
 
-Why it's at this level: The MOVE index of US Treasury volatility rose to 100.3 on 31 Dec, just over the 100 Watch line, from 88.6 a day earlier. The 10-year Treasury yield reached 5.20%, from 5.06%, after oil prices jumped on reports that the US may resume strikes on Iran and Fed minutes showed most policymakers expect more rate rises in 2027 (BNN Bloomberg). The yield is up about 12bp on the month, well short of 40bp. The move is orderly, so this goes from Normal to Watch.
+Why it's at this level: The MOVE index of US Treasury volatility closed 2026 at 100.3, just over the 100 Watch line. The 10-year Treasury yield ended at 5.20% on 31 Dec after oil prices jumped on reports that the US may resume strikes on Iran, and after Fed minutes showed most policymakers expect more rate rises in 2027 (BNN Bloomberg). The yield is up about 12bp on the month, well short of 40bp. Watch holds.
 
 What this means for you: High long-term US yields tend to keep mortgage and corporate borrowing costs up in many countries, including the UK.
 

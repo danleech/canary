@@ -1,5 +1,5 @@
 # Ebola & haemorrhagic fevers — ALERT (worsening)
-id ebola · Global Health · horizon acute · checked 2026-12-31T23:42Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T13:42Z
+id ebola · Global Health · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ebola
 
 Value: 14,172 cases (27 Dec); 7,184 deaths (28 Dec)
@@ -7,7 +7,7 @@ Rated on: 14,172 cases > 1,000 Alert line
 Basis: published — Follows WHO, Africa CDC and ECDC case counts, read from the cited source by the AI assessor and checked against the rubric.
 Situation: Ebola outbreak, DR Congo [ebola-drc]
 
-DR Congo's Ebola death toll reached 7,184 on 28 Dec; four provinces have gone 42 days without a case
+DR Congo's Ebola deaths reached 7,184 by 28 Dec, in an epidemic of more than 14,000 confirmed cases
 
 Why it's at this level: Congolese health authorities reported 7,184 deaths and 55 new confirmed cases in their 28 Dec report, all in Ituri and North Kivu, where Kamango is a newly affected health zone. Four of the eight affected provinces have gone 42 days without a new case (3News, 31 Dec). The US CDC count to 27 Dec is 14,172 confirmed cases, 14,141 of them in DR Congo, with others in Uganda, Kenya, Nigeria and France. Cases far exceed the 1,000 Alert line.
 

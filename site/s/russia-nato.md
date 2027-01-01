@@ -1,5 +1,5 @@
 # Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2026-12-31T23:42Z · text written 2026-12-31T05:44Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T13:42Z
+id russia-nato · Geopolitics · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-01T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
 Value: Russian threat over radars; drone in Poland
@@ -9,7 +9,7 @@ Situation: Russia–Ukraine war and NATO's flank [russia-ukraine-war]
 
 Russia's spy agency said Poland and Romania would be hit first in a war with NATO, days after a drone fell in Poland
 
-Why it's at this level: Russia's foreign intelligence service said on 28 Dec that Poland and Romania would be hit first if NATO attacked Russia, in response to talks on hosting German missile-warning radars (Grosswald). Poland says a drone that hit the ground near Hrubieszow on 26 Dec was Russian, which President Putin denies. Poland had not asked for Article 4 talks as of 30 Dec (Rio Times). Airspace violations and an explicit threat to members keep Watch, rising.
+Why it's at this level: Russia's foreign intelligence service said on 28 Dec that Poland and Romania would be hit first if NATO attacked Russia, in response to talks on hosting German missile-warning radars (Grosswald). Poland says a drone that hit the ground near Hrubieszow on 26 Dec was Russian, which President Putin denies. Poland had not asked for Article 4 talks as of 30 Dec (Rio Times), and no newer airspace violation was found as of 1 Jan. The explicit threat to members and the December violations keep Watch, rising.
 
 What this means for you: Travellers to Poland, Finland and the Baltic states can check FCDO travel advice for airspace or border disruption.
 
