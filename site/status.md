@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2027-01-01T05:43Z · next run ~11:40 UK · stale after 2027-01-01T19:43Z (36h for daily-tier signals)
+as_of 2027-01-01T11:42Z · next run ~17:40 UK · stale after 2027-01-02T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -9,12 +9,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 |---|---|---|---|---|---|
 | crypto | ALERT | stable | measured | BTC $49,220, -43% from high | Bitcoin near $49,200 on 1 Jan, 43% below its 52-week high and flat on the week |
 | eu-gas | ALERT | worsening | measured | €67/MWh | European gas rose to €66.6 on 31 Dec, up 4.4% on the week, moving away from the €63 line for leaving Alert |
-| chokepoints | ALERT | worsening | judged | Tanker hit off Oman; Red Sea mines cleared | A tanker was hit by an unknown projectile off Sohar, Oman, overnight; 26 drifting mines were cleared in the Red Sea |
+| chokepoints | ALERT | worsening | judged | Iran: 2 more tankers hit mines in Hormuz | Iran says two more tankers exploded on mines in Hormuz; another tanker was hit off Oman; Red Sea mines cleared |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 31 Dec |
-| russia-ukraine | ALERT | stable | judged | Truce largely holds; ends late on 1 Jan | The New Year truce is largely holding despite accusations on both sides; it ends late on 1 Jan |
-| middle-east | ALERT | stable | judged | Lebanon strikes; UN force mandate ended | Lebanon's president calls recent Israeli strikes a dangerous escalation; the UN force's mandate there has ended |
+| russia-ukraine | ALERT | stable | judged | Truce strained: 6 killed, Ukraine says | Ukraine says Russian attacks have killed six since the New Year truce began; each side alleges thousands of breaches |
+| middle-east | ALERT | worsening | judged | At least 14 killed in Gaza on 1 Jan | Israeli strikes killed at least 14 people in Gaza on 1 Jan, health officials say, including children |
 | sudan | ALERT | worsening | judged | Hotel drone strike kills 3 in Gedaref | A drone strike on a hotel in Gedaref killed three people, including an Al Jazeera cameraman, and wounded 18 |
-| gulf-iran | ALERT | worsening | judged | US and Iran deny strikes after blasts | The US and Iran deny strikes after blasts in southern Iran; Trump says nothing is imminent |
+| gulf-iran | ALERT | worsening | judged | Tehran to host regional talks; strikes weighed | Trump says no strike on Iran is imminent; Tehran is to host five regional ministers; six killed in a Yemen port strike |
 | other-conflicts | ALERT | stable | judged | No new US strikes on Cuba by 31 Dec | No new US strikes on Cuba reported by 31 Dec; Cuba's president says it will not surrender as Trump cites "good talks" |
 | heat | ALERT | worsening | judged | Argentina: 37 heat deaths; Brazil on red alert | Officials link 37 deaths in Argentina to extreme heat; Brazil's red heat alert covers about 98 million people |
 | cold-storms | ALERT | worsening | judged | Kashmir avalanche: about 60 feared dead | About 60 people are feared dead in an avalanche in Kashmir after its heaviest snowfall in decades |
@@ -22,7 +22,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | sea-ice | ALERT (c) | worsening | measured | Arctic record low; Antarctic -1.53M km2 | Arctic sea ice at a record low for the date on 30 Dec, 1.57 million km2 below average |
 | co2 | ALERT (c) | stable | measured | 430.98 ppm, +3.35/yr (20 Dec) | CO2 430.98 ppm in the week of 20 Dec, up 3.35 ppm on a year and above the 3.0 ppm Alert line |
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, far above the 1.5C strong-event line |
-| ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | DR Congo's Ebola deaths reached 7,184 by 28 Dec, in an epidemic of more than 14,000 confirmed cases |
+| ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | Ebola deaths in DR Congo reached 7,184 by 28 Dec; a one-month humanitarian pause in the east leaves out Ituri |
 | cholera-dengue | ALERT | worsening | judged | Africa: 160,799 cholera cases, 2,466 deaths | Cholera has killed 2,466 people in 19 African countries in 2026, over half in DR Congo; Mozambique has a new outbreak |
 | cyber | ALERT | worsening | judged | Italy: online banking off for 5m customers | An attacked IT provider has shut online banking for about 5 million Italians to 4 Jan; Singapore reports a surge |
 | civil-unrest | ALERT | worsening | judged | Bangladesh: 15-20 killed on 28 Dec; army out | Bangladesh's army and police continue a nationwide operation after deadly clashes over Sheikh Hasina's failed return |
@@ -32,9 +32,9 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | bond-volatility | WATCH | worsening | measured | MOVE 100, 10y 5.20% | US bond volatility ended 2026 just over the Watch line, with the 10-year Treasury yield at 5.20% |
 | dollar | WATCH | worsening | measured | DXY 107.4, 3m +5.4% | Dollar index at 107.4, a 52-week high, up 5.4% in three months |
 | gold | WATCH | stable | measured | $3,589, 3m -13.8% | Gold near $3,589 on 1 Jan, down 13.8% in three months and 33% below its high |
-| funding-stress | WATCH | stable | measured | SOFR-IORB +5bp, Fed repo $20.5bn | Banks drew $20.5bn from the Fed repo facility at year-end, above the $15bn Watch line; rates stayed calm |
+| funding-stress | WATCH | stable | measured | SOFR–IORB +5bp, repo $20.0bn | Banks drew $20.5bn from the Fed repo facility at year-end, above the $15bn Watch line; rates stayed calm |
 | private-credit | WATCH | stable | judged | Apollo ADS requests 13.3%, capped at 5% | Big private credit funds still cap withdrawals at 5% a quarter; 26 of 45 listed BDCs traded below 70% of NAV |
-| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, the latest US jobs report and a Watch trigger; weekly jobless claims stay very low |
+| us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, a Watch trigger; December figures are due on 8 Jan, with a small gain forecast |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation 3.7% in November, down from 4.1% in October and inside the Watch band; December CPI due mid-January |
 | china-economy | WATCH | stable | judged | Factory PMI 49.5 (Dec), third month below 50 | China's official factory PMI edged up to 49.5 in December, a third month of contraction; output rose but orders fell |
 | central-banks | WATCH | worsening | judged | Yen ~162.4/$ on 31 Dec; intervention risk | Yen near 162.4 per dollar on 31 Dec, close to the level that preceded July's intervention; none reported |
@@ -47,14 +47,14 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | us-china | WATCH | worsening | judged | China vows response to US car ban | China says it will take countermeasures over the US law banning Chinese cars until at least 2042; none announced yet |
 | russia-nato | WATCH | worsening | judged | Russian threat over radars; drone in Poland | Russia's spy agency said Poland and Romania would be hit first in a war with NATO, days after a drone fell in Poland |
 | iran-nuclear | WATCH | worsening | judged | No IAEA access; strikes still weighed | Iran blocks checks at bombed nuclear sites; Trump says no strike is imminent but does not rule one out |
-| korea | WATCH | worsening | judged | Two new ICBM units due on duty in Jan | Kim says two new ICBM units start combat duty in January; Seoul calls for dialogue; last known launch was 16 Dec |
+| korea | WATCH | worsening | judged | NK claims missile-defence test success | North Korea says a 16 Dec test intercepted ballistic missiles; two new ICBM units are due on duty in January |
 | trade-war | WATCH | worsening | judged | China vows response; 15% copper tariff on | China vowed to retaliate over the US ban on its cars; a 15% US tariff on refined copper started on 1 Jan |
 | sanctions | WATCH | worsening | judged | EU signals more Russia curbs; 735 ships listed | The European Commission said on 29 Dec it would answer Russian strikes on Ukraine with new restrictive measures |
 | hybrid-threats | WATCH | worsening | judged | German probe of Russia-linked arson plot | German federal prosecutors took over a probe into an arson plot allegedly ordered on behalf of Russian state agencies |
 | drc-east | WATCH | worsening | judged | FRN reported in Uvira; fall not confirmed | Rebels are reported inside parts of Uvira and demand that the army surrender; the city's capture is not confirmed |
 | sahel | WATCH | stable | judged | Drone attacks rise in Mali; no capital fallen | Militant drone attacks are increasing in Mali; at least 30 civilians were killed in eastern Burkina Faso on 21 Dec |
 | myanmar | WATCH | stable | judged | New offensive reported in Tedim, Chin state | Mizzima reports air strikes and a ground offensive in Tedim, Chin state; no major city has fallen |
-| india-pakistan | WATCH | stable | judged | Dispute over mine attack and border firing | India and Pakistan trade blame over a December mine attack and a 17 Dec border shooting; no new clash found |
+| india-pakistan | WATCH | stable | judged | Nuclear lists swapped; disputes remain | India and Pakistan exchanged nuclear-site and prisoner lists on 1 Jan, as they do each year; disputes remain |
 | nuclear-risk | WATCH | worsening | judged | NK: 2 ICBM units on alert from Jan | North Korea says two new ICBM units go on combat alert duty in January; Alert not yet confirmed |
 | volcanic | WATCH | stable | published | Sheveluch, Great Sitkin Orange; Japan unrest | Sheveluch, briefly at Red on 25 Dec, and Great Sitkin are at aviation code Orange; Japan raised one volcano alert |
 | drought | WATCH | worsening | judged | El Nino drought: Zimbabwe to South Africa | El Nino drought has hit early-season crops from Zimbabwe to South Africa, with a dry outlook to February |
@@ -73,7 +73,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | famine | WATCH | stable | published | Famine projected: 3 Jonglei areas by March | IPC projects famine in Nyirol, Uror and Akobo West, South Sudan, by the end of March 2027 |
 | aid-funding | WATCH | worsening | judged | WFP cuts: Sudan 900,000 people; Gaza from Jan | WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January |
 | uk-rates | WATCH | stable | judged | CPI 3.6% (Nov); Bank Rate held at 4% | UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote |
-| uk-weather | WATCH | stable | judged | 20 yellow warnings; snow and wind 1 Jan | 20 yellow Met Office warnings on 1 Jan: snow in the south, gales in the far south-west and ice further north |
+| uk-weather | WATCH | improving | judged | Yellow snow warning to 15:00 on 1 Jan | Storm Eric brings snow and gales to southern Britain on 1 Jan; a Gloucestershire main road was closed |
 | nhs-pressure | WATCH | improving | published | Flu moderate, falling; RSV high, rising | UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels |
 | ftse | NORMAL | stable | measured | 10,960, -0.2% from high | FTSE 100 ended 2026 at 10,960, 0.2% below its record and up 1.6% on the month |
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.56% | US high-yield credit spread at 3.56 points on 30 Dec, 4bp tighter on the month |

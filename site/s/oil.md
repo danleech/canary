@@ -1,5 +1,5 @@
 # Oil (Brent) — WATCH (worsening)
-id oil · Energy & Commodities · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-11-06T17:59Z · stale after 2027-01-01T19:43Z
+id oil · Energy & Commodities · horizon acute · checked 2027-01-01T11:42Z · text written 2027-01-01T05:43Z · at this level since 2026-11-06T17:59Z · stale after 2027-01-02T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/oil
 
 Value: $90.3, 1m -5%

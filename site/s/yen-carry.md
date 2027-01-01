@@ -1,9 +1,9 @@
 # Yen & carry trade — NORMAL (stable)
-id yen-carry · Markets · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-01T19:43Z
+id yen-carry · Markets · horizon acute · checked 2027-01-01T11:42Z · text written 2027-01-01T05:43Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/yen-carry
 
 Value: ¥162.9/$, 1w +0.6%
-Rated on: USD/JPY 1w move 0.59% below the 3% Watch line; 1m move 1.42% below the 6% Watch line
+Rated on: USD/JPY 1w move 0.59% below the 3% Watch line; USD/JPY 1m move 1.42% below the 6% Watch line
 Basis: measured — Set by a fixed rule applied to open data (USD/JPY 1w move % = 0.59 · USD/JPY 1m move % = 1.42). Anyone can reproduce it from the public metrics file.
 
 Yen at about 162.9 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind

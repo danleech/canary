@@ -1,16 +1,16 @@
 # Canary — world risk status
-as_of 2027-01-01T05:43Z · next run ~11:40 UK · stale after 2027-01-01T19:43Z (36h for daily-tier signals)
+as_of 2027-01-01T11:42Z · next run ~17:40 UK · stale after 2027-01-02T01:42Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 49/100 (Strained) · 21 Alert · 47 Watch · 21 Normal
-Headline: The US and Iran both deny new strikes after blasts in southern Iran, and Trump says nothing is imminent; a tanker was hit off Oman. The Russia-Ukraine truce is largely holding until late on 1 Jan. China vows a response to the US ban on its cars.
+Headline: Israeli strikes kill at least 14 people in Gaza, health officials say. Ukraine reports six deaths since the New Year truce began; it ends late on 1 Jan. Trump says no strike on Iran is imminent as Tehran prepares to host regional talks.
 
 ## Situations (9 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: The US and Iran deny new strikes after blasts in southern Iran; Trump says nothing is imminent; a tanker was hit off Oman → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
-- Russia–Ukraine war and NATO's flank [ALERT, stable]: A 48-hour truce is largely holding but ends late on 1 Jan; Ukraine alleges 3,940 violations, Russia 420 → alert: russia-ukraine; watch: russia-nato, nuclear-plants
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Trump says no strike is imminent; Tehran is to host five regional ministers; Iran says two more tankers hit mines in Hormuz → alert: gulf-iran, middle-east, eu-gas, chokepoints, freight, uk-energy-cap; watch: iran-nuclear, sanctions, oil, fertiliser
+- Russia–Ukraine war and NATO's flank [ALERT, stable]: Ukraine says six people have been killed since the New Year truce began; it ends late on 1 Jan, with another due on 6 Jan → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73; Arctic sea ice at a record low for the date on 30 Dec; global temperature +1.81C on 25 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
-- Ebola outbreak, DR Congo [ALERT, worsening]: DR Congo reports 7,184 Ebola deaths by 28 Dec and a newly affected health zone; WHO emergency in force → alert: ebola; watch: who-emergencies
+- Ebola outbreak, DR Congo [ALERT, worsening]: A one-month pause in fighting covers the Kivus but not Ituri; DR Congo reported 7,184 Ebola deaths by 28 Dec → alert: ebola; watch: who-emergencies
 - Sudan war [ALERT, worsening]: A drone strike on a hotel in Gedaref killed three people, including an Al Jazeera cameraman → alert: sudan
 - Energy shock feeding inflation [WATCH, stable]: US 10-year yield at 5.20% and Brent at about $90 at year-end; US CPI 3.7% in November → watch: us-inflation, central-banks, uk-rates, bond-volatility, dollar; normal: em-stress, gilts
 - Early, severe UK flu season [WATCH, improving]: UKHSA 24 Dec: flu in England fell to moderate levels, admissions 12.6 per 100,000; RSV rising to high levels → watch: nhs-pressure, respiratory

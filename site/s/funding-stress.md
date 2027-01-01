@@ -1,9 +1,9 @@
 # Dollar funding stress — WATCH (stable)
-id funding-stress · Markets · horizon acute · checked 2027-01-01T05:43Z · at this level since 2026-12-31T23:42Z · stale after 2027-01-01T19:43Z
+id funding-stress · Markets · horizon acute · checked 2027-01-01T11:42Z · text written 2027-01-01T05:43Z · at this level since 2026-12-31T23:42Z · stale after 2027-01-02T01:42Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/funding-stress
 
-Value: SOFR-IORB +5bp, Fed repo $20.5bn
-Rated on: Fed repo operations $20.5bn, inside the $15-50bn Watch band; SOFR-IORB 5d max 7bp below 10bp
+Value: SOFR–IORB +5bp, repo $20.0bn
+Rated on: Fed repo ops 5d max $20bn ≥ $15bn Watch line
 Basis: measured — Set by a fixed rule applied to open data (SOFR–IORB 5d max bp = 7.00 · Fed repo ops 5d max $bn = 20.00). Anyone can reproduce it from the public metrics file.
 
 Banks drew $20.5bn from the Fed repo facility at year-end, above the $15bn Watch line; rates stayed calm
