@@ -1,5 +1,5 @@
 # Gulf / US–Iran war — ALERT (worsening)
-id gulf-iran · Armed Conflict · horizon acute · checked 2027-01-01T11:42Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T01:42Z
+id gulf-iran · Armed Conflict · horizon acute · checked 2027-01-01T17:45Z · text written 2027-01-01T11:42Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T07:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
 Value: Tehran to host regional talks; strikes weighed

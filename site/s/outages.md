@@ -1,5 +1,5 @@
 # Internet & cloud outages — WATCH (stable)
-id outages · Technology & Cyber · horizon acute · checked 2027-01-01T11:42Z · text written 2027-01-01T05:43Z · at this level since 2026-12-31T17:47Z · stale after 2027-01-02T01:42Z
+id outages · Technology & Cyber · horizon acute · checked 2027-01-01T17:45Z · text written 2027-01-01T05:43Z · at this level since 2026-12-31T17:47Z · stale after 2027-01-02T07:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/outages
 
 Value: Italy: CSE bank apps off, 31 Dec to 4 Jan

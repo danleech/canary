@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2027-01-01T11:42Z · next run ~17:40 UK · stale after 2027-01-02T01:42Z (36h for daily-tier signals)
+as_of 2027-01-01T17:45Z · next run ~23:40 UK · stale after 2027-01-02T07:45Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -7,26 +7,26 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
-| crypto | ALERT | stable | measured | BTC $49,220, -43% from high | Bitcoin near $49,200 on 1 Jan, 43% below its 52-week high and flat on the week |
+| crypto | ALERT | stable | measured | BTC $49,486, -43% from high | Bitcoin near $49,200 on 1 Jan, 43% below its 52-week high and flat on the week |
 | eu-gas | ALERT | worsening | measured | €67/MWh | European gas rose to €66.6 on 31 Dec, up 4.4% on the week, moving away from the €63 line for leaving Alert |
-| chokepoints | ALERT | worsening | judged | Iran: 2 more tankers hit mines in Hormuz | Iran says two more tankers exploded on mines in Hormuz; another tanker was hit off Oman; Red Sea mines cleared |
-| freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 31 Dec |
-| russia-ukraine | ALERT | stable | judged | Truce strained: 6 killed, Ukraine says | Ukraine says Russian attacks have killed six since the New Year truce began; each side alleges thousands of breaches |
-| middle-east | ALERT | worsening | judged | At least 14 killed in Gaza on 1 Jan | Israeli strikes killed at least 14 people in Gaza on 1 Jan, health officials say, including children |
-| sudan | ALERT | worsening | judged | Hotel drone strike kills 3 in Gedaref | A drone strike on a hotel in Gedaref killed three people, including an Al Jazeera cameraman, and wounded 18 |
+| chokepoints | ALERT | worsening | judged | Iran: 4 tankers hit mines near Hormuz | Iran says four tankers exploded on mines near Hormuz; another ship was hit off Oman overnight |
+| freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 1 Jan |
+| russia-ukraine | ALERT | stable | judged | Truce strained: 6 killed, Ukraine says | Ukraine says six civilians, including a child, have been killed during the New Year truce, which ends late on 1 Jan |
+| middle-east | ALERT | worsening | judged | About 20 killed in Gaza on 1 Jan | At least 20 people were killed in Gaza on 1 Jan, Palestinian officials say, the deadliest day since early December |
+| sudan | ALERT | worsening | judged | 150,000+ fled Gedaref in December | More than 150,000 people fled Gedaref state in December; Sudan's army chief says attacks came from Ethiopia |
 | gulf-iran | ALERT | worsening | judged | Tehran to host regional talks; strikes weighed | Trump says no strike on Iran is imminent; Tehran is to host five regional ministers; six killed in a Yemen port strike |
-| other-conflicts | ALERT | stable | judged | No new US strikes on Cuba by 31 Dec | No new US strikes on Cuba reported by 31 Dec; Cuba's president says it will not surrender as Trump cites "good talks" |
-| heat | ALERT | worsening | judged | Argentina: 37 heat deaths; Brazil on red alert | Officials link 37 deaths in Argentina to extreme heat; Brazil's red heat alert covers about 98 million people |
-| cold-storms | ALERT | worsening | judged | Kashmir avalanche: about 60 feared dead | About 60 people are feared dead in an avalanche in Kashmir after its heaviest snowfall in decades |
-| global-temp | ALERT (c) | worsening | measured | +1.81C vs pre-industrial (25 Dec) | Global temperature 1.81C above pre-industrial on 25 Dec, above the 1.6C Alert line though not a record for the date |
+| other-conflicts | ALERT | stable | judged | No new US strikes on Cuba by 1 Jan | Cuba says serious talks with the US are possible after the 28 Dec strike on Havana; no new strikes found |
+| heat | ALERT | worsening | judged | Brazil red alert; Argentina: 37 heat deaths | Brazil's top heat alert covers 1,964 municipalities; officials link 37 deaths in Argentina to extreme heat |
+| cold-storms | ALERT | worsening | judged | Kashmir avalanches: 72 dead, 10 missing | Avalanches in the Gurez Valley, Kashmir, have killed 72 people; 10 are missing and bad weather slows rescues |
+| global-temp | ALERT (c) | worsening | measured | +1.93C vs pre-industrial (26 Dec) | Global temperature 1.93C above pre-industrial on 26 Dec, a record for the date and above the 1.6C Alert line |
 | sea-ice | ALERT (c) | worsening | measured | Arctic record low; Antarctic -1.53M km2 | Arctic sea ice at a record low for the date on 30 Dec, 1.57 million km2 below average |
 | co2 | ALERT (c) | stable | measured | 430.98 ppm, +3.35/yr (20 Dec) | CO2 430.98 ppm in the week of 20 Dec, up 3.35 ppm on a year and above the 3.0 ppm Alert line |
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, far above the 1.5C strong-event line |
 | ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | Ebola deaths in DR Congo reached 7,184 by 28 Dec; a one-month humanitarian pause in the east leaves out Ituri |
 | cholera-dengue | ALERT | worsening | judged | Africa: 160,799 cholera cases, 2,466 deaths | Cholera has killed 2,466 people in 19 African countries in 2026, over half in DR Congo; Mozambique has a new outbreak |
-| cyber | ALERT | worsening | judged | Italy: online banking off for 5m customers | An attacked IT provider has shut online banking for about 5 million Italians to 4 Jan; Singapore reports a surge |
-| civil-unrest | ALERT | worsening | judged | Bangladesh: 15-20 killed on 28 Dec; army out | Bangladesh's army and police continue a nationwide operation after deadly clashes over Sheikh Hasina's failed return |
-| uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166 from 1 Jan | Ofgem cap rises 26% to £2,166 a year for a typical household from 1 Jan 2027, above the 20% Alert line |
+| cyber | ALERT | worsening | judged | Italy banks offline; Michelin hit | Online banking is off for about 5 million Italians to 4 Jan after an attack; Michelin reports an incident |
+| civil-unrest | ALERT | worsening | judged | Bangladesh crackdown; Hasina relatives held | Bangladesh's army-led crackdown reached Sheikh Hasina's home district, where 28 people were arrested |
+| uk-energy-cap | ALERT | stable | published | Cap up 26% to £2,166, in force from 1 Jan | Ofgem's cap rose 26% to £2,166 a year for a typical household on 1 Jan, above the 20% Alert line |
 | uk-threat-level | ALERT | stable | published | Threat level: Severe | UK terrorism threat level is Severe, meaning an attack is highly likely |
 | equity-stress | WATCH | worsening | measured | VIX 17.7, S&P -7.1% | S&P 500 fell 0.9% to 7,266 on 31 Dec; it is 7.1% below its high, with the VIX at 17.7 |
 | bond-volatility | WATCH | worsening | measured | MOVE 100, 10y 5.20% | US bond volatility ended 2026 just over the Watch line, with the 10-year Treasury yield at 5.20% |
@@ -37,23 +37,23 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | us-recession | WATCH | stable | judged | Nov payrolls -6,000; Sahm -0.03 | November payrolls fell 6,000, a Watch trigger; December figures are due on 8 Jan, with a small gain forecast |
 | us-inflation | WATCH | improving | measured | CPI 3.7% y/y (Nov), from 4.1% | US CPI inflation 3.7% in November, down from 4.1% in October and inside the Watch band; December CPI due mid-January |
 | china-economy | WATCH | stable | judged | Factory PMI 49.5 (Dec), third month below 50 | China's official factory PMI edged up to 49.5 in December, a third month of contraction; output rose but orders fell |
-| central-banks | WATCH | worsening | judged | Yen ~162.4/$ on 31 Dec; intervention risk | Yen near 162.4 per dollar on 31 Dec, close to the level that preceded July's intervention; none reported |
+| central-banks | WATCH | worsening | judged | Yen ~162.6/$ on 1 Jan; intervention risk | Yen near 162.6 per dollar on 1 Jan, close to the level that preceded July's intervention; none reported |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~144bp; French 10y 4.73% | France's 10-year yield is about 144bp over Germany's, near the top of the 80-150bp Watch band |
 | oil | WATCH | worsening | measured | $90.3, 1m -5% | Brent ended 2026 at about $90 after a late jump as Trump weighs new strikes on Iran |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure due 8 Jan |
-| critical-minerals | WATCH | worsening | judged | US copper tariff from 1 Jan; China weighs ban | The US will put a 15% tariff on refined copper from 1 Jan; China is still weighing rare-earth export curbs |
+| critical-minerals | WATCH | worsening | judged | 15% US copper tariff; China weighs curbs | A 15% US tariff on refined copper applies from 1 Jan; China is still weighing rare-earth export curbs |
 | fertiliser | WATCH | improving | judged | Urea $382.50/t, -8% on the month | Urea futures fell about 8% in a month to $382.50 a tonne; attacks on Gulf shipping keep the export route at risk |
-| nuclear-plants | WATCH | worsening | judged | ZNPP lost off-site power twice on 30 Dec | Zaporizhzhia nuclear plant lost all off-site power twice on 30 Dec; diesel generators worked and power was restored |
-| us-china | WATCH | worsening | judged | China vows response to US car ban | China says it will take countermeasures over the US law banning Chinese cars until at least 2042; none announced yet |
-| russia-nato | WATCH | worsening | judged | Russian threat over radars; drone in Poland | Russia's spy agency said Poland and Romania would be hit first in a war with NATO, days after a drone fell in Poland |
+| nuclear-plants | WATCH | worsening | judged | ZNPP relies on one line after 2 power losses | Zaporizhzhia nuclear plant lost all off-site power twice on 30 Dec; power is back, but only one line remains |
+| us-china | WATCH | worsening | judged | China vows response to US car and chip laws | A US chip export law took effect on 1 Jan; China promises countermeasures to it and to the ban on its cars |
+| russia-nato | WATCH | worsening | judged | NATO radar plane due over Nordics in Jan | NATO plans radar flights over the Nordics in January after a Russian missile reached Finland on 23 Dec |
 | iran-nuclear | WATCH | worsening | judged | No IAEA access; strikes still weighed | Iran blocks checks at bombed nuclear sites; Trump says no strike is imminent but does not rule one out |
 | korea | WATCH | worsening | judged | NK claims missile-defence test success | North Korea says a 16 Dec test intercepted ballistic missiles; two new ICBM units are due on duty in January |
 | trade-war | WATCH | worsening | judged | China vows response; 15% copper tariff on | China vowed to retaliate over the US ban on its cars; a 15% US tariff on refined copper started on 1 Jan |
 | sanctions | WATCH | worsening | judged | EU signals more Russia curbs; 735 ships listed | The European Commission said on 29 Dec it would answer Russian strikes on Ukraine with new restrictive measures |
 | hybrid-threats | WATCH | worsening | judged | German probe of Russia-linked arson plot | German federal prosecutors took over a probe into an arson plot allegedly ordered on behalf of Russian state agencies |
-| drc-east | WATCH | worsening | judged | FRN reported in Uvira; fall not confirmed | Rebels are reported inside parts of Uvira and demand that the army surrender; the city's capture is not confirmed |
+| drc-east | WATCH | improving | judged | One-month pause began 31 Dec; Uvira holds | A one-month pause in fighting began late on 31 Dec; Uvira remains under government control |
 | sahel | WATCH | stable | judged | Drone attacks rise in Mali; no capital fallen | Militant drone attacks are increasing in Mali; at least 30 civilians were killed in eastern Burkina Faso on 21 Dec |
-| myanmar | WATCH | stable | judged | New offensive reported in Tedim, Chin state | Mizzima reports air strikes and a ground offensive in Tedim, Chin state; no major city has fallen |
+| myanmar | WATCH | stable | judged | Air strike kills 6 civilians in Chin state | Mizzima reports an air strike killed six civilians, including three children, in Chin state; no major city has fallen |
 | india-pakistan | WATCH | stable | judged | Nuclear lists swapped; disputes remain | India and Pakistan exchanged nuclear-site and prisoner lists on 1 Jan, as they do each year; disputes remain |
 | nuclear-risk | WATCH | worsening | judged | NK: 2 ICBM units on alert from Jan | North Korea says two new ICBM units go on combat alert duty in January; Alert not yet confirmed |
 | volcanic | WATCH | stable | published | Sheveluch, Great Sitkin Orange; Japan unrest | Sheveluch, briefly at Red on 25 Dec, and Great Sitkin are at aviation code Orange; Japan raised one volcano alert |
@@ -66,19 +66,20 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | respiratory | WATCH | worsening | judged | US flu 12m+ cases; England 12.6/100k | US flu passes 12 million illnesses, with high activity in two-thirds of states; flu in England is easing |
 | medicine-shortages | WATCH | stable | published | 7 UK shortage protocols active | Seven UK Serious Shortage Protocols cover Creon, Estradot HRT patches and lansoprazole; two run to 15 Jan |
 | outages | WATCH | stable | judged | Italy: CSE bank apps off, 31 Dec to 4 Jan | Online banking at many Italian banks is due to stay off until 07:00 on 4 Jan after an attack on their IT provider |
-| cables-gnss | WATCH | stable | judged | 2,355 GPS spoofing cases on UK airlines in 1 yr | Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 31 Dec |
-| semiconductors | WATCH | worsening | judged | US chip export law due at start of January | US chip export controls are about to become law; Samsung and SK hynix licences for China plants expire on 31 Dec |
-| ai-governance | WATCH | worsening | judged | AI-assisted hacks blamed; Gemini code stolen | Officials in Italy and some US states blame AI-assisted hacking for major disruption; Google confirms code theft |
+| cables-gnss | WATCH | stable | judged | 2,355 GPS spoofing cases on UK airlines in 1 yr | Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 1 Jan |
+| semiconductors | WATCH | worsening | judged | US chip export law in force from 1 Jan | A US chip export law took effect on 1 Jan; US licences for Samsung and SK hynix plants in China have lapsed |
+| ai-governance | WATCH | worsening | judged | 457 AI-enabled attacks logged in November | Security firms report a surge in AI-enabled hacking; New York's AI safety law took effect on 1 Jan |
 | exploited-vulns | WATCH | worsening | measured | 16 KEV adds (7d), 73 (30d) | CISA added 16 known exploited flaws in a week, including one in HaloPSA on 31 Dec |
 | famine | WATCH | stable | published | Famine projected: 3 Jonglei areas by March | IPC projects famine in Nyirol, Uror and Akobo West, South Sudan, by the end of March 2027 |
+| displacement | WATCH | worsening | judged | South Kivu: 665,000+ fled since November | More than 665,000 people have fled fighting in South Kivu, DR Congo, since November, the UN aid chief says |
 | aid-funding | WATCH | worsening | judged | WFP cuts: Sudan 900,000 people; Gaza from Jan | WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January |
 | uk-rates | WATCH | stable | judged | CPI 3.6% (Nov); Bank Rate held at 4% | UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote |
-| uk-weather | WATCH | improving | judged | Yellow snow warning to 15:00 on 1 Jan | Storm Eric brings snow and gales to southern Britain on 1 Jan; a Gloucestershire main road was closed |
+| uk-weather | WATCH | stable | judged | Yellow ice warning to 11:00 on 2 Jan | Ice warnings follow Storm Eric: parts of England and Wales are under a yellow warning until 11:00 on 2 Jan |
 | nhs-pressure | WATCH | improving | published | Flu moderate, falling; RSV high, rising | UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels |
 | ftse | NORMAL | stable | measured | 10,960, -0.2% from high | FTSE 100 ended 2026 at 10,960, 0.2% below its record and up 1.6% on the month |
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.56% | US high-yield credit spread at 3.56 points on 30 Dec, 4bp tighter on the month |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.72, CISS 0.01 | US and euro-area financial stress indices are below average, and the US gauge eased in the latest week |
-| yen-carry | NORMAL | stable | measured | ¥162.9/$, 1w +0.6% | Yen at about 162.9 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind |
+| yen-carry | NORMAL | stable | measured | ¥162.6/$, 1w +0.4% | Yen at about 162.9 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash), from 51.9 | Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov) | J.P.Morgan Global Composite PMI 52.4 in November, a five-month low but above the 51 line |
 | jobless-claims | NORMAL | stable | measured | 188k; 4wk avg 186,250 (26 Dec) | US jobless claims rose 6,000 to 188,000 in the week to 26 Dec; cyberattacks on state systems cloud the data |
@@ -90,9 +91,8 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | floods | NORMAL | stable | measured | 0 red/orange alerts; 6 green floods | No red or orange flood alerts on GDACS early on 1 Jan; six minor flood events listed |
 | earthquakes | NORMAL | stable | measured | Max M6.0, 2× M6+ (7d) | Two magnitude 6.0 earthquakes in the past week, in Argentina and off Java, both with green impact ratings |
 | space-weather | NORMAL | stable | measured | G0 S0 R0 | Space weather is quiet early on 1 Jan, with no storms or radio blackouts |
-| coral-bleaching | NORMAL (c) | worsening | judged | Mass bleaching forecast, not declared | Scientists warn a fifth global bleaching event is likely by May 2027; none had been declared as of 31 Dec |
-| displacement | NORMAL | worsening | judged | Blue Nile 378,000 in 2026; Yemen 400,000+ | More than 378,000 displaced in Sudan's Blue Nile in 2026; no new event over 500,000 people in a month found |
+| coral-bleaching | NORMAL (c) | worsening | judged | Mass bleaching forecast, not declared | Scientists warn a fifth global bleaching event is likely by May 2027; none had been declared as of 1 Jan |
 | gilts | NORMAL | worsening | judged | 10y gilt 5.14% at year-end | UK 10-year gilt yield ended 2026 at about 5.14%, after a four-week high of 5.17%; still lower on the month |
-| uk-disruption | NORMAL | stable | judged | TPE and Chiltern strikes on 31 Dec | No national strike; TransPennine Express is running a much reduced service on 31 Dec because of an RMT strike |
-| uk-supply-margins | NORMAL | stable | judged | No margin notice in force on 31 Dec | No electricity margin notice or gas warning in force on 31 Dec; the last margin notice was for 8 Dec |
+| uk-disruption | NORMAL | stable | judged | No national strike; holiday rail timetable | No national strike found on 1 Jan; rail strikes at two regional operators ended on 31 Dec |
+| uk-supply-margins | NORMAL | stable | judged | No margin notice in force on 1 Jan | No electricity margin notice or gas warning in force on 1 Jan; the last margin notice was for 8 Dec |
 | uk-floods | NORMAL | worsening | measured | No flood warnings | No flood warnings in force in England early on 1 Jan; 17 lower-level flood alerts |

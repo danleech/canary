@@ -1,5 +1,5 @@
 # Polar sea ice — ALERT (worsening)
-id sea-ice · Climate · horizon chronic · checked 2026-12-31T17:47Z · at this level since 2026-12-27T17:54Z · stale after 2027-01-02T05:47Z
+id sea-ice · Climate · horizon chronic · checked 2027-01-01T17:45Z · at this level since 2026-12-27T17:54Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sea-ice
 
 Value: Arctic record low; Antarctic -1.53M km2
@@ -9,7 +9,7 @@ Situation: Super El Niño [super-el-nino]
 
 Arctic sea ice at a record low for the date on 30 Dec, 1.57 million km2 below average
 
-Why it's at this level: On 30 Dec Arctic sea-ice extent was 11.95 million km2, about 1.57 million km2 below the 1981-2010 average and the lowest on record for the date, the fifth day running at a record (NSIDC, fetched 31 Dec). Antarctic extent was about 1.53 million km2 below average. A record low for the date at either pole meets the Alert line.
+Why it's at this level: On 30 Dec Arctic sea-ice extent was 11.95 million km2, about 1.57 million km2 below the 1981-2010 average and the lowest on record for the date, the fifth day running at a record (NSIDC, fetched 1 Jan). Antarctic extent was about 1.53 million km2 below average. A record low for the date at either pole meets the Alert line.
 
 What this means for you: Low polar ice affects shipping, wildlife and weather patterns over the long term; there is no immediate effect for most readers.
 

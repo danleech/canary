@@ -1,5 +1,5 @@
 # Volcanic & aviation ash — WATCH (stable)
-id volcanic · Weather & Hazards · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-12-06T17:51Z · stale after 2027-01-02T05:47Z
+id volcanic · Weather & Hazards · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-12-06T17:51Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/volcanic
 
 Value: Sheveluch, Great Sitkin Orange; Japan unrest
@@ -8,7 +8,7 @@ Basis: published — Follows Volcano observatories' aviation colour codes, VAACs
 
 Sheveluch, briefly at Red on 25 Dec, and Great Sitkin are at aviation code Orange; Japan raised one volcano alert
 
-Why it's at this level: The Smithsonian and USGS weekly report for 24-30 Dec has Sheveluch in Kamchatka and Great Sitkin in Alaska at aviation code Orange. Sheveluch was raised to Red on 25 Dec and lowered the same evening; no volcano ended the week at Red. Japan raised its alert for Mount Motoshirane to Level 2 on 31 Dec after tremors, with no eruption confirmed (Geology Page). Orange codes near North Pacific air routes keep Watch; no VEI 4+ eruption or major airspace closure was found as of 31 Dec.
+Why it's at this level: The Smithsonian and USGS weekly report for 24-30 Dec has Sheveluch in Kamchatka and Great Sitkin in Alaska at aviation code Orange. Sheveluch was raised to Red on 25 Dec and lowered the same evening; no volcano ended the week at Red. Japan raised its alert for Mount Motoshirane to Level 2 on 31 Dec after tremors, with no eruption confirmed (Geology Page). Orange codes near North Pacific air routes keep Watch; no VEI 4+ eruption or major airspace closure was found as of 1 Jan.
 
 What this means for you: Passengers on North Pacific and Indonesian routes may see delays or diversions; airlines and airports publish updates.
 

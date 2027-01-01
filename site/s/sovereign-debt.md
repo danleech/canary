@@ -1,5 +1,5 @@
 # Sovereign debt stress — WATCH (stable)
-id sovereign-debt · Economy · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-19T17:49Z · stale after 2027-01-02T05:47Z
+id sovereign-debt · Economy · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-19T17:49Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sovereign-debt
 
 Value: OAT-Bund ~144bp; French 10y 4.73%
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 2 sources from 1 outlet against t
 
 France's 10-year yield is about 144bp over Germany's, near the top of the 80-150bp Watch band
 
-Why it's at this level: France's 10-year yield was last quoted at 4.73% against 3.29% for Germany on 31 Dec (Trading Economics), a gap of about 144bp, unchanged since 29 Dec. Italy's 10-year was at 4.37%, about 108bp over Germany. The French spread is inside the 80-150bp Watch band but close to the 150bp Alert line. No failed G7 auction or emergency central-bank buying was found as of 31 Dec.
+Why it's at this level: France's 10-year yield was last quoted at 4.73% against 3.29% for Germany on 31 Dec (Trading Economics), a gap of about 144bp, unchanged since 29 Dec. Italy's 10-year was at 4.37%, about 108bp over Germany. The French spread is inside the 80-150bp Watch band but close to the 150bp Alert line. No failed G7 auction or emergency central-bank buying was found as of 1 Jan.
 
 What this means for you: Higher government borrowing costs tend to feed into mortgage and business loan rates, and leave less room in public budgets.
 

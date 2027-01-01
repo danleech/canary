@@ -1,8 +1,9 @@
 # Canary — status changes, last 7 days
-as_of 2027-01-01T11:42Z · next run ~17:40 UK · stale after 2027-01-02T01:42Z (36h for daily-tier signals)
+as_of 2027-01-01T17:45Z · next run ~23:40 UK · stale after 2027-01-02T07:45Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
+- 2027-01-01T17:45Z Forced displacement [displacement]: NORMAL→WATCH — More than 665,000 people have fled fighting in South Kivu, DR Congo, since November, the UN aid chief says
 - 2026-12-31T23:42Z Dollar funding stress [funding-stress]: NORMAL→WATCH — Banks drew $20.5bn from the Fed's standing repo facility at year-end, above the $15bn Watch line; rates stayed calm
 - 2026-12-31T23:42Z Bond market volatility [bond-volatility]: NORMAL→WATCH — US bond volatility rose to the Watch line on 31 Dec as the 10-year Treasury yield jumped to 5.20%
 - 2026-12-31T17:47Z Internet & cloud outages [outages]: NORMAL→WATCH — Online banking at many Italian banks is off from 18:00 on 31 Dec to 07:00 on 4 Jan after an attack on their IT provider

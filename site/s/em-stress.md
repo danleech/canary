@@ -1,5 +1,5 @@
 # Emerging-market stress — NORMAL (stable)
-id em-stress · Economy · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T05:47Z
+id em-stress · Economy · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/em-stress
 
 Value: Rupiah 18,476/$ (31 Dec), -9.4% in 2026
@@ -9,7 +9,7 @@ Situation: Energy shock feeding inflation [energy-inflation]
 
 Rupiah ended 2026 at 18,476 per dollar, down 9.4% over the year; no emerging-market default or IMF rescue found
 
-Why it's at this level: The Indonesian rupiah closed at 18,476 per dollar on 31 Dec, slightly firmer on the day but down 9.41% over 2026 (Warta Ekonomi; Kontan). The Indian rupee ended the year at 93.45, its ninth annual fall (Khanlist). These are gradual moves, well short of the 10%-in-a-month Watch line. No sovereign default, capital controls or emergency IMF request in a major emerging economy was found as of 31 Dec.
+Why it's at this level: The Indonesian rupiah closed at 18,476 per dollar on 31 Dec, slightly firmer on the day but down 9.41% over 2026 (Warta Ekonomi; Kontan). The Indian rupee ended the year at 93.45, its ninth annual fall (Khanlist). These are gradual moves, well short of the 10%-in-a-month Watch line. No sovereign default, capital controls or emergency IMF request in a major emerging economy was found as of 1 Jan.
 
 What this means for you: A strong dollar raises import and debt costs in emerging economies. Travellers and firms dealing in these currencies see the effect first.
 

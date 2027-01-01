@@ -1,5 +1,5 @@
 # Korean peninsula — WATCH (worsening)
-id korea · Geopolitics · horizon acute · checked 2027-01-01T11:42Z · at this level since 2026-12-10T23:46Z · stale after 2027-01-02T01:42Z
+id korea · Geopolitics · horizon acute · checked 2027-01-01T17:45Z · text written 2027-01-01T11:42Z · at this level since 2026-12-10T23:46Z · stale after 2027-01-02T07:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/korea
 
 Value: NK claims missile-defence test success

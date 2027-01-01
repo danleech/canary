@@ -1,15 +1,15 @@
 # Shipping chokepoints — ALERT (worsening)
-id chokepoints · Energy & Commodities · horizon acute · checked 2027-01-01T11:42Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T01:42Z
+id chokepoints · Energy & Commodities · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T07:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/chokepoints
 
-Value: Iran: 2 more tankers hit mines in Hormuz
+Value: Iran: 4 tankers hit mines near Hormuz
 Rated on: Hormuz traffic materially impeded and Red Sea route disrupted = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-Iran says two more tankers exploded on mines in Hormuz; another tanker was hit off Oman; Red Sea mines cleared
+Iran says four tankers exploded on mines near Hormuz; another ship was hit off Oman overnight
 
-Why it's at this level: Iran's navy says two tankers exploded after hitting mines in the Strait of Hormuz, reported on 1 Jan (Al Jazeera); Reuters could not verify an earlier Iranian claim of nine. A tanker was hit by an unknown projectile off Sohar, Oman, overnight (UKMTO via Reuters). At least seven sailors were killed in the region in December, the most since March (The National, citing the UN maritime body). The Saudi-led coalition says it has removed 26 drifting mines from the Red Sea. Hormuz traffic was last put at about 35 transits a day against roughly 138 before the war. The Alert holds.
+Why it's at this level: Iran's navy says four oil tankers exploded after hitting mines near the Strait of Hormuz, three to the east and one north of Ghanam Island, Oman (Al Jazeera, 1 Jan); this has not been independently confirmed. A tanker was also hit by an unknown projectile off Sohar overnight (UKMTO via Reuters). At least seven sailors were killed in the region in December, the most since March (The National). The Saudi-led coalition says it has removed 26 drifting mines from the Red Sea. Hormuz traffic was last put at about 35 transits a day against roughly 138 before the war. The Alert holds.
 
 What this means for you: Expect continued pressure on fuel, gas and freight costs. Seafarers and shippers can follow UKMTO notices.
 

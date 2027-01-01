@@ -1,10 +1,10 @@
 # US jobless claims — NORMAL (stable)
-id jobless-claims · Economy · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T05:47Z
+id jobless-claims · Economy · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/jobless-claims
 
 Value: 188k; 4wk avg 186,250 (26 Dec)
 Rated on: 4-week average about 1% above its 52-week low, below the 15% Watch line
-Basis: measured — Set by a fixed rule applied to open data (4wk avg % above 52w low = 0.00). Anyone can reproduce it from the public metrics file.
+Basis: measured — Set by a fixed rule applied to open data (4wk avg % above 52w low = 0.90). Anyone can reproduce it from the public metrics file.
 
 US jobless claims rose 6,000 to 188,000 in the week to 26 Dec; cyberattacks on state systems cloud the data
 

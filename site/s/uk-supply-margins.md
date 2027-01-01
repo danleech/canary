@@ -1,14 +1,14 @@
 # GB energy supply margins — NORMAL (stable)
-id uk-supply-margins · UK Watch · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-12-14T17:52Z · stale after 2027-01-02T05:47Z
+id uk-supply-margins · UK Watch · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-12-14T17:52Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-supply-margins
 
-Value: No margin notice in force on 31 Dec
+Value: No margin notice in force on 1 Jan
 Rated on: No NESO or National Gas notices in force = Normal
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-No electricity margin notice or gas warning in force on 31 Dec; the last margin notice was for 8 Dec
+No electricity margin notice or gas warning in force on 1 Jan; the last margin notice was for 8 Dec
 
-Why it's at this level: No Electricity Margin Notice or gas deficit warning was in force on 31 Dec, according to a tracker of NESO and National Gas notices. NESO published a system warning on 30 Dec, which the tracker says is not a margin notice. The most recent margin notice covered the evening of 8 Dec and was cancelled that afternoon. NESO expects supplies to stay secure this winter, so Normal holds, though a cold, still spell could bring further notices.
+Why it's at this level: No Electricity Margin Notice or gas warning was in force for 1 Jan or later, according to a tracker of NESO and National Gas notices. The most recent margin notice covered the evening of 8 Dec and was cancelled that afternoon. NESO expects supplies to stay secure this winter, so Normal holds, though a cold, still spell could bring further notices.
 
 What this means for you: Households do not need to do anything when a margin notice is issued. NESO publishes system updates.
 

@@ -1,5 +1,5 @@
 # UK terrorism threat level — ALERT (stable)
-id uk-threat-level · UK Watch · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T05:47Z
+id uk-threat-level · UK Watch · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/uk-threat-level
 
 Value: Threat level: Severe
@@ -8,7 +8,7 @@ Basis: published — Follows MI5 / JTAC national threat level, read from the cit
 
 UK terrorism threat level is Severe, meaning an attack is highly likely
 
-Why it's at this level: The UK national terrorism threat level is Severe, meaning an attack is highly likely. The Joint Terrorism Analysis Centre raised it from Substantial on 30 Apr 2026, citing a rising threat from Islamist and extreme right-wing individuals and small groups and from state-linked physical threats (GOV.UK). No announcement of a change to the level was found as of 31 Dec.
+Why it's at this level: The UK national terrorism threat level is Severe, meaning an attack is highly likely. The Joint Terrorism Analysis Centre raised it from Substantial on 30 Apr 2026, citing a rising threat from Islamist and extreme right-wing individuals and small groups and from state-linked physical threats (GOV.UK). No announcement of a change to the level was found as of 1 Jan.
 
 What this means for you: Police and MI5 advise staying alert but not alarmed, reporting concerns through ACT, and calling 999 in an emergency.
 

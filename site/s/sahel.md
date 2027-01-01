@@ -1,5 +1,5 @@
 # Sahel insurgency — WATCH (stable)
-id sahel · Armed Conflict · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-04T17:53Z · stale after 2027-01-02T05:47Z
+id sahel · Armed Conflict · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-04T17:53Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/sahel
 
 Value: Drone attacks rise in Mali; no capital fallen
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against 
 
 Militant drone attacks are increasing in Mali; at least 30 civilians were killed in eastern Burkina Faso on 21 Dec
 
-Why it's at this level: Drone attacks by JNIM and allied fighters are surging in Mali, with drones reported to have targeted a Russian Africa Corps base in Gao on 17 Dec (Africa Defense Forum, 29 Dec). Local sources say armed men killed at least 30 civilians in eastern Burkina Faso on 21 Dec, and Chad's army said a Boko Haram attack killed 56 soldiers (allAfrica, 26 Dec). No fall or blockade of a capital, and no surge of attacks into coastal states, was found as of 31 Dec, so Watch holds.
+Why it's at this level: Drone attacks by JNIM and allied fighters are surging in Mali, with drones reported to have targeted a Russian Africa Corps base in Gao on 17 Dec (Africa Defense Forum, 29 Dec). Local sources say armed men killed at least 30 civilians in eastern Burkina Faso on 21 Dec, and Chad's army said a Boko Haram attack killed 56 soldiers (allAfrica, 26 Dec). No fall or blockade of a capital, and no surge of attacks into coastal states, was found as of 1 Jan, so Watch holds.
 
 What this means for you: FCDO advises against travel to much of the Sahel; check its country pages.
 

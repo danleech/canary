@@ -1,5 +1,5 @@
 # Global food prices — WATCH (improving)
-id food-prices · Energy & Commodities · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-06T17:59Z · stale after 2027-01-02T05:47Z
+id food-prices · Energy & Commodities · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-06T17:59Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/food-prices
 
 Value: FAO index 132.0 (Nov), +5.4% y/y
@@ -8,7 +8,7 @@ Basis: published — Follows FAO Food Price Index, read from the cited source by
 
 FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure due 8 Jan
 
-Why it's at this level: The FAO Food Price Index averaged 132.0 points in November, down 1.3% from October and its third consecutive monthly fall, but 6.8 points, or 5.4%, above a year earlier (FAO, 4 Dec). A level between 120 and 135 and an annual rise above 5% both meet the Watch line. No newer figure had been published as of 31 Dec; the next is due on 8 Jan 2027.
+Why it's at this level: The FAO Food Price Index averaged 132.0 points in November, down 1.3% from October and its third consecutive monthly fall, but 6.8 points, or 5.4%, above a year earlier (FAO, 4 Dec). A level between 120 and 135 and an annual rise above 5% both meet the Watch line. No newer figure had been published as of 1 Jan; the next is due on 8 Jan 2027.
 
 What this means for you: World food prices usually reach shop prices after several months. Import-dependent and lower-income households are most exposed.
 

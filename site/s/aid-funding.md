@@ -1,5 +1,5 @@
 # Humanitarian funding gap — WATCH (worsening)
-id aid-funding · Humanitarian · horizon acute · checked 2026-12-31T17:47Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T05:47Z
+id aid-funding · Humanitarian · horizon acute · checked 2027-01-01T17:45Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-03T05:45Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/aid-funding
 
 Value: WFP cuts: Sudan 900,000 people; Gaza from Jan
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against 
 
 WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January
 
-Why it's at this level: Funding shortages forced WFP to cut aid to 900,000 people in Sudan in November, some in areas at risk of famine; it reached fewer people there than in any other month of 2026 (Devdiscourse, 30 Dec). On 29 Dec WFP announced smaller rations and fewer cash payments in Gaza from January, citing a $436m shortfall over six months (Countercurrents). Major ration cuts keep Watch, rising. Distributions continue in both places, and no full suspension of food or health aid was found as of 31 Dec.
+Why it's at this level: Funding shortages forced WFP to cut aid to 900,000 people in Sudan in November, some in areas at risk of famine; it reached fewer people there than in any other month of 2026 (Devdiscourse, 30 Dec). On 29 Dec WFP announced smaller rations and fewer cash payments in Gaza from January, citing a $436m shortfall over six months (Countercurrents). Major ration cuts keep Watch, rising. Distributions continue in both places, and no full suspension of food or health aid was found as of 1 Jan.
 
 What this means for you: People in Sudan, South Sudan, Yemen and Nigeria are most exposed to further cuts. UN OCHA tracks appeal funding.
 
