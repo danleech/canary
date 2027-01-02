@@ -1,14 +1,14 @@
 # Nuclear risk — WATCH (worsening)
-id nuclear-risk · Armed Conflict · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T13:42Z
+id nuclear-risk · Armed Conflict · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/nuclear-risk
 
 Value: NK: 2 ICBM units on alert from Jan
 Rated on: Nuclear expansion and planned alert-duty change, unconfirmed = Watch; no nuclear test
 Basis: judged — The AI assessor's reading of 2 sources from 2 outlets against the rubric. Check the sources before relying on it.
 
-North Korea says two new ICBM units go on combat alert duty in January; Alert not yet confirmed
+North Korea says two new ICBM units go on combat duty in January; no threat to use nuclear weapons found
 
-Why it's at this level: Kim Jong Un said on 29 Dec that two new units will put mobile ICBMs on combat duty from January, calling it a renewal of the country's nuclear posture (The Defense Post; Seoul Economic Daily). A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim comes from North Korea's leader and state media, the units are not reported on duty yet, and no independent verification was found as of 1 Jan. No nuclear test was found either, so Watch holds with the trend up.
+Why it's at this level: Kim Jong Un said on 29 Dec that two new units will put mobile ICBMs on combat duty from January (The Defense Post; Seoul Economic Daily). A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim comes only from North Korea, and no report that the units are on duty was found. The US and Israel, both nuclear-armed or widely believed to be, resumed strikes on Iran late on 1 Jan; no threat to use nuclear weapons was found as of 2 Jan. Watch holds, rising.
 
 What this means for you: No change to official public guidance was found. This affects regional security planning more than daily life.
 

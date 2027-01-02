@@ -1,14 +1,14 @@
 # Space weather — NORMAL (stable)
-id space-weather · Weather & Hazards · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T13:42Z
+id space-weather · Weather & Hazards · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/space-weather
 
 Value: G0 S0 R0
 Rated on: NOAA G0 S0 R0 (24h max)
 Basis: measured — Set by a fixed rule applied to open data (NOAA G0 S0 R0 (24h max)). Anyone can reproduce it from the public metrics file.
 
-Space weather is quiet early on 1 Jan, with no storms or radio blackouts
+Space weather is quiet early on 2 Jan, with no storms or radio blackouts
 
-Why it's at this level: NOAA's Space Weather Prediction Center showed no geomagnetic storm, radiation storm or radio blackout (G0, S0, R0) at 03:44 UTC on 1 Jan. Normal holds.
+Why it's at this level: NOAA's Space Weather Prediction Center showed no geomagnetic storm, radiation storm or radio blackout (G0, S0, R0) at 03:23 UTC on 2 Jan. Normal holds.
 
 What this means for you: No effect expected on power, GPS or flights. The Met Office publishes UK space weather and aurora forecasts.
 
@@ -18,4 +18,4 @@ What moves it: Solar flares and coronal mass ejections; solar cycle 25 is near i
 Rubric — Alert: G4+, S3+ or R4+. | Watch: G3, S2 or R3. | Normal: NOAA scales G0–G2, S0–S1, R0–R2.
 
 Sources:
-- NOAA SWPC — Space weather conditions (2027-01-01) https://www.swpc.noaa.gov/
+- NOAA SWPC — Space weather conditions (2027-01-02) https://www.swpc.noaa.gov/

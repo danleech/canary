@@ -1,5 +1,5 @@
 # WHO emergencies — WATCH (stable)
-id who-emergencies · Global Health · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T13:42Z
+id who-emergencies · Global Health · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/who-emergencies
 
 Value: Ebola PHEIC in force
@@ -7,9 +7,9 @@ Rated on: Ebola PHEIC in effect, no new PHEIC in the past 30 days = Watch
 Basis: published — Follows WHO (PHEIC and IHR Emergency Committee decisions), read from the cited source by the AI assessor and checked against the rubric.
 Situation: Ebola outbreak, DR Congo [ebola-drc]
 
-Ebola in DR Congo remains a WHO emergency, reaffirmed on 18 Nov; no new emergency declared as of 1 Jan
+Ebola in DR Congo remains a WHO emergency, reaffirmed on 18 Nov; no new emergency declared as of 2 Jan
 
-Why it's at this level: WHO's Director-General determined on 18 Nov that the Bundibugyo Ebola epidemic remains a public health emergency of international concern, after the third meeting of the IHR Emergency Committee. WHO published an update on the MERS cases in Urumqi, China, on 31 Dec that treats them as a local event and mentions no emergency committee. No new PHEIC was found as of 1 Jan, so Watch holds.
+Why it's at this level: WHO's Director-General determined on 18 Nov that the Bundibugyo Ebola epidemic remains a public health emergency of international concern, after the third meeting of the IHR Emergency Committee. WHO published an update on the MERS cases in Urumqi, China, on 31 Dec that treats them as a local event and mentions no emergency committee. No new PHEIC was found as of 2 Jan, so Watch holds.
 
 What this means for you: Follow UKHSA and NHS advice if you have travelled to affected parts of DR Congo and feel unwell.
 

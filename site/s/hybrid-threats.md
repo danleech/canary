@@ -1,5 +1,5 @@
 # Europe hybrid attacks — WATCH (worsening)
-id hybrid-threats · Geopolitics · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T05:43Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T13:42Z
+id hybrid-threats · Geopolitics · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/hybrid-threats
 
 Value: German probe of Russia-linked arson plot
@@ -8,7 +8,7 @@ Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against 
 
 German federal prosecutors took over a probe into an arson plot allegedly ordered on behalf of Russian state agencies
 
-Why it's at this level: Germany's federal prosecutors have taken over the case of two Latvian men suspected of planning arson at a firm in Baden-Wuerttemberg that makes parts for interceptor drones, allegedly on behalf of Russian state agencies. Moscow denies such operations. An IISS study found suspected Russian sabotage in Europe rose 16% in the year to September (The Defense Post, 30 Dec). Poland attributes a drone that fell on 26 Dec to Russia. No multi-country airport shutdowns or sabotage casualties were found as of 1 Jan, so Watch holds.
+Why it's at this level: Germany's federal prosecutors have taken over the case of two Latvian men suspected of planning arson at a firm in Baden-Wuerttemberg that makes parts for interceptor drones, allegedly on behalf of Russian state agencies. Moscow denies such operations. An IISS study found suspected Russian sabotage in Europe rose 16% in the year to September (The Defense Post, 30 Dec). Poland attributes a drone that fell on 26 Dec to Russia. No multi-country airport shutdowns or sabotage casualties were found as of 2 Jan, so Watch holds.
 
 What this means for you: Air passengers may see short-notice disruption if drones are sighted. MI5 and police ask people to report suspicious activity.
 

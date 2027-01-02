@@ -3,8 +3,8 @@
   "equity-stress": {
    "status": "amber",
    "trend": "up",
-   "summary": "S&P 500 fell 0.9% to 7,266 on 31 Dec; it is 7.1% below its high, with the VIX at 17.7",
-   "state": "The S&P 500 closed at 7,265.61 on 31 Dec, down 0.9% on the day and 2.2% on the week. It ended 2026 7.1% below its 52-week high of 7,819, past the 5% Watch line. The VIX volatility index was 17.69, still well below stress levels. The drawdown alone keeps Watch.",
+   "summary": "S&P 500 ended 2026 at 7,266, 7.1% below its high, with the VIX at 17.7; the new Iran strikes came later",
+   "state": "The S&P 500 closed at 7,265.61 on 31 Dec, down 0.9% on the day and 2.2% on the week. That is 7.1% below its 52-week high of 7,819, past the 5% Watch line. The VIX volatility index was 17.69, still well below stress levels. The drawdown alone keeps Watch. This close predates the US and Israeli strikes on Iran late on 1 Jan; markets reopen on 4 Jan.",
    "for_you": "Share prices are below their peak but volatility is low. Pension and fund values linked to US shares reflect the fall from the high.",
    "sources": [
     {
@@ -20,18 +20,18 @@
    ],
    "value": "VIX 17.7, S&P -7.1%",
    "value_num": 17.69,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-26T17:51:12Z",
    "rubric_hit": "S&P drawdown 7.08% ≥ 5% Watch line",
    "basis": "measured",
    "basis_detail": "VIX=17.69; S&P drawdown %=7.08",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "ftse": {
    "status": "green",
    "trend": "flat",
    "summary": "FTSE 100 ended 2026 at 10,960, 0.2% below its record and up 1.6% on the month",
-   "state": "The FTSE 100 closed at 10,960 on 31 Dec, 0.2% below its 52-week high of 10,978. It was up 0.5% on the week and 1.6% on the month. There is no drawdown of note, so Normal holds.",
+   "state": "The FTSE 100 closed at 10,960 on 31 Dec, 0.2% below its 52-week high of 10,978. It was up 0.5% on the week and 1.6% on the month. There is no drawdown of note, so Normal holds. This close predates the US and Israeli strikes on Iran late on 1 Jan; markets reopen on 4 Jan.",
    "for_you": "UK-listed large companies are trading close to their highest level of the year.",
    "sources": [
     {
@@ -42,45 +42,45 @@
    ],
    "value": "10,960, -0.2% from high",
    "value_num": 10960.29,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-23T17:52:18Z",
    "rubric_hit": "FTSE drawdown 0.16% below the 5% Watch line",
    "basis": "measured",
    "basis_detail": "FTSE drawdown %=0.16",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "bond-volatility": {
    "status": "amber",
    "trend": "up",
-   "summary": "US bond volatility ended 2026 just over the Watch line, with the 10-year Treasury yield at 5.20%",
-   "state": "The MOVE index of US Treasury volatility closed 2026 at 100.3, just over the 100 Watch line. The 10-year Treasury yield ended at 5.20% on 31 Dec after oil prices jumped on reports that the US may resume strikes on Iran, and after Fed minutes showed most policymakers expect more rate rises in 2027 (BNN Bloomberg). The yield is up about 12bp on the month, well short of 40bp. Watch holds.",
+   "summary": "US bond volatility is just over the Watch line after a sharp rise in the 10-year yield on 31 Dec",
+   "state": "The MOVE index of US Treasury volatility closed 2026 at 100.3, just over the 100 Watch line. The 10-year Treasury yield ended at about 5.2% on 31 Dec after rising about 15bp that day, the largest year-end daily rise since 1962 (24/7 Wall St). It is up about 12bp on the month, well short of 40bp, so Watch holds. This close predates the US and Israeli strikes on Iran late on 1 Jan; markets reopen on 4 Jan.",
    "for_you": "High long-term US yields tend to keep mortgage and corporate borrowing costs up in many countries, including the UK.",
    "sources": [
     {
-     "title": "Yahoo Finance — ICE BofA MOVE Index",
-     "url": "https://finance.yahoo.com/quote/%5EMOVE",
-     "date": "2026-12-31"
+     "title": "24/7 Wall St — The 10-year Treasury just had its worst New Year's Eve since records began",
+     "url": "https://247wallst.com/investing/2027/01/01/the-10-year-treasury-just-had-its-worst-new-years-eve-since-records-began-in-1962/",
+     "date": "2027-01-01"
     },
     {
-     "title": "BNN Bloomberg (AP) — Markets dip, oil prices soar and US Treasury yields rise",
-     "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+     "title": "Yahoo Finance — ICE BofA MOVE Index",
+     "url": "https://finance.yahoo.com/quote/%5EMOVE",
      "date": "2026-12-31"
     }
    ],
    "value": "MOVE 100, 10y 5.20%",
    "value_num": 100.2939,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-31T23:42:46Z",
    "rubric_hit": "MOVE 100 ≥ 100 Watch line",
    "basis": "measured",
    "basis_detail": "MOVE=100.29; US10y 1m move bp=12.40",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "credit-spreads": {
    "status": "green",
    "trend": "down",
    "summary": "US high-yield credit spread at 3.56 points on 30 Dec, 4bp tighter on the month",
-   "state": "The ICE BofA US high-yield spread was 3.56 percentage points on 30 Dec, 4 basis points narrower than a month earlier and below its 52-week high of 3.91. Lenders are not demanding unusual compensation for default risk, so Normal holds.",
+   "state": "The ICE BofA US high-yield spread was 3.56 percentage points on 30 Dec, the latest reading, 4 basis points narrower than a month earlier and below its 52-week high of 3.91. Lenders were not demanding unusual compensation for default risk, so Normal holds. The figure predates the strikes on Iran late on 1 Jan.",
    "for_you": "Companies with weaker credit ratings can still borrow on fairly normal terms relative to government debt.",
    "sources": [
     {
@@ -91,18 +91,18 @@
    ],
    "value": "HY OAS 3.56%",
    "value_num": 3.56,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "HY OAS 3.56% below the 4% Watch line",
    "basis": "measured",
    "basis_detail": "HY OAS %=3.56",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "dollar": {
    "status": "amber",
    "trend": "up",
-   "summary": "Dollar index at 107.4, a 52-week high, up 5.4% in three months",
-   "state": "The dollar index stood at 107.45 in the 03:44 UTC on 1 Jan data, its 52-week high. It is up 1.3% on the week, 2.5% on the month and 5.4% over three months. That is past the 5% Watch line. There is no sign of disorderly moves in this data.",
+   "summary": "Dollar index ended 2026 at 107.4, a 52-week high, up 5.4% in three months",
+   "state": "The dollar index was last at 107.45, its 52-week high, late on 31 Dec. It was up 1.3% on the week, 2.5% on the month and 5.4% over three months, past the 5% Watch line. There is no sign of disorderly moves in this data. This close predates the US and Israeli strikes on Iran late on 1 Jan; markets reopen on 4 Jan.",
    "for_you": "A strong dollar makes dollar-priced goods such as fuel dearer elsewhere, and raises costs for people travelling to the US.",
    "sources": [
     {
@@ -113,12 +113,12 @@
    ],
    "value": "DXY 107.4, 3m +5.4%",
    "value_num": 107.447,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-01T17:53:40Z",
    "rubric_hit": "DXY 3m move 5.41% ≥ 5% Watch line",
    "basis": "measured",
    "basis_detail": "DXY 3m move %=5.41",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "banking-stress": {
    "status": "green",
@@ -140,18 +140,18 @@
    ],
    "value": "STLFSI -0.72, CISS 0.01",
    "value_num": -0.7245,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "STLFSI -0.72 below the 0 Watch line; ECB CISS 0.01 below the 0.25 Watch line",
    "basis": "measured",
    "basis_detail": "STLFSI=-0.72; ECB CISS=0.01",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "gold": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Gold near $3,589 on 1 Jan, down 13.8% in three months and 33% below its high",
-   "state": "Gold was about $3,589 an ounce in the 03:44 UTC on 1 Jan data, down 1.6% on the week, 2.5% on the month and 13.8% over three months. It is 33% below its 52-week high of $5,318. The size of the three-month move keeps Watch, although the pace has slowed.",
+   "summary": "Gold ended 2026 near $3,589, down 13.8% in three months and 33% below its high",
+   "state": "Gold was last at about $3,589 an ounce late on 31 Dec, down 1.6% on the week, 2.5% on the month and 13.8% over three months. It is 33% below its 52-week high of $5,318. The size of the three-month move keeps Watch, although the pace has slowed. This close predates the US and Israeli strikes on Iran late on 1 Jan; markets reopen on 4 Jan.",
    "for_you": "Large moves in gold often go with shifts in interest rates and the dollar. Jewellery and coin prices follow with a short lag.",
    "sources": [
     {
@@ -162,34 +162,39 @@
    ],
    "value": "$3,589, 3m -13.8%",
    "value_num": 3588.9,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-23T05:53:09Z",
    "rubric_hit": "3m fall -13.8% (Watch)",
    "basis": "measured",
    "basis_detail": "Gold 3m gain %=-13.78; 3m fall -13.8%",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "crypto": {
    "status": "red",
    "trend": "up",
-   "summary": "Bitcoin near $47,700 late on 1 Jan, 45% below its 52-week high and lower on the day",
-   "state": "Bitcoin traded at about $47,682 at 22:41 UTC on 1 Jan, 44.9% below its 52-week high of $86,603 and down from about $49,500 earlier in the day. The drawdown has moved further from the 40.5% exit line, so the Alert holds.",
+   "summary": "Bitcoin near $47,200 early on 2 Jan after new strikes on Iran, 46% below its 52-week high",
+   "state": "Bitcoin traded at about $47,183 at 03:23 UTC on 2 Jan, 45.5% below its 52-week high of $86,603 and 3.6% lower on the week. It briefly fell below $47,000 as the US and Israel resumed strikes on Iran late on 1 Jan (MLQ). The drawdown has moved further from the 40.5% exit line, so the Alert holds.",
    "for_you": "Holders of crypto assets have seen large losses from the peak. The FCA says people in crypto should be prepared to lose all the money they put in.",
    "sources": [
     {
+     "title": "MLQ — Bitcoin slides below $47,000 as US-Israeli strikes on Iran rattle markets",
+     "url": "https://mlq.ai/news/bitcoin-slides-below-47000-as-us-and-israeli-strikes-on-iran-rattle-markets/",
+     "date": "2027-01-02"
+    },
+    {
      "title": "Yahoo Finance — Bitcoin USD",
      "url": "https://finance.yahoo.com/quote/BTC-USD",
-     "date": "2027-01-01"
+     "date": "2027-01-02"
     }
    ],
-   "value": "BTC $47,682, -45% from high",
-   "value_num": 47682.21,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "value": "BTC $47,183, -46% from high",
+   "value_num": 47182.75,
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-04T23:43:50Z",
-   "rubric_hit": "BTC drawdown 44.9% has not cleared the 40.5% exit line, so Alert holds",
+   "rubric_hit": "BTC drawdown 45.5% has not cleared the 40.5% exit line, so Alert holds",
    "basis": "measured",
-   "basis_detail": "BTC drawdown %=44.94",
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "basis_detail": "BTC drawdown %=45.52",
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "us-recession": {
    "status": "amber",
@@ -216,12 +221,12 @@
    ],
    "value": "Nov payrolls -6,000; Sahm -0.03",
    "value_num": -0.03,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-05T05:51:46Z",
    "rubric_hit": "Negative payrolls release (Nov -6,000) = Watch; Sahm -0.03 below 0.30",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "us-inflation": {
    "status": "amber",
@@ -387,14 +392,14 @@
   "oil": {
    "status": "amber",
    "trend": "up",
-   "summary": "Brent ended 2026 at about $90; no market price yet reflects the new strikes on Iran launched late on 1 Jan",
-   "state": "Brent crude last stood at $90.26 a barrel, on 31 Dec, after a late jump on reports that new strikes on Iran were being considered. The US and Israel launched those strikes late on 1 Jan, after this price was set, so their effect is not yet in the data. President Trump warned Iran against attacking energy sites in the region (Clash Report). Brent is down 0.6% on the week and 5.3% on the month, and is above the $85 Watch line.",
+   "summary": "Brent ended 2026 at about $90; the new strikes on Iran came later, and offshore crude contracts rose about 7%",
+   "state": "Brent crude last stood at $90.26 a barrel, on 31 Dec, above the $85 Watch line but down 5.3% on the month. The US and Israel launched major strikes on Iran late on 1 Jan, after that price was set. In offshore trading, crude perpetual futures rose 6.7% to about $86 (FX Daily Report); these thinly traded contracts are not Brent. Regular oil markets reopen on 4 Jan.",
    "for_you": "Pump prices tend to follow crude with a lag of a few weeks. Drivers and hauliers feel changes first.",
    "sources": [
     {
-     "title": "Clash Report — Trump warns Iran over regional energy attacks as strikes continue",
-     "url": "https://clashreport.com/world/articles/trump-warns-iran-energy-will-be-obliterated-if-it-hits-regional-energy-v8eh3bme5tf",
-     "date": "2027-01-01"
+     "title": "FX Daily Report — Crude oil perpetual futures rise after US, Israel launch new strikes on Iran",
+     "url": "https://fxdailyreport.com/crude-oil-perpetual-futures-surge-7-after-us-israel-launch-new-strikes-on-iran/",
+     "date": "2027-01-02"
     },
     {
      "title": "Yahoo Finance — Brent crude futures",
@@ -402,20 +407,20 @@
      "date": "2026-12-31"
     }
    ],
-   "value": "$90.3, 1m -5%",
+   "value": "$90.3 on 31 Dec; markets reopen 4 Jan",
    "value_num": 90.26,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-06T17:59:39Z",
    "rubric_hit": "Brent $90.3 ≥ $85 Watch line",
    "basis": "measured",
    "basis_detail": "Brent $=90.26; Brent 1m %=-5.32",
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "eu-gas": {
    "status": "red",
    "trend": "up",
-   "summary": "European gas was €66.6 on 31 Dec, before the new strikes on Iran; it is above the €63 line for leaving Alert",
-   "state": "Dutch TTF gas was last at €66.63 per MWh, on 31 Dec, up 4.4% on the week though down 23.9% on the month. That was before the US and Israel launched new strikes on Iran late on 1 Jan, so their effect is not yet in the data. The price is below the €70 Alert line but has not fallen past the €63 exit line, so the Alert holds. Shipping through Hormuz, a key LNG route, was already impeded.",
+   "summary": "European gas was €66.6 on 31 Dec, before the strikes on Iran; it is above the €63 line for leaving Alert",
+   "state": "Dutch TTF gas was last at €66.63 per MWh, on 31 Dec, up 4.4% on the week though down 23.9% on the month. The price is below the €70 Alert line but has not fallen past the €63 exit line, so the Alert holds. It predates the US and Israeli strikes on Iran late on 1 Jan. Shipping through Hormuz, a key LNG route, was already impeded.",
    "for_you": "Wholesale gas feeds into UK energy bills through the price cap months later. Ofgem publishes the current cap and support options.",
    "sources": [
     {
@@ -424,46 +429,46 @@
      "date": "2026-12-31"
     }
    ],
-   "value": "€67/MWh",
+   "value": "€67/MWh on 31 Dec",
    "value_num": 66.625,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "TTF €66.6/MWh has not yet cleared the €63/MWh exit line, so Alert holds",
    "basis": "measured",
    "basis_detail": "TTF €/MWh=66.62",
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "chokepoints": {
    "status": "red",
    "trend": "up",
-   "summary": "New US and Israeli strikes on Iran raise the risk to shipping; Iran says four tankers hit mines near Hormuz",
-   "state": "The US and Israel resumed strikes on Iran late on 1 Jan, and President Trump warned Iran against attacking energy sites in the region (Clash Report). Earlier that day Iran's navy said four tankers had exploded on mines near the Strait of Hormuz (Al Jazeera), and a tanker was hit by an unknown projectile off Oman (UKMTO via Reuters). The Saudi-led coalition says it has removed 26 drifting mines from the Red Sea. Hormuz traffic was last put at about 35 transits a day against roughly 138 before the war; no count since the strikes was found. The Alert holds.",
+   "summary": "The US bombed an Iranian island in the Strait of Hormuz; UKMTO reports heavy military activity there",
+   "state": "The US military said it dropped a GBU-43, one of its most powerful conventional bombs, on an Iranian island in the Strait of Hormuz used to threaten shipping (AP; SBS). UKMTO's 2 Jan advisory cites significant military activity and possible interference with navigation signals (Thailand Business News). Three crew are missing from a tanker hit off Oman, and Iran says four others struck mines. Traffic was last put at about 35 transits a day against roughly 138 before the war; no count since the strikes was found. The Alert holds.",
    "for_you": "Expect continued pressure on fuel, gas and freight costs. Seafarers and shippers can follow UKMTO notices.",
    "sources": [
     {
-     "title": "CNN — US and Israel launch renewed airstrikes against Iran: live updates",
-     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-     "date": "2027-01-01"
+     "title": "Telangana Today (AP) — US says it dropped \"mother of all bombs\" on Iranian island in Strait of Hormuz",
+     "url": "https://telanganatoday.com/us-says-it-dropped-mother-of-all-bombs-on-iranian-island-in-strait-of-hormuz",
+     "date": "2027-01-02"
     },
     {
-     "title": "Clash Report — Trump warns Iran over regional energy attacks as strikes continue",
-     "url": "https://clashreport.com/world/articles/trump-warns-iran-energy-will-be-obliterated-if-it-hits-regional-energy-v8eh3bme5tf",
-     "date": "2027-01-01"
+     "title": "Thailand Business News — Renewed US-Israeli strikes on Iran deepen Strait of Hormuz energy risks for Asia",
+     "url": "https://www.thailand-business-news.com/middle-east/348822-renewed-u-s-israeli-strikes-on-iran-deepen-strait-of-hormuz-energy-risks-for-asia",
+     "date": "2027-01-02"
     },
     {
-     "title": "Al Jazeera — Iran war live: two tankers reported hit in Hormuz; Tehran to host talks",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "title": "The National — Indian consulate in Dubai monitoring search for sailors after tanker attack",
+     "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
      "date": "2027-01-01"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "New strikes on Iran raise Hormuz risk",
+   "value": "Fighting reaches Strait of Hormuz",
    "rubric_hit": "Hormuz traffic materially impeded and Red Sea route disrupted = Alert",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 35,
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "freight": {
    "status": "red",
@@ -550,9 +555,14 @@
    "status": "amber",
    "trend": "up",
    "summary": "A US chip export law took effect on 1 Jan; China promises countermeasures to it and to the ban on its cars",
-   "state": "A US law limiting advanced chip exports took effect on 1 Jan without President Trump's signature; China had warned it would severely undermine relations (ROIC). China's commerce ministry also said on 1 Jan that it will take countermeasures over the US law banning Chinese cars until at least 2042, to be announced in due course (Reuters). Major new controls keep Watch, rising; no announced retaliation, blockade, clash or cut in diplomatic channels was found as of 1 Jan.",
+   "state": "A US law limiting advanced chip exports took effect on 1 Jan; China had warned it would severely undermine relations (ROIC). China's commerce ministry also said on 1 Jan that it will take countermeasures over the US law banning Chinese cars until at least 2042 (Reuters). Taiwan tracked five Chinese naval vessels in the day to 1 Jan, a routine level (Taiwan News). Major new controls keep Watch, rising; no announced retaliation, blockade, clash or cut in diplomatic channels was found as of 2 Jan.",
    "for_you": "Firms that rely on advanced chips, rare earths or Chinese robotics parts are most exposed to new controls.",
    "sources": [
+    {
+     "title": "Taiwan News — Taiwan tracks 5 Chinese naval vessels around country",
+     "url": "https://www.taiwannews.com.tw/news/6495297",
+     "date": "2027-01-01"
+    },
     {
      "title": "ROIC — US chip export curbs set to become law without Trump's signature",
      "url": "https://www.roic.ai/news/us-chip-export-curbs-set-to-become-law-without-trumps-signature-01-01-2027",
@@ -562,29 +572,29 @@
      "title": "Yahoo News (Reuters) — China vows countermeasures over US law banning Chinese cars",
      "url": "https://www.yahoo.com/news/politics/articles/china-vows-countermeasures-over-us-050141917.html",
      "date": "2027-01-01"
-    },
-    {
-     "title": "Seoul Economic Daily — China vows retaliation over Trump's ban on Chinese-made cars",
-     "url": "https://en.sedaily.com/world/2027/01/01/china-vows-retaliation-over-trumps-ban-on-chinese-made-cars",
-     "date": "2027-01-01"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-07T05:46:46Z",
    "value": "China vows response to US car and chip laws",
    "rubric_hit": "Major new US controls on China = Watch; no blockade, clash or severed channels",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 23,
-   "assessed_at": "2027-01-01T17:45:19Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "russia-nato": {
    "status": "amber",
    "trend": "up",
-   "summary": "NATO plans radar flights over the Nordics in January after a Russian missile reached Finland on 23 Dec",
-   "state": "NATO plans to send an airborne radar aircraft over the Nordic region in January, after Finland intercepted a Russian cruise missile on 23 Dec; President Putin blamed a technical fault (Nordisk Post, 30 Dec). Poland says a drone that fell near its border on 26 Dec was Russian, which Putin denies. Russia's foreign intelligence service said on 28 Dec that Poland and Romania would be hit first if NATO attacked Russia (Grosswald). No newer violation or Article 4 request was found as of 1 Jan. The December violations and explicit threat keep Watch, rising.",
+   "summary": "Poland sent Russia a protest note and photos over a drone that entered its airspace on 26 Dec",
+   "state": "Poland has formally protested to Moscow over the drone that entered its airspace on 26 Dec, sending photographs as evidence of Russian origin; Russia had not replied (New Voice of Ukraine, 2 Jan). President Putin denies it was Russian. NATO plans to send an airborne radar aircraft over the Nordic region in January after Finland intercepted a Russian cruise missile on 23 Dec (Nordisk Post). No newer violation or Article 4 request was found as of 2 Jan. The December violations keep Watch, rising.",
    "for_you": "Travellers to Poland, Finland and the Baltic states can check FCDO travel advice for airspace or border disruption.",
    "sources": [
+    {
+     "title": "The New Voice of Ukraine — Poland sends Russia protest note over drone crash and airspace violation",
+     "url": "https://english.nv.ua/nation/poland-sends-russia-diplomatic-protest-note-over-drone-crash-and-airspace-violation-50672538.html",
+     "date": "2027-01-02"
+    },
     {
      "title": "Nordisk Post — NATO plans to strengthen air surveillance over the Nordics in January",
      "url": "https://www.nordiskpost.com/2026/12/30/nato-nordic-air-surveillance-january-2027/",
@@ -594,59 +604,54 @@
      "title": "Grosswald — German missile-warning radars draw a Russian threat",
      "url": "https://www.grosswald.org/signal-no-219-trl-4d-lr-german-missile-warning-radars-draw-a-russian-threat/",
      "date": "2026-12-29"
-    },
-    {
-     "title": "Rio Times — What NATO's Article 4 does after a drone strike",
-     "url": "https://www.riotimesonline.com/nato-article-4-explained-poland-drone-2026/",
-     "date": "2026-12-30"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "NATO radar plane due over Nordics in Jan",
+   "value": "Poland protests to Moscow over drone",
    "rubric_hit": "Airspace violation and explicit threat against members = Watch; no Article 4 request over the 26 Dec drone",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T17:45:19Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 3
   },
   "iran-nuclear": {
-   "status": "amber",
+   "status": "red",
    "trend": "up",
-   "summary": "Israel says new strikes on Iran aim to degrade its nuclear programme; no hit on a nuclear site is confirmed",
-   "state": "Israel's military said the strikes it resumed on Iran late on 1 Jan are meant to degrade Iran's nuclear programme, but that the first wave hit commanders, missile launch sites and air defences (AP). Explosions were reported in Isfahan, a city with major nuclear facilities, without details of targets (Iran International). A strike on a nuclear site would meet the Alert line. The Alert is unconfirmed: no such strike and no IAEA statement had been found by 23:45 UTC. Curtailed inspector access and the new strikes keep Watch, rising.",
-   "for_you": "No change to public safety advice was found. The IAEA publishes updates on nuclear sites and radiation levels in Iran.",
+   "summary": "Iran says its Fordow enrichment site was hit in the new US and Israeli strikes, with no radiation risk reported",
+   "state": "Iran's atomic energy organisation said early on 2 Jan that the Fordow enrichment plant near Qom was attacked in the new US and Israeli strikes, and that residents face no risk of contamination (ABC News Australia; BNO News). The extent of damage and who struck it are not known. Israel says one aim is to degrade Iran's nuclear programme. No IAEA statement was found by 05:45 UTC. A strike on a nuclear site meets the Alert line, so this moves from Watch to Alert.",
+   "for_you": "No radiation risk to the public is reported. The IAEA publishes updates on nuclear sites and radiation levels in Iran.",
    "sources": [
     {
-     "title": "The National Desk (AP) — Trump says US and Israel have launched joint campaign against Iran",
-     "url": "https://thenationaldesk.com/news/americas-news-now/iranian-media-reports-explosions-in-tehran-other-cities-amid-rising-us-iran-tensions",
-     "date": "2027-01-01"
+     "title": "ABC News (Australia) — Iran live updates: US, Israel launch fresh strikes on Iran",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "date": "2027-01-02"
     },
     {
-     "title": "Iran International — US and Israel launch fresh strikes on Tehran, several other Iranian cities",
-     "url": "https://www.iranintl.com/en/liveblog/202612267802",
-     "date": "2027-01-01"
+     "title": "BNO News — Iran says Fordow nuclear facility hit in renewed US-Israeli strikes",
+     "url": "https://bnonews.com/index.php/2027/01/iran-says-fordow-nuclear-facility-hit-in-renewed-u-s-israeli-strikes/",
+     "date": "2027-01-02"
     },
     {
-     "title": "The Boston Report — Iran nuclear chief: stronger than before",
-     "url": "https://thebostonreport.com/2026/12/31/iran-nuclear-stronger-than-before-iaea-uranium",
-     "date": "2026-12-31"
+     "title": "Middle East Eye — US-Israel strikes targeted Iran's Fordow nuclear facility, report says",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
-   "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Strikes resume; no nuclear site hit confirmed",
-   "rubric_hit": "Inspector access curtailed and strikes on Iran resumed = Watch; no confirmed strike on a nuclear site",
+   "checked_at": "2027-01-02T05:43:52Z",
+   "changed_at": "2027-01-02T05:43:52Z",
+   "value": "Iran says Fordow was struck",
+   "rubric_hit": "Strike on a nuclear site (Fordow, reported by Iran's atomic energy organisation, 2 Jan) = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T23:42:46Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 440.9
   },
   "korea": {
    "status": "amber",
    "trend": "up",
    "summary": "North Korea says a 16 Dec test intercepted ballistic missiles; two new ICBM units are due on duty in January",
-   "state": "State media said on 1 Jan that Kim Jong Un visited a munitions factory and called a 16 Dec test, in which anti-air missiles are said to have intercepted ballistic missiles, a pivotal breakthrough. He also inspected a large warship under construction (The Korea Herald). Seoul had reported launches that day, including close-range missiles (Kyunghyang Shinmun). Kim said on 29 Dec that two new ICBM units go on combat duty from January. No newer launch, nuclear test, ICBM overflight of Japan or clash was found as of 1 Jan, so Watch holds.",
+   "state": "State media said on 1 Jan that Kim Jong Un visited a munitions factory and called a 16 Dec test, in which anti-air missiles are said to have intercepted ballistic missiles, a pivotal breakthrough. He also inspected a large warship under construction (The Korea Herald). Seoul had reported launches that day, including close-range missiles (Kyunghyang Shinmun). Kim said on 29 Dec that two new ICBM units go on combat duty from January. No newer launch, nuclear test, ICBM overflight of Japan or clash was found as of 2 Jan, so Watch holds.",
    "for_you": "Little direct effect outside the region for now. FCDO travel advice covers South Korea and Japan.",
    "sources": [
     {
@@ -665,22 +670,27 @@
      "date": "2026-12-30"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-10T23:46:50Z",
    "value": "NK claims missile-defence test success",
    "rubric_hit": "Ballistic missile launches (latest 16 Dec) = Watch; no test, overflight or clash",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T11:42:12Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 66
   },
   "trade-war": {
    "status": "amber",
    "trend": "up",
-   "summary": "China vowed to retaliate over the US ban on its cars; a 15% US tariff on refined copper started on 1 Jan",
-   "state": "China said on 1 Jan that it will take countermeasures over the US ban on Chinese cars, without saying what they will be (Reuters). A 15% US tariff on refined copper imports applies from 1 Jan and rises to 30% in 2028 (Yahoo Finance). The US-China truce runs to 10 July 2027, and a US plan for tariffs of up to 20% on many Chinese goods is open for comment to 5 Jan. Retaliation is promised but not in force, so Watch holds, rising.",
-   "for_you": "Importers and manufacturers with US-China supply chains are most exposed. Price effects usually take months to reach shops.",
+   "summary": "The US will raise tariffs on Canadian cars and parts from 25% to 35%; Canada says it may respond",
+   "state": "The US is raising tariffs on Canadian vehicles and parts from 25% to 35%, effective within a week of formal publication; for cars that qualify under the USMCA deal, it applies only to non-US content (Al Jazeera, 1 Jan). Prime Minister Mark Carney said Canada will not hesitate to act if it takes effect. China has promised countermeasures over the US ban on its cars, and a 15% US tariff on refined copper began on 1 Jan. Retaliation is threatened but not in force, so Watch holds, rising.",
+   "for_you": "Carmakers and importers with US, Canadian and Chinese supply chains are most exposed. Price effects usually take months to reach shops.",
    "sources": [
+    {
+     "title": "Al Jazeera — US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+     "date": "2027-01-01"
+    },
     {
      "title": "Yahoo News (Reuters) — China vows countermeasures over US law banning Chinese cars",
      "url": "https://www.yahoo.com/news/politics/articles/china-vows-countermeasures-over-us-050141917.html",
@@ -690,20 +700,15 @@
      "title": "Yahoo Finance — Trump signs proclamation imposing 15% tariff on refined copper",
      "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
      "date": "2026-12-31"
-    },
-    {
-     "title": "PBS News — Trump signs bill banning Chinese autos from US for at least 15 years",
-     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
-     "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "China vows response; 15% copper tariff on",
+   "value": "US tariff on Canadian cars to rise to 35%",
    "rubric_hit": "New major trade measures between large economies = Watch; none broad with retaliation",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 14
   },
   "sanctions": {
@@ -768,65 +773,65 @@
   "russia-ukraine": {
    "status": "red",
    "trend": "up",
-   "summary": "The New Year truce expired late on 1 Jan; Ukrainian monitors warn of a large Russian drone attack",
-   "state": "The two-day truce ended at 21:01 UTC on 1 Jan. Ukrainian monitoring channels say Russia may have about 530 attack drones ready, which is not officially confirmed (UNN). No major air strikes were reported while it lasted, but Ukraine says six civilians were killed and alleges thousands of breaches, and Russia alleges 4,007 (The National). The next pause is due from late on 5 Jan. Mass-casualty strikes took place on 30 Dec, just before the truce, and attacks resumed when the Christmas one expired, so the Alert holds.",
+   "summary": "Russian strikes hit homes in Sumy hours after the New Year truce ended; three people were injured",
+   "state": "Russian strikes resumed within hours of the truce ending at 21:01 UTC on 1 Jan. In Sumy, a multi-storey block and homes were hit overnight, injuring three people, including a child (UNN; h.ua). Explosions were heard in Kyiv during drone alerts, and Ukraine reported guided bombs aimed at three regions (The Defense Post). No mass strike had been reported by 05:45 UTC. The next pause is due from late on 5 Jan. Mass-casualty strikes on 30 Dec and the return of attacks keep the Alert.",
    "for_you": "FCDO travel advice covers Ukraine and Russia. Strikes on energy sites tend to affect power supply in Ukraine and gas prices in Europe.",
    "sources": [
     {
-     "title": "UNN — The New Year's truce is over; Russia may have prepared more than 500 attack drones",
-     "url": "https://unn.ua/en/news/the-new-years-truce-is-over-russia-may-have-prepared-more-than-500-attack-drones-for-a-new-assault-monitors",
+     "title": "UNN — Russians attacked residential neighbourhoods in Sumy; high-rise hit",
+     "url": "https://unn.ua/en/news/russians-attacked-residential-neighborhoods-in-sumy-a-high-rise-apartment-building-was-hit-and-there-are-casualties",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "The Defense Post — Ukraine reports ballistic missile, drones as New Year truce expires",
+     "url": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/",
      "date": "2027-01-01"
     },
     {
-     "title": "The National — Both sides allege breaches, but no major attacks in Ukraine-Russia truce",
-     "url": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
-     "date": "2027-01-01"
-    },
-    {
-     "title": "Al Jazeera — Ukraine reports six civilians killed during New Year truce with Russia",
-     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
-     "date": "2027-01-01"
+     "title": "RTE — New Year truce between Ukraine and Russia comes to an end",
+     "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "New Year truce expired late on 1 Jan",
+   "value": "Strikes resume after truce; Sumy hit",
    "value_num": 13,
-   "rubric_hit": "Mass-casualty strikes on 30 Dec and truce expired on 1 Jan = Alert",
+   "rubric_hit": "Mass-casualty strikes on 30 Dec; strikes on cities resumed 2 Jan = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "middle-east": {
    "status": "red",
    "trend": "up",
-   "summary": "Iran fired missiles at Israel after new US and Israeli strikes; about 20 people were killed in Gaza earlier on 1 Jan",
-   "state": "Israel's military said it detected missiles launched from Iran towards Israel after the US and Israel resumed strikes on Iran late on 1 Jan; sirens sounded across the country and Israel closed its airspace (Times of Israel; Jerusalem Post). Earlier on 1 Jan, at least 20 people were killed in Israeli strikes in Gaza, Palestinian officials said, the deadliest day since 10 Dec (Arab News). In Lebanon, UN peacekeepers are withdrawing after their mandate ended. Fighting on several fronts keeps the Alert, rising.",
-   "for_you": "FCDO travel advice covers Israel, Lebanon and the Palestinian territories, and can change at short notice. Airlines have details of cancelled flights.",
+   "summary": "Iran fired missiles at Israel, where 40 people were treated; at least 18 people were killed in Gaza on 1 Jan",
+   "state": "Iran fired missiles at Israel after US and Israeli strikes resumed late on 1 Jan. Israel's ambulance service treated 40 people, 17 of them in hospital with minor injuries (Al Jazeera). Israel has suspended all passenger flights. In Gaza, Israeli strikes killed at least 18 people on 1 Jan, health officials said (CP24). In Iraq, four sites were hit, including a militia headquarters in Baghdad; no one has claimed this (ABC News Australia). Fighting on several fronts keeps the Alert, rising.",
+   "for_you": "FCDO advises against all but essential travel to Israel and Jordan. Airlines have details of cancelled flights.",
    "sources": [
     {
-     "title": "Times of Israel — Sirens sound across Israel as Iran fires ballistic missiles after US and Israeli strikes",
-     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+     "title": "Al Jazeera — US and Israel attack Iran again: what we know so far",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
      "date": "2027-01-02"
     },
     {
-     "title": "Jerusalem Post — Israel closes airspace, suspends flights as US, Israel launch strikes on Iran",
-     "url": "https://www.jpost.com/israel-news/article-920068",
+     "title": "CP24 — US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+     "url": "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
      "date": "2027-01-02"
     },
     {
-     "title": "Arab News (Reuters) — Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
-     "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot-3018470",
-     "date": "2027-01-01"
+     "title": "ABC News (Australia) — Iran live updates: US, Israel launch fresh strikes on Iran",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Iran fires missiles at Israel",
-   "rubric_hit": "Iran-Israel missile exchange and Gaza strikes, 1-2 Jan: multi-front escalation = Alert",
+   "value": "Iranian missiles at Israel; 40 treated",
+   "rubric_hit": "Iran-Israel missile exchange, strikes in Gaza and Iraq, 1-2 Jan: multi-front escalation = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T23:42:46Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 50
   },
   "sudan": {
@@ -953,10 +958,15 @@
   "india-pakistan": {
    "status": "amber",
    "trend": "flat",
-   "summary": "India and Pakistan exchanged nuclear-site and prisoner lists on 1 Jan, as they do each year; disputes remain",
-   "state": "India and Pakistan exchanged their annual lists of nuclear installations and prisoners on 1 Jan, under agreements dating from 1988 and 2008 (Dawn). The channel works, but disputes remain: Pakistan blames India for an attack on the Reko Diq mine in early December that killed eight people, which India rejects, and Indian border forces killed a man near the Punjab frontier on 17 Dec (Al Jazeera; Express Gazette). No cross-border strike or mobilisation was found as of 1 Jan. Blame for a major attack and recent border firing keep Watch.",
+   "summary": "India says it logged 1,394 drone intrusions from Pakistan in 2026; the two swapped nuclear-site lists on 1 Jan",
+   "state": "India says it recorded 1,394 drone intrusions from Pakistan and 11 ceasefire violations in 2026 (The Defense Post, 1 Jan). The two countries still exchanged their annual lists of nuclear sites and prisoners on 1 Jan (Dawn). Pakistan blames India for an attack on the Reko Diq mine in early December that killed eight people, which India rejects (Al Jazeera). No cross-border strike or mobilisation was found as of 2 Jan. Blame for a major attack and border incidents keep Watch.",
    "for_you": "Check FCDO travel advice for border areas of India and Pakistan.",
    "sources": [
+    {
+     "title": "The Defense Post — India says drone intrusions from Pakistan border reached 1,394 in 2026",
+     "url": "https://thedefensepost.com/2027/01/01/india-says-drone-intrusions-from-pakistan-border-reached-1394-in-2026/",
+     "date": "2027-01-01"
+    },
     {
      "title": "Dawn — Pakistan, India exchange lists of prisoners, nuclear facilities",
      "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
@@ -966,26 +976,21 @@
      "title": "Al Jazeera — Pakistan says huge car bomb used in mine attack, blames India",
      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
      "date": "2026-12-07"
-    },
-    {
-     "title": "Express Gazette — India and Pakistan end 2026 trading blame",
-     "url": "https://www.express-gazette.com/world/india-and-pakistan-end-2026-trading-blame-over-balochistan-attack-and-border-shooting-321850",
-     "date": "2026-12-24"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "Nuclear lists swapped; disputes remain",
-   "rubric_hit": "Major attack with blame assigned, and border firing on 17 Dec = Watch; no cross-border strikes",
+   "value": "Nuclear lists swapped; 1,394 drone intrusions",
+   "rubric_hit": "Major attack with blame assigned, and border incidents = Watch; no cross-border strikes",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T11:42:12Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "nuclear-risk": {
    "status": "amber",
    "trend": "up",
-   "summary": "North Korea says two new ICBM units go on combat alert duty in January; Alert not yet confirmed",
-   "state": "Kim Jong Un said on 29 Dec that two new units will put mobile ICBMs on combat duty from January, calling it a renewal of the country's nuclear posture (The Defense Post; Seoul Economic Daily). A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim comes from North Korea's leader and state media, the units are not reported on duty yet, and no independent verification was found as of 1 Jan. No nuclear test was found either, so Watch holds with the trend up.",
+   "summary": "North Korea says two new ICBM units go on combat duty in January; no threat to use nuclear weapons found",
+   "state": "Kim Jong Un said on 29 Dec that two new units will put mobile ICBMs on combat duty from January (The Defense Post; Seoul Economic Daily). A change in alert levels would meet the Alert line. The Alert is unconfirmed: the claim comes only from North Korea, and no report that the units are on duty was found. The US and Israel, both nuclear-armed or widely believed to be, resumed strikes on Iran late on 1 Jan; no threat to use nuclear weapons was found as of 2 Jan. Watch holds, rising.",
    "for_you": "No change to official public guidance was found. This affects regional security planning more than daily life.",
    "sources": [
     {
@@ -999,56 +1004,56 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "NK: 2 ICBM units on alert from Jan",
    "rubric_hit": "Nuclear expansion and planned alert-duty change, unconfirmed = Watch; no nuclear test",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "atlantic-cyclones": {
    "status": "green",
    "trend": "flat",
-   "summary": "Atlantic hurricane season ended on 30 Nov; no tropical cyclone was active anywhere early on 1 Jan",
-   "state": "The Atlantic hurricane season ended on 30 Nov. GDACS listed no active tropical cyclone in any ocean at 03:44 UTC on 1 Jan. No storm threatening land within five days was found, so Normal holds.",
+   "summary": "Atlantic hurricane season ended on 30 Nov; no tropical cyclone was active anywhere early on 2 Jan",
+   "state": "The Atlantic hurricane season ended on 30 Nov. GDACS listed no active tropical cyclone in any ocean at 03:23 UTC on 2 Jan. No storm threatening land within five days was found, so Normal holds.",
    "for_you": "Nothing to do; the next Atlantic season starts on 1 June.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2027-01-01"
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Season over; no Atlantic storms",
    "rubric_hit": "No hurricane active or threatening land within 5 days = Normal",
    "basis": "judged",
    "basis_detail": "",
    "value_num": 0,
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "other-cyclones": {
    "status": "green",
    "trend": "flat",
-   "summary": "No active tropical cyclones on the UN-backed GDACS system early on 1 Jan",
-   "state": "GDACS listed no active tropical cyclones, and no red or orange cyclone alerts, at 03:44 UTC on 1 Jan. The southern hemisphere season is under way, so new storms can form over the coming weeks. Normal holds.",
+   "summary": "No active tropical cyclones on the UN-backed GDACS system early on 2 Jan",
+   "state": "GDACS listed no active tropical cyclones, and no red or orange cyclone alerts, at 03:23 UTC on 2 Jan. The southern hemisphere season is under way, so new storms can form over the coming weeks. Normal holds.",
    "for_you": "Travellers to the South Pacific, Australia and the southern Indian Ocean can check national weather services and FCDO travel advice.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2027-01-01"
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-20T05:49:33Z",
    "value": "0 active cyclones on GDACS",
    "rubric_hit": "GDACS cyclone: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS cyclone: 0 red / 0 orange",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 0
   },
   "heat": {
@@ -1087,35 +1092,40 @@
    "status": "green",
    "trend": "flat",
    "summary": "GDACS shows 65 active wildfire events on 1 Jan, all at the lowest alert level",
-   "state": "GDACS listed 65 wildfire events at 03:44 UTC on 1 Jan, all green, its lowest humanitarian-impact level. There were no red or orange alerts, so Normal holds.",
+   "state": "GDACS listed 65 wildfire events at 03:23 UTC on 2 Jan, all green, its lowest humanitarian-impact level. There were no red or orange alerts, so Normal holds.",
    "for_you": "Travellers to fire-prone parts of the southern hemisphere can follow local emergency services during the summer season.",
    "sources": [
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
      "url": "https://www.gdacs.org/",
-     "date": "2027-01-01"
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "0 red/orange alerts; 65 green fires",
    "rubric_hit": "GDACS wildfire: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS wildfire: 0 red / 0 orange",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 0
   },
   "floods": {
    "status": "green",
    "trend": "flat",
-   "summary": "No red or orange flood alerts on GDACS early on 1 Jan; six minor flood events listed",
-   "state": "GDACS listed six flood events at 03:44 UTC on 1 Jan, all green, its lowest level. Storms on 30 Dec flooded parts of Marin County in California and led to local evacuation orders, with no deaths reported there (AP via OPB). This is well short of the 50,000-displaced Watch line, so Normal holds.",
+   "summary": "No red or orange flood alerts on GDACS early on 2 Jan; storms forced evacuations in Southern California",
+   "state": "GDACS listed four flood events at 03:23 UTC on 2 Jan, all green, its lowest level. A New Year's Day storm brought flooding, mudslides and evacuations to Southern California (CNN; BSS). Flash floods in Parigi Moutong, Indonesia, killed five people, with about 12 missing (Meteo24News). These are well short of the 50,000-displaced Watch line, so Normal holds.",
    "for_you": "Local flooding can still disrupt travel. National weather and civil protection agencies carry area warnings.",
    "sources": [
     {
-     "title": "OPB (AP) — Massive storm lands in California as state braces for flooding",
-     "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/",
-     "date": "2026-12-30"
+     "title": "CNN — Flooding and mudslides inundate Southern California amid New Year's storm",
+     "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
+     "date": "2027-01-01"
+    },
+    {
+     "title": "Meteo24News — Indonesia flash floods: five dead, around 12 missing",
+     "url": "https://meteo24news.gr/english-edition/indonesia-parigi-moutong-flash-floods-january-2027/",
+     "date": "2027-01-01"
     },
     {
      "title": "GDACS — Global Disaster Alert and Coordination System",
@@ -1123,20 +1133,20 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
-   "value": "0 red/orange alerts; 6 green floods",
+   "value": "0 red/orange alerts; 4 green floods",
    "rubric_hit": "GDACS flood: 0 red / 0 orange",
    "basis": "measured",
    "basis_detail": "GDACS flood: 0 red / 0 orange",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 0
   },
   "earthquakes": {
    "status": "green",
    "trend": "flat",
    "summary": "Two magnitude 6.0 earthquakes in the past week, in Argentina and off Java, both with green impact ratings",
-   "state": "USGS recorded two M6.0 earthquakes in the seven days to 1 Jan: one in north-west Argentina on 30 Dec, and one 144km south of Boyolangu, Indonesia, at 02:17 UTC on 31 Dec. Both had green PAGER ratings, the lowest impact level. That is below the M7 Watch line, so Normal holds.",
+   "state": "USGS recorded two M6.0 earthquakes in the seven days to 2 Jan: one in north-west Argentina on 30 Dec, and one 144km south of Boyolangu, Indonesia, at 02:17 UTC on 31 Dec. Both had green PAGER ratings, the lowest impact level. That is below the M7 Watch line, so Normal holds.",
    "for_you": "No action needed. People in seismic zones can find preparedness advice from their national emergency agency.",
    "sources": [
     {
@@ -1152,12 +1162,12 @@
    ],
    "value": "Max M6.0, 2× M6+ (7d)",
    "value_num": 6,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-25T17:53:22Z",
    "rubric_hit": "max magnitude 6 below the 7 Watch line",
    "basis": "measured",
    "basis_detail": "max magnitude=6.00",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "volcanic": {
    "status": "amber",
@@ -1216,24 +1226,24 @@
   "space-weather": {
    "status": "green",
    "trend": "flat",
-   "summary": "Space weather is quiet early on 1 Jan, with no storms or radio blackouts",
-   "state": "NOAA's Space Weather Prediction Center showed no geomagnetic storm, radiation storm or radio blackout (G0, S0, R0) at 03:44 UTC on 1 Jan. Normal holds.",
+   "summary": "Space weather is quiet early on 2 Jan, with no storms or radio blackouts",
+   "state": "NOAA's Space Weather Prediction Center showed no geomagnetic storm, radiation storm or radio blackout (G0, S0, R0) at 03:23 UTC on 2 Jan. Normal holds.",
    "for_you": "No effect expected on power, GPS or flights. The Met Office publishes UK space weather and aurora forecasts.",
    "sources": [
     {
      "title": "NOAA SWPC — Space weather conditions",
      "url": "https://www.swpc.noaa.gov/",
-     "date": "2027-01-01"
+     "date": "2027-01-02"
     }
    ],
    "value": "G0 S0 R0",
    "value_num": 0,
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "rubric_hit": "NOAA G0 S0 R0 (24h max)",
    "basis": "measured",
    "basis_detail": "NOAA G0 S0 R0 (24h max)",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "global-temp": {
    "status": "red",
@@ -1353,8 +1363,8 @@
   "who-emergencies": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Ebola in DR Congo remains a WHO emergency, reaffirmed on 18 Nov; no new emergency declared as of 1 Jan",
-   "state": "WHO's Director-General determined on 18 Nov that the Bundibugyo Ebola epidemic remains a public health emergency of international concern, after the third meeting of the IHR Emergency Committee. WHO published an update on the MERS cases in Urumqi, China, on 31 Dec that treats them as a local event and mentions no emergency committee. No new PHEIC was found as of 1 Jan, so Watch holds.",
+   "summary": "Ebola in DR Congo remains a WHO emergency, reaffirmed on 18 Nov; no new emergency declared as of 2 Jan",
+   "state": "WHO's Director-General determined on 18 Nov that the Bundibugyo Ebola epidemic remains a public health emergency of international concern, after the third meeting of the IHR Emergency Committee. WHO published an update on the MERS cases in Urumqi, China, on 31 Dec that treats them as a local event and mentions no emergency committee. No new PHEIC was found as of 2 Jan, so Watch holds.",
    "for_you": "Follow UKHSA and NHS advice if you have travelled to affected parts of DR Congo and feel unwell.",
    "sources": [
     {
@@ -1373,26 +1383,26 @@
      "date": "2026-12-24"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "Ebola PHEIC in force",
    "value_num": 1,
    "rubric_hit": "Ebola PHEIC in effect, no new PHEIC in the past 30 days = Watch",
    "basis": "published",
    "basis_detail": "WHO (PHEIC and IHR Emergency Committee decisions)",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "ebola": {
    "status": "red",
    "trend": "up",
    "summary": "Ebola deaths in DR Congo reached 7,184 by 28 Dec; a one-month humanitarian pause in the east leaves out Ituri",
-   "state": "DR Congo and a rebel coalition that includes M23 agreed on 31 Dec to a one-month humanitarian pause in fighting to let aid reach eastern areas. It covers North and South Kivu but not Ituri, one of the two provinces where Ebola is still spreading (The Voice of Africa). Congolese authorities reported 7,184 deaths and 55 new confirmed cases in their 28 Dec report. The US CDC count to 27 Dec is 14,172 confirmed cases, 14,141 of them in DR Congo. Cases far exceed the 1,000 Alert line.",
+   "state": "DR Congo has reported 7,184 Ebola deaths, 4,261 of them in Ituri, the worst-hit province (Afreeque, 31 Dec). The US CDC count to 27 Dec is 14,172 confirmed cases, 14,141 of them in DR Congo; no newer count was found as of 2 Jan. A one-month humanitarian pause in fighting agreed on 31 Dec covers North and South Kivu but not Ituri. Four provinces have gone 42 days without a new infection, WHO says. Cases far exceed the 1,000 Alert line.",
    "for_you": "The risk to people in the UK is not reported as raised. UKHSA and FCDO publish advice for travellers to affected areas.",
    "sources": [
     {
-     "title": "The Voice of Africa — DR Congo humanitarian pause offers a lifeline to Ebola response",
-     "url": "https://thevoiceofafrica.com/2027/01/01/drc-humanitarian-pause-ebola-response-2027/",
-     "date": "2027-01-01"
+     "title": "Afreeque — DR Congo's Ituri province reports 4,261 Ebola deaths",
+     "url": "https://afreeque.com/en/news/dr-congo-s-ituri-province-reports-4-261-ebola-deaths",
+     "date": "2026-12-31"
     },
     {
      "title": "US CDC — Ebola outbreak: current situation",
@@ -1405,20 +1415,20 @@
      "date": "2026-12-23"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-10-31T11:26:06Z",
    "value": "14,172 cases (27 Dec); 7,184 deaths (28 Dec)",
    "value_num": 14172,
    "rubric_hit": "14,172 cases > 1,000 Alert line",
    "basis": "published",
    "basis_detail": "WHO, Africa CDC and ECDC case counts",
-   "assessed_at": "2027-01-01T11:42:12Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "h5n1": {
    "status": "amber",
    "trend": "flat",
    "summary": "Five H5N1 cases in dairy workers in Oregon and Washington, one fatal, form a cluster; no newer case found",
-   "state": "Five dairy workers in Oregon and Washington state tested positive for H5N1 in October and November, and one died on 1 Nov. More than 70 people had been tested, with no spread between people found (STAT, 14 Dec). The most recent cases were reported in Oregon on 23 and 27 Nov, and no human case dated December was found as of 1 Jan. A human cluster under investigation keeps Watch.",
+   "state": "Five dairy workers in Oregon and Washington state tested positive for H5N1 in October and November, and one died on 1 Nov. More than 70 people had been tested, with no spread between people found (STAT, 14 Dec). The most recent cases were reported in Oregon on 23 and 27 Nov, and no human case dated December was found as of 2 Jan. A human cluster under investigation keeps Watch.",
    "for_you": "Health bodies rate the risk to the public as low. UKHSA advises not touching sick or dead birds and reporting them on GOV.UK.",
    "sources": [
     {
@@ -1432,13 +1442,13 @@
      "date": "2026-12-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-30T05:45:18Z",
    "value": "5 linked US dairy-worker cases, 1 death",
    "rubric_hit": "Human cluster under investigation (5 cases, Oregon and Washington) = Watch; no human-to-human spread",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 76
   },
   "mpox": {
@@ -1544,25 +1554,25 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-23T05:47:34Z",
    "value": "MERS, Urumqi: contact has antibodies",
    "rubric_hit": "Unexplained MERS cluster under investigation = Watch; person-to-person spread not established",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 3
   },
   "cyber": {
    "status": "red",
    "trend": "up",
    "summary": "Five US states have declared cyber emergencies; online banking is off for about 5 million Italians to 4 Jan",
-   "state": "Virginia has become the fifth US state to declare an emergency over cyberattacks, after its social services systems were hit over Christmas (Business Insider via Yahoo News, 1 Jan). In Italy, CSE, which serves more than 200 banks and financial firms, scheduled online banking for about 5 million users off to 4 Jan after an attack (Il Fatto Quotidiano). At least 18 banks in six European countries limited online services in two weeks (The Record). Michelin said on 1 Jan that an incident had hit part of its systems. Disruption to finance on a national scale keeps the Alert. No authority has linked the incidents.",
+   "state": "Virginia is the fifth US state to declare an emergency over cyberattacks, after its social services systems were hit over Christmas (NBC News; Business Insider). In Italy, CSE, which serves more than 200 banks and financial firms, scheduled online banking for about 5 million users off to 4 Jan after an attack (Il Fatto Quotidiano). At least 18 banks in six European countries limited online services in two weeks (The Record). Disruption to finance on a national scale keeps the Alert. No authority has linked the incidents, and no newer major attack was found as of 2 Jan.",
    "for_you": "Customers of affected banks can check their bank's own notices. The NCSC publishes guidance on phishing, passwords and data breaches.",
    "sources": [
     {
-     "title": "Yahoo News (Business Insider) — Another US state has declared an AI-powered cyberattack emergency",
-     "url": "https://www.yahoo.com/news/us/articles/another-us-state-declared-ai-135100488.html",
+     "title": "NBC News — Virginia governor declares state of emergency over \"escalating cyber threats\"",
+     "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
      "date": "2027-01-01"
     },
     {
@@ -1576,26 +1586,26 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-31T17:47:13Z",
    "value": "Italy banks offline; 5 US state emergencies",
    "rubric_hit": "National-scale attack disrupting finance: CSE, Italy, ~5m online banking users = Alert",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T23:42:46Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 90
   },
   "outages": {
    "status": "amber",
    "trend": "flat",
-   "summary": "Online banking at many Italian banks is due to stay off until 07:00 on 4 Jan after an attack on their IT provider",
-   "state": "CSE, a shared IT provider for more than 200 Italian banks and financial firms, scheduled home banking and apps offline from 18:00 on 31 Dec to 07:00 on 4 Jan, after a cyberattack on 25-28 Dec. About 5 million users are affected (Il Fatto Quotidiano). ICICI Bank in India restored its app and internet banking by 1 Jan after a New Year's Eve fault that it said was internal and not a cyberattack (Punjab Kesari). A multi-day outage at a major banking platform keeps Watch. No major cloud or card network failure was found.",
+   "summary": "Iran's internet connectivity fell to 8% during the strikes; many Italian bank apps stay off until 4 Jan",
+   "state": "Iran's internet connectivity fell from about 100% to 8% during the US and Israeli strikes late on 1 Jan, NetBlocks says (AP via Telangana Today). In Italy, CSE, a shared IT provider for more than 200 banks and financial firms, has home banking and apps offline until 07:00 on 4 Jan after a cyberattack; about 5 million users are affected (Il Fatto Quotidiano). Iran had threatened data centres in the Gulf, but no damage to them was found as of 2 Jan. A multi-day banking outage and a national blackout keep Watch.",
    "for_you": "Customers can check their own bank's service status page for updates.",
    "sources": [
     {
-     "title": "Punjab Kesari — ICICI Bank restores digital banking services after technical glitch",
-     "url": "https://english.punjabkesari.com/business/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve",
-     "date": "2027-01-01"
+     "title": "Telangana Today (AP) — US says it dropped \"mother of all bombs\" on Iranian island in Strait of Hormuz",
+     "url": "https://telanganatoday.com/us-says-it-dropped-mother-of-all-bombs-on-iranian-island-in-strait-of-hormuz",
+     "date": "2027-01-02"
     },
     {
      "title": "Il Fatto Quotidiano — Attacco hacker banche: home banking e app spenti fino al 4 gennaio",
@@ -1603,13 +1613,13 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-31T17:47:13Z",
-   "value": "Italy: CSE bank apps off, 31 Dec to 4 Jan",
-   "rubric_hit": "Multi-day outage of a shared banking platform (~5m users) = Watch; not global",
+   "value": "Iran offline; Italian bank apps off to 4 Jan",
+   "rubric_hit": "Multi-day banking platform outage (~5m users) and near-total blackout in Iran = Watch; not global",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 5
   },
   "cables-gnss": {
@@ -1833,7 +1843,7 @@
    "status": "green",
    "trend": "up",
    "summary": "UK 10-year gilt yield ended 2026 at about 5.14%, after a four-week high of 5.17%; still lower on the month",
-   "state": "The 10-year gilt yield ended 31 Dec at about 5.14%, up 7bp on the day after touching 5.17%, its highest in four weeks, as oil prices jumped on reports of possible US strikes on Iran. It is still about 12bp lower than a month earlier, well inside the 40bp line (Trading Economics). The 30-year was about 5.65% on 30 Dec. No weak auction or Bank of England intervention was found as of 1 Jan, so Normal holds.",
+   "state": "The 10-year gilt yield ended 31 Dec at about 5.14%, up 7bp on the day after touching 5.17%, its highest in four weeks, as oil prices jumped on reports of possible US strikes on Iran. It is still about 12bp lower than a month earlier, well inside the 40bp line (Trading Economics). The 30-year was about 5.65% on 30 Dec. No weak auction or Bank of England intervention was found as of 2 Jan, so Normal holds.",
    "for_you": "Gilt yields influence fixed mortgage rates and pension valuations.",
    "sources": [
     {
@@ -1847,14 +1857,14 @@
      "date": "2026-12-30"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-17T17:54:32Z",
    "value": "10y gilt 5.14% at year-end",
    "value_num": 5.14,
    "rubric_hit": "10y gilt moved about 12bp in a month, under the 40bp line = Normal",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "uk-energy-cap": {
    "status": "red",
@@ -1885,35 +1895,30 @@
   },
   "uk-weather": {
    "status": "amber",
-   "trend": "flat",
-   "summary": "Yellow ice warnings cover much of the UK, including London, Scotland and Northern Ireland, overnight into 2 Jan",
-   "state": "The Met Office had 15 yellow warnings, and none at amber or red, at 22:41 UTC on 1 Jan. Those listed are for ice and cover much of Scotland, Northern Ireland, Wales and England, including London. The warning for parts of England and Wales runs to 11:00 on 2 Jan (BostonVibe). They follow Storm Eric, whose snow closed the A417 in Gloucestershire on the morning of 1 Jan (Yahoo News UK). UKHSA amber cold-health alerts cover northern England until 08:00 on 4 Jan. Widespread yellow warnings keep Watch.",
+   "trend": "down",
+   "summary": "Yellow ice warnings cover much of the UK until 11:00 on 2 Jan; none are listed for the following days",
+   "state": "The Met Office had 15 yellow warnings, and none at amber or red, at 03:23 UTC on 2 Jan. They are for ice and cover much of Scotland, Northern Ireland, Wales and England until 11:00. No warnings were listed from 3 to 7 Jan when checked on the evening of 1 Jan, though Sunday stays cold with wintry showers and icy stretches (Nacionale). UKHSA amber cold-health alerts cover northern England until 08:00 on 4 Jan. Widespread yellow warnings keep Watch for now.",
    "for_you": "Roads, pavements and railways may be icy on the morning of 2 Jan. The Met Office has the latest warnings; UKHSA and the NHS publish cold-weather advice.",
    "sources": [
+    {
+     "title": "Nacionale — UK weather: ice warnings into a frosty Saturday after Storm Eric",
+     "url": "https://www.nacionale.com/en/articles/weather-tomorrow-uk-saturday-2-january-2027-after-storm-eric-cold-frost-wintry-showers",
+     "date": "2027-01-01"
+    },
     {
      "title": "BostonVibe — Met Office issues yellow weather warning for ice as temperatures set to fall",
      "url": "https://bostonvibe.co.uk/2027/01/01/met-office-issues-yellow-weather-warning-for-ice-as-temperatures-set-to-fall/",
      "date": "2027-01-01"
-    },
-    {
-     "title": "Yahoo News UK — Storm Eric brings snow, rain and wind on New Year's Day",
-     "url": "https://uk.news.yahoo.com/storm-eric-brings-snow-rain-110016074.html",
-     "date": "2027-01-01"
-    },
-    {
-     "title": "Met Office — Snow and strong winds as ice risk continues",
-     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/snow-and-strong-winds-as-ice-risk-continues",
-     "date": "2026-12-31"
     }
    ],
    "value": "15 yellow ice warnings to 11:00 on 2 Jan",
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-30T17:46:15Z",
    "value_num": 0,
-   "rubric_hit": "Widespread yellow ice warnings (15 regional) overnight into 2 Jan = Watch; none amber or red",
+   "rubric_hit": "Widespread yellow ice warnings (15 regional) to 11:00 on 2 Jan = Watch; none amber or red",
    "basis": "judged",
    "basis_detail": "raised above the data floor on reported events",
-   "assessed_at": "2027-01-01T23:42:46Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "nhs-pressure": {
    "status": "amber",
@@ -2012,11 +2017,11 @@
      "date": "2026-12-31"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-31T23:42:46Z",
    "basis": "measured",
    "basis_detail": "SOFR–IORB 5d max bp=7.00; Fed repo ops 5d max $bn=20.00",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "private-credit": {
    "status": "amber",
@@ -2049,10 +2054,10 @@
    "trend": "flat",
    "value": "¥162.6/$, 1w +0.4%",
    "value_num": 162.55,
-   "summary": "Yen at about 162.9 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind",
-   "state": "The dollar bought about 162.9 yen in the 03:44 UTC on 1 Jan data, up 0.6% on the week and 1.4% on the month, near the yen's 52-week low of about 163.9. Carry-trade stress shows up as a sudden rise in the yen, and none is visible, so Normal holds.",
+   "summary": "Yen at about 162.6 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind",
+   "state": "The dollar bought about 162.6 yen late on 1 Jan, up 0.5% on the week and 1.1% on the month, near the yen's 52-week low of about 163.9. Carry-trade stress shows up as a sudden rise in the yen, and none is visible, so Normal holds. Full trading resumes on 4 Jan, after the strikes on Iran.",
    "for_you": "A sharp yen rebound could unsettle wider markets. For travellers, Japan remains relatively cheap in dollar terms.",
-   "rubric_hit": "USD/JPY 1w move 0.4% below the 3% Watch line; USD/JPY 1m move 1.23% below the 6% Watch line",
+   "rubric_hit": "USD/JPY 1w move 0.46% below the 3% Watch line; USD/JPY 1m move 1.14% below the 6% Watch line",
    "sources": [
     {
      "title": "Yahoo Finance — USD/JPY",
@@ -2060,11 +2065,11 @@
      "date": "2027-01-01"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
-   "basis_detail": "USD/JPY 1w move %=0.40; USD/JPY 1m move %=1.23",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "basis_detail": "USD/JPY 1w move %=0.46; USD/JPY 1m move %=1.14",
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "jobless-claims": {
    "status": "green",
@@ -2184,7 +2189,7 @@
    "trend": "up",
    "value": "German probe of Russia-linked arson plot",
    "summary": "German federal prosecutors took over a probe into an arson plot allegedly ordered on behalf of Russian state agencies",
-   "state": "Germany's federal prosecutors have taken over the case of two Latvian men suspected of planning arson at a firm in Baden-Wuerttemberg that makes parts for interceptor drones, allegedly on behalf of Russian state agencies. Moscow denies such operations. An IISS study found suspected Russian sabotage in Europe rose 16% in the year to September (The Defense Post, 30 Dec). Poland attributes a drone that fell on 26 Dec to Russia. No multi-country airport shutdowns or sabotage casualties were found as of 1 Jan, so Watch holds.",
+   "state": "Germany's federal prosecutors have taken over the case of two Latvian men suspected of planning arson at a firm in Baden-Wuerttemberg that makes parts for interceptor drones, allegedly on behalf of Russian state agencies. Moscow denies such operations. An IISS study found suspected Russian sabotage in Europe rose 16% in the year to September (The Defense Post, 30 Dec). Poland attributes a drone that fell on 26 Dec to Russia. No multi-country airport shutdowns or sabotage casualties were found as of 2 Jan, so Watch holds.",
    "for_you": "Air passengers may see short-notice disruption if drones are sighted. MI5 and police ask people to report suspicious activity.",
    "rubric_hit": "Sabotage plot attributed by prosecutors to a state = Watch; no casualties or major outage",
    "sources": [
@@ -2204,43 +2209,43 @@
      "date": "2026-12-29"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T05:43:39Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 20
   },
   "gulf-iran": {
    "status": "red",
    "trend": "up",
-   "value": "US and Israel resume major strikes on Iran",
-   "summary": "The US and Israel launched new joint strikes on Iran late on 1 Jan; Iran has fired missiles at Israel in response",
-   "state": "President Trump said late on 1 Jan that the US and Israel had launched joint strikes on Iran with missiles, aircraft and drones, ending a lull of months (AP). Explosions were reported from about 22:40 UTC in Tehran, Isfahan, Tabriz and other cities (Iran International). Israel's military said its first strikes hit commanders, missile launch sites and air defences. Iran fired ballistic missiles at Israel (Times of Israel). Reports of attacks on US bases in the region are unconfirmed, and no casualty figures were found by 23:45 UTC. Active strikes between states keep the Alert, rising.",
-   "for_you": "The UK has withdrawn its embassy staff from Iran, and FCDO advises against all travel there. FCDO travel advice covers the Gulf states and Israel, where airspace and flights may change at short notice.",
-   "rubric_hit": "Active strikes between states: US and Israel on Iran, Iran on Israel, 1-2 Jan = Alert",
+   "value": "Major strikes on Iran; missiles hit Gulf",
+   "summary": "The US and Israel are striking Iran; Iranian missiles reached Israel, Saudi Arabia and other Gulf states",
+   "state": "Blasts were reported in 11 Iranian cities after US and Israeli strikes began late on 1 Jan (Al Jazeera). Iranian media report deaths in Mashhad and Bandar Abbas and say senior adviser Saeed Jalili was killed. Supreme Leader Mojtaba Khamenei was reportedly targeted; his fate is unknown. Iran fired missiles at Israel and the Gulf. Saudi Arabia shot down five, and interception debris killed one person in Dubai (Arab News). President Trump said the conflict will go on for a long time. Active strikes between states keep the Alert, rising.",
+   "for_you": "FCDO advises against all travel to Iran and all but essential travel to the UAE, Qatar, Bahrain, Kuwait, Jordan and Israel. It tells people there to prepare for cancelled flights and follow advice to shelter.",
+   "rubric_hit": "Active strikes between states: US and Israel on Iran, Iran on Israel and Gulf, 1-2 Jan = Alert",
    "sources": [
     {
-     "title": "The National Desk (AP) — Trump says US and Israel have launched joint campaign against Iran",
-     "url": "https://thenationaldesk.com/news/americas-news-now/iranian-media-reports-explosions-in-tehran-other-cities-amid-rising-us-iran-tensions",
-     "date": "2027-01-01"
-    },
-    {
-     "title": "Times of Israel — Sirens sound across Israel as Iran fires ballistic missiles after US and Israeli strikes",
-     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+     "title": "Al Jazeera — US and Israel attack Iran again: what we know so far",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
      "date": "2027-01-02"
     },
     {
-     "title": "Iran International — US and Israel launch fresh strikes on Tehran, several other Iranian cities",
-     "url": "https://www.iranintl.com/en/liveblog/202612267802",
-     "date": "2027-01-01"
+     "title": "Arab News — Gulf states deal with missile threats after US and Israel attack Iran",
+     "url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543",
+     "date": "2027-01-02"
+    },
+    {
+     "title": "Yahoo News (IntelliNews) — UK warns against non-essential travel to UAE, 5 other states",
+     "url": "https://www.yahoo.com/news/world/articles/uk-warns-against-non-essential-010615225.html",
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "judged",
    "basis_detail": "",
-   "assessed_at": "2027-01-01T23:42:46Z",
+   "assessed_at": "2027-01-02T05:43:52Z",
    "value_num": 14
   },
   "other-conflicts": {
@@ -2368,17 +2373,17 @@
   "exploited-vulns": {
    "status": "amber",
    "trend": "up",
-   "value": "16 KEV adds (7d), 73 (30d)",
+   "value": "16 KEV adds (7d), 72 (30d)",
    "value_num": 16,
-   "summary": "CISA added 16 known exploited flaws in a week, including one in HaloPSA on 31 Dec",
-   "state": "CISA added 16 entries to its Known Exploited Vulnerabilities catalogue in the seven days to 31 Dec, and 73 in 30 days. The latest, added on 31 Dec, affects HaloPSA. Eight were added on 30 Dec, covering Trellix HX Console, VMware vCenter and PaperCut; US agencies must fix six of them by 2 Jan (The Hacker News). The weekly count is above the Watch line of 11. No emergency directive was found as of 1 Jan.",
+   "summary": "CISA added 16 known exploited flaws in a week; a fix for one in HaloPSA is due by 3 Jan",
+   "state": "CISA added 16 entries to its Known Exploited Vulnerabilities catalogue in the seven days to 31 Dec, and 72 in 30 days. The latest, in the HaloPSA help-desk software, lets attackers gain administrator access without logging in; US agencies must fix it by 3 Jan, and Halo has confirmed attacks on some self-hosted systems (The Hacker News). The weekly count is above the Watch line of 11. No emergency directive was found as of 2 Jan.",
    "for_you": "IT teams using HaloPSA, Trellix HX, VMware vCenter or PaperCut can check the CISA catalogue and vendor advisories. The NCSC has UK guidance on patching.",
    "rubric_hit": "KEV additions 7d 16 ≥ 11 Watch line",
    "sources": [
     {
-     "title": "The Hacker News — CISA flags 8 actively exploited flaws",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-     "date": "2026-12-31"
+     "title": "The Hacker News — CISA orders federal agencies to patch HaloPSA by January 3",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+     "date": "2027-01-01"
     },
     {
      "title": "CISA — CISA adds eight known exploited vulnerabilities to catalog",
@@ -2386,11 +2391,11 @@
      "date": "2026-12-30"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-12-30T23:42:55Z",
    "basis": "measured",
    "basis_detail": "KEV additions 7d=16.00",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   },
   "aid-funding": {
    "status": "amber",
@@ -2454,40 +2459,40 @@
    "trend": "up",
    "value": "No flood warnings",
    "value_num": 0,
-   "summary": "No flood warnings in force in England early on 1 Jan; 17 lower-level flood alerts",
-   "state": "The Environment Agency had no severe flood warnings, no flood warnings and 17 flood alerts in force at 03:44 UTC on 1 Jan, up from two a day earlier. Alerts mean flooding is possible, not expected. Normal holds.",
+   "summary": "No flood warnings in force in England early on 2 Jan; 21 lower-level flood alerts",
+   "state": "The Environment Agency had no severe flood warnings, no flood warnings and 21 flood alerts in force at 03:23 UTC on 2 Jan, up from 17 a day earlier. Alerts mean flooding is possible, not expected. Normal holds.",
    "for_you": "People can look up their postcode on the GOV.UK flood service.",
    "rubric_hit": "EA: 0 severe, 0 warnings",
    "sources": [
     {
      "title": "GOV.UK — Check for flooding",
      "url": "https://check-for-flooding.service.gov.uk/",
-     "date": "2027-01-01"
+     "date": "2027-01-02"
     }
    ],
-   "checked_at": "2027-01-01T23:42:46Z",
+   "checked_at": "2027-01-02T05:43:52Z",
    "changed_at": "2026-11-01T17:51:27Z",
    "basis": "measured",
    "basis_detail": "EA: 0 severe, 0 warnings",
-   "assessed_at": "2027-01-01T05:43:39Z"
+   "assessed_at": "2027-01-02T05:43:52Z"
   }
  },
- "headline": "The US and Israel launched new joint strikes on Iran late on 1 Jan, and Iran fired missiles at Israel, which closed its airspace. No strike on a nuclear site is confirmed. The New Year truce between Russia and Ukraine has expired.",
- "generated_at": "2027-01-01T23:42:46Z",
+ "headline": "The US and Israel are striking Iran, which says its Fordow nuclear site was hit. Iran has fired missiles at Israel and Gulf states; debris killed one person in Dubai. Russian strikes on Ukraine resumed after the New Year truce ended.",
+ "generated_at": "2027-01-02T05:43:52Z",
  "world": {
   "score": 50,
   "band": "Strained",
   "status": "amber",
   "counts": {
    "green": 20,
-   "amber": 48,
-   "red": 21
+   "amber": 47,
+   "red": 22
   },
   "by_domain": {
    "markets": 35,
    "economy": 29,
    "energy": 62,
-   "geopolitics": 43,
+   "geopolitics": 50,
    "conflict": 72,
    "hazards": 30,
    "climate": 50,
@@ -2504,7 +2509,7 @@
    "name": "US–Iran war and Gulf energy shock",
    "status": "red",
    "trend": "up",
-   "summary": "The US and Israel launched new joint strikes on Iran late on 1 Jan; Iran fired missiles at Israel, which closed its airspace",
+   "summary": "US and Israeli strikes on Iran continue; Iran says Fordow was hit and has fired missiles at Israel and Gulf states",
    "signals": [
     "gulf-iran",
     "middle-east",
@@ -2523,7 +2528,7 @@
    "name": "Russia–Ukraine war and NATO's flank",
    "status": "red",
    "trend": "up",
-   "summary": "The New Year truce expired late on 1 Jan; monitors warn of a large drone attack; the next pause is due from late on 5 Jan",
+   "summary": "Strikes resumed after the New Year truce ended on 1 Jan; Sumy was hit; the next pause is due from late on 5 Jan",
    "signals": [
     "russia-ukraine",
     "russia-nato",
@@ -2535,7 +2540,7 @@
    "name": "Super El Niño",
    "status": "red",
    "trend": "up",
-   "summary": "ONI +2.73; global temperature +1.93C on 26 Dec, a record for the date; Arctic sea ice at a record low for 30 Dec",
+   "summary": "ONI +2.73; global temperature +1.93C on 26 Dec, a record for the date; Arctic sea ice at a record low for 31 Dec",
    "signals": [
     "enso",
     "global-temp",

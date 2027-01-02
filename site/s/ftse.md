@@ -1,5 +1,5 @@
 # FTSE 100 — NORMAL (stable)
-id ftse · Markets · horizon acute · checked 2027-01-01T23:42Z · text written 2027-01-01T05:43Z · at this level since 2026-11-23T17:52Z · stale after 2027-01-02T13:42Z
+id ftse · Markets · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-11-23T17:52Z · stale after 2027-01-02T19:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/ftse
 
 Value: 10,960, -0.2% from high
@@ -8,7 +8,7 @@ Basis: measured — Set by a fixed rule applied to open data (FTSE drawdown % = 
 
 FTSE 100 ended 2026 at 10,960, 0.2% below its record and up 1.6% on the month
 
-Why it's at this level: The FTSE 100 closed at 10,960 on 31 Dec, 0.2% below its 52-week high of 10,978. It was up 0.5% on the week and 1.6% on the month. There is no drawdown of note, so Normal holds.
+Why it's at this level: The FTSE 100 closed at 10,960 on 31 Dec, 0.2% below its 52-week high of 10,978. It was up 0.5% on the week and 1.6% on the month. There is no drawdown of note, so Normal holds. This close predates the US and Israeli strikes on Iran late on 1 Jan; markets reopen on 4 Jan.
 
 What this means for you: UK-listed large companies are trading close to their highest level of the year.
 
