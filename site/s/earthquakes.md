@@ -1,5 +1,5 @@
 # Earthquakes & tsunami — NORMAL (stable)
-id earthquakes · Weather & Hazards · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-12-25T17:53Z · stale after 2027-01-02T19:43Z
+id earthquakes · Weather & Hazards · horizon acute · checked 2027-01-02T11:43Z · text written 2027-01-02T05:43Z · at this level since 2026-12-25T17:53Z · stale after 2027-01-03T01:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/earthquakes
 
 Value: Max M6.0, 2× M6+ (7d)

@@ -1,5 +1,5 @@
 # Bond market volatility — WATCH (worsening)
-id bond-volatility · Markets · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-12-31T23:42Z · stale after 2027-01-02T19:43Z
+id bond-volatility · Markets · horizon acute · checked 2027-01-02T11:43Z · text written 2027-01-02T05:43Z · at this level since 2026-12-31T23:42Z · stale after 2027-01-03T01:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/bond-volatility
 
 Value: MOVE 100, 10y 5.20%

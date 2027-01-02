@@ -1,5 +1,5 @@
 # Canary — all signals
-as_of 2027-01-02T05:43Z · next run ~11:40 UK · stale after 2027-01-02T19:43Z (36h for daily-tier signals)
+as_of 2027-01-02T11:43Z · next run ~17:40 UK · stale after 2027-01-03T01:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
@@ -8,14 +8,14 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | id | status | trend | basis | value | summary |
 |---|---|---|---|---|---|
 | crypto | ALERT | worsening | measured | BTC $47,183, -46% from high | Bitcoin near $47,200 early on 2 Jan after new strikes on Iran, 46% below its 52-week high |
-| eu-gas | ALERT | worsening | measured | €67/MWh on 31 Dec | European gas was €66.6 on 31 Dec, before the strikes on Iran; it is above the €63 line for leaving Alert |
-| chokepoints | ALERT | worsening | judged | Fighting reaches Strait of Hormuz | The US bombed an Iranian island in the Strait of Hormuz; UKMTO reports heavy military activity there |
+| eu-gas | ALERT | worsening | measured | €67/MWh on 31 Dec; before new strikes | Qatar has suspended its main LNG export port; European gas was last €66.6, on 31 Dec, before the strikes |
+| chokepoints | ALERT | worsening | judged | Iran bars tankers from Gulf terminals | Iran has barred tankers from Gulf oil terminals; Qatar has shut its two main energy ports to ships |
 | freight | ALERT | worsening | published | WCI $4,609/FEU (17 Dec), +6% on the week | Drewry container index at $4,609 on 17 Dec, above the $4,000 Alert line; no newer reading found as of 1 Jan |
-| iran-nuclear | ALERT | worsening | judged | Iran says Fordow was struck | Iran says its Fordow enrichment site was hit in the new US and Israeli strikes, with no radiation risk reported |
-| russia-ukraine | ALERT | worsening | judged | Strikes resume after truce; Sumy hit | Russian strikes hit homes in Sumy hours after the New Year truce ended; three people were injured |
-| middle-east | ALERT | worsening | judged | Iranian missiles at Israel; 40 treated | Iran fired missiles at Israel, where 40 people were treated; at least 18 people were killed in Gaza on 1 Jan |
+| iran-nuclear | ALERT | worsening | judged | Fordow and Natanz struck | Israel says it is striking Natanz; the IAEA says Iran confirmed attacks on Fordow, with no rise in radiation |
+| russia-ukraine | ALERT | worsening | judged | Strikes resume after truce; 107 drones | Russia launched 107 drones and some missiles as the truce ended; at least 10 people were injured in Sumy |
+| middle-east | ALERT | worsening | judged | Iranian missiles at Israel; Iraq base hit | Iran is firing missiles at Israel; sites in Iraq were hit, and some residents are leaving southern Lebanon |
 | sudan | ALERT | worsening | judged | 150,000+ fled Gedaref in December | More than 150,000 people fled Gedaref state in December; Sudan's army chief says attacks came from Ethiopia |
-| gulf-iran | ALERT | worsening | judged | Major strikes on Iran; missiles hit Gulf | The US and Israel are striking Iran; Iranian missiles reached Israel, Saudi Arabia and other Gulf states |
+| gulf-iran | ALERT | worsening | judged | Strikes across Iran; Khamenei fate disputed | Israeli sources say Iran's supreme leader was killed, which Iran denies; missiles have hit Gulf states |
 | other-conflicts | ALERT | stable | judged | No new US strikes on Cuba by 1 Jan | Cuba says serious talks with the US are possible after the 28 Dec strike on Havana; no new strikes found |
 | heat | ALERT | worsening | judged | Brazil red alert; Argentina: 37 heat deaths | Brazil's top heat alert covers 1,964 municipalities; officials link 37 deaths in Argentina to extreme heat |
 | cold-storms | ALERT | worsening | judged | Kashmir avalanches: 72 dead, 10 missing | Avalanches in the Gurez Valley, Kashmir, have killed 72 people; 10 are missing and bad weather slows rescues |
@@ -23,7 +23,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | sea-ice | ALERT (c) | worsening | measured | Arctic record low; Antarctic -1.53M km2 | Arctic sea ice at a record low for the date on 30 Dec, 1.57 million km2 below average |
 | co2 | ALERT (c) | stable | measured | 430.98 ppm, +3.35/yr (20 Dec) | CO2 430.98 ppm in the week of 20 Dec, up 3.35 ppm on a year and above the 3.0 ppm Alert line |
 | enso | ALERT (s) | stable | measured | ONI +2.73 (El Nino, Sep-Nov) | Very strong El Nino: NOAA's index +2.73C for September-November, far above the 1.5C strong-event line |
-| ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | Ebola deaths in DR Congo reached 7,184 by 28 Dec; a one-month humanitarian pause in the east leaves out Ituri |
+| ebola | ALERT | worsening | published | 14,172 cases (27 Dec); 7,184 deaths (28 Dec) | WHO's chief wants the pause in fighting extended to Ituri, the province worst hit by Ebola, for six months |
 | cholera-dengue | ALERT | worsening | judged | Africa: 160,799 cholera cases, 2,466 deaths | Cholera has killed 2,466 people in 19 African countries in 2026, over half in DR Congo; Mozambique has a new outbreak |
 | cyber | ALERT | worsening | judged | Italy banks offline; 5 US state emergencies | Five US states have declared cyber emergencies; online banking is off for about 5 million Italians to 4 Jan |
 | civil-unrest | ALERT | worsening | judged | Bangladesh crackdown; Hasina relatives held | Bangladesh's army-led crackdown reached Sheikh Hasina's home district, where 28 people were arrested |
@@ -40,7 +40,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | china-economy | WATCH | stable | judged | Factory PMI 49.5 (Dec), third month below 50 | China's official factory PMI edged up to 49.5 in December, a third month of contraction; output rose but orders fell |
 | central-banks | WATCH | worsening | judged | Yen ~162.6/$ on 1 Jan; intervention risk | Yen near 162.6 per dollar on 1 Jan, close to the level that preceded July's intervention; none reported |
 | sovereign-debt | WATCH | stable | judged | OAT-Bund ~144bp; French 10y 4.73% | France's 10-year yield is about 144bp over Germany's, near the top of the 80-150bp Watch band |
-| oil | WATCH | worsening | measured | $90.3 on 31 Dec; markets reopen 4 Jan | Brent ended 2026 at about $90; the new strikes on Iran came later, and offshore crude contracts rose about 7% |
+| oil | WATCH | worsening | measured | $90.3 on 31 Dec; before new strikes | Iran has barred tankers from Gulf oil terminals and Qatar has shut two ports; Brent was last $90 on 31 Dec |
 | food-prices | WATCH | improving | published | FAO index 132.0 (Nov), +5.4% y/y | FAO food price index at 132.0 in November, down for a third month but 5.4% up on a year; next figure due 8 Jan |
 | critical-minerals | WATCH | worsening | judged | 15% US copper tariff; China weighs curbs | A 15% US tariff on refined copper applies from 1 Jan; China is still weighing rare-earth export curbs |
 | fertiliser | WATCH | improving | judged | Urea $382.50/t, -8% on the month | Urea futures fell about 8% in a month to $382.50 a tonne; attacks on Gulf shipping keep the export route at risk |
@@ -65,7 +65,7 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | novel-outbreaks | WATCH | worsening | judged | MERS, Urumqi: contact has antibodies | A household contact of a MERS patient in Urumqi, China, has antibodies; WHO is checking for person-to-person spread |
 | respiratory | WATCH | worsening | judged | US flu 12m+ cases; England 12.6/100k | US flu passes 12 million illnesses, with high activity in two-thirds of states; flu in England is easing |
 | medicine-shortages | WATCH | stable | published | 7 UK shortage protocols active | Seven UK Serious Shortage Protocols cover Creon, Estradot HRT patches and lansoprazole; two run to 15 Jan |
-| outages | WATCH | stable | judged | Iran offline; Italian bank apps off to 4 Jan | Iran's internet connectivity fell to 8% during the strikes; many Italian bank apps stay off until 4 Jan |
+| outages | WATCH | worsening | judged | Iran offline; Italian bank apps off to 4 Jan | Iran is in a near-total internet blackout and has threatened undersea cables; no cable damage was found |
 | cables-gnss | WATCH | stable | judged | 2,355 GPS spoofing cases on UK airlines in 1 yr | Six UK airlines logged 2,355 GPS spoofing incidents in a year; no new undersea cable cut found as of 1 Jan |
 | semiconductors | WATCH | worsening | judged | US chip export law in force from 1 Jan | A US chip export law took effect on 1 Jan; US licences for Samsung and SK hynix plants in China have lapsed |
 | ai-governance | WATCH | worsening | judged | 457 AI-enabled attacks logged in November | Security firms report a surge in AI-enabled hacking; New York's AI safety law took effect on 1 Jan |
@@ -74,12 +74,12 @@ status: ALERT acute/material risk now · WATCH elevated · NORMAL background · 
 | displacement | WATCH | worsening | judged | South Kivu: 665,000+ fled since November | More than 665,000 people have fled fighting in South Kivu, DR Congo, since November, the UN aid chief says |
 | aid-funding | WATCH | worsening | judged | WFP cuts: Sudan 900,000 people; Gaza from Jan | WFP cut aid to 900,000 people in Sudan in November and will reduce food and cash aid in Gaza from January |
 | uk-rates | WATCH | stable | judged | CPI 3.6% (Nov); Bank Rate held at 4% | UK CPI inflation held at 3.6% in November; the Bank of England kept Bank Rate at 4% on 17 Dec by a 5-4 vote |
-| uk-weather | WATCH | improving | judged | 15 yellow ice warnings to 11:00 on 2 Jan | Yellow ice warnings cover much of the UK until 11:00 on 2 Jan; none are listed for the following days |
+| uk-weather | WATCH | stable | judged | New yellow snow and ice warnings to 3 Jan | New yellow warnings cover north-east England from 18:00 on 2 Jan and most of Wales early on 3 Jan |
 | nhs-pressure | WATCH | improving | published | Flu moderate, falling; RSV high, rising | UKHSA: flu in England fell to moderate levels in the week to 20 Dec; RSV admissions rose to high levels |
 | ftse | NORMAL | stable | measured | 10,960, -0.2% from high | FTSE 100 ended 2026 at 10,960, 0.2% below its record and up 1.6% on the month |
 | credit-spreads | NORMAL | improving | measured | HY OAS 3.56% | US high-yield credit spread at 3.56 points on 30 Dec, 4bp tighter on the month |
 | banking-stress | NORMAL | stable | measured | STLFSI -0.72, CISS 0.01 | US and euro-area financial stress indices are below average, and the US gauge eased in the latest week |
-| yen-carry | NORMAL | stable | measured | ¥162.6/$, 1w +0.4% | Yen at about 162.6 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind |
+| yen-carry | NORMAL | stable | measured | ¥162.6/$, 1w +0.5% | Yen at about 162.6 per dollar on 1 Jan, weak but moving gradually; no sharp carry-trade unwind |
 | euro-growth | NORMAL | improving | published | Composite PMI 51.3 (Dec flash), from 51.9 | Euro-area growth slowing but positive: December flash composite PMI 51.3, a six-month low |
 | global-pmi | NORMAL | improving | published | Global composite 52.4 (Nov) | J.P.Morgan Global Composite PMI 52.4 in November, a five-month low but above the 51 line |
 | jobless-claims | NORMAL | stable | measured | 188k; 4wk avg 186,250 (26 Dec) | US jobless claims rose 6,000 to 188,000 in the week to 26 Dec; cyberattacks on state systems cloud the data |

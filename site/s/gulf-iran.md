@@ -1,15 +1,15 @@
 # Gulf / US–Iran war — ALERT (worsening)
-id gulf-iran · Armed Conflict · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-02T19:43Z
+id gulf-iran · Armed Conflict · horizon acute · checked 2027-01-02T11:43Z · at this level since 2026-11-01T17:51Z · stale after 2027-01-03T01:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/gulf-iran
 
-Value: Major strikes on Iran; missiles hit Gulf
+Value: Strikes across Iran; Khamenei fate disputed
 Rated on: Active strikes between states: US and Israel on Iran, Iran on Israel and Gulf, 1-2 Jan = Alert
 Basis: judged — The AI assessor's reading of 3 sources from 3 outlets against the rubric. Check the sources before relying on it.
 Situation: US–Iran war and Gulf energy shock [us-iran-war]
 
-The US and Israel are striking Iran; Iranian missiles reached Israel, Saudi Arabia and other Gulf states
+Israeli sources say Iran's supreme leader was killed, which Iran denies; missiles have hit Gulf states
 
-Why it's at this level: Blasts were reported in 11 Iranian cities after US and Israeli strikes began late on 1 Jan (Al Jazeera). Iranian media report deaths in Mashhad and Bandar Abbas and say senior adviser Saeed Jalili was killed. Supreme Leader Mojtaba Khamenei was reportedly targeted; his fate is unknown. Iran fired missiles at Israel and the Gulf. Saudi Arabia shot down five, and interception debris killed one person in Dubai (Arab News). President Trump said the conflict will go on for a long time. Active strikes between states keep the Alert, rising.
+Why it's at this level: Iran's Red Crescent says US and Israeli strikes have hit at least 28 of 31 provinces since late on 1 Jan (Iran International). State media report deaths including 13 in Fars and eight in Mashhad. Israeli sources say Supreme Leader Mojtaba Khamenei was killed; Iran denies it and neither is verified (Times of Israel). Iranian missiles and drones target Gulf states: falling debris killed three people in Kuwait and one in Dubai, and the US embassy in Riyadh was hit. Iran threatens ports and undersea cables. Active strikes between states keep the Alert, rising.
 
 What this means for you: FCDO advises against all travel to Iran and all but essential travel to the UAE, Qatar, Bahrain, Kuwait, Jordan and Israel. It tells people there to prepare for cancelled flights and follow advice to shelter.
 
@@ -19,6 +19,6 @@ What moves it: Strikes and retaliation, attacks on shipping and Gulf states, med
 Rubric — Alert: Active strikes between states, attacks on Gulf energy infrastructure or shipping, or the Strait of Hormuz substantially closed. | Watch: A ceasefire or stalemate with sporadic strikes, or credible threats of renewed strikes. | Normal: No direct state-on-state hostilities; diplomacy active.
 
 Sources:
-- Al Jazeera — US and Israel attack Iran again: what we know so far (2027-01-02) https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far
-- Arab News — Gulf states deal with missile threats after US and Israel attack Iran (2027-01-02) https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543
+- Times of Israel — Khamenei, IRGC chief killed in overnight airstrike, Israeli sources say; Iran said to deny (2027-01-02) https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny
+- Iran International — Live: US drops "mother of all bombs", Iran threatens ports and undersea cables (2027-01-02) https://www.iranintl.com/en/liveblog/202701023937
 - Yahoo News (IntelliNews) — UK warns against non-essential travel to UAE, 5 other states (2027-01-02) https://www.yahoo.com/news/world/articles/uk-warns-against-non-essential-010615225.html

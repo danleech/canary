@@ -1,5 +1,5 @@
 # Russia–NATO — WATCH (worsening)
-id russia-nato · Geopolitics · horizon acute · checked 2027-01-02T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-02T19:43Z
+id russia-nato · Geopolitics · horizon acute · checked 2027-01-02T11:43Z · text written 2027-01-02T05:43Z · at this level since 2026-10-31T11:26Z · stale after 2027-01-03T01:43Z
 Assessed by an AI model (Anthropic Claude) against published rubrics; not a forecast or advice · CC BY 4.0 · https://canary.danleech.com/s/russia-nato
 
 Value: Poland protests to Moscow over drone

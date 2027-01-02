@@ -1,16 +1,16 @@
 # Canary — world risk status
-as_of 2027-01-02T05:43Z · next run ~11:40 UK · stale after 2027-01-02T19:43Z (36h for daily-tier signals)
+as_of 2027-01-02T11:43Z · next run ~17:40 UK · stale after 2027-01-03T01:43Z (36h for daily-tier signals)
 Assessed by an AI model (Anthropic Claude) against published rubrics; attention levels, not forecasts or advice. CC BY 4.0 · https://canary.danleech.com
 Basis: 25 measured from open data, 12 follow a published figure, 52 are AI judgements from news reports (weigh these with more caution). Known limitations: https://canary.danleech.com/methodology#known-limits
 
 World State 50/100 (Strained) · 22 Alert · 47 Watch · 20 Normal
-Headline: The US and Israel are striking Iran, which says its Fordow nuclear site was hit. Iran has fired missiles at Israel and Gulf states; debris killed one person in Dubai. Russian strikes on Ukraine resumed after the New Year truce ended.
+Headline: US and Israeli strikes on Iran continue, including on the Natanz nuclear site. Israeli sources say Iran's supreme leader was killed; Iran denies it. Iran has barred tankers from Gulf oil terminals and Qatar has shut two energy ports.
 
 ## Situations (9 cross-domain events; Alerts below are grouped under them)
-- US–Iran war and Gulf energy shock [ALERT, worsening]: US and Israeli strikes on Iran continue; Iran says Fordow was hit and has fired missiles at Israel and Gulf states → alert: gulf-iran, middle-east, iran-nuclear, eu-gas, chokepoints, freight, uk-energy-cap; watch: sanctions, oil, fertiliser
-- Russia–Ukraine war and NATO's flank [ALERT, worsening]: Strikes resumed after the New Year truce ended on 1 Jan; Sumy was hit; the next pause is due from late on 5 Jan → alert: russia-ukraine; watch: russia-nato, nuclear-plants
+- US–Iran war and Gulf energy shock [ALERT, worsening]: Strikes on Iran continue, including on Natanz; Iran has barred tankers from Gulf oil terminals and Qatar has shut two energy ports → alert: gulf-iran, middle-east, iran-nuclear, eu-gas, chokepoints, freight, uk-energy-cap; watch: sanctions, oil, fertiliser
+- Russia–Ukraine war and NATO's flank [ALERT, worsening]: Russia launched 107 drones after the New Year truce ended; Sumy was hit; the next pause is due from late on 5 Jan → alert: russia-ukraine; watch: russia-nato, nuclear-plants
 - Super El Niño [ALERT, worsening]: ONI +2.73; global temperature +1.93C on 26 Dec, a record for the date; Arctic sea ice at a record low for 31 Dec → alert: enso, global-temp, co2, sea-ice; watch: drought
-- Ebola outbreak, DR Congo [ALERT, worsening]: A one-month pause in fighting covers the Kivus but not Ituri; DR Congo reported 7,184 Ebola deaths by 28 Dec → alert: ebola; watch: who-emergencies
+- Ebola outbreak, DR Congo [ALERT, worsening]: WHO wants the pause in fighting extended to Ituri; DR Congo reported 7,184 Ebola deaths by 28 Dec → alert: ebola; watch: who-emergencies
 - Sudan war [ALERT, worsening]: Over 150,000 people fled Gedaref state in December; Sudan says attacks came from Ethiopia, which denies involvement → alert: sudan
 - Energy shock feeding inflation [WATCH, stable]: US 10-year yield at 5.20% and Brent at about $90 at year-end; US CPI 3.7% in November → watch: us-inflation, central-banks, uk-rates, bond-volatility, dollar; normal: em-stress, gilts
 - Early, severe UK flu season [WATCH, improving]: UKHSA 24 Dec: flu in England fell to moderate levels, admissions 12.6 per 100,000; RSV rising to high levels → watch: nhs-pressure, respiratory
